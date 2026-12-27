@@ -1,0 +1,16 @@
+.vercel/
+.env
+.env.*
+venv/
+.venv/
+__pycache__/
+*.pyc
+source/*
+!source/msc.tsv
+!source/topics.json
+!source/thm.json
+!source/package.json
+!source/package-lock.json
+tests/shots/
+*.zip
+

@@ -1,0 +1,11 @@
+/*
+!/api/
+!/api/sections.py
+!/mathtext.py
+!/requirements.txt
+!/public/
+!/public/**
+!/vercel.json
+**/__pycache__/
+**/*.pyc
+

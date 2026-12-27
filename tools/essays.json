@@ -1,0 +1,189 @@
+{
+  "proof-by-rearrangement": {
+    "title": "Proof by rearrangement",
+    "parent": "pythagorean-theorem",
+    "desc": "Move four congruent triangles within one square. The area they leave uncovered cannot change.",
+    "pre": [
+      "Triangles",
+      "Area",
+      "Powers"
+    ],
+    "rel": [
+      "Pythagorean theorem",
+      "Proof by similarity"
+    ],
+    "sections": [
+      [
+        "Two arrangements",
+        "Take a right triangle with legs a and b and hypotenuse c. Make four identical copies. Place one in each corner of a square of side a + b, with successive triangles rotated by a quarter turn. Their hypotenuses enclose a smaller square. Its angles are right angles because the two acute angles of a right triangle add to 90°.",
+        "The uncovered area is c². The same area can be found by removing four triangles, each of area ab/2, from the large square."
+      ],
+      [
+        "Compare the areas",
+        "Pair the four triangles into two rectangles, each with sides a and b. Put the rectangles in opposite corners of the large square so that they leave two squares with sides a and b. No area was gained or lost.",
+        "c² = (a + b)² − 4(ab/2) = a² + b²",
+        "The argument applies to every right triangle with positive leg lengths."
+      ]
+    ],
+    "refs": [
+      [
+        "Pythagorean theorem · rearrangement proofs",
+        "https://en.wikipedia.org/wiki/Pythagorean_theorem#Proofs_using_constructed_squares"
+      ]
+    ]
+  },
+  "proof-by-similarity": {
+    "title": "Proof by similarity",
+    "parent": "pythagorean-theorem",
+    "desc": "Draw the altitude to the hypotenuse. The two smaller triangles have the same angles as the original.",
+    "pre": [
+      "Triangles",
+      "Ratios",
+      "Similarity (geometry)"
+    ],
+    "rel": [
+      "Pythagorean theorem",
+      "Proof by rearrangement"
+    ],
+    "sections": [
+      [
+        "Drop the altitude",
+        "Let ABC have a right angle at C. Write BC = a, AC = b and AB = c. The perpendicular from C meets AB at D. Write AD = p and DB = q, so p + q = c.",
+        "ACD and ABC share angle A and each has a right angle. By the angle–angle criterion they are similar. Comparing corresponding sides gives p/b = b/c, hence b² = cp."
+      ],
+      [
+        "Add the projections",
+        "The same reasoning at B gives q/a = a/c, hence a² = cq. Adding the two equalities and using p + q = c finishes the proof.",
+        "a² + b² = cq + cp = c(p + q) = c²"
+      ]
+    ],
+    "refs": [
+      [
+        "Pythagorean theorem · similar triangles",
+        "https://en.wikipedia.org/wiki/Pythagorean_theorem#Proof_using_similar_triangles"
+      ]
+    ]
+  },
+  "invariant-subspace-counterexample": {
+    "title": "A counterexample on Hilbert space",
+    "parent": "functional-analysis",
+    "type": "research",
+    "date": "2026-12",
+    "pre": [
+      "Hilbert space",
+      "Bounded operator",
+      "Invariant subspace problem"
+    ],
+    "rel": [
+      "Linear algebra",
+      "Spectral theorem"
+    ],
+    "desc": "An AI research model constructed a bounded linear operator on ℓ² with no nontrivial closed invariant subspace.",
+    "sections": [
+      [
+        "The question",
+        "If a bounded linear operator acts on an infinite-dimensional separable complex Hilbert space, must some proper, nonzero closed subspace stay inside itself under the operator?",
+        "For the counterexample T on ℓ², the only closed subspaces M satisfying T(M) ⊆ M are {0} and the whole space."
+      ],
+      [
+        "How the construction works",
+        "The construction starts with nilpotent operators on finite-dimensional spaces. At each stage it takes several copies of the previous space, and makes a controlled perturbation of the operator on those copies. The resulting operators, extended to the ambient Hilbert space, converge in operator norm.",
+        "The crucial property of the limit is that every nonzero vector is cyclic. The closed span of its iterates fills the space. Any closed invariant subspace containing the vector contains those iterates and therefore the whole space."
+      ],
+      [
+        "Discovery and verification",
+        "Anthropic credits an internal Claude research model with finding the counterexample and writing the Lean 4 formalization. Researchers reviewed the argument and edited the presentation with the model. Terence Tao’s exposition explains the construction and its motivation."
+      ]
+    ],
+    "refs": [
+      [
+        "Anthropic · paper and Lean formalization",
+        "https://github.com/anthropics/formal-math/tree/main/isp-hilbert-spaces"
+      ],
+      [
+        "Terence Tao · a motivated explanation",
+        "https://arxiv.org/abs/2612.21477"
+      ]
+    ]
+  },
+  "extremal-graphs-without-fourfold-cycles": {
+    "title": "Extremal graphs with forbidden cycles",
+    "parent": "graph-theory",
+    "type": "research",
+    "date": "2026-10-20",
+    "pre": [
+      "Graph theory",
+      "Modular arithmetic"
+    ],
+    "rel": [
+      "Combinatorics",
+      "Planar graph"
+    ],
+    "desc": "Which graphs attain the largest possible edge count when every cycle of length divisible by four is forbidden?",
+    "sections": [
+      [
+        "The restriction",
+        "A cycle of length 4, 8 or 12 is forbidden. A cycle of length 3 or 6 is allowed. For example, two triangles sharing just one vertex have six edges on five vertices, with no forbidden cycle."
+      ],
+      [
+        "From a bound to a classification",
+        "Knowing the maximum number of edges leaves a second problem. Can one describe every graph attaining the bound? Hu and Zhang give a characterization of the equality cases, constraining the shape of each extremal graph."
+      ],
+      [
+        "Proof and attribution",
+        "The authors report that GPT-5.6 found the proof using strategies they supplied. Their paper develops the argument and explains its main ideas. Their account of the collaboration appears on page 28 of the preprint."
+      ]
+    ],
+    "refs": [
+      [
+        "Hu and Zhang · research preprint",
+        "https://arxiv.org/abs/2610.28225"
+      ],
+      [
+        "Declaration on the use of AI · p. 28",
+        "https://arxiv.org/pdf/2610.28225#page=28"
+      ]
+    ]
+  },
+  "poincare-formalization": {
+    "title": "Formalizing the Poincaré conjecture",
+    "parent": "algebraic-topology",
+    "type": "research",
+    "date": "2026-10-06",
+    "pre": [
+      "Poincaré conjecture",
+      "Manifolds",
+      "Formal proof"
+    ],
+    "rel": [
+      "Differential geometry",
+      "Proof",
+      "Topology"
+    ],
+    "desc": "Mathematicians and AI agents translated a proof of the Poincaré conjecture into a formal development in Lean 4.",
+    "sections": [
+      [
+        "The theorem",
+        "Every closed, simply connected three-dimensional manifold is homeomorphic to the three-dimensional sphere. Here closed means compact and without boundary. Simply connected means the space is path connected and every loop can be contracted to a point."
+      ],
+      [
+        "From argument to formal proof",
+        "Grigori Perelman’s resolution used Ricci flow with surgery. Formalization poses another task. Each definition, estimate and inference has to be expressed precisely enough for a proof assistant to check it."
+      ],
+      [
+        "How the team worked",
+        "The mathematicians wrote a blueprint and divided it into explicit intermediate statements. AI agents worked on these in parallel. The intermediate statements let the mathematicians identify missing arguments and redirect the work. The contribution in 2026 is the formal verification effort."
+      ]
+    ],
+    "refs": [
+      [
+        "Zhang et al. · formalization in Lean 4",
+        "https://arxiv.org/abs/2610.08329"
+      ],
+      [
+        "Clay Mathematics Institute · Poincaré conjecture",
+        "https://www.claymath.org/millennium/poincare-conjecture/"
+      ]
+    ]
+  }
+}

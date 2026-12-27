@@ -1,0 +1,69 @@
+"""Navigate the published archive, article links and search on wide and small screens."""
+from preview import *
+p.set_default_timeout(20000)
+def count():
+    return q('.recent-list .report').count()
+def choose(name,value):
+    q('select[aria-label="'+name+'"]').select_option(value)
+def click(s):
+    q(s).first.click()
+    wait()
+def fits():
+    assert p.evaluate('document.documentElement.scrollWidth-innerWidth')<=1, p.url
+goto('/recent')
+assert count()==36
+choose('All organizations','OpenAI')
+choose('All months','2026-12')
+choose('All types','company')
+search=q('.work-tools input')
+search.fill('Birch')
+assert q('a[href^="/recent/openai-386"]').count()==1
+before=p.url
+click('a[href^="/recent/openai-386"]')
+assert q('.work-text .sources').first.locator('a').count()==4
+assert q('.work-meta').inner_text().startswith('OpenAI')
+fits()
+click('.record .pageback a')
+assert p.url==before and search.input_value()=='Birch'
+search.fill('No such work 42qyz')
+assert count()==0 and q('.recent-list').inner_text()=='No matching topics.'
+search.fill('')
+choose('All months','')
+choose('All organizations','Google')
+assert count()>=9
+search.fill('Cogentic')
+assert count()>=6
+search.fill('PaperLib')
+click('.report')
+assert q('.work-text .sources a').count()>30
+goto('/recent?org=Anthropic&month=2026-09')
+search.fill('fermat')
+assert count()>=1
+click('.report')
+assert 'Anthropic' in q('.work-meta').inner_text()
+goto('/recent?month=2026-06')
+click('.work-all')
+assert count()>=50
+fits()
+choose('All months','')
+choose('All types','Reading list')
+assert count()>20
+click('.report')
+assert q('.work-text .sources a').first.get_attribute('href').startswith('https://')
+for w in (320,390,768,1024,1440):
+    size(w)
+    goto('/recent?org=Google')
+    fits()
+    click('.report')
+    fits()
+    p.go_back()
+    wait()
+    assert q('select').first.input_value()=='Google'
+    print('Archive passed',w)
+p.keyboard.press('Control+k')
+q('#query').fill('PaperLib')
+click('.matches a[href="/recent/google-formal-papers"]')
+assert '/recent/google-formal-papers' in p.url
+end()
+assert not errors,errors
+print('Recent work passed',base)

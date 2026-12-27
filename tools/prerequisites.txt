@@ -1,0 +1,78 @@
+Counting|Tally marks;Cardinality;Ordinal number;Natural number;Bar chart;Even and odd numbers;Pictogram
+Shapes|Polygon;Rectangle;Square;Cube;Oval;Line segment;Solid geometry;Triangle;Sphere;Tessellation
+Shapes;Measurement|Area;Length;Distance;Angle;Volume;Perimeter;Radius;Diameter;Arc (geometry)
+Addition|Sum;Associative property;Carry (arithmetic);Commutative property;Additive identity
+Addition;Zero|Additive inverse
+Multiplication;Addition|Distributive property;Factorial;Product (mathematics);Binomial coefficient;Multiplication table
+Subtraction;Zero|Negative number
+Division|Quotient;Remainder;Long division;Division by zero;Reciprocal (mathematics);Multiple (mathematics)
+Division;Integers|Greatest common divisor;Least common multiple;Euclidean division;Divisor;Rational number
+Primes;Multiplication|Fundamental theorem of arithmetic;Prime number theorem;Twin prime;Composite number
+Primes;Proof|Euclid's theorem
+Integers;Equations|Diophantine equation
+Primes;Addition|Goldbach's conjecture
+Integers;Division|Collatz conjecture
+Equations;Powers|Diophantine equation;Fermat's Last Theorem;Quadratic equation;Square root;Nth root
+Equations;Coordinates|Linear equation;System of linear equations;Slope
+Quadratic equation|Quadratic formula
+Fractions|Unit fraction;Mixed number;Repeating decimal;Egyptian fraction
+Decimals;Powers|Scientific notation
+Percentages|Interest;Percentage point
+Percentages;Powers|Compound interest
+Triangles;Ratios|Similarity (geometry);Law of cosines;Law of sines
+Triangles|Right triangle;Hypotenuse;Isosceles triangle;Equilateral triangle;Heron's formula;Triangle inequality
+Right triangle;Powers|Pythagorean triple
+Pythagorean theorem;Coordinates|Euclidean distance;Distance formula
+Circles|Pi;Radian;Unit circle;Circumference;Chord (geometry);Disk (mathematics)
+Trigonometry|Sine and cosine;Trigonometric functions;Inverse trigonometric functions
+Trigonometry;Coordinates|Polar coordinate system;Euler's formula;Complex number
+Coordinates|Ellipse;Hyperbola;Parabola;Parametric equation;Plane (mathematics)
+Group theory|Homomorphism;Isomorphism;Abelian group;Subgroup;Dihedral group;Cyclic group;Permutation group;Lagrange's theorem (group theory)
+Group theory;Manifolds|Lie group
+Group theory;Linear algebra|Representation theory
+Fields;Polynomials|Algebraic number;Galois theory;Field extension;Finite field
+Rings|Integral domain;Commutative algebra;Commutative ring;Ideal (ring theory)
+Category theory|Functor;Natural transformation;Limit (category theory)
+Algebraic geometry|Scheme (mathematics);Algebraic variety;Algebraic curve;Algebraic surface
+Linear algebra|Matrix (mathematics);Vector space;Linear map;Dot product;Gaussian elimination;Determinant;Basis (linear algebra);Rank (linear algebra);Cross product
+Matrix (mathematics);Polynomials|Eigenvalues and eigenvectors;Characteristic polynomial;Cayley–Hamilton theorem
+Eigenvalues and eigenvectors|Singular value decomposition;Spectral theorem
+Sequences|Limit of a sequence;Arithmetic progression;Geometric progression;Fibonacci sequence;Recurrence relation;Cauchy sequence
+Calculus|Derivative;Integral;Mean value theorem;Riemann integral;Differential calculus;Integral calculus;Intermediate value theorem;Taylor's theorem
+Derivative;Integral|Fundamental theorem of calculus;Integration by parts
+Derivative|Chain rule;Product rule;Quotient rule;Partial derivative;Gradient;Differentiation of trigonometric functions;L'Hôpital's rule
+Series|Geometric series;Harmonic series (mathematics);Convergence tests;Absolute convergence;Power series
+Series;Derivative|Taylor series
+Fourier analysis|Fourier series;Fourier transform;Harmonic analysis;Discrete Fourier transform;Wavelet;Signal processing;Convolution;Parseval's identity
+Fourier transform|Fast Fourier transform;Plancherel theorem
+Complex analysis|Holomorphic function;Residue theorem;Contour integration;Cauchy's integral formula;Riemann surface;Analytic function;Riemann zeta function;Fundamental theorem of algebra
+Real analysis|Uniform convergence;Uniform continuity;Metric space
+Measure theory|Sigma-algebra;Lebesgue measure;Measurable function;Lebesgue integration;Dominated convergence theorem;Fubini's theorem
+Functional analysis|Hilbert space;Banach space;Operator theory;Normed vector space;Bounded operator;Hahn–Banach theorem
+Hilbert space;Bounded operator|Invariant subspace problem
+Differential equations|Ordinary differential equation;Partial differential equation;Laplace transform;Exponential growth;Initial value problem;Separation of variables
+Dynamical systems|Chaos theory;Attractor;Logistic map;Bifurcation theory;Ergodic theory
+Fractals|Mandelbrot set;Julia set;Koch snowflake;Sierpiński triangle
+Probability|Expected value;Random variable;Conditional probability;Probability space;Sample space;Independence (probability theory)
+Conditional probability|Bayes' theorem
+Expected value|Variance
+Distributions|Probability density function;Normal distribution;Binomial distribution;Poisson distribution;Exponential distribution;Cumulative distribution function;Bernoulli distribution
+Statistics|Mean;Median;Standard deviation;Mode (statistics);Correlation;Arithmetic mean;Scatter plot;Sampling (statistics);Box plot;Descriptive statistics
+Inference|Confidence interval;P-value;Statistical hypothesis test;Likelihood function;Maximum likelihood estimation;Analysis of variance;Bayesian inference
+Regression|Least squares;Linear regression;Logistic regression;Coefficient of determination
+Random walks|Markov chain;Stochastic process;Brownian motion;Poisson process
+Combinatorics|Permutation;Combination;Catalan number;Pigeonhole principle;Inclusion–exclusion principle;Generating function;Binomial theorem
+Graph theory|Eulerian path;Hamiltonian path;Tree (graph theory);Graph coloring;Complete graph;Planar graph;Bipartite graph;Four color theorem;Network flow
+Topology|Homeomorphism;Open set;Closed set;Topological space;Compact space;Connected space;Continuity (topology)
+Surfaces|Genus (mathematics);Euler characteristic;Torus;Möbius strip;Klein bottle
+Algebraic topology|Homotopy;Fundamental group;Cohomology;Homology (mathematics);Brouwer fixed-point theorem;Homotopy group
+Algebraic topology;Manifolds|Poincaré conjecture;3-manifold
+Logic|Truth table;Logical connective;First-order logic;Propositional calculus;Proposition;Logical conjunction
+Set theory|Subset;Empty set;Power set;Union (set theory);Cardinal number;Cartesian product;Intersection (set theory);Axiom of choice
+Infinity|Countable set;Uncountable set;Cantor's diagonal argument;Continuum hypothesis
+Proof|Direct proof;Proof by contradiction;Counterexample;Lemma (mathematics);Formal proof;Theorem;Corollary
+Algorithms|Turing machine;Computational complexity theory;Computability theory;Big O notation;P versus NP problem
+Numerical analysis|Newton's method;Finite element method;Finite difference;Interpolation
+Optimization|Gradient descent;Linear programming;Convex optimization;Simplex algorithm
+Game theory|Nash equilibrium;Prisoner's dilemma;Zero-sum game
+Mechanics|Hamiltonian mechanics;Lagrangian mechanics;Momentum;Newton's laws of motion
