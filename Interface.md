@@ -9,7 +9,7 @@
 | Prerequisites | Find earlier and later concepts in the same learning path. |
 | Network | Move across fields through relationships with the selected subject. |
 | Recent work | Find dated research developments and follow their sources. |
-| Search icon | Look up an article or a classification code from anywhere. |
+| Search icon | Search all articles and classifications, or locate nodes in the network. |
 | Highlight and underline | Identify the active view without relying on color alone. |
 | All topics | Browse the alphabetical directory. |
 | Research fields | Open the Mathematics Subject Classification directory. |
@@ -20,7 +20,7 @@
 | Loading indicator | Show that a requested view or article is being retrieved. |
 | This atlas requires JavaScript to draw the connections between topics. | Explain how to display the site if scripting is disabled. |
 
-## Tree and network
+## Subjects, prerequisites and network
 
 | Element or text | Reader purpose |
 | --- | --- |
@@ -32,20 +32,28 @@
 | Topic title | Identify the current topic and open its article. |
 | Topic summary | Preview the main idea before reading. |
 | Read article | Open the focused article. |
-| Explore topics | Browse all entries grouped under the branch. |
+| Topics | Browse the articles in this branch alongside the selected topic. |
+| Linked branch heading | Return to the parent article or its prerequisites. |
+| Topic names | Open a subtopic in the current view. |
+| Italic current topic | Locate the open article in a long list. |
 | Builds on | Locate the earlier topics used by this subject. |
+| Directional arrows | Follow a prerequisite toward a topic that uses it. |
 | Leads to | Find concepts that use this subject. |
-| Starting point | Identify an entry point without an earlier step in this path. |
-| In the definition | Identify terms mentioned in the opening explanation. |
-| Mentioned in | See where other explanations use this term. |
-| Field overview | Get context from the parent field. |
-| Related reading | Find supplementary material near the current concept. |
-| In the same field | Choose another topic in the current branch. |
-| View all | Expand a short selection into its complete list. |
+| No prerequisites or next topics listed. | Distinguish missing learning links from a first step. |
+| View all | Open longer lists of learning steps or references. |
 | Related topics | Explore other connections around this entry. |
-| Central network node | Read the current topic without navigating away through another node. |
-| Surrounding illustrations and titles | Recenter the diagram on a related topic. |
-| All connections | See relationships beyond the visible neighbors. |
+| 3D points and lines | See how articles connect across the entire collection. |
+| Point color | Recognize articles from the same field. |
+| Topic labels | Identify and select individual nodes at the current zoom. |
+| Hover highlight | Inspect the links from a point before selecting it. |
+| Gold ring and highlighted links | Locate the selected topic and follow its direct connections. |
+| Search network | Find a topic and center the view on its node. |
+| Search result names | Choose a matching node without leaving the network. |
+| Zoom in and Zoom out | Adjust magnification without a mouse wheel. |
+| Center selected topic | Bring the current node back into view. |
+| Show full network | Restore the original camera and see every field. |
+| Parent topic or field name | Go up one level from the selected node. |
+| Connections | Select a neighbor of the current node. |
 
 ## Reading and experiments
 
@@ -67,7 +75,6 @@
 | Recent work | Find a development concerning the current subject. |
 | Prerequisites | Review earlier material from the reading page. |
 | Next topics | Continue along a learning path. |
-| Explore all topics in [subject] | Reach the full branch directory from the article. |
 | Dated update and citation | Compare a new claim or announcement with earlier text. |
 | References | Follow an argument back to the publication or repository. |
 | Wikipedia contributors · [title] | Locate the original article and contributor history. |
@@ -81,7 +88,7 @@
 | × | Close the search overlay and resume reading. |
 | Search and directory rows with topic and parent subject | Distinguish similar titles and open the intended article. |
 | A–Z and # | Jump to topics by initial or nonalphabetic title. |
-| Filter topics | Narrow a long branch list in place. |
+| Filter topics | Narrow long topic or connection lists in place. |
 | No matching topics. | Explain why a filter or search returned an empty list. |
 | Overview | Distinguish a branch article from specific topics within it. |
 | Proof | Identify an individual argument in a branch list. |

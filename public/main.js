@@ -1,3 +1,4 @@
+import {buildNetwork,mountNetwork,networkStage} from './network.js'
 import {picture,control,diagram,valueText} from './figures.js'
 
 const $=(s,r=document)=>r.querySelector(s)
@@ -75,9 +76,9 @@ function wikiAttribution(x){
 }
 function header(){
  const current=['tree','network','path'].includes(view)?view:''
- for(let a of all('nav a')){
+ for(let a of all('header nav a')){
   const id=a.dataset.mode
-  a.href=route(id,focusId)
+  a.href=route(id,id==='tree'?family(focusId):focusId)
   if(id===current)a.setAttribute('aria-current','page');else a.removeAttribute('aria-current')
  }
  $('.recent').classList.toggle('current',view==='recent')
@@ -109,6 +110,14 @@ async function render(){
  view=parts[0]||'tree'
  if(parts[1]&&get(parts[1])&&view!=='research')focusId=parts[1]
  else if(!parts.length)focusId=home
+ if(graph&&(view!=='network'||!get(parts[1]))){graph.destroy();graph=null}
+ const treeChild=view==='tree'&&get(focusId)?.parent&&(!parts[1]||get(parts[1]))
+ const oldDirectory=view==='topics'&&get(parts[1])&&!new URLSearchParams(location.search).has('show')
+ if(treeChild||oldDirectory){
+  if(treeChild)focusId=family(focusId)
+  else view='read'
+  history.replaceState(history.state,'',route(view,focusId))
+ }
  document.body.dataset.view=view
  header()
  document.title=parts.length?({recent:'Recent work',index:'All topics',research:'Research fields',credits:'Sources'}[view]||entry(focusId))+' — mathematics':'mathematics'
@@ -132,8 +141,10 @@ async function render(){
 function go(path,keep=false){
  const y=window.scrollY
  if(dialog.open)dialog.close()
- history.replaceState({top:y},'',location.href)
- if(location.pathname+location.search!==path)history.pushState({top:0},'',path)
+ const same=location.pathname+location.search===path
+ if(same&&graph){graph.select(focusId);return}
+ history.replaceState({top:y,filter:$('.directory .filter')?.value,listTop:$('.topic-list')?.scrollTop,camera:graph?.camera()},'',location.href)
+ if(!same)history.pushState({top:0},'',path)
  preserve=keep?y:0
  render().catch(routeError)
 }
@@ -157,9 +168,9 @@ document.addEventListener('click',ev=>{
  if(ev.target.closest('.close'))dialog.close()
  if(ev.target.closest('.retry'))location.reload()
 })
-function cards(k,kind='tree'){
- const x=get(k),title=esc(x.name),to=family(k)
- return '<article class="feature">'+link('/read/'+k,glyph(k)+'<h1>'+title+'</h1>','hero-link')+'<p class="summary" data-desc="'+k+'">'+esc(x.desc||'')+'</p><div class="feature-links">'+link('/read/'+k,'Read article '+arrow(),'read-link')+(get(to).children.length&&kind==='tree'?link('/topics/'+to,'Explore topics','sub-link'):'')+'</div></article>'
+function cards(k){
+ const x=get(k),title=esc(x.name)
+ return '<article class="feature">'+link('/read/'+k,glyph(k)+'<h1>'+title+'</h1>','hero-link')+'<p class="summary" data-desc="'+k+'">'+esc(x.desc||'')+'</p><div class="feature-links">'+link('/read/'+k,'Read article '+arrow(),'read-link')+'</div></article>'
 }
 async function describe(x){
  if(x.desc)return
@@ -228,77 +239,83 @@ function treeLines(c){
  d+=dot(ox,oy,4,'var(--accent)')+'<circle cx="'+ox+'" cy="'+oy+'" r="8" fill="none" stroke="var(--accent)" opacity=".37"/>'
  $('.wire',c).innerHTML=d
 }
-function pathColumn(words,keys,side,alt){
- const chosen=keys.slice(0,7)
- return '<section class="steps '+side+'"><h2>'+words+'</h2>'+chosen.map(k=>label(k,'path','step')).join('')+(keys.length>7?link('/topics/'+focusId+'?show='+side,'View all '+arrow(),'more-step'):'')+(!chosen.length?'<p>'+alt+'</p>':'')+'</section>'
+function directory(x,mode,keys=get(family(x.id)).children){
+ const network=mode==='network'
+ const title=network?'Connections':x.parent?label(x.parent,mode):'Topics'
+ const filter=keys.length>12?'<input class="filter" type="search" aria-label="Filter topics" placeholder="Filter topics" autocomplete="off">':''
+ const links=keys.map(k=>k===x.id?'<span class="topic-link" aria-current="page">'+esc(x.name)+'</span>':label(k,mode,'topic-link')).join('')
+ return '<aside class="directory"><h2>'+title+'</h2>'+filter+'<div class="topic-list">'+links+'</div><p class="nomatch" hidden>No matching topics.</p></aside>'
+}
+function connectDirectory(){
+ const dir=$('.directory'),list=$('.topic-list',dir),filter=$('.filter',dir)
+ if(filter){
+  const rows=all('.topic-link',dir).map(a=>[a,norm(a.textContent)])
+  filter.oninput=()=>{
+   const terms=norm(filter.value).split(' ')
+   let count=0
+   for(const [a,name] of rows){
+    a.hidden=!terms.every(t=>name.includes(t))
+    if(!a.hidden)count++
+   }
+   $('.nomatch',dir).hidden=!!count
+   list.scrollTop=0
+  }
+  if(history.state?.filter){filter.value=history.state.filter;filter.oninput()}
+ }
+ const current=$('[aria-current]',list)
+ if(history.state?.listTop!=null)list.scrollTop=history.state.listTop
+ else if(current)list.scrollTop=current.offsetTop-list.clientHeight/3
+}
+function pathColumn(words,keys,side){
+ const more=keys.length>8?link('/topics/'+focusId+'?show='+side,'View all '+arrow(),'more-step'):''
+ return '<section class="steps '+side+'"><h2>'+words+'</h2>'+keys.slice(0,8).map(k=>label(k,'path','step')).join('')+more+'</section>'
 }
 function showPath(x){
- const prev=x.pre,after=x.after
- const mentioned=!prev.length&&x.parent?x.rel.slice(0,6):[]
- const referring=!after.length?x.incoming.filter(id=>!get(id).desc).slice(0,6):[]
- const left=mentioned.length?pathColumn('In the definition',mentioned,'before',''):!prev.length&&x.parent?pathColumn('Field overview',[x.parent],'before',''):pathColumn('Builds on',prev,'before','Starting point')
- const extra=related(x.id).filter(k=>!mentioned.includes(k)&&k!==x.parent).slice(0,4)
- const right=referring.length?pathColumn('Mentioned in',referring,'after',''):after.length?pathColumn('Leads to',after,'after',''):extra.length?pathColumn('Related reading',extra,'after',''):pathColumn('In the same field',(get(family(x.id)).children||[]).filter(k=>k!==x.id).slice(0,4),'after','')
- shell('<div class="paths">'+svgWire+left+cards(x.id,'path')+right+'</div><div class="pathnav">'+link('/network/'+x.id,'Related topics '+arrow())+'</div>','map-shell')
+ const root=family(x.id)
+ const prev=x.pre.length?pathColumn('Builds on',x.pre,'before'):''
+ const next=x.after.length?pathColumn('Leads to',x.after,'after'):''
+ const nav='<div class="pageback">'+back(root,x.parent?entry(root):groups[where(root)][0],x.parent?'path':'tree')+link('/network/'+x.id,'Connections '+arrow(),'backlink')+'</div>'
+ const context=!prev&&!next?'<p class="path-empty">No prerequisites or next topics listed.</p>':''
+ const diagram='<div class="paths">'+svgWire+prev+cards(x.id)+next+'</div>'
+ shell('<div class="study"><div class="journey">'+nav+diagram+context+'</div>'+directory(x,'path')+'</div>','learning')
+ connectDirectory()
  describe(x)
 }
 function pathLines(c){
- if(innerWidth<=760){$('.wire',c).innerHTML='';return}
+ if(innerWidth<=940){$('.wire',c).innerHTML='';return}
  const m=coords($('.engraving',c),c)
  let d=''
  for(let side of ['before','after']){
-  const left=side==='before',x=m.x+(left?-1:1)*(Math.min(.48*m.w,.64*m.h)+8)
+  const left=side==='before',x=m.x+(left?-1:1)*(Math.min(.47*m.w,.64*m.h)+6)
   for(let el of all('.'+side+' .step',c)){
-   const a=coords(el,c),p=left?a.r+10:a.l-10
-   d+=bridge(x,m.y,p,a.y,false)+dot(p,a.y,3,'var(--accent)')+dot(x,m.y,3.5,'var(--accent)')
+   const a=coords(el,c),p=left?a.r+11:a.l-11
+   const end=left?x:p,y=left?m.y:a.y
+   d+=bridge(x,m.y,p,a.y,false)+dot(left?p:x,left?a.y:m.y,2.6,'var(--accent)')+
+    '<path d="M'+(end-5)+' '+(y-4)+'l5 4-5 4" stroke="var(--accent)" fill="none" stroke-width="1.4"/>'
   }
  }
  $('.wire',c).innerHTML=d
 }
+let graph,model
 function showNetwork(x){
- const neighbors=related(x.id).slice(0,6)
- const hub=link('/read/'+x.id,glyph(x.id)+'<h1>'+esc(x.name)+'</h1>','hub')
- const labels=neighbors.map(k=>link('/network/'+k,glyph(k,true)+'<span>'+esc(entry(k))+'</span>','satellite')).join('')
- shell('<div class="network">'+svgWire+hub+labels+'</div><div class="netfoot"><p data-desc="'+x.id+'">'+esc(x.desc||'')+'</p><div>'+link('/read/'+x.id,'Read article '+arrow())+(related(x.id).length>6?link('/topics/'+x.id+'?show=related','All connections','sub-link'):'')+'</div></div>','map-shell')
- describe(x)
-}
-function networkLines(c){
- const mob=innerWidth<=760,els=all('.satellite',c)
- const titleLength=e=>e.querySelector('span,h1')?.textContent.length||0
- c.classList.toggle('dense',(mob&&([$('.hub',c),...els].some(el=>titleLength(el)>26)||els.slice(4).some(el=>titleLength(el)>17)))||(!mob&&[$('.hub',c),...els].some(el=>titleLength(el)>48)))
- const sets=mob?[[50,11],[77,83],[77,12],[23,83],[13,47],[87,47]]:[[29,14],[72,84],[72,14],[29,84],[13,48],[87,48]]
- if(mob&&els.length>=3)sets[0]=[23,12]
- if(!mob&&els.length===1)sets[0]=[17,48]
- if(els.length===2&&mob)sets[1]=[50,86]
- let d=''
- const center=coords($('.hub .engraving',c),c)
- els.forEach((el,i)=>{
-  const p=sets[i]
-  el.style.left=p[0]+'%';el.style.top=p[1]+'%'
-  el.classList.toggle('edge',i>=4)
-  const obj=coords($('.engraving',el),c)
-  const dx=obj.x-center.x,dy=obj.y-center.y,length=Math.hypot(dx,dy)
-  const u=dx/length,v=dy/length
-  const gap=(el,r,sign)=>{
-   const rect=coords(el,c)
-   if(v*sign>.23)return Math.min((rect.y+rect.h/2-r.y+9)/Math.abs(v),(.48*rect.w+4)/Math.max(.001,Math.abs(u)))
-   return Math.min(r.h*.58,r.w*.5)+4
-  }
-  const a=gap($('.hub',c),center,1),b=length-gap(el,obj,-1)
-  if(b-a<3)return
-  function point(t,j=0){return [center.x+t*u-j*v,center.y+t*v+j*u]}
-  const bend=Math.min(48,(b-a)*.3)*(i%2?1:-1)
-  for(let j=1;j<=3;j++)d+='<path d="M'+point(a)+' Q'+point((a+b)/2,bend*j/3)+' '+point(b)+'" stroke="currentColor" opacity="'+(j===3?.81:.21)+'" fill="none"/>'
-  d+=dot(...point(a),2,'currentColor')+dot(...point(b),2,'currentColor')
- })
- $('.wire',c).innerHTML=d
+ const first=!graph
+ if(first){
+  model??=buildNetwork(items,groups)
+  shell(networkStage()+'<div class="inspector"></div>','universe')
+  graph=mountNetwork($('.stage'),model,id=>go('/network/'+id,true),searchTopics)
+ }
+ const up=x.parent?label(x.parent,'network','parent'):link('/tree/'+x.id,esc(groups[where(x.id)][0]),'parent')
+ const list=model.neighbors[model.index.get(x.id)].map(i=>items[i].id).filter(k=>k!==x.parent)
+ const ordered=uniq([...x.children,...x.pre,...x.after,...x.rel,...list]).filter(k=>k!==x.parent&&k!==x.id)
+ $('.inspector').innerHTML='<div class="selection'+(x.name.length>29?' long-title':'')+'">'+up+'<h1>'+esc(x.name)+'</h1>'+link('/read/'+x.id,'Read article '+arrow(),'read-link')+'</div>'+(ordered.length?directory(x,'network',ordered):'')
+ if(ordered.length)connectDirectory()
+ graph.select(x.id,first,history.state?.camera)
 }
 function layout(){
- const c=$('.atlas,.paths,.network')
+ const c=$('.atlas,.paths')
  if(!c)return
  if(c.matches('.atlas'))treeLines(c)
  if(c.matches('.paths'))pathLines(c)
- if(c.matches('.network'))networkLines(c)
 }
 new ResizeObserver(layout).observe(page)
 document.fonts.ready.then(layout);window.addEventListener('resize',layout)
@@ -311,8 +328,9 @@ function readingLinks(x){
  const show='/topics/'+x.id+'?show='
  const proof=x.children.filter(k=>get(k).type==='proof')
  const research=items.filter(a=>a.date&&(a.parent===x.id||a.pre.includes(x.id))).map(a=>a.id)
- const others=related(x.id).filter(k=>![...x.pre,...x.after,...proof,...research].includes(k))
- return sectionList('Proofs',proof,10,show+'proofs')+sectionList('Recent work',research)+sectionList('Prerequisites',x.pre,10,show+'before')+sectionList('Next topics',x.after,6,show+'after')+sectionList('Related topics',others,8,show+'related')+(x.children.length?link('/topics/'+x.id,'Explore all topics in '+esc(x.name)+' '+arrow(),'act'):'')
+ const shown=new Set([...x.pre,...x.after,...x.children,...research,x.parent])
+ const others=related(x.id).filter(k=>!shown.has(k))
+ return sectionList('Proofs',proof,10,show+'proofs')+sectionList('Recent work',research)+sectionList('Prerequisites',x.pre,10,show+'before')+sectionList('Next topics',x.after,6,show+'after')+sectionList('Related topics',others,8,show+'related')
 }
 const priority={
  'riemann-hypothesis':'The nontrivial zeros of the Riemann zeta function lie on the line with real part ½. Their locations are closely tied to the distribution of primes.',
@@ -361,7 +379,7 @@ async function additionalSections(x,obj,reader,token){
 }
 async function showArticle(x,token){
  const k=x.id,parent=family(k),isRoot=parent===k
- const top=back(isRoot?k:parent,isRoot?groups[where(k)][0]:entry(parent),isRoot?'tree':'topics')
+ const top=back(isRoot?k:parent,isRoot?groups[where(k)][0]:entry(parent),isRoot?'tree':'read')
  const nav='<div class="pageback">'+top+link('/network/'+k,'Connections '+arrow(),'backlink')+'</div>'
  const param=control(k)
  const slider=param?'<div class="experiment"><label for="variable">'+param.label+'<output for="variable">'+valueText(param,param.start)+'</output></label><input id="variable" type="range" min="'+param.min+'" max="'+param.max+'" value="'+param.start+'"></div>':''
@@ -370,7 +388,10 @@ async function showArticle(x,token){
  if(split>0&&x.name.length<=23)title=esc(x.name.slice(0,split))+' <i>'+esc(x.name.slice(split+1))+'</i>'
  const illustrated=param||isRoot
  const cover=illustrated?'<section class="cover'+(x.name.length>21?' long-title':'')+'"><div class="covercopy"><h1>'+title+'</h1>'+inline(priority[k]||x.desc||'')+slider+'</div><div class="figure" aria-hidden="true">'+(param?diagram(k,param.start):pic(k))+'</div></section>':'<div class="shorttitle"><h1>'+title+'</h1>'+(x.desc?inline(x.desc):'')+'</div>'
- shell(nav+cover+'<div class="reading"><div class="reader"><div class="loader" role="status" aria-label="Loading article"></div></div><aside class="sidebar">'+readingLinks(x)+'</aside></div>','folio')
+ const links=readingLinks(x)
+ const content='<div class="article-body"><div class="reader"><div class="loader" role="status" aria-label="Loading article"></div></div>'+(links?'<aside class="sidebar">'+links+'</aside>':'')+'</div>'
+ shell('<div class="study"><div class="article-head">'+nav+cover+'</div>'+directory(x,'read')+content+'</div>','folio')
+ connectDirectory()
  if(param){
   const knob=$('#variable'),output=$('output'),figure=$('.figure')
   const draw=()=>{
@@ -409,10 +430,9 @@ function subname(x){
 function showTopics(x){
  const kind=new URLSearchParams(location.search).get('show')
  const choices={before:['Prerequisites',x.pre,'path'],after:['Next topics',x.after,'path'],related:['Connections',related(x.id),'network'],proofs:['Proofs',x.children.filter(k=>get(k).type==='proof'),'read']}
- const [heading,keys,mode]=choices[kind]||[x.name,x.children,'read']
+ const [heading,keys,mode]=choices[kind]||choices.related
  const listing=uniq(keys).map(get).filter(Boolean)
- let highlight=kind?'':link('/read/'+x.id,'<span>'+esc(x.name)+'</span><small>Overview</small>'+arrow(),'row overview')
- shell(headline(heading,back(x.id,kind?x.name:groups[where(x.id)][0],kind?'read':'tree'),kind?'':link('/read/'+x.id,'Read article '+arrow(),'backlink'))+(kind?inline(x.name):'')+(listing.length>18?'<input class="filter" type="search" aria-label="Filter topics" placeholder="Filter topics">':'')+'<div class="list">'+highlight+listing.map(o=>linkRow(o,mode,o.date?'Recent work':o.type==='proof'?'Proof':'')).join('')+'</div><p class="nomatch" hidden>No matching topics.</p>','paper topics')
+ shell(headline(heading,back(x.id,x.name,mode==='path'?'path':'read'))+(listing.length>18?'<input class="filter" type="search" aria-label="Filter topics" placeholder="Filter topics">':'')+'<div class="list">'+listing.map(o=>linkRow(o,mode)).join('')+'</div><p class="nomatch" hidden>No matching topics.</p>','paper topics')
  const filter=$('.filter')
  if(filter)filter.oninput=()=>{
   const key=norm(filter.value)
@@ -563,7 +583,15 @@ async function research(code,token){
 function credits(){
  shell(headline('Sources',back(focusId))+'<div class="prose"><h2>Articles</h2><p>English Wikipedia contributors provide the credited article excerpts. Each source link leads to the article and its contributor history. Excerpts have been selected, condensed, reformatted and linked across topics. Figures, tables and some citations have been omitted. The adapted text is available under '+out('https://creativecommons.org/licenses/by-sa/4.0/','Creative Commons Attribution–ShareAlike 4.0')+'. Follow the source for the full text, illustrations, revision history and bibliography.</p><p>The topic index draws on '+out(wiki('Lists of mathematics topics'),'Lists of mathematics topics')+' and '+out(wiki('List of theorems'),'List of theorems')+'. Research notes and individual proofs cite their sources directly.</p><h2>Research fields</h2><p>The research directory reproduces subject names and codes from '+out('https://msc2020.org/','Mathematics Subject Classification 2020')+' by Mathematical Reviews and zbMATH. Names are reformatted for display. The adapted classification retains its '+out('https://creativecommons.org/licenses/by-nc-sa/4.0/','CC BY-NC-SA license')+'.</p><h2>Recent work</h2><p>Dates refer to the release, competition or source record. The organization filter includes work by researchers using that organization’s models. Company releases are grouped separately. The list of manuscripts follows the '+out('https://github.com/openai/math','OpenAI mathematics collection')+'. Titles and summaries have been adapted. Formalization links refer to the '+out('https://github.com/openai/math/blob/main/lean/formalization.yaml','Lean catalogue')+'. The applicable '+out('/research-LICENSE.txt','Apache 2.0 license')+' accompanies the collection.</p><p>Additional research metadata, summaries, human contributions and verification notes are adapted from '+out('https://postcutoff.com/','Post-Cutoff')+' under '+out('https://creativecommons.org/licenses/by/4.0/','CC BY 4.0')+'. Its '+out('https://github.com/icyklop/ai-math-catalogue','catalogue')+' distinguishes announcements, independent checks and disputes. The June entries draw on '+out('https://github.com/teorth/erdosproblems/wiki/AI-contributions-to-Erd%C5%91s-problems','AI contributions to Erdős problems')+' and the '+out('https://github.com/teorth/erdosproblems','Erdős problems index')+'.</p><h2>Typography</h2><p>'+out('/eb-garamond-LICENSE.txt','EB Garamond')+' and '+out('/dm-sans-LICENSE.txt','DM Sans')+' are distributed under the SIL Open Font License.</p></div>')
 }
+function searchTopics(q){
+ q=norm(q)
+ const terms=q.split(' ')
+ const defaults=['counting','addition','pythagorean-theorem','fourier-analysis','riemann-hypothesis','graph-theory']
+ const score=x=>x.canonical===q?0:byWord.get(q)===x.id?1:x.canonical.startsWith(q)?2:x.canonical.includes(' '+q)?3:4
+ return q?items.filter(x=>(x.search.includes(q)||terms.every(t=>x.canonical.includes(t)))||byWord.get(q)===x.id).sort((a,b)=>score(a)-score(b)||a.name.length-b.name.length).slice(0,12):defaults.map(get)
+}
 function openSearch(){
+ if(graph){graph.search();return}
  if(!data)return
  input.value=''
  dialog.showModal()
@@ -574,9 +602,7 @@ function openSearch(){
 }
 function updateSearch(){
  const q=norm(input.value),code=input.value.trim().toUpperCase()
- const defaults=['counting','addition','pythagorean-theorem','fourier-analysis','riemann-hypothesis','graph-theory']
- const score=x=>x.canonical===q?0:byWord.get(q)===x.id?1:x.canonical.startsWith(q)?2:x.canonical.includes(' '+q)?3:4
- const picks=q?items.filter(x=>x.search.includes(q)||byWord.get(q)===x.id).sort((a,b)=>score(a)-score(b)||a.name.length-b.name.length).slice(0,12):defaults.map(get)
+ const picks=searchTopics(q)
  const fields=q?msc.filter(([k,t])=>k.toUpperCase().startsWith(code)||norm(t).includes(q)).slice(0,5):[]
  const results=q.length>2?archive.filter(x=>x.kind!=='Reading list'&&x.search.includes(q)).sort((a,b)=>Number(norm(b.name).includes(q))-Number(norm(a.name).includes(q))).slice(0,5):[]
  const found=results.length?'<h3>Recent work</h3>'+results.map(x=>linkRow(x,'recent',sourceName(x))).join('')+link('/recent?q='+encodeURIComponent(input.value),'View all '+arrow(),'dir'):''

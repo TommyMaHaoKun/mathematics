@@ -29,9 +29,11 @@ click('a[data-mode=path]')
 click('.after a[href="/path/addition"]')
 assert q('h1').inner_text()=='Addition'
 click('a[data-mode=network]')
-click('.satellite')
-assert '/network/' in p.url
-click('.hub')
+q('#locate').fill('fractions')
+q('#locate').press('Enter')
+wait()
+assert p.url.endswith('/network/fractions')
+click('.inspector .read-link')
 assert '/read/' in p.url
 search('pythagorean theorem')
 assert p.url.endswith('/read/pythagorean-theorem') and q('.prose math').count()>0,p.url
@@ -57,10 +59,10 @@ click('a[href="/research/42A38"]')
 assert q('h1').inner_text()
 nav('/index?letter=L')
 click('a[href="/read/lebesgue-integral"]')
-nav('/topics/fourier-analysis')
+nav('/read/fourier-analysis')
 q('.filter').fill('transform')
-assert q('.row:visible').count()>=2
-click('a[href="/read/fourier-transform"]')
+assert q('.topic-link:visible').count()>=2
+click('.topic-link[href="/read/fourier-transform"]')
 assert q('article.story').count()
 nav('/read/fourier-analysis')
 s=q('.figure').inner_html()
