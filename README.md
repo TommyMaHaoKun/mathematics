@@ -2,6 +2,12 @@
 
 [Open mathematics](https://mathematics-henna.vercel.app/) · [Interface inventory](Interface.md)
 
+## License
+
+The original code, illustrations and original writing in this project use the [MIT + NO CLAUDE License, MITNC-1.0](LICENSE) (`LicenseRef-MITNC-1.0`). The [published license](https://mathematics-henna.vercel.app/LICENSE.txt) is included with the site.
+
+Third-party materials retain their own licenses. These include the Wikipedia adaptations under CC BY-SA 4.0, MSC2020 classifications under CC BY-NC-SA 4.0, Post-Cutoff records under CC BY 4.0, manuscript metadata and research materials under their applicable source licenses, and fonts under the SIL Open Font License. See [Sources](https://mathematics-henna.vercel.app/credits) and the credits on each article for details.
+
 ## Run locally
 
 Use Python 3.9 or later in the project root. The checked-in web files are ready to serve.
@@ -68,6 +74,8 @@ python tests/recent.py
 For a new release, refresh the catalogues and the corresponding preprint tree together. Check new, corrected and withdrawn records against the source archives. Review the cross-references, attribution, dates, company aliases and date window in the builder and tests. The source snapshot is updated manually.
 
 ## Publish and check Vercel
+
+Push changes to [the GitHub repository](https://github.com/TommyMaHaoKun/mathematics). The Vercel project tracks `main` for production. Include changes to generated files under `public/data/` in the same commit as their corresponding content changes.
 
 The production project is `mathematics`. A release consists of `public/`, `api/sections.py`, `mathtext.py`, `requirements.txt` and `vercel.json`. The configuration maps deep links to the document shell and includes the topic registry with the [Python function](https://vercel.com/docs/functions/runtimes/python). Keep raw source caches and editorial files outside the published files.
 
