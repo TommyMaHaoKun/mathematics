@@ -1,0 +1,27 @@
+<svg viewBox="0 0 530 206" xmlns="http://www.w3.org/2000/svg" font-family="Arial, sans-serif" font-size="19" fill="#152e36">
+<defs><marker id="at" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto"><path d="M0,0L7,3.5L0,7L1.8,3.5Z" fill="#08655f"/></marker><marker id="ar" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto"><path d="M0,0L7,3.5L0,7L1.8,3.5Z" fill="#a04429"/></marker><marker id="am" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto"><path d="M0,0L7,3.5L0,7L1.8,3.5Z" fill="#607179"/></marker><marker id="ai" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto"><path d="M0,0L7,3.5L0,7L1.8,3.5Z" fill="#152e36"/></marker></defs>
+<line x1="67" y1="9" x2="67" y2="164" stroke="#607179" stroke-width="2"></line>
+<line x1="67" y1="164" x2="502" y2="164" stroke="#607179" stroke-width="2"></line>
+<line x1="152" y1="164" x2="152" y2="170" stroke="#607179" stroke-width="2"></line>
+<text x="152" y="192" text-anchor="middle" font-size="19" fill="#152e36">0.1</text>
+<line x1="237" y1="164" x2="237" y2="170" stroke="#607179" stroke-width="2"></line>
+<text x="237" y="192" text-anchor="middle" font-size="19" fill="#152e36">0.2</text>
+<line x1="322" y1="164" x2="322" y2="170" stroke="#607179" stroke-width="2"></line>
+<text x="322" y="192" text-anchor="middle" font-size="19" fill="#152e36">0.3</text>
+<line x1="407" y1="164" x2="407" y2="170" stroke="#607179" stroke-width="2"></line>
+<text x="407" y="192" text-anchor="middle" font-size="19" fill="#152e36">0.4</text>
+<line x1="492" y1="164" x2="492" y2="170" stroke="#607179" stroke-width="2"></line>
+<text x="492" y="192" text-anchor="middle" font-size="19" fill="#152e36">0.5</text>
+<line x1="61" y1="164" x2="67" y2="164" stroke="#607179" stroke-width="2"></line>
+<text x="50" y="170" text-anchor="end" font-size="19" fill="#152e36">0</text>
+<line x1="61" y1="92" x2="67" y2="92" stroke="#607179" stroke-width="2"></line>
+<text x="50" y="98" text-anchor="end" font-size="19" fill="#152e36">0.5</text>
+<line x1="61" y1="20" x2="67" y2="20" stroke="#607179" stroke-width="2"></line>
+<text x="50" y="26" text-anchor="end" font-size="19" fill="#152e36">1</text>
+<path d="M67,20L71.25,26.54L75.5,31.63L79.75,36.18L84,40.37L88.25,44.29L92.5,47.99L96.75,51.52L101,54.89L105.25,58.13L109.5,61.24L113.75,64.25L118,67.15L122.25,69.97L126.5,72.69L130.75,75.34L135,77.91L139.25,80.42L143.5,82.85L147.75,85.22L152,87.54L156.25,89.79L160.5,91.99L164.75,94.13L169,96.23L173.25,98.27L177.5,100.27L181.75,102.22L186,104.13L190.25,105.99L194.5,107.82L198.75,109.6L203,111.34L207.25,113.04L211.5,114.71L215.75,116.34L220,117.93L224.25,119.49L228.5,121.01L232.75,122.5L237,123.96L241.25,125.38L245.5,126.77L249.75,128.13L254,129.46L258.25,130.76L262.5,132.03L266.75,133.27L271,134.49L275.25,135.67L279.5,136.82L283.75,137.95L288,139.05L292.25,140.12L296.5,141.17L300.75,142.19L305,143.18L309.25,144.15L313.5,145.1L317.75,146.01L322,146.91L326.25,147.77L330.5,148.62L334.75,149.44L339,150.23L343.25,151L347.5,151.75L351.75,152.47L356,153.17L360.25,153.85L364.5,154.51L368.75,155.14L373,155.75L377.25,156.33L381.5,156.9L385.75,157.44L390,157.96L394.25,158.46L398.5,158.93L402.75,159.38L407,159.82L411.25,160.23L415.5,160.62L419.75,160.98L424,161.33L428.25,161.65L432.5,161.96L436.75,162.24L441,162.5L445.25,162.74L449.5,162.96L453.75,163.16L458,163.33L462.25,163.49L466.5,163.63L470.75,163.74L475,163.83L479.25,163.91L483.5,163.96L487.75,163.99L492,164" fill="none" stroke="#08655f" stroke-width="3"></path>
+<circle cx="152" cy="87.54" r="4" fill="#a04429"></circle>
+<line x1="152" y1="90.54" x2="152" y2="164" stroke="#a04429" stroke-width="1.5" stroke-dasharray="3 3"></line>
+<text x="165" y="78.54" text-anchor="start" font-size="19" fill="#a04429">0.531 bits</text>
+<text x="426" y="143" text-anchor="middle" font-size="19" fill="#152e36">Error fraction</text>
+<text x="147" y="26" text-anchor="middle" font-size="19" fill="#08655f">Bits per input</text>
+</svg>

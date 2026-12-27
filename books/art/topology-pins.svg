@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 190" font-family="Arial, sans-serif" font-size="20" stroke-linecap="round" stroke-linejoin="round">
+<g transform="translate(100 81)" >
+<path d="M-71 0 L-10 0" stroke="#076b68" stroke-width="7" fill="none" />
+<path d="M10 0 L71 0" stroke="#ab4727" stroke-width="7" fill="none" />
+<ellipse cx="0" cy="0" rx="8" ry="8" stroke="#526873" stroke-width="2.2" fill="#ffffff" />
+<text x="0" y="94" text-anchor="middle" fill="#193640" font-size="20" >two pieces</text>
+</g>
+<g transform="translate(299 81)" >
+<path d="M8.52 -56.36 L14.09 -55.23 L19.52 -53.56 L24.75 -51.35 L29.74 -48.63 L34.43 -45.43 L38.78 -41.77 L42.75 -37.7 L46.29 -33.26 L49.37 -28.49 L51.96 -23.43 L54.04 -18.14 L55.57 -12.67 L56.56 -7.07 L56.98 -1.41 L56.84 4.27 L56.13 9.91 L54.87 15.45 L53.06 20.83 L50.72 26.01 L47.88 30.93 L44.56 35.54 L40.8 39.8 L36.63 43.67 L32.11 47.1 L27.26 50.06 L22.14 52.53 L16.8 54.47 L11.29 55.87 L5.67 56.72 L0 57 L-5.67 56.72 L-11.29 55.87 L-16.8 54.47 L-22.14 52.53 L-27.26 50.06 L-32.11 47.1 L-36.63 43.67 L-40.8 39.8 L-44.56 35.54 L-47.88 30.93 L-50.72 26.01 L-53.06 20.83 L-54.87 15.45 L-56.13 9.91 L-56.84 4.27 L-56.98 -1.41 L-56.56 -7.07 L-55.57 -12.67 L-54.04 -18.14 L-51.96 -23.43 L-49.37 -28.49 L-46.29 -33.26 L-42.75 -37.7 L-38.78 -41.77 L-34.43 -45.43 L-29.74 -48.63 L-24.75 -51.35 L-19.52 -53.56 L-14.09 -55.23 L-8.52 -56.36" stroke="#076b68" stroke-width="7" fill="none" />
+<ellipse cx="0" cy="-57" rx="7" ry="7" stroke="#526873" stroke-width="2.2" fill="#ffffff" />
+<text x="0" y="94" text-anchor="middle" fill="#193640" font-size="20" >one piece</text>
+</g>
+<g transform="translate(493 81)" >
+<path d="M-57 -46 L-10 -8" stroke="#076b68" stroke-width="7" fill="none" />
+<path d="M57 -46 L10 -8" stroke="#ab4727" stroke-width="7" fill="none" />
+<path d="M0 13 L0 59" stroke="#38538a" stroke-width="7" fill="none" />
+<ellipse cx="0" cy="0" rx="8" ry="8" stroke="#526873" stroke-width="2.2" fill="#ffffff" />
+<text x="0" y="94" text-anchor="middle" fill="#193640" font-size="20" >three pieces</text>
+</g>
+</svg>

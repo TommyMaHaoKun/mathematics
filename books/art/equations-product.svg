@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="354" height="329" viewBox="0 0 354 329">
+<g stroke-linejoin="round" stroke-linecap="round" font-family="Arial, sans-serif" font-size="21" fill="#16343e">
+<rect x="67" y="45" width="175" height="175" rx="0" fill="#e1f3ef" stroke="#00675f" stroke-width="2"/>
+<rect x="242" y="45" width="78" height="175" rx="0" fill="#fae9df" stroke="#b04a27" stroke-width="2"/>
+<rect x="67" y="220" width="175" height="94" rx="0" fill="#fae9df" stroke="#b04a27" stroke-width="2"/>
+<rect x="242" y="220" width="78" height="94" rx="0" fill="#ffffff" stroke="#627980" stroke-width="2"/>
+<text x="155" y="31" font-size="23" fill="#00675f" text-anchor="middle" >x</text>
+<text x="281" y="31" font-size="23" fill="#b04a27" text-anchor="middle" >2</text>
+<text x="42" y="119" font-size="23" fill="#00675f" text-anchor="middle" >x</text>
+<text x="42" y="273" font-size="23" fill="#b04a27" text-anchor="middle" >3</text>
+<text x="155" y="119" font-size="25" fill="#00675f" text-anchor="middle" >x²</text>
+<text x="281" y="119" font-size="23" fill="#b04a27" text-anchor="middle" >2x</text>
+<text x="155" y="274" font-size="23" fill="#b04a27" text-anchor="middle" >3x</text>
+<text x="281" y="274" font-size="23" fill="#627980" text-anchor="middle" >6</text>
+
+</g>
+</svg>

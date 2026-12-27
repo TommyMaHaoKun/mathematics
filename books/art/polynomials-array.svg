@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="538" height="199" viewBox="0 0 538 199">
+<g stroke-linejoin="round" stroke-linecap="round" font-family="Arial, sans-serif" font-size="21" fill="#16343e">
+<rect x="13" y="15" width="128" height="56" rx="0" fill="#e5f1fa" stroke="#627980" stroke-width="1.6"/>
+<text x="77" y="51" font-size="24" fill="#205b84" text-anchor="middle" >×</text>
+<rect x="141" y="15" width="128" height="56" rx="0" fill="#e5f1fa" stroke="#627980" stroke-width="1.6"/>
+<text x="205" y="51" font-size="24" fill="#205b84" text-anchor="middle" >2x²</text>
+<rect x="269" y="15" width="128" height="56" rx="0" fill="#e5f1fa" stroke="#627980" stroke-width="1.6"/>
+<text x="333" y="51" font-size="24" fill="#205b84" text-anchor="middle" >−3x</text>
+<rect x="397" y="15" width="128" height="56" rx="0" fill="#e5f1fa" stroke="#627980" stroke-width="1.6"/>
+<text x="461" y="51" font-size="24" fill="#205b84" text-anchor="middle" >1</text>
+<rect x="13" y="71" width="128" height="56" rx="0" fill="#e5f1fa" stroke="#627980" stroke-width="1.6"/>
+<text x="77" y="107" font-size="24" fill="#205b84" text-anchor="middle" >x</text>
+<rect x="141" y="71" width="128" height="56" rx="0" fill="#ffffff" stroke="#627980" stroke-width="1.6"/>
+<text x="205" y="107" font-size="24" fill="#16343e" text-anchor="middle" >2x³</text>
+<rect x="269" y="71" width="128" height="56" rx="0" fill="#e1f3ef" stroke="#627980" stroke-width="1.6"/>
+<text x="333" y="107" font-size="24" fill="#00675f" text-anchor="middle" >−3x²</text>
+<rect x="397" y="71" width="128" height="56" rx="0" fill="#fae9df" stroke="#627980" stroke-width="1.6"/>
+<text x="461" y="107" font-size="24" fill="#b04a27" text-anchor="middle" >x</text>
+<rect x="13" y="127" width="128" height="56" rx="0" fill="#e5f1fa" stroke="#627980" stroke-width="1.6"/>
+<text x="77" y="163" font-size="24" fill="#205b84" text-anchor="middle" >4</text>
+<rect x="141" y="127" width="128" height="56" rx="0" fill="#e1f3ef" stroke="#627980" stroke-width="1.6"/>
+<text x="205" y="163" font-size="24" fill="#00675f" text-anchor="middle" >8x²</text>
+<rect x="269" y="127" width="128" height="56" rx="0" fill="#fae9df" stroke="#627980" stroke-width="1.6"/>
+<text x="333" y="163" font-size="24" fill="#b04a27" text-anchor="middle" >−12x</text>
+<rect x="397" y="127" width="128" height="56" rx="0" fill="#ffffff" stroke="#627980" stroke-width="1.6"/>
+<text x="461" y="163" font-size="24" fill="#16343e" text-anchor="middle" >4</text>
+
+</g>
+</svg>

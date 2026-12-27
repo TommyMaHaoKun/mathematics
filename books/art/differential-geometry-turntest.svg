@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="191" viewBox="0 0 480 191">
+<path d="M92.47,93 212.53,93" stroke="#B8D3D1" stroke-width="1.2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M118,136.47 118,15.72" stroke="#B8D3D1" stroke-width="1.2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M118,93 191.23,93" stroke="#192D36" stroke-width="2.2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M195.28,93 186.28,96.78 186.28,89.22Z" stroke="#192D36" stroke-width="0.4" fill="#192D36" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M118,93 99.24,25.07" stroke="#00645F" stroke-width="2.55" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M98.16,21.17 104.2,28.84 96.91,30.85Z" stroke="#00645F" stroke-width="0.4" fill="#00645F" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M148,93 147.96,91.47 147.84,89.94 147.65,88.42 147.38,86.91 147.03,85.42 146.6,83.94 146.1,82.49 145.53,81.07 144.88,79.68 144.16,78.32 143.38,77.01 142.53,75.73 141.62,74.5 140.64,73.32 139.6,72.19 138.51,71.11 137.37,70.09 136.17,69.13 134.93,68.23 133.64,67.4 132.31,66.63 130.95,65.94 129.55,65.31 128.12,64.76 126.66,64.28 125.18,63.87 123.68,63.54 122.17,63.29 120.65,63.12 119.12,63.02 117.58,63 116.05,63.06 114.52,63.2 113.01,63.42 111.5,63.71 110.01,64.08" stroke="#A24423" stroke-width="1.8" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="153.84" y="53.3" fill="#A24423" text-anchor="middle" font-size="16" font-family="Libertinus Serif">1.84</text>
+<circle cx="118" cy="93" r="3.5" stroke="none" stroke-width="0" fill="#192D36"/>
+<text x="118" y="180" fill="#486069" text-anchor="middle" font-size="17" font-family="Libertinus Serif">paraboloid P</text>
+<path d="M332.47,93 452.53,93" stroke="#B8D3D1" stroke-width="1.2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M358,136.47 358,15.72" stroke="#B8D3D1" stroke-width="1.2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M358,93 431.23,93" stroke="#192D36" stroke-width="2.2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M435.28,93 426.28,96.78 426.28,89.22Z" stroke="#192D36" stroke-width="0.4" fill="#192D36" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M358,93 404.94,40.44" stroke="#315E93" stroke-width="2.55" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M407.64,37.42 404.46,46.65 398.83,41.61Z" stroke="#315E93" stroke-width="0.4" fill="#315E93" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M388,93 387.99,92.3 387.97,91.6 387.93,90.9 387.87,90.2 387.8,89.5 387.71,88.8 387.6,88.11 387.48,87.42 387.34,86.73 387.18,86.05 387.01,85.37 386.83,84.69 386.62,84.02 386.41,83.35 386.17,82.69 385.92,82.04 385.66,81.39 385.38,80.74 385.09,80.11 384.78,79.48 384.46,78.85 384.12,78.24 383.77,77.63 383.4,77.03 383.02,76.44 382.62,75.86 382.22,75.29 381.8,74.73 381.36,74.18 380.92,73.64 380.46,73.11 379.99,72.59 379.5,72.08 379.01,71.58 378.5,71.1 377.98,70.62" stroke="#A24423" stroke-width="1.8" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="416.45" y="71.73" fill="#A24423" text-anchor="middle" font-size="16" font-family="Libertinus Serif">0.84</text>
+<circle cx="358" cy="93" r="3.5" stroke="none" stroke-width="0" fill="#192D36"/>
+<text x="358" y="180" fill="#486069" text-anchor="middle" font-size="17" font-family="Libertinus Serif">spherical cap S</text>
+</svg>

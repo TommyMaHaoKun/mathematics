@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="459" height="214" viewBox="0 0 459 214">
+<path d="M 91,170 L 355,170 L 355,60 Z" stroke="#192D36" stroke-width="2.2" fill="#EDF5F3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 341,170 L 341,156 L 355,156" stroke="#00645F" stroke-width="1.9" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 126,170 A 35 35 0 0 0 123.308,156.538" stroke="#A24423" stroke-width="2.2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="147.874" y="164.49" fill="#A24423" font-family="Libertinus Serif" font-size="17" text-anchor="middle" font-style="italic">θ</text>
+<text x="374" y="121.555" fill="#192D36" font-family="Libertinus Serif" font-size="19" text-anchor="middle">5</text>
+<text x="215.692" y="104.017" fill="#192D36" font-family="Libertinus Serif" font-size="19" text-anchor="middle">13</text>
+<text x="223" y="195.555" fill="#192D36" font-family="Libertinus Serif" font-size="19" text-anchor="middle">12</text>
+</svg>

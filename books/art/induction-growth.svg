@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 189" stroke-linecap="round" stroke-linejoin="round">
+<title>Bars for n squared and two to the power n with the same baseline and scale.</title>
+<rect x="32" y="133.54" width="33" height="17.46" rx="1" stroke="#A6401D" fill="#A6401D" stroke-width="1"/>
+<text x="49" y="126.54" fill="#A6401D" font-family="Libertinus Serif" font-size="22" text-anchor="middle">9</text>
+<rect x="70" y="135.48" width="33" height="15.52" rx="1" stroke="#00645F" fill="#00645F" stroke-width="1"/>
+<text x="87" y="128.48" fill="#00645F" font-family="Libertinus Serif" font-size="22" text-anchor="middle">8</text>
+<text x="67" y="179" fill="#1A3540" font-family="Libertinus Serif" font-size="22" text-anchor="middle">n = 3</text>
+<rect x="149" y="119.96" width="33" height="31.04" rx="1" stroke="#A6401D" fill="#A6401D" stroke-width="1"/>
+<text x="166" y="112.96" fill="#A6401D" font-family="Libertinus Serif" font-size="22" text-anchor="middle">16</text>
+<rect x="187" y="119.96" width="33" height="31.04" rx="1" stroke="#00645F" fill="#00645F" stroke-width="1"/>
+<text x="204" y="112.96" fill="#00645F" font-family="Libertinus Serif" font-size="22" text-anchor="middle">16</text>
+<text x="184" y="179" fill="#1A3540" font-family="Libertinus Serif" font-size="22" text-anchor="middle">n = 4</text>
+<rect x="266" y="102.5" width="33" height="48.5" rx="1" stroke="#A6401D" fill="#A6401D" stroke-width="1"/>
+<text x="283" y="95.5" fill="#A6401D" font-family="Libertinus Serif" font-size="22" text-anchor="middle">25</text>
+<rect x="304" y="88.92" width="33" height="62.08" rx="1" stroke="#00645F" fill="#00645F" stroke-width="1"/>
+<text x="321" y="81.92" fill="#00645F" font-family="Libertinus Serif" font-size="22" text-anchor="middle">32</text>
+<text x="301" y="179" fill="#1A3540" font-family="Libertinus Serif" font-size="22" text-anchor="middle">n = 5</text>
+<rect x="383" y="81.16" width="33" height="69.84" rx="1" stroke="#A6401D" fill="#A6401D" stroke-width="1"/>
+<text x="400" y="74.16" fill="#A6401D" font-family="Libertinus Serif" font-size="22" text-anchor="middle">36</text>
+<rect x="421" y="26.84" width="33" height="124.16" rx="1" stroke="#00645F" fill="#00645F" stroke-width="1"/>
+<text x="438" y="19.84" fill="#00645F" font-family="Libertinus Serif" font-size="22" text-anchor="middle">64</text>
+<text x="418" y="179" fill="#1A3540" font-family="Libertinus Serif" font-size="22" text-anchor="middle">n = 6</text>
+<path d="M12 152L468 152" stroke="#1A3540" fill="none" stroke-width="1.6"/>
+<rect x="488" y="52" width="21" height="22" rx="4" stroke="#A6401D" fill="#A6401D" stroke-width="2"/>
+<text x="526" y="70" fill="#1A3540" font-family="Libertinus Serif" font-size="22" text-anchor="start">n²</text>
+<rect x="488" y="99" width="21" height="22" rx="4" stroke="#00645F" fill="#00645F" stroke-width="2"/>
+<text x="526" y="117" fill="#1A3540" font-family="Libertinus Serif" font-size="22" text-anchor="start">2ⁿ</text>
+</svg>

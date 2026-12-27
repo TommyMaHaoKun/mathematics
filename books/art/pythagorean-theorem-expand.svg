@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="482" height="200" viewBox="0 0 482 200">
+<path d="M 38,157 L 190,157 L 38,42 Z" stroke="#00645F" stroke-width="2.2" fill="#EDF5F3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 190,157 L 38,42 L 190,42 Z" stroke="#486069" stroke-width="1.7" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="5 4"/>
+<path d="M 51,157 L 51,144 L 38,144" stroke="#00645F" stroke-width="1.9" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 190,55 L 177,55 L 177,42" stroke="#486069" stroke-width="1.9" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="19" y="107.21" fill="#192D36" font-family="Libertinus Serif" font-size="18" text-anchor="middle" font-style="italic">a</text>
+<text x="112" y="183.21" fill="#192D36" font-family="Libertinus Serif" font-size="18" text-anchor="middle" font-style="italic">b</text>
+<text x="81" y="126.21" fill="#00645F" font-family="Libertinus Serif" font-size="18" text-anchor="middle">½ ab</text>
+<text x="150" y="82.21" fill="#486069" font-family="Libertinus Serif" font-size="18" text-anchor="middle">½ ab</text>
+<path d="M 285,19 L 453,19 L 453,187 L 285,187 Z" stroke="#192D36" stroke-width="2.2" fill="#EDF5F3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 285,19 L 361,19 L 361,95 L 285,95 Z" stroke="#00645F" stroke-width="2.05" fill="#EAF0FB" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 361,95 L 453,95 L 453,187 L 361,187 Z" stroke="#00645F" stroke-width="2.05" fill="#EAF0FB" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="323" y="63.555" fill="#00645F" font-family="Libertinus Serif" font-size="19" text-anchor="middle" font-style="italic">a²</text>
+<text x="407" y="63.555" fill="#192D36" font-family="Libertinus Serif" font-size="19" text-anchor="middle" font-style="italic">ab</text>
+<text x="323" y="147.555" fill="#192D36" font-family="Libertinus Serif" font-size="19" text-anchor="middle" font-style="italic">ab</text>
+<text x="407" y="147.555" fill="#00645F" font-family="Libertinus Serif" font-size="19" text-anchor="middle" font-style="italic">b²</text>
+</svg>

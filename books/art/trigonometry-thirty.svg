@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="419" height="230" viewBox="0 0 419 230">
+<path d="M 105,196 L 303,196 L 204,24.527 Z" stroke="#192D36" stroke-width="2.2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 204,24.527 L 204,196 L 303,196 Z" stroke="#00645F" stroke-width="2.4" fill="#EDF5F3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 204,183 L 217,183 L 217,196" stroke="#00645F" stroke-width="1.9" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 290,173.483 A 26 26 0 0 0 277,196" stroke="#00645F" stroke-width="2.2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="261.431" y="177.865" fill="#00645F" font-family="Libertinus Serif" font-size="17" text-anchor="middle">60°</text>
+<path d="M 204,62.527 A 38 38 0 0 0 223,57.436" stroke="#00645F" stroke-width="2.2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="221.082" y="94.143" fill="#00645F" font-family="Libertinus Serif" font-size="17" text-anchor="middle">30°</text>
+<circle cx="105" cy="196" r="3.8" stroke="none" stroke-width="1.5" fill="#192D36" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="93.02" y="211.237" fill="#192D36" font-family="Libertinus Serif" font-size="18" text-anchor="middle" font-style="italic">A</text>
+<circle cx="303" cy="196" r="3.8" stroke="none" stroke-width="1.5" fill="#192D36" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="315.287" y="210.814" fill="#192D36" font-family="Libertinus Serif" font-size="18" text-anchor="middle" font-style="italic">B</text>
+<circle cx="204" cy="24.527" r="3.8" stroke="none" stroke-width="1.5" fill="#192D36" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="204" y="15.737" fill="#192D36" font-family="Libertinus Serif" font-size="18" text-anchor="middle" font-style="italic">C</text>
+<circle cx="204" cy="196" r="3.8" stroke="none" stroke-width="1.5" fill="#192D36" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="204" y="217.21" fill="#192D36" font-family="Libertinus Serif" font-size="18" text-anchor="middle" font-style="italic">M</text>
+<text x="154.5" y="218.21" fill="#192D36" font-family="Libertinus Serif" font-size="18" text-anchor="middle">1</text>
+<text x="253.5" y="218.21" fill="#192D36" font-family="Libertinus Serif" font-size="18" text-anchor="middle">1</text>
+<text x="267.356" y="108.473" fill="#192D36" font-family="Libertinus Serif" font-size="18" text-anchor="middle">2</text>
+<text x="140.644" y="108.473" fill="#192D36" font-family="Libertinus Serif" font-size="18" text-anchor="middle">2</text>
+<text x="183" y="116.473" fill="#A24423" font-family="Libertinus Serif" font-size="18" text-anchor="middle">√3</text>
+</svg>

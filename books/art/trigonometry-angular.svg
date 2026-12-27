@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="453" height="265" viewBox="0 0 453 265">
+<circle cx="207" cy="134" r="106" stroke="#192D36" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="207" cy="134" r="47.111" stroke="#486069" stroke-width="1.4" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="5 5"/>
+<path d="M 207,134 L 311.968,119.248" stroke="#00645F" stroke-width="2.5" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 207,134 L 157.236,40.408" stroke="#00645F" stroke-width="2.1" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 311.968,119.248 A 106 106 0 0 0 157.236,40.408" stroke="#A24423" stroke-width="3.4" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 160.533,38.728 L 168.993,30.193 L 172.541,39.2 Z" stroke="none" stroke-width="0" fill="#A24423" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="311.968" cy="119.248" r="3.8" stroke="none" stroke-width="1.5" fill="#00645F" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 253.653,127.443 A 47.111 47.111 0 0 0 184.883,92.403" stroke="#A24423" stroke-width="3.4" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 186.348,91.657 L 194.809,83.122 L 198.356,92.129 Z" stroke="none" stroke-width="0" fill="#A24423" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="253.653" cy="127.443" r="3.8" stroke="none" stroke-width="1.5" fill="#00645F" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="329.968" y="125.458" fill="#00645F" font-family="Libertinus Serif" font-size="18" text-anchor="middle" font-style="italic">B</text>
+<text x="272.52" y="150.055" fill="#00645F" font-family="Libertinus Serif" font-size="18" text-anchor="middle" font-style="italic">A</text>
+<circle cx="207" cy="134" r="3.8" stroke="none" stroke-width="1.5" fill="#192D36" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="196.931" y="152.644" fill="#192D36" font-family="Libertinus Serif" font-size="18" text-anchor="middle" font-style="italic">O</text>
+</svg>

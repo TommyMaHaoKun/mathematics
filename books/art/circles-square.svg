@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="468" height="235" viewBox="0 0 468 235">
+<circle cx="309" cy="115" r="91" stroke="#00645F" stroke-width="2.3" fill="#EDF5F3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 309,115 L 341.348,29.943 L 53,115 Z" stroke="#192D36" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 53,115 L 400,115" stroke="#192D36" stroke-width="2.1" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 53,115 L 341.348,29.943" stroke="#A24423" stroke-width="2.5" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 337.082,41.16 L 325.572,44.555 L 329.838,33.339" stroke="#00645F" stroke-width="1.9" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="309" cy="115" r="3.8" stroke="none" stroke-width="1.5" fill="#192D36" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="309" y="138.21" fill="#192D36" font-family="Libertinus Serif" font-size="18" text-anchor="middle" font-style="italic">O</text>
+<circle cx="53" cy="115" r="3.8" stroke="none" stroke-width="1.5" fill="#192D36" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="36" y="121.21" fill="#192D36" font-family="Libertinus Serif" font-size="18" text-anchor="middle" font-style="italic">P</text>
+<circle cx="341.348" cy="29.943" r="3.8" stroke="none" stroke-width="1.5" fill="#192D36" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="341.348" y="19.153" fill="#192D36" font-family="Libertinus Serif" font-size="18" text-anchor="middle" font-style="italic">T</text>
+<circle cx="218" cy="115" r="3.8" stroke="none" stroke-width="1.5" fill="#192D36" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="205.17" y="132.363" fill="#192D36" font-family="Libertinus Serif" font-size="18" text-anchor="middle" font-style="italic">A</text>
+<circle cx="400" cy="115" r="3.8" stroke="none" stroke-width="1.5" fill="#192D36" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="417" y="121.21" fill="#192D36" font-family="Libertinus Serif" font-size="18" text-anchor="middle" font-style="italic">B</text>
+</svg>

@@ -1,0 +1,20 @@
+<svg viewBox="0 0 548 243" xmlns="http://www.w3.org/2000/svg" font-family="Arial, sans-serif" font-size="19" fill="#152e36">
+<defs><marker id="at" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto"><path d="M0,0L7,3.5L0,7L1.8,3.5Z" fill="#08655f"/></marker><marker id="ar" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto"><path d="M0,0L7,3.5L0,7L1.8,3.5Z" fill="#a04429"/></marker><marker id="am" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto"><path d="M0,0L7,3.5L0,7L1.8,3.5Z" fill="#607179"/></marker><marker id="ai" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto"><path d="M0,0L7,3.5L0,7L1.8,3.5Z" fill="#152e36"/></marker></defs>
+<line x1="61" y1="207" x2="61" y2="10" stroke="#607179" stroke-width="1.8" marker-end="url(#am)"></line>
+<line x1="61" y1="207" x2="524" y2="207" stroke="#607179" stroke-width="1.8" marker-end="url(#am)"></line>
+<line x1="146" y1="136" x2="146" y2="207" stroke="#607179" stroke-width="1.3" stroke-dasharray="5 5"></line>
+<line x1="146" y1="136" x2="61" y2="136" stroke="#607179" stroke-width="1.3" stroke-dasharray="5 5"></line>
+<text x="146" y="232" text-anchor="middle" font-size="19" fill="#152e36">5</text>
+<text x="41" y="142" text-anchor="middle" font-size="19" fill="#152e36">20</text>
+<circle cx="146" cy="136" r="4" fill="#08655f"></circle>
+<line x1="401" y1="29.5" x2="401" y2="207" stroke="#607179" stroke-width="1.3" stroke-dasharray="5 5"></line>
+<line x1="401" y1="29.5" x2="61" y2="29.5" stroke="#607179" stroke-width="1.3" stroke-dasharray="5 5"></line>
+<text x="401" y="232" text-anchor="middle" font-size="19" fill="#152e36">20</text>
+<text x="41" y="35.5" text-anchor="middle" font-size="19" fill="#152e36">50</text>
+<circle cx="401" cy="29.5" r="4" fill="#08655f"></circle>
+<path d="M61,207L146,136L401,29.5L486,29.5" fill="none" stroke="#08655f" stroke-width="3"></path>
+<circle cx="197" cy="114.7" r="5" fill="#a04429"></circle>
+<text x="177" y="95" text-anchor="middle" font-size="19" fill="#a04429">(8, 26)</text>
+<text x="120" y="25" text-anchor="middle" font-size="19" fill="#152e36">Best value</text>
+<text x="470" y="188" text-anchor="middle" font-size="19" fill="#152e36">Cutting hours</text>
+</svg>

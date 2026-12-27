@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="531" height="226" viewBox="0 0 531 226">
+<g stroke-linejoin="round" stroke-linecap="round" font-family="Arial, sans-serif" font-size="21" fill="#16343e">
+<line x1="59" y1="48" x2="305" y2="175" stroke="#00675f" stroke-width="2.8" />
+<path d="M295.01,174.63 305,175 298.91,167.06" fill="none" stroke="#00675f" stroke-width="2.8" />
+<circle cx="59" cy="28" r="15" fill="#ffffff" stroke="#00675f" stroke-width="1.8"/>
+<circle cx="305" cy="196" r="15" fill="#ffffff" stroke="#00675f" stroke-width="1.8"/>
+<text x="59" y="35" font-size="20" fill="#00675f" text-anchor="middle" >1</text>
+<text x="305" y="203" font-size="20" fill="#00675f" text-anchor="middle" >4</text>
+<line x1="141" y1="48" x2="59" y2="175" stroke="#00675f" stroke-width="2.8" />
+<path d="M60.33,165.09 59,175 67.49,169.71" fill="none" stroke="#00675f" stroke-width="2.8" />
+<circle cx="141" cy="28" r="15" fill="#ffffff" stroke="#00675f" stroke-width="1.8"/>
+<circle cx="59" cy="196" r="15" fill="#ffffff" stroke="#00675f" stroke-width="1.8"/>
+<text x="141" y="35" font-size="20" fill="#00675f" text-anchor="middle" >2</text>
+<text x="59" y="203" font-size="20" fill="#00675f" text-anchor="middle" >1</text>
+<line x1="223" y1="48" x2="387" y2="175" stroke="#b04a27" stroke-width="2.8" />
+<path d="M377.24,172.83 387,175 382.45,166.09" fill="none" stroke="#b04a27" stroke-width="2.8" />
+<circle cx="223" cy="28" r="15" fill="#ffffff" stroke="#b04a27" stroke-width="1.8"/>
+<circle cx="387" cy="196" r="15" fill="#ffffff" stroke="#b04a27" stroke-width="1.8"/>
+<text x="223" y="35" font-size="20" fill="#b04a27" text-anchor="middle" >3</text>
+<text x="387" y="203" font-size="20" fill="#b04a27" text-anchor="middle" >5</text>
+<line x1="305" y1="48" x2="141" y2="175" stroke="#00675f" stroke-width="2.8" />
+<path d="M145.55,166.09 141,175 150.76,172.83" fill="none" stroke="#00675f" stroke-width="2.8" />
+<circle cx="305" cy="28" r="15" fill="#ffffff" stroke="#00675f" stroke-width="1.8"/>
+<circle cx="141" cy="196" r="15" fill="#ffffff" stroke="#00675f" stroke-width="1.8"/>
+<text x="305" y="35" font-size="20" fill="#00675f" text-anchor="middle" >4</text>
+<text x="141" y="203" font-size="20" fill="#00675f" text-anchor="middle" >2</text>
+<line x1="387" y1="48" x2="223" y2="175" stroke="#b04a27" stroke-width="2.8" />
+<path d="M227.55,166.09 223,175 232.76,172.83" fill="none" stroke="#b04a27" stroke-width="2.8" />
+<circle cx="387" cy="28" r="15" fill="#ffffff" stroke="#b04a27" stroke-width="1.8"/>
+<circle cx="223" cy="196" r="15" fill="#ffffff" stroke="#b04a27" stroke-width="1.8"/>
+<text x="387" y="35" font-size="20" fill="#b04a27" text-anchor="middle" >5</text>
+<text x="223" y="203" font-size="20" fill="#b04a27" text-anchor="middle" >3</text>
+<line x1="469" y1="48" x2="469" y2="175" stroke="#627980" stroke-width="2.8" />
+<path d="M464.74,165.95 469,175 473.26,165.95" fill="none" stroke="#627980" stroke-width="2.8" />
+<circle cx="469" cy="28" r="15" fill="#ffffff" stroke="#627980" stroke-width="1.8"/>
+<circle cx="469" cy="196" r="15" fill="#ffffff" stroke="#627980" stroke-width="1.8"/>
+<text x="469" y="35" font-size="20" fill="#627980" text-anchor="middle" >6</text>
+<text x="469" y="203" font-size="20" fill="#627980" text-anchor="middle" >6</text>
+
+</g>
+</svg>

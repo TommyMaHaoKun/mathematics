@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="179" viewBox="0 0 480 179">
+<path d="M210,115 32,115" stroke="#486069" stroke-width="1.35" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M210,115 209.66,107.24 208.65,99.55 206.97,91.97 204.63,84.56 201.66,77.39 198.08,70.5 193.9,63.95 189.18,57.79 183.93,52.07 178.21,46.82 172.05,42.1 165.5,37.92 158.61,34.34 151.44,31.37 144.03,29.03 136.45,27.35 128.76,26.34 121,26 113.24,26.34 105.55,27.35 97.97,29.03 90.56,31.37 83.39,34.34 76.5,37.92 69.95,42.1 63.79,46.82 58.07,52.07 52.82,57.79 48.1,63.95 43.92,70.5 40.34,77.39 37.37,84.56 35.03,91.97 33.35,99.55 32.34,107.24 32,115" stroke="#00645F" stroke-width="2.6" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="121" cy="115" r="2.8" stroke="none" stroke-width="0" fill="#486069"/>
+<circle cx="210" cy="115" r="3.6" stroke="#FFFFFF" stroke-width="1.2" fill="#00645F"/>
+<path d="M121,115 183.93,52.07" stroke="#B8D3D1" stroke-width="1.4" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="5 4"/>
+<circle cx="183.93" cy="52.07" r="3.6" stroke="#FFFFFF" stroke-width="1.2" fill="#00645F"/>
+<path d="M121,115 121,26" stroke="#B8D3D1" stroke-width="1.4" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="5 4"/>
+<circle cx="121" cy="26" r="4.8" stroke="#FFFFFF" stroke-width="1.2" fill="#A24423"/>
+<path d="M121,115 58.07,52.07" stroke="#B8D3D1" stroke-width="1.4" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="5 4"/>
+<circle cx="58.07" cy="52.07" r="3.6" stroke="#FFFFFF" stroke-width="1.2" fill="#00645F"/>
+<circle cx="32" cy="115" r="3.6" stroke="#FFFFFF" stroke-width="1.2" fill="#00645F"/>
+<text x="210" y="136.18" fill="#486069" text-anchor="middle" font-size="16" font-family="Libertinus Serif">0</text>
+<text x="32" y="136.18" fill="#486069" text-anchor="middle" font-size="16" font-family="Libertinus Serif">1</text>
+<text x="121" y="17.83" fill="#A24423" text-anchor="middle" font-size="18" font-family="Libertinus Serif">½</text>
+<text x="121" y="166.83" fill="#192D36" text-anchor="middle" font-size="18" font-family="Libertinus Serif">θ = πt</text>
+<path d="M448,115 270,115" stroke="#486069" stroke-width="1.35" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M448,115 447.66,107.24 446.65,99.55 444.97,91.97 442.63,84.56 439.66,77.39 436.08,70.5 431.9,63.95 427.18,57.79 421.93,52.07 416.21,46.82 410.05,42.1 403.5,37.92 396.61,34.34 389.44,31.37 382.03,29.03 374.45,27.35 366.76,26.34 359,26 351.24,26.34 343.55,27.35 335.97,29.03 328.56,31.37 321.39,34.34 314.5,37.92 307.95,42.1 301.79,46.82 296.07,52.07 290.82,57.79 286.1,63.95 281.92,70.5 278.34,77.39 275.37,84.56 273.03,91.97 271.35,99.55 270.34,107.24 270,115" stroke="#00645F" stroke-width="2.6" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="359" cy="115" r="2.8" stroke="none" stroke-width="0" fill="#486069"/>
+<circle cx="448" cy="115" r="3.6" stroke="#FFFFFF" stroke-width="1.2" fill="#00645F"/>
+<path d="M359,115 437.49,73.05" stroke="#B8D3D1" stroke-width="1.4" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="5 4"/>
+<circle cx="437.49" cy="73.05" r="3.6" stroke="#FFFFFF" stroke-width="1.2" fill="#00645F"/>
+<path d="M359,115 393.06,32.77" stroke="#B8D3D1" stroke-width="1.4" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="5 4"/>
+<circle cx="393.06" cy="32.77" r="4.8" stroke="#FFFFFF" stroke-width="1.2" fill="#A24423"/>
+<path d="M359,115 317.05,36.51" stroke="#B8D3D1" stroke-width="1.4" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="5 4"/>
+<circle cx="317.05" cy="36.51" r="3.6" stroke="#FFFFFF" stroke-width="1.2" fill="#00645F"/>
+<circle cx="270" cy="115" r="3.6" stroke="#FFFFFF" stroke-width="1.2" fill="#00645F"/>
+<text x="448" y="136.18" fill="#486069" text-anchor="middle" font-size="16" font-family="Libertinus Serif">0</text>
+<text x="270" y="136.18" fill="#486069" text-anchor="middle" font-size="16" font-family="Libertinus Serif">1</text>
+<text x="402.06" y="24.61" fill="#A24423" text-anchor="middle" font-size="18" font-family="Libertinus Serif">½</text>
+<text x="359" y="166.83" fill="#192D36" text-anchor="middle" font-size="18" font-family="Libertinus Serif">θ = π(t + t²)/2</text>
+</svg>

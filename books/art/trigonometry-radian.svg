@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="483" height="217" viewBox="0 0 483 217">
+<path d="M 90,135 L 155,135 A 65 65 0 0 0 125.12,80.304 Z" stroke="#00645F" stroke-width="2.5" fill="#EDF5F3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 155,135 A 65 65 0 0 0 125.12,80.304" stroke="#A24423" stroke-width="4" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 107,135 A 17 17 0 0 0 99.185,120.695" stroke="#00645F" stroke-width="2.2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="127.5" y="121" fill="#00645F" font-family="Libertinus Serif" font-size="16" text-anchor="middle">1 rad</text>
+<text x="122.5" y="158.21" fill="#192D36" font-family="Libertinus Serif" font-size="18" text-anchor="middle" font-style="italic">r</text>
+<text x="162.839" y="101.418" fill="#A24423" font-family="Libertinus Serif" font-size="18" text-anchor="middle" font-style="italic">r</text>
+<text x="94.096" y="105.217" fill="#192D36" font-family="Libertinus Serif" font-size="18" text-anchor="middle" font-style="italic">r</text>
+<path d="M 286,166 L 416,166 A 130 130 0 0 0 356.239,56.609 Z" stroke="#00645F" stroke-width="2.5" fill="#EDF5F3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 416,166 A 130 130 0 0 0 356.239,56.609" stroke="#A24423" stroke-width="4" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 308,166 A 22 22 0 0 0 297.887,147.488" stroke="#00645F" stroke-width="2.2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="336.9" y="144.058" fill="#00645F" font-family="Libertinus Serif" font-size="17" text-anchor="middle">1 rad</text>
+<text x="351" y="189.21" fill="#192D36" font-family="Libertinus Serif" font-size="18" text-anchor="middle" font-style="italic">2r</text>
+<text x="415.882" y="101.255" fill="#A24423" font-family="Libertinus Serif" font-size="18" text-anchor="middle" font-style="italic">2r</text>
+<text x="307.656" y="108.87" fill="#192D36" font-family="Libertinus Serif" font-size="18" text-anchor="middle" font-style="italic">2r</text>
+</svg>

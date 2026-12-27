@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="535" height="304" viewBox="0 0 535 304">
+<g stroke-linejoin="round" stroke-linecap="round" font-family="Arial, sans-serif" font-size="21" fill="#16343e">
+<line x1="112" y1="40" x2="40" y2="151" stroke="#627980" stroke-width="2" />
+<line x1="112" y1="40" x2="184" y2="151" stroke="#627980" stroke-width="2" />
+<line x1="40" y1="151" x2="112" y2="264" stroke="#627980" stroke-width="2" />
+<line x1="184" y1="151" x2="112" y2="264" stroke="#627980" stroke-width="2" />
+<rect x="81" y="19.5" width="62" height="41" rx="5" fill="#e1f3ef" stroke="#00675f" stroke-width="1.6"/>
+<text x="112" y="47" font-size="20" fill="#00675f" text-anchor="middle" >G</text>
+<rect x="9" y="130.5" width="62" height="41" rx="5" fill="#e1f3ef" stroke="#00675f" stroke-width="1.6"/>
+<text x="40" y="158" font-size="20" fill="#00675f" text-anchor="middle" >H</text>
+<rect x="153" y="130.5" width="62" height="41" rx="5" fill="#e1f3ef" stroke="#00675f" stroke-width="1.6"/>
+<text x="184" y="158" font-size="20" fill="#00675f" text-anchor="middle" >K</text>
+<rect x="81" y="243.5" width="62" height="41" rx="5" fill="#e1f3ef" stroke="#00675f" stroke-width="1.6"/>
+<text x="112" y="271" font-size="20" fill="#00675f" text-anchor="middle" >N</text>
+<line x1="410" y1="40" x2="338" y2="151" stroke="#627980" stroke-width="2" />
+<line x1="410" y1="40" x2="482" y2="151" stroke="#627980" stroke-width="2" />
+<line x1="338" y1="151" x2="410" y2="264" stroke="#627980" stroke-width="2" />
+<line x1="482" y1="151" x2="410" y2="264" stroke="#627980" stroke-width="2" />
+<rect x="372" y="19.5" width="76" height="41" rx="5" fill="#fae9df" stroke="#b04a27" stroke-width="1.6"/>
+<text x="410" y="47" font-size="20" fill="#b04a27" text-anchor="middle" >G/N</text>
+<rect x="300" y="130.5" width="76" height="41" rx="5" fill="#fae9df" stroke="#b04a27" stroke-width="1.6"/>
+<text x="338" y="158" font-size="20" fill="#b04a27" text-anchor="middle" >H/N</text>
+<rect x="444" y="130.5" width="76" height="41" rx="5" fill="#fae9df" stroke="#b04a27" stroke-width="1.6"/>
+<text x="482" y="158" font-size="20" fill="#b04a27" text-anchor="middle" >K/N</text>
+<rect x="372" y="243.5" width="76" height="41" rx="5" fill="#fae9df" stroke="#b04a27" stroke-width="1.6"/>
+<text x="410" y="271" font-size="20" fill="#b04a27" text-anchor="middle" >{N}</text>
+<line x1="235" y1="151" x2="292" y2="151" stroke="#16343e" stroke-width="2.3" />
+<path d="M282.05,155.69 292,151 282.05,146.31" fill="none" stroke="#16343e" stroke-width="2.3" />
+<text x="264" y="130" font-size="22" fill="#16343e" text-anchor="middle" >π</text>
+
+</g>
+</svg>

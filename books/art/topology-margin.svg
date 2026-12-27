@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 202" font-family="Arial, sans-serif" font-size="20" stroke-linecap="round" stroke-linejoin="round">
+<ellipse cx="260" cy="100" rx="89" ry="89" stroke="#076b68" stroke-width="3" fill="#d9efeb" stroke-dasharray="6 6"/>
+<ellipse cx="260" cy="100" rx="44" ry="44" stroke="#526873" stroke-width="2.4" fill="#ffffff" stroke-dasharray="6 6"/>
+<ellipse cx="292" cy="92" rx="44" ry="44" stroke="#ab4727" stroke-width="3" fill="#fae6d7" stroke-dasharray="6 6"/>
+<path d="M260 100 L292 92" stroke="#526873" stroke-width="2.1" fill="none" />
+<ellipse cx="260" cy="100" rx="6" ry="6" stroke="#ffffff" stroke-width="1.5" fill="#193640" />
+<ellipse cx="292" cy="92" rx="6" ry="6" stroke="#ffffff" stroke-width="1.5" fill="#ab4727" />
+<ellipse cx="321" cy="76" rx="6" ry="6" stroke="#ffffff" stroke-width="1.5" fill="#38538a" />
+<path d="M293 92 L321 76" stroke="#38538a" stroke-width="1.9" fill="none" />
+<text x="248" y="118" text-anchor="middle" fill="#193640" font-size="19" >p</text>
+<text x="293" y="114" text-anchor="middle" fill="#ab4727" font-size="19" >x</text>
+<text x="312" y="68" text-anchor="middle" fill="#38538a" font-size="19" >y</text>
+<path d="M173 77 L101 77" stroke="#076b68" stroke-width="1.7" fill="none" />
+<text x="93" y="84" text-anchor="end" fill="#076b68" font-size="21" >2r</text>
+<path d="M222 123 L99 123" stroke="#526873" stroke-width="1.6" fill="none" />
+<text x="91" y="129" text-anchor="end" fill="#526873" font-size="20" >r</text>
+<path d="M337 92 L414 92" stroke="#ab4727" stroke-width="1.6" fill="none" />
+<text x="424" y="98" text-anchor="start" fill="#ab4727" font-size="20" >r about x</text>
+</svg>

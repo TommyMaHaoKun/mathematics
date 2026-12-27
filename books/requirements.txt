@@ -1,0 +1,4 @@
+typst==0.15.2
+PyMuPDF==1.26.5
+fonttools==4.60.2
+brotli==1.2.1

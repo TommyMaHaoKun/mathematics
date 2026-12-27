@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 588 268" font-family="Arial, sans-serif" stroke-linejoin="round" stroke-linecap="round">
+<text x="70" y="28" font-size="18" fill="#4d636c" text-anchor="start">Total minutes saved across five visits</text>
+<text x="60" y="205.51" font-size="17" fill="#4d636c" text-anchor="end">−30</text>
+<text x="60" y="173.31" font-size="17" fill="#4d636c" text-anchor="end">−20</text>
+<text x="60" y="141.11" font-size="17" fill="#4d636c" text-anchor="end">−10</text>
+<text x="60" y="108.91" font-size="17" fill="#4d636c" text-anchor="end">0</text>
+<text x="60" y="76.71" font-size="17" fill="#4d636c" text-anchor="end">10</text>
+<line x1="70" y1="45" x2="70" y2="206" stroke="#4d636c" stroke-width="1.6"/>
+<line x1="70" y1="206" x2="558" y2="206" stroke="#4d636c" stroke-width="1.6"/>
+<line x1="100.5" y1="206" x2="100.5" y2="211" stroke="#4d636c" stroke-width="1.7"/>
+<text x="100.5" y="231" font-size="17" fill="#4d636c" text-anchor="middle">1</text>
+<line x1="161.5" y1="206" x2="161.5" y2="211" stroke="#4d636c" stroke-width="1.7"/>
+<text x="161.5" y="231" font-size="17" fill="#4d636c" text-anchor="middle">2</text>
+<line x1="222.5" y1="206" x2="222.5" y2="211" stroke="#4d636c" stroke-width="1.7"/>
+<text x="222.5" y="231" font-size="17" fill="#4d636c" text-anchor="middle">3</text>
+<line x1="283.5" y1="206" x2="283.5" y2="211" stroke="#4d636c" stroke-width="1.7"/>
+<text x="283.5" y="231" font-size="17" fill="#4d636c" text-anchor="middle">4</text>
+<line x1="344.5" y1="206" x2="344.5" y2="211" stroke="#4d636c" stroke-width="1.7"/>
+<text x="344.5" y="231" font-size="17" fill="#4d636c" text-anchor="middle">5</text>
+<line x1="405.5" y1="206" x2="405.5" y2="211" stroke="#4d636c" stroke-width="1.7"/>
+<text x="405.5" y="231" font-size="17" fill="#4d636c" text-anchor="middle">6</text>
+<line x1="466.5" y1="206" x2="466.5" y2="211" stroke="#4d636c" stroke-width="1.7"/>
+<text x="466.5" y="231" font-size="17" fill="#4d636c" text-anchor="middle">7</text>
+<line x1="527.5" y1="206" x2="527.5" y2="211" stroke="#4d636c" stroke-width="1.7"/>
+<text x="527.5" y="231" font-size="17" fill="#4d636c" text-anchor="middle">8</text>
+<text x="314" y="258" font-size="18" fill="#4d636c" text-anchor="middle">Trial day</text>
+<line x1="70" y1="102.96" x2="558" y2="102.96" stroke="#172f38" stroke-width="1.7"/>
+<line x1="100.5" y1="102.96" x2="100.5" y2="70.76" stroke="#07645f" stroke-width="4"/>
+<circle cx="100.5" cy="70.76" r="6.7" fill="#07645f" stroke="none" stroke-width="1.5"/>
+<text x="100.5" y="59.76" font-size="17" fill="#07645f" text-anchor="middle">+10</text>
+<line x1="161.5" y1="102.96" x2="161.5" y2="86.86" stroke="#07645f" stroke-width="4"/>
+<circle cx="161.5" cy="86.86" r="6.7" fill="#07645f" stroke="none" stroke-width="1.5"/>
+<text x="161.5" y="75.86" font-size="17" fill="#07645f" text-anchor="middle">+5</text>
+<line x1="222.5" y1="102.96" x2="222.5" y2="54.66" stroke="#07645f" stroke-width="4"/>
+<circle cx="222.5" cy="54.66" r="6.7" fill="#07645f" stroke="none" stroke-width="1.5"/>
+<text x="222.5" y="43.66" font-size="17" fill="#07645f" text-anchor="middle">+15</text>
+<line x1="283.5" y1="102.96" x2="283.5" y2="70.76" stroke="#07645f" stroke-width="4"/>
+<circle cx="283.5" cy="70.76" r="6.7" fill="#07645f" stroke="none" stroke-width="1.5"/>
+<text x="283.5" y="59.76" font-size="17" fill="#07645f" text-anchor="middle">+10</text>
+<line x1="344.5" y1="102.96" x2="344.5" y2="70.76" stroke="#07645f" stroke-width="4"/>
+<circle cx="344.5" cy="70.76" r="6.7" fill="#07645f" stroke="none" stroke-width="1.5"/>
+<text x="344.5" y="59.76" font-size="17" fill="#07645f" text-anchor="middle">+10</text>
+<line x1="405.5" y1="102.96" x2="405.5" y2="86.86" stroke="#07645f" stroke-width="4"/>
+<circle cx="405.5" cy="86.86" r="6.7" fill="#07645f" stroke="none" stroke-width="1.5"/>
+<text x="405.5" y="75.86" font-size="17" fill="#07645f" text-anchor="middle">+5</text>
+<line x1="466.5" y1="102.96" x2="466.5" y2="86.86" stroke="#07645f" stroke-width="4"/>
+<circle cx="466.5" cy="86.86" r="6.7" fill="#07645f" stroke="none" stroke-width="1.5"/>
+<text x="466.5" y="75.86" font-size="17" fill="#07645f" text-anchor="middle">+5</text>
+<line x1="527.5" y1="102.96" x2="527.5" y2="199.56" stroke="#a04429" stroke-width="4"/>
+<circle cx="527.5" cy="199.56" r="6.7" fill="#a04429" stroke="none" stroke-width="1.5"/>
+<text x="527.5" y="198.56" font-size="17" fill="#a04429" text-anchor="middle"></text>
+<text x="512.5" y="203.56" font-size="17" fill="#a04429" text-anchor="end">−30</text>
+</svg>

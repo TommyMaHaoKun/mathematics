@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="499" height="205" viewBox="0 0 499 205">
+<path d="M 39,173 L 189,173 L 39,61 Z" stroke="#192D36" stroke-width="2.2" fill="#EDF5F3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 52,173 L 52,160 L 39,160" stroke="#00645F" stroke-width="1.9" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="18" y="122.21" fill="#192D36" font-family="Libertinus Serif" font-size="18" text-anchor="middle">6</text>
+<text x="116" y="196.21" fill="#192D36" font-family="Libertinus Serif" font-size="18" text-anchor="middle">8</text>
+<text x="124.171" y="110.623" fill="#A24423" font-family="Libertinus Serif" font-size="21" text-anchor="middle">?</text>
+<path d="M 189,173 L 39,61" stroke="#A24423" stroke-width="3.1" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 341.2,64.4 L 262,170 L 482,170 Z" stroke="#192D36" stroke-width="2.2" fill="#EDF5F3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 332.8,75.6 L 344,84 L 352.4,72.8" stroke="#00645F" stroke-width="1.9" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 341.2,64.4 L 262,170" stroke="#A24423" stroke-width="3.1" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="287.2" y="113.645" fill="#A24423" font-family="Libertinus Serif" font-size="21" text-anchor="middle">?</text>
+<text x="423" y="108.21" fill="#192D36" font-family="Libertinus Serif" font-size="18" text-anchor="middle">8</text>
+<text x="372" y="194.21" fill="#192D36" font-family="Libertinus Serif" font-size="18" text-anchor="middle">10</text>
+</svg>

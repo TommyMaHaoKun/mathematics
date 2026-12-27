@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 245">
+  <defs>
+    <g id="button" stroke-linejoin="round" stroke="#16434a" stroke-width="3">
+      <ellipse rx="38" ry="25" cy="8" fill="#0c5a63"/>
+      <ellipse rx="38" ry="25" fill="#84d2bb"/>
+      <ellipse rx="27" ry="15" fill="#40978d"/>
+      <circle r="4.5" cx="-10" cy="1" fill="#163a4c"/>
+      <circle r="4.5" cx="10" cy="1" fill="#163a4c"/>
+    </g>
+    <linearGradient id="pot">
+      <stop stop-color="#bd5a27"/>
+      <stop offset=".43" stop-color="#f09550"/>
+      <stop offset=".7" stop-color="#ec8845"/>
+      <stop offset="1" stop-color="#be5427"/>
+    </linearGradient>
+  </defs>
+  <path d="M24 183Q7 143 127 93Q278 43 498 91Q708 120 657 185Q596 263 417 221C240 194 47 248 24 183Z" fill="#e4ede6"/>
+  <g stroke="#783c25" stroke-linejoin="round" stroke-width="4">
+    <ellipse cx="175" cy="183" rx="132" ry="37" fill="#a9cbc0" opacity=".5" stroke="none"/>
+    <path d="M48 162L87 28H263L302 162Q303 199 175 199Q48 199 48 162Z" fill="url(#pot)"/>
+    <ellipse cx="175" cy="28" rx="88" ry="21" fill="#f6b878"/>
+    <ellipse cx="175" cy="28" rx="66" ry="13" fill="#c76937"/>
+    <path d="M66 101Q107 137 175 114Q248 92 277 115" fill="none" stroke="#fff2d2" stroke-width="13"/>
+    <path d="M71 80Q101 110 171 91Q239 70 272 88" fill="none" stroke="#fbd699" stroke-width="6"/>
+    <path d="M49 157Q58 189 175 188Q287 189 301 157" fill="none"/>
+  </g>
+  <use href="#button" transform="translate(373 79) rotate(12)"/>
+  <use href="#button" transform="translate(475 84) rotate(-6)"/>
+  <use href="#button" transform="translate(575 79) rotate(9)"/>
+  <use href="#button" transform="translate(395 160) rotate(-9)"/>
+  <use href="#button" transform="translate(496 166) rotate(6)"/>
+  <use href="#button" transform="translate(604 162) rotate(-5)"/>
+</svg>

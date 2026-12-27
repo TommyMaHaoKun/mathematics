@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 249" font-family="Arial, sans-serif" font-size="20" stroke-linecap="round" stroke-linejoin="round">
+<path d="M39 49 L39 191 A87 23 0 0 0 213 191 L213 49 Z" stroke="none" stroke-width="0" fill="#d9efeb" />
+<ellipse cx="126" cy="49" rx="87" ry="23" stroke="#076b68" stroke-width="2.4" fill="#ffffff" />
+<path d="M39 191 A87 23 0 0 1 213 191" stroke="#526873" stroke-width="1.7" fill="none" stroke-dasharray="6 6"/>
+<path d="M39 191 A87 23 0 0 0 213 191" stroke="#076b68" stroke-width="2.6" fill="none" />
+<path d="M39 49 L39 191" stroke="#076b68" stroke-width="2.5" fill="none" />
+<path d="M213 49 L213 191" stroke="#076b68" stroke-width="2.5" fill="none" />
+<path d="M213 49 L212.65 48.97 L211.6 48.95 L209.86 48.97 L207.45 49.03 L204.38 49.16 L200.69 49.37 L196.38 49.68 L191.52 50.1 L186.12 50.63 L180.24 51.3 L173.93 52.12 L167.23 53.09 L160.19 54.22 L152.88 55.53 L145.36 57.01 L137.68 58.67 L129.9 60.51 L122.1 62.54 L114.32 64.75 L106.64 67.15 L99.12 69.73 L91.81 72.48 L84.77 75.4 L78.07 78.49 L71.76 81.73 L65.88 85.12 L60.48 88.64 L55.62 92.28 L51.31 96.03 L47.62 99.88 L44.55 103.8 L42.14 107.8 L40.4 111.84 L39.35 115.91 L39 120" stroke="#ab4727" stroke-width="2.6" fill="none" stroke-dasharray="6 6"/>
+<path d="M39 120 L39.35 124.09 L40.4 128.16 L42.14 132.2 L44.55 136.2 L47.62 140.12 L51.31 143.97 L55.62 147.72 L60.48 151.36 L65.88 154.88 L71.76 158.27 L78.07 161.51 L84.77 164.6 L91.81 167.52 L99.12 170.27 L106.64 172.85 L114.32 175.25 L122.1 177.46 L129.9 179.49 L137.68 181.33 L145.36 182.99 L152.88 184.47 L160.19 185.78 L167.23 186.91 L173.93 187.88 L180.24 188.7 L186.12 189.37 L191.52 189.9 L196.38 190.32 L200.69 190.63 L204.38 190.84 L207.45 190.97 L209.86 191.03 L211.6 191.05 L212.65 191.03 L213 191" stroke="#ab4727" stroke-width="3.6" fill="none" />
+<ellipse cx="213" cy="49" rx="6" ry="6" stroke="#ffffff" stroke-width="1.5" fill="#ab4727" />
+<ellipse cx="213" cy="191" rx="6" ry="6" stroke="#ffffff" stroke-width="1.5" fill="#ab4727" />
+<text x="230" y="47" text-anchor="middle" fill="#ab4727" font-size="18" >A</text>
+<text x="231" y="198" text-anchor="middle" fill="#ab4727" font-size="18" >B</text>
+<text x="127" y="241" text-anchor="middle" fill="#193640" font-size="19" >one turn</text>
+<path d="M251 121 L304.2 121" stroke="#526873" stroke-width="2.5" fill="none" /><path d="M312 121 L299 115 L301.86 121 L299 127 Z" stroke="#526873" stroke-width="1" fill="#526873" />
+<rect x="351" y="49" width="197" height="142" rx="0" stroke="#076b68" stroke-width="2.4" fill="#d9efeb" />
+<path d="M351 49 L548 191" stroke="#ab4727" stroke-width="3.6" fill="none" />
+<ellipse cx="351" cy="49" rx="6" ry="6" stroke="#ffffff" stroke-width="1.5" fill="#ab4727" />
+<ellipse cx="548" cy="191" rx="6" ry="6" stroke="#ffffff" stroke-width="1.5" fill="#ab4727" />
+<text x="338" y="35" text-anchor="middle" fill="#ab4727" font-size="18" >A</text>
+<text x="563" y="206" text-anchor="middle" fill="#ab4727" font-size="18" >B</text>
+<text x="451" y="33" text-anchor="middle" fill="#193640" font-size="20" >2πR</text>
+<text x="572" y="124" text-anchor="middle" fill="#193640" font-size="20" >h</text>
+<text x="449" y="241" text-anchor="middle" fill="#193640" font-size="19" >unrolled</text>
+</svg>

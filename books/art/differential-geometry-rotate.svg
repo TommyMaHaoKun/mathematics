@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="201" viewBox="0 0 480 201">
+<path d="M74,148 184.64,148" stroke="#315E93" stroke-width="1.9" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M188.24,148 180.24,151.36 180.24,144.64Z" stroke="#315E93" stroke-width="0.4" fill="#315E93" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M74,148 74,37.36" stroke="#315E93" stroke-width="1.9" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M74,33.76 77.36,41.76 70.64,41.76Z" stroke="#315E93" stroke-width="0.4" fill="#315E93" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M74,148 158.53,39.26" stroke="#A24423" stroke-width="2.4" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M161.02,36.06 158.48,45.49 152.51,40.85Z" stroke="#A24423" stroke-width="0.4" fill="#A24423" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M113,148 112.99,147.01 112.95,146.03 112.89,145.05 112.8,144.06 112.69,143.08 112.55,142.11 112.39,141.14 112.21,140.17 112,139.2 111.76,138.25 111.5,137.3 111.22,136.35 110.91,135.41 110.58,134.48 110.23,133.56 109.85,132.65 109.45,131.75 109.03,130.86 108.59,129.98 108.12,129.11 107.63,128.26 107.12,127.41 106.59,126.58 106.04,125.76 105.47,124.96 104.88,124.17 104.26,123.4 103.63,122.64 102.98,121.9 102.31,121.18 101.63,120.47 100.92,119.78 100.2,119.11 99.46,118.46 98.71,117.82 97.94,117.21" stroke="#A24423" stroke-width="1.65" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="74" cy="148" r="3.5" stroke="none" stroke-width="0" fill="#192D36"/>
+<text x="200.24" y="153.83" fill="#315E93" text-anchor="middle" font-size="18" font-family="Libertinus Serif" font-style="italic">e₁</text>
+<text x="61" y="39.59" fill="#315E93" text-anchor="middle" font-size="18" font-family="Libertinus Serif" font-style="italic">e₂</text>
+<text x="173.02" y="37.9" fill="#A24423" text-anchor="middle" font-size="18" font-family="Libertinus Serif" font-style="italic">V</text>
+<text x="123.48" y="129.3" fill="#192D36" text-anchor="middle" font-size="17" font-family="Libertinus Serif" font-style="italic">α</text>
+<path d="M307,149 412.36,111.73" stroke="#00645F" stroke-width="1.9" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M415.76,110.53 409.33,116.36 407.09,110.03Z" stroke="#00645F" stroke-width="0.4" fill="#00645F" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M307,149 269.73,43.64" stroke="#00645F" stroke-width="1.9" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M268.53,40.24 274.36,46.67 268.03,48.91Z" stroke="#00645F" stroke-width="0.4" fill="#00645F" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M307,149 392.38,39.16" stroke="#A24423" stroke-width="2.4" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M394.87,35.97 392.33,45.39 386.36,40.75Z" stroke="#A24423" stroke-width="0.4" fill="#A24423" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M343.77,135.99 343.56,135.41 343.34,134.84 343.11,134.26 342.87,133.69 342.62,133.13 342.37,132.56 342.1,132.01 341.83,131.45 341.55,130.9 341.26,130.36 340.96,129.82 340.65,129.28 340.33,128.75 340.01,128.23 339.68,127.71 339.33,127.19 338.98,126.68 338.63,126.18 338.26,125.68 337.89,125.19 337.51,124.71 337.12,124.23 336.72,123.75 336.32,123.28 335.91,122.82 335.49,122.37 335.07,121.92 334.63,121.48 334.19,121.05 333.75,120.62 333.3,120.2 332.84,119.79 332.37,119.38 331.9,118.98 331.42,118.59 330.94,118.21" stroke="#A24423" stroke-width="1.65" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="307" cy="149" r="3.5" stroke="none" stroke-width="0" fill="#192D36"/>
+<text x="427.76" y="116.36" fill="#00645F" text-anchor="middle" font-size="18" font-family="Libertinus Serif" font-style="italic">f₁</text>
+<text x="255.53" y="46.08" fill="#00645F" text-anchor="middle" font-size="18" font-family="Libertinus Serif" font-style="italic">f₂</text>
+<text x="406.87" y="37.8" fill="#A24423" text-anchor="middle" font-size="18" font-family="Libertinus Serif" font-style="italic">V</text>
+<path d="M307,149 422.36,149" stroke="#315E93" stroke-width="1.55" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="5 4"/>
+<path d="M383,149 383,148.28 382.99,147.56 382.97,146.85 382.95,146.13 382.92,145.41 382.88,144.7 382.83,143.98 382.78,143.26 382.73,142.55 382.66,141.83 382.59,141.12 382.51,140.41 382.43,139.69 382.34,138.98 382.24,138.27 382.13,137.56 382.02,136.85 381.9,136.14 381.78,135.44 381.65,134.73 381.51,134.03 381.37,133.32 381.21,132.62 381.06,131.92 380.89,131.22 380.72,130.52 380.54,129.83 380.36,129.14 380.17,128.44 379.97,127.75 379.77,127.07 379.56,126.38 379.34,125.69 379.12,125.01 378.89,124.33 378.65,123.65" stroke="#315E93" stroke-width="1.5" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="398.48" y="141.07" fill="#315E93" text-anchor="middle" font-size="17" font-family="Libertinus Serif" font-style="italic">ψ</text>
+<rect x="348.82" y="93.69" width="47.2" height="17.6" rx="3" fill="#FFFEF9" fill-opacity=".95"/>
+<text x="372.42" y="107.67" fill="#192D36" text-anchor="middle" font-size="16" font-family="Libertinus Serif" font-style="italic">α − ψ</text>
+<text x="120" y="190" fill="#486069" text-anchor="middle" font-size="17" font-family="Libertinus Serif">initial frame</text>
+<text x="352" y="190" fill="#486069" text-anchor="middle" font-size="17" font-family="Libertinus Serif">frame rotated by ψ</text>
+</svg>

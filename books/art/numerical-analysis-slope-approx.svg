@@ -1,0 +1,19 @@
+<svg viewBox="0 0 555 223" xmlns="http://www.w3.org/2000/svg" font-family="Arial, sans-serif" font-size="19" fill="#152e36">
+<defs><marker id="at" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto"><path d="M0,0L7,3.5L0,7L1.8,3.5Z" fill="#08655f"/></marker><marker id="ar" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto"><path d="M0,0L7,3.5L0,7L1.8,3.5Z" fill="#a04429"/></marker><marker id="am" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto"><path d="M0,0L7,3.5L0,7L1.8,3.5Z" fill="#607179"/></marker><marker id="ai" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto"><path d="M0,0L7,3.5L0,7L1.8,3.5Z" fill="#152e36"/></marker></defs>
+<line x1="45" y1="179" x2="526" y2="179" stroke="#607179" stroke-width="1.6" marker-end="url(#am)"></line>
+<line x1="51" y1="179" x2="51" y2="15" stroke="#607179" stroke-width="1.6" marker-end="url(#am)"></line>
+<path d="M51,172.25L57,172.23L63,172.15L69,172.03L75,171.87L81,171.65L87,171.39L93,171.07L99,170.71L105,170.31L111,169.85L117,169.35L123,168.79L129,168.19L135,167.55L141,166.85L147,166.11L153,165.31L159,164.47L165,163.59L171,162.65L177,161.67L183,160.63L189,159.55L195,158.43L201,157.25L207,156.03L213,154.75L219,153.43L225,152.07L231,150.65L237,149.19L243,147.67L249,146.11L255,144.51L261,142.85L267,141.15L273,139.39L279,137.59L285,135.75L291,133.85L297,131.91L303,129.91L309,127.87L315,125.79L321,123.65L327,121.47L333,119.23L339,116.95L345,114.63L351,112.25L357,109.83L363,107.35L369,104.83L375,102.27L381,99.65L387,96.99L393,94.27L399,91.51L405,88.71L411,85.85L417,82.95L423,79.99L429,76.99L435,73.95L441,70.85L447,67.71L453,64.51L459,61.27L465,57.99L471,54.65L477,51.27L483,47.83L489,44.35L495,40.83L501,37.25L507,33.63L513,29.95L519,26.23L525,22.47" fill="none" stroke="#08655f" stroke-width="3"></path>
+<line x1="126" y1="168.5" x2="126" y2="179" stroke="#cfdcde" stroke-width="1.5" stroke-dasharray="5 4"></line>
+<circle cx="126" cy="168.5" r="4" fill="#152e36"></circle>
+<text x="126" y="207" text-anchor="middle" font-size="19" fill="#152e36">x − h</text>
+<line x1="276" y1="138.5" x2="276" y2="179" stroke="#cfdcde" stroke-width="1.5" stroke-dasharray="5 4"></line>
+<circle cx="276" cy="138.5" r="4" fill="#152e36"></circle>
+<text x="276" y="207" text-anchor="middle" font-size="19" fill="#152e36">x</text>
+<line x1="426" y1="78.5" x2="426" y2="179" stroke="#cfdcde" stroke-width="1.5" stroke-dasharray="5 4"></line>
+<circle cx="426" cy="78.5" r="4" fill="#152e36"></circle>
+<text x="426" y="207" text-anchor="middle" font-size="19" fill="#152e36">x + h</text>
+<line x1="126" y1="168.5" x2="426" y2="78.5" stroke="#a04429" stroke-width="2.5"></line>
+<line x1="148.5" y1="176.75" x2="448.5" y2="86.75" stroke="#152e36" stroke-width="1.8" stroke-dasharray="5 5"></line>
+<text x="284" y="77" text-anchor="middle" font-size="19" fill="#a04429">Secant</text>
+<text x="407" y="159" text-anchor="middle" font-size="19" fill="#152e36">Tangent</text>
+</svg>

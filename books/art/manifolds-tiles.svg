@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 227" font-family="Arial, sans-serif" font-size="20" stroke-linecap="round" stroke-linejoin="round">
+<g transform="translate(46 36)" >
+<rect x="0" y="0" width="181" height="129" rx="0" stroke="#076b68" stroke-width="2.5" fill="#d9efeb" />
+<path d="M11 118 L162.2 118" stroke="#076b68" stroke-width="2.6" fill="none" /><path d="M170 118 L157 112 L159.86 118 L157 124 Z" stroke="#076b68" stroke-width="1" fill="#076b68" />
+<path d="M170 118 L170 18.8" stroke="#076b68" stroke-width="2.6" fill="none" /><path d="M170 11 L164 24 L170 21.14 L176 24 Z" stroke="#076b68" stroke-width="1" fill="#076b68" />
+<path d="M170 11 L18.8 11" stroke="#076b68" stroke-width="2.6" fill="none" /><path d="M11 11 L24 17 L21.14 11 L24 5 Z" stroke="#076b68" stroke-width="1" fill="#076b68" />
+<path d="M11 11 L11 110.2" stroke="#076b68" stroke-width="2.6" fill="none" /><path d="M11 118 L17 105 L11 107.86 L5 105 Z" stroke="#076b68" stroke-width="1" fill="#076b68" />
+<text x="-15" y="0" text-anchor="middle" fill="#193640" font-size="20" >d</text>
+<text x="-15" y="134" text-anchor="middle" fill="#193640" font-size="20" >c</text>
+<text x="0" y="154" text-anchor="middle" fill="#193640" font-size="20" >a</text>
+<text x="181" y="154" text-anchor="middle" fill="#193640" font-size="20" >b</text>
+<text x="92" y="35" text-anchor="middle" fill="#193640" font-size="18" >leftward</text>
+<text x="92" y="107" text-anchor="middle" fill="#193640" font-size="18" >rightward</text>
+</g>
+<path d="M250 103 L283.2 103" stroke="#526873" stroke-width="2.3" fill="none" /><path d="M291 103 L278 97 L280.86 103 L278 109 Z" stroke="#526873" stroke-width="1" fill="#526873" />
+<g transform="translate(320 36)" >
+<rect x="0" y="0" width="232" height="129" rx="0" stroke="#076b68" stroke-width="2.5" fill="#d9efeb" />
+<path d="M116 0 L116 129" stroke="#526873" stroke-width="1.8" fill="none" />
+<path d="M11 118 L97.2 118" stroke="#076b68" stroke-width="2.6" fill="none" /><path d="M105 118 L92 112 L94.86 118 L92 124 Z" stroke="#076b68" stroke-width="1" fill="#076b68" />
+<path d="M105 118 L105 18.8" stroke="#076b68" stroke-width="2.6" fill="none" /><path d="M105 11 L99 24 L105 21.14 L111 24 Z" stroke="#076b68" stroke-width="1" fill="#076b68" />
+<path d="M105 11 L18.8 11" stroke="#076b68" stroke-width="2.6" fill="none" /><path d="M11 11 L24 17 L21.14 11 L24 5 Z" stroke="#076b68" stroke-width="1" fill="#076b68" />
+<path d="M11 11 L11 110.2" stroke="#076b68" stroke-width="2.6" fill="none" /><path d="M11 118 L17 105 L11 107.86 L5 105 Z" stroke="#076b68" stroke-width="1" fill="#076b68" />
+<path d="M127 118 L213.2 118" stroke="#076b68" stroke-width="2.6" fill="none" /><path d="M221 118 L208 112 L210.86 118 L208 124 Z" stroke="#076b68" stroke-width="1" fill="#076b68" />
+<path d="M221 118 L221 18.8" stroke="#076b68" stroke-width="2.6" fill="none" /><path d="M221 11 L215 24 L221 21.14 L227 24 Z" stroke="#076b68" stroke-width="1" fill="#076b68" />
+<path d="M221 11 L134.8 11" stroke="#076b68" stroke-width="2.6" fill="none" /><path d="M127 11 L140 17 L137.14 11 L140 5 Z" stroke="#076b68" stroke-width="1" fill="#076b68" />
+<path d="M127 11 L127 110.2" stroke="#076b68" stroke-width="2.6" fill="none" /><path d="M127 118 L133 105 L127 107.86 L121 105 Z" stroke="#076b68" stroke-width="1" fill="#076b68" />
+<path d="M105 118 L105 18.8" stroke="#ab4727" stroke-width="3.5" fill="none" /><path d="M105 11 L99 24 L105 21.14 L111 24 Z" stroke="#ab4727" stroke-width="1" fill="#ab4727" />
+<path d="M127 11 L127 110.2" stroke="#ab4727" stroke-width="3.5" fill="none" /><path d="M127 118 L133 105 L127 107.86 L121 105 Z" stroke="#ab4727" stroke-width="1" fill="#ab4727" />
+<text x="116" y="175" text-anchor="middle" fill="#193640" font-size="18" >opposite on the shared side</text>
+</g>
+</svg>

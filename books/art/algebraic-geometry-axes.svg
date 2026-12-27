@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 183" stroke-linecap="round" stroke-linejoin="round">
+<title>The zero set of xy is the union of the coordinate axes. The simultaneous zeros of x and y form one point.</title>
+<path d="M48.54 73L246.46 73" stroke="#476270" fill="none" stroke-width="1.6"/>
+<path d="M251.46 73L243.46 69.64L243.46 76.36Z" stroke="#476270" fill="#476270" stroke-width="1"/>
+<path d="M150 132.85L150 18.15" stroke="#476270" fill="none" stroke-width="1.6"/>
+<path d="M150 13.15L146.64 21.15L153.36 21.15Z" stroke="#476270" fill="#476270" stroke-width="1"/>
+<path d="M53.100 73.000 241.200 73.000" stroke="#00645F" fill="none" stroke-width="4"/>
+<path d="M150.000 130.000 150.000 21.130" stroke="#A6401D" fill="none" stroke-width="4"/>
+<text x="150" y="168" fill="#1A3540" font-family="Libertinus Serif" font-size="24" text-anchor="middle">xy = 0</text>
+<path d="M348.54 73L546.46 73" stroke="#476270" fill="none" stroke-width="1.6"/>
+<path d="M551.46 73L543.46 69.64L543.46 76.36Z" stroke="#476270" fill="#476270" stroke-width="1"/>
+<path d="M450 132.85L450 18.15" stroke="#476270" fill="none" stroke-width="1.6"/>
+<path d="M450 13.15L446.64 21.15L453.36 21.15Z" stroke="#476270" fill="#476270" stroke-width="1"/>
+<circle cx="450" cy="73" r="7" fill="#A6401D" stroke="#FFFFFF" stroke-width="1.5"/>
+<text x="450" y="168" fill="#1A3540" font-family="Libertinus Serif" font-size="24" text-anchor="middle">x = 0 and y = 0</text>
+<path d="M300 7L300 177" stroke="#A7C7C5" fill="none" stroke-width="1.5"/>
+</svg>

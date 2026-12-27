@@ -1,0 +1,20 @@
+<svg viewBox="0 0 558 214" xmlns="http://www.w3.org/2000/svg" font-family="Arial, sans-serif" font-size="19" fill="#152e36">
+<defs><marker id="at" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto"><path d="M0,0L7,3.5L0,7L1.8,3.5Z" fill="#08655f"/></marker><marker id="ar" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto"><path d="M0,0L7,3.5L0,7L1.8,3.5Z" fill="#a04429"/></marker><marker id="am" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto"><path d="M0,0L7,3.5L0,7L1.8,3.5Z" fill="#607179"/></marker><marker id="ai" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto"><path d="M0,0L7,3.5L0,7L1.8,3.5Z" fill="#152e36"/></marker></defs>
+<line x1="47" y1="108" x2="203" y2="47" stroke="#08655f" stroke-width="2"></line>
+<line x1="47" y1="108" x2="203" y2="167" stroke="#a04429" stroke-width="2"></line>
+<line x1="203" y1="47" x2="387" y2="24" stroke="#08655f" stroke-width="2"></line>
+<line x1="203" y1="47" x2="387" y2="79" stroke="#a04429" stroke-width="2"></line>
+<line x1="203" y1="167" x2="387" y2="138" stroke="#08655f" stroke-width="2"></line>
+<line x1="203" y1="167" x2="387" y2="196" stroke="#a04429" stroke-width="2"></line>
+<circle cx="47" cy="108" r="5" fill="#152e36"></circle>
+<circle cx="203" cy="47" r="5" fill="#152e36"></circle>
+<circle cx="203" cy="167" r="5" fill="#152e36"></circle>
+<text x="116" y="47" text-anchor="middle" font-size="19" fill="#08655f">Prepared</text>
+<text x="124" y="164" text-anchor="middle" font-size="19" fill="#a04429">New</text>
+<text x="199" y="26" text-anchor="middle" font-size="19" fill="#08655f">40</text>
+<text x="200" y="196" text-anchor="middle" font-size="19" fill="#a04429">60</text>
+<text x="402" y="30" text-anchor="start" font-size="19" fill="#08655f">32 pass</text>
+<text x="402" y="86" text-anchor="start" font-size="19" fill="#a04429">8 miss</text>
+<text x="402" y="144" text-anchor="start" font-size="19" fill="#08655f">12 pass</text>
+<text x="402" y="202" text-anchor="start" font-size="19" fill="#a04429">48 miss</text>
+</svg>

@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 580 253" font-family="Arial, sans-serif" stroke-linejoin="round" stroke-linecap="round">
+<rect x="6" y="10" width="568" height="231" fill="#ffffff" stroke="#bdcfce" stroke-width="2" rx="10"/>
+<ellipse cx="218" cy="126" rx="165" ry="97" fill="#dcefeb" stroke="#07645f" stroke-width="2"/>
+<ellipse cx="370" cy="126" rx="133" ry="97" fill="#f8e5d7" fill-opacity=".75" stroke="#a04429" stroke-width="2"/>
+<path d="M313,46 A165,97 0 0 1 313,206" stroke="#07645f" stroke-width="2" fill="none"/>
+<text x="153" y="85" font-size="19" fill="#07645f" text-anchor="middle" font-weight="bold">Even</text>
+<text x="419" y="91" font-size="19" fill="#a04429" text-anchor="middle" font-weight="bold">Threes</text>
+<circle cx="119" cy="132" r="18" fill="#ffffff" stroke="none" stroke-width="1.5"/>
+<text x="119" y="139" font-size="20" fill="#172f38" text-anchor="middle">2</text>
+<circle cx="188" cy="132" r="18" fill="#ffffff" stroke="none" stroke-width="1.5"/>
+<text x="188" y="139" font-size="20" fill="#172f38" text-anchor="middle">4</text>
+<circle cx="119" cy="178" r="18" fill="#ffffff" stroke="none" stroke-width="1.5"/>
+<text x="119" y="185" font-size="20" fill="#172f38" text-anchor="middle">8</text>
+<circle cx="188" cy="178" r="18" fill="#ffffff" stroke="none" stroke-width="1.5"/>
+<text x="188" y="185" font-size="20" fill="#172f38" text-anchor="middle">10</text>
+<circle cx="303" cy="114" r="18" fill="#ffffff" stroke="none" stroke-width="1.5"/>
+<text x="303" y="121" font-size="20" fill="#172f38" text-anchor="middle">6</text>
+<circle cx="303" cy="163" r="18" fill="#ffffff" stroke="none" stroke-width="1.5"/>
+<text x="303" y="170" font-size="20" fill="#172f38" text-anchor="middle">12</text>
+<circle cx="414" cy="135" r="18" fill="#ffffff" stroke="none" stroke-width="1.5"/>
+<text x="414" y="142" font-size="20" fill="#172f38" text-anchor="middle">3</text>
+<circle cx="414" cy="178" r="18" fill="#ffffff" stroke="none" stroke-width="1.5"/>
+<text x="414" y="185" font-size="20" fill="#172f38" text-anchor="middle">9</text>
+<circle cx="37" cy="47" r="18" fill="#ffffff" stroke="none" stroke-width="1.5"/>
+<text x="37" y="54" font-size="20" fill="#172f38" text-anchor="middle">1</text>
+<circle cx="41" cy="219" r="18" fill="#ffffff" stroke="none" stroke-width="1.5"/>
+<text x="41" y="226" font-size="20" fill="#172f38" text-anchor="middle">5</text>
+<circle cx="541" cy="47" r="18" fill="#ffffff" stroke="none" stroke-width="1.5"/>
+<text x="541" y="54" font-size="20" fill="#172f38" text-anchor="middle">7</text>
+<circle cx="541" cy="219" r="18" fill="#ffffff" stroke="none" stroke-width="1.5"/>
+<text x="541" y="226" font-size="20" fill="#172f38" text-anchor="middle">11</text>
+</svg>

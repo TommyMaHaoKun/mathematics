@@ -1,0 +1,25 @@
+<svg viewBox="0 0 545 225" xmlns="http://www.w3.org/2000/svg" font-family="Arial, sans-serif" font-size="19" fill="#152e36">
+<defs><marker id="at" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto"><path d="M0,0L7,3.5L0,7L1.8,3.5Z" fill="#08655f"/></marker><marker id="ar" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto"><path d="M0,0L7,3.5L0,7L1.8,3.5Z" fill="#a04429"/></marker><marker id="am" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto"><path d="M0,0L7,3.5L0,7L1.8,3.5Z" fill="#607179"/></marker><marker id="ai" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto"><path d="M0,0L7,3.5L0,7L1.8,3.5Z" fill="#152e36"/></marker></defs>
+<line x1="59" y1="181" x2="516.6" y2="181" stroke="#607179" stroke-width="1.7" marker-end="url(#am)"></line>
+<line x1="59" y1="181" x2="59" y2="11.8" stroke="#607179" stroke-width="1.7" marker-end="url(#am)"></line>
+<path d="M59,181L63.16,169.61L67.32,161.06L71.48,153.59L75.64,146.84L79.8,140.62L83.96,134.83L88.12,129.4L92.28,124.29L96.44,119.46L100.6,114.87L104.76,110.51L108.92,106.36L113.08,102.4L117.24,98.62L121.4,95.01L125.56,91.56L129.72,88.26L133.88,85.11L138.04,82.09L142.2,79.21L146.36,76.45L150.52,73.82L154.68,71.3L158.84,68.9L163,66.61L167.16,64.43L171.32,62.35L175.48,60.38L179.64,58.51L183.8,56.74L187.96,55.06L192.12,53.48L196.28,52L200.44,50.6L204.6,49.3L208.76,48.08L212.92,46.96L217.08,45.92L221.24,44.96L225.4,44.1L229.56,43.31L233.72,42.62L237.88,42L242.04,41.47L246.2,41.02L250.36,40.65L254.52,40.37L258.68,40.16L262.84,40.04L267,40L271.16,40.04L275.32,40.16L279.48,40.37L283.64,40.65L287.8,41.02L291.96,41.47L296.12,42L300.28,42.62L304.44,43.31L308.6,44.1L312.76,44.96L316.92,45.92L321.08,46.96L325.24,48.08L329.4,49.3L333.56,50.6L337.72,52L341.88,53.48L346.04,55.06L350.2,56.74L354.36,58.51L358.52,60.38L362.68,62.35L366.84,64.43L371,66.61L375.16,68.9L379.32,71.3L383.48,73.82L387.64,76.45L391.8,79.21L395.96,82.09L400.12,85.11L404.28,88.26L408.44,91.56L412.6,95.01L416.76,98.62L420.92,102.4L425.08,106.36L429.24,110.51L433.4,114.87L437.56,119.46L441.72,124.29L445.88,129.4L450.04,134.83L454.2,140.62L458.36,146.84L462.52,153.59L466.68,161.06L470.84,169.61L475,181" fill="none" stroke="#08655f" stroke-width="3"></path>
+<line x1="59" y1="181" x2="59" y2="181" stroke="#cfdcde" stroke-width="1.4" stroke-dasharray="5 5"></line>
+<text x="59" y="210" text-anchor="middle" font-size="19" fill="#152e36">0</text>
+<circle cx="59" cy="181" r="4" fill="#08655f"></circle>
+<line x1="163" y1="66.61" x2="163" y2="181" stroke="#cfdcde" stroke-width="1.4" stroke-dasharray="5 5"></line>
+<text x="163" y="210" text-anchor="middle" font-size="19" fill="#152e36">0.25</text>
+<circle cx="163" cy="66.61" r="4" fill="#08655f"></circle>
+<line x1="267" y1="40" x2="267" y2="181" stroke="#cfdcde" stroke-width="1.4" stroke-dasharray="5 5"></line>
+<text x="267" y="210" text-anchor="middle" font-size="19" fill="#152e36">0.5</text>
+<circle cx="267" cy="40" r="4" fill="#a04429"></circle>
+<line x1="371" y1="66.61" x2="371" y2="181" stroke="#cfdcde" stroke-width="1.4" stroke-dasharray="5 5"></line>
+<text x="371" y="210" text-anchor="middle" font-size="19" fill="#152e36">0.75</text>
+<circle cx="371" cy="66.61" r="4" fill="#08655f"></circle>
+<line x1="475" y1="181" x2="475" y2="181" stroke="#cfdcde" stroke-width="1.4" stroke-dasharray="5 5"></line>
+<text x="475" y="210" text-anchor="middle" font-size="19" fill="#152e36">1</text>
+<circle cx="475" cy="181" r="4" fill="#08655f"></circle>
+<line x1="59" y1="40" x2="267" y2="40" stroke="#cfdcde" stroke-width="1.4" stroke-dasharray="5 5"></line>
+<text x="39" y="48" text-anchor="middle" font-size="19" fill="#152e36">1</text>
+<text x="100" y="25" text-anchor="middle" font-size="19" fill="#152e36">Bits</text>
+<text x="521" y="204" text-anchor="middle" font-size="19" fill="#152e36">p</text>
+</svg>

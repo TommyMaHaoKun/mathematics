@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 239" font-family="Arial, sans-serif" font-size="20" stroke-linecap="round" stroke-linejoin="round">
+<g transform="translate(131 42)" >
+
+<path d="M0 0 L79 127" stroke="#076b68" stroke-width="3.5" fill="none" /><path d="M45.03 72.39 L43.28 59.35 L40.09 64.44 L34.11 65.05 Z" stroke="#076b68" stroke-width="1" fill="#076b68" />
+<text x="58.5" y="63.5" text-anchor="middle" fill="#076b68" font-size="20" >a</text>
+<path d="M79 127 L-79 127" stroke="#076b68" stroke-width="3.5" fill="none" /><path d="M-11.06 127 L0.94 132.4 L-1.7 127 L0.94 121.6 Z" stroke="#076b68" stroke-width="1" fill="#076b68" />
+<text x="0" y="151" text-anchor="middle" fill="#076b68" font-size="20" >a</text>
+<path d="M-79 127 L0 0" stroke="#076b68" stroke-width="3.5" fill="none" /><path d="M-33.97 54.61 L-44.89 61.95 L-38.91 62.56 L-35.72 67.65 Z" stroke="#076b68" stroke-width="1" fill="#076b68" />
+<text x="-58.5" y="63.5" text-anchor="middle" fill="#076b68" font-size="20" >a</text>
+<ellipse cx="0" cy="0" rx="6" ry="6" stroke="#ffffff" stroke-width="1.5" fill="#193640" /><text x="0" y="-12" text-anchor="middle" fill="#193640" font-size="20" >e</text>
+<ellipse cx="79" cy="127" rx="6" ry="6" stroke="#ffffff" stroke-width="1.5" fill="#193640" /><text x="94" y="142" text-anchor="middle" fill="#193640" font-size="20" >a</text>
+<ellipse cx="-79" cy="127" rx="6" ry="6" stroke="#ffffff" stroke-width="1.5" fill="#193640" /><text x="-94" y="142" text-anchor="middle" fill="#193640" font-size="20" >a²</text>
+
+<text x="0" y="186" text-anchor="middle" fill="#526873" font-size="18" >three vertices</text>
+</g>
+<path d="M265 105 L315.2 105" stroke="#526873" stroke-width="2.5" fill="none" /><path d="M323 105 L310 99 L312.86 105 L310 111 Z" stroke="#526873" stroke-width="1" fill="#526873" />
+<g transform="translate(446 42)" >
+<path d="M0 0 L79 127 L-79 127 Z" stroke="none" stroke-width="0" fill="#d9efeb" />
+
+<path d="M0 0 L79 127" stroke="#076b68" stroke-width="3.5" fill="none" /><path d="M45.03 72.39 L43.28 59.35 L40.09 64.44 L34.11 65.05 Z" stroke="#076b68" stroke-width="1" fill="#076b68" />
+<text x="58.5" y="63.5" text-anchor="middle" fill="#076b68" font-size="20" >a</text>
+<path d="M79 127 L-79 127" stroke="#076b68" stroke-width="3.5" fill="none" /><path d="M-11.06 127 L0.94 132.4 L-1.7 127 L0.94 121.6 Z" stroke="#076b68" stroke-width="1" fill="#076b68" />
+<text x="0" y="151" text-anchor="middle" fill="#076b68" font-size="20" >a</text>
+<path d="M-79 127 L0 0" stroke="#076b68" stroke-width="3.5" fill="none" /><path d="M-33.97 54.61 L-44.89 61.95 L-38.91 62.56 L-35.72 67.65 Z" stroke="#076b68" stroke-width="1" fill="#076b68" />
+<text x="-58.5" y="63.5" text-anchor="middle" fill="#076b68" font-size="20" >a</text>
+<ellipse cx="0" cy="0" rx="6" ry="6" stroke="#ffffff" stroke-width="1.5" fill="#193640" /><text x="0" y="-12" text-anchor="middle" fill="#193640" font-size="20" >e</text>
+<ellipse cx="79" cy="127" rx="6" ry="6" stroke="#ffffff" stroke-width="1.5" fill="#193640" /><text x="94" y="142" text-anchor="middle" fill="#193640" font-size="20" >a</text>
+<ellipse cx="-79" cy="127" rx="6" ry="6" stroke="#ffffff" stroke-width="1.5" fill="#193640" /><text x="-94" y="142" text-anchor="middle" fill="#193640" font-size="20" >a²</text>
+
+<text x="0" y="186" text-anchor="middle" fill="#526873" font-size="18" >one lifted face</text>
+</g>
+</svg>

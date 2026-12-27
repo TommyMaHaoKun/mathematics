@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="582" height="230" viewBox="0 0 582 230">
+<g stroke-linejoin="round" stroke-linecap="round" font-family="Arial, sans-serif" font-size="21" fill="#16343e">
+<path d="M87,45 145,103 87,161 29,103 87,45" fill="#e1f3ef" stroke="#00675f" stroke-width="2.5" />
+<circle cx="87" cy="45" r="15" fill="#ffffff" stroke="#b04a27" stroke-width="1.8"/>
+<text x="87" y="52" font-size="20" fill="#b04a27" text-anchor="middle" >1</text>
+<circle cx="145" cy="103" r="15" fill="#ffffff" stroke="#00675f" stroke-width="1.8"/>
+<text x="145" y="110" font-size="20" fill="#00675f" text-anchor="middle" >2</text>
+<circle cx="87" cy="161" r="15" fill="#ffffff" stroke="#00675f" stroke-width="1.8"/>
+<text x="87" y="168" font-size="20" fill="#00675f" text-anchor="middle" >3</text>
+<circle cx="29" cy="103" r="15" fill="#ffffff" stroke="#00675f" stroke-width="1.8"/>
+<text x="29" y="110" font-size="20" fill="#00675f" text-anchor="middle" >4</text>
+<text x="87" y="110" font-size="21" fill="#00675f" text-anchor="middle" >start</text>
+<path d="M290,45 348,103 290,161 232,103 290,45" fill="#e1f3ef" stroke="#00675f" stroke-width="2.5" />
+<circle cx="290" cy="45" r="15" fill="#ffffff" stroke="#00675f" stroke-width="1.8"/>
+<text x="290" y="52" font-size="20" fill="#00675f" text-anchor="middle" >4</text>
+<circle cx="348" cy="103" r="15" fill="#ffffff" stroke="#b04a27" stroke-width="1.8"/>
+<text x="348" y="110" font-size="20" fill="#b04a27" text-anchor="middle" >1</text>
+<circle cx="290" cy="161" r="15" fill="#ffffff" stroke="#00675f" stroke-width="1.8"/>
+<text x="290" y="168" font-size="20" fill="#00675f" text-anchor="middle" >2</text>
+<circle cx="232" cy="103" r="15" fill="#ffffff" stroke="#00675f" stroke-width="1.8"/>
+<text x="232" y="110" font-size="20" fill="#00675f" text-anchor="middle" >3</text>
+<text x="290" y="110" font-size="21" fill="#00675f" text-anchor="middle" >turn</text>
+<path d="M489,45 547,103 489,161 431,103 489,45" fill="#e1f3ef" stroke="#00675f" stroke-width="2.5" />
+<line x1="489" y1="19" x2="489" y2="187" stroke="#b04a27" stroke-width="2" stroke-dasharray="7 6"/>
+<circle cx="489" cy="45" r="15" fill="#ffffff" stroke="#b04a27" stroke-width="1.8"/>
+<text x="489" y="52" font-size="20" fill="#b04a27" text-anchor="middle" >1</text>
+<circle cx="547" cy="103" r="15" fill="#ffffff" stroke="#00675f" stroke-width="1.8"/>
+<text x="547" y="110" font-size="20" fill="#00675f" text-anchor="middle" >4</text>
+<circle cx="489" cy="161" r="15" fill="#ffffff" stroke="#00675f" stroke-width="1.8"/>
+<text x="489" y="168" font-size="20" fill="#00675f" text-anchor="middle" >3</text>
+<circle cx="431" cy="103" r="15" fill="#ffffff" stroke="#00675f" stroke-width="1.8"/>
+<text x="431" y="110" font-size="20" fill="#00675f" text-anchor="middle" >2</text>
+<text x="489" y="110" font-size="21" fill="#00675f" text-anchor="middle" ></text>
+<text x="87" y="211" font-size="19" fill="#627980" text-anchor="middle" >identity</text>
+<text x="290" y="211" font-size="19" fill="#00675f" text-anchor="middle" >quarter turn</text>
+<text x="489" y="211" font-size="19" fill="#b04a27" text-anchor="middle" >reflection</text>
+<path d="M302 15 Q353 23 374 79" fill="none" stroke="#00675f" stroke-width="2.6" />
+<path d="M363,74 374,79 376,67" fill="none" stroke="#00675f" stroke-width="2.6" />
+
+</g>
+</svg>

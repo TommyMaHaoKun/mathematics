@@ -1,0 +1,530 @@
+{
+  "counting": {
+    "title": "Counting",
+    "field": "First steps",
+    "group": 0,
+    "order": 0
+  },
+  "comparing-amounts": {
+    "title": "Comparing amounts",
+    "field": "First steps",
+    "group": 0,
+    "order": 1
+  },
+  "zero": {
+    "title": "Zero",
+    "field": "First steps",
+    "group": 0,
+    "order": 2
+  },
+  "patterns": {
+    "title": "Patterns",
+    "field": "First steps",
+    "group": 0,
+    "order": 3
+  },
+  "shapes": {
+    "title": "Shapes",
+    "field": "First steps",
+    "group": 0,
+    "order": 4
+  },
+  "measurement": {
+    "title": "Measurement",
+    "field": "First steps",
+    "group": 0,
+    "order": 5
+  },
+  "number-line": {
+    "title": "Number line",
+    "field": "First steps",
+    "group": 0,
+    "order": 6
+  },
+  "sorting-data": {
+    "title": "Sorting data",
+    "field": "First steps",
+    "group": 0,
+    "order": 7
+  },
+  "addition": {
+    "title": "Addition",
+    "field": "Arithmetic",
+    "group": 1,
+    "order": 0
+  },
+  "subtraction": {
+    "title": "Subtraction",
+    "field": "Arithmetic",
+    "group": 1,
+    "order": 1
+  },
+  "multiplication": {
+    "title": "Multiplication",
+    "field": "Arithmetic",
+    "group": 1,
+    "order": 2
+  },
+  "division": {
+    "title": "Division",
+    "field": "Arithmetic",
+    "group": 1,
+    "order": 3
+  },
+  "fractions": {
+    "title": "Fractions",
+    "field": "Arithmetic",
+    "group": 1,
+    "order": 4
+  },
+  "decimals": {
+    "title": "Decimals",
+    "field": "Arithmetic",
+    "group": 1,
+    "order": 5
+  },
+  "ratios": {
+    "title": "Ratios",
+    "field": "Arithmetic",
+    "group": 1,
+    "order": 6
+  },
+  "percentages": {
+    "title": "Percentages",
+    "field": "Arithmetic",
+    "group": 1,
+    "order": 7
+  },
+  "powers": {
+    "title": "Powers",
+    "field": "Arithmetic",
+    "group": 1,
+    "order": 8
+  },
+  "natural-numbers": {
+    "title": "Natural numbers",
+    "field": "Number theory",
+    "group": 2,
+    "order": 0
+  },
+  "integers": {
+    "title": "Integers",
+    "field": "Number theory",
+    "group": 2,
+    "order": 1
+  },
+  "primes": {
+    "title": "Primes",
+    "field": "Number theory",
+    "group": 2,
+    "order": 2
+  },
+  "modular-arithmetic": {
+    "title": "Modular arithmetic",
+    "field": "Number theory",
+    "group": 2,
+    "order": 3
+  },
+  "number-theory": {
+    "title": "Number theory",
+    "field": "Number theory",
+    "group": 2,
+    "order": 4
+  },
+  "algebraic-number-theory": {
+    "title": "Algebraic number theory",
+    "field": "Number theory",
+    "group": 2,
+    "order": 5
+  },
+  "riemann-hypothesis": {
+    "title": "Riemann hypothesis",
+    "field": "Number theory",
+    "group": 2,
+    "order": 6
+  },
+  "equations": {
+    "title": "Equations",
+    "field": "Algebra",
+    "group": 3,
+    "order": 0
+  },
+  "functions": {
+    "title": "Functions",
+    "field": "Algebra",
+    "group": 3,
+    "order": 1
+  },
+  "polynomials": {
+    "title": "Polynomials",
+    "field": "Algebra",
+    "group": 3,
+    "order": 2
+  },
+  "logarithms": {
+    "title": "Logarithms",
+    "field": "Algebra",
+    "group": 3,
+    "order": 3
+  },
+  "linear-algebra": {
+    "title": "Linear algebra",
+    "field": "Algebra",
+    "group": 3,
+    "order": 4
+  },
+  "group-theory": {
+    "title": "Group theory",
+    "field": "Algebra",
+    "group": 3,
+    "order": 5
+  },
+  "rings": {
+    "title": "Rings",
+    "field": "Algebra",
+    "group": 3,
+    "order": 6
+  },
+  "fields": {
+    "title": "Fields",
+    "field": "Algebra",
+    "group": 3,
+    "order": 7
+  },
+  "category-theory": {
+    "title": "Category theory",
+    "field": "Algebra",
+    "group": 3,
+    "order": 8
+  },
+  "euclidean-geometry": {
+    "title": "Euclidean geometry",
+    "field": "Geometry",
+    "group": 4,
+    "order": 0
+  },
+  "triangles": {
+    "title": "Triangles",
+    "field": "Geometry",
+    "group": 4,
+    "order": 1
+  },
+  "pythagorean-theorem": {
+    "title": "Pythagorean theorem",
+    "field": "Geometry",
+    "group": 4,
+    "order": 2
+  },
+  "circles": {
+    "title": "Circles",
+    "field": "Geometry",
+    "group": 4,
+    "order": 3
+  },
+  "coordinates": {
+    "title": "Coordinates",
+    "field": "Geometry",
+    "group": 4,
+    "order": 4
+  },
+  "trigonometry": {
+    "title": "Trigonometry",
+    "field": "Geometry",
+    "group": 4,
+    "order": 5
+  },
+  "curves": {
+    "title": "Curves",
+    "field": "Geometry",
+    "group": 4,
+    "order": 6
+  },
+  "differential-geometry": {
+    "title": "Differential geometry",
+    "field": "Geometry",
+    "group": 4,
+    "order": 7
+  },
+  "algebraic-geometry": {
+    "title": "Algebraic geometry",
+    "field": "Geometry",
+    "group": 4,
+    "order": 8
+  },
+  "sequences": {
+    "title": "Sequences",
+    "field": "Analysis",
+    "group": 5,
+    "order": 0
+  },
+  "calculus": {
+    "title": "Calculus",
+    "field": "Analysis",
+    "group": 5,
+    "order": 1
+  },
+  "real-analysis": {
+    "title": "Real analysis",
+    "field": "Analysis",
+    "group": 5,
+    "order": 2
+  },
+  "series": {
+    "title": "Series",
+    "field": "Analysis",
+    "group": 5,
+    "order": 3
+  },
+  "fourier-analysis": {
+    "title": "Fourier analysis",
+    "field": "Analysis",
+    "group": 5,
+    "order": 4
+  },
+  "complex-analysis": {
+    "title": "Complex analysis",
+    "field": "Analysis",
+    "group": 5,
+    "order": 5
+  },
+  "measure-theory": {
+    "title": "Measure theory",
+    "field": "Analysis",
+    "group": 5,
+    "order": 6
+  },
+  "functional-analysis": {
+    "title": "Functional analysis",
+    "field": "Analysis",
+    "group": 5,
+    "order": 7
+  },
+  "differential-equations": {
+    "title": "Differential equations",
+    "field": "Equations & change",
+    "group": 6,
+    "order": 0
+  },
+  "heat-equation": {
+    "title": "Heat equation",
+    "field": "Equations & change",
+    "group": 6,
+    "order": 1
+  },
+  "waves": {
+    "title": "Waves",
+    "field": "Equations & change",
+    "group": 6,
+    "order": 2
+  },
+  "dynamical-systems": {
+    "title": "Dynamical systems",
+    "field": "Equations & change",
+    "group": 6,
+    "order": 3
+  },
+  "fractals": {
+    "title": "Fractals",
+    "field": "Equations & change",
+    "group": 6,
+    "order": 4
+  },
+  "calculus-of-variations": {
+    "title": "Calculus of variations",
+    "field": "Equations & change",
+    "group": 6,
+    "order": 5
+  },
+  "combinatorics": {
+    "title": "Combinatorics",
+    "field": "Discrete mathematics",
+    "group": 7,
+    "order": 0
+  },
+  "graph-theory": {
+    "title": "Graph theory",
+    "field": "Discrete mathematics",
+    "group": 7,
+    "order": 1
+  },
+  "symmetry": {
+    "title": "Symmetry",
+    "field": "Discrete mathematics",
+    "group": 7,
+    "order": 2
+  },
+  "order-theory": {
+    "title": "Order theory",
+    "field": "Discrete mathematics",
+    "group": 7,
+    "order": 3
+  },
+  "discrete-geometry": {
+    "title": "Discrete geometry",
+    "field": "Discrete mathematics",
+    "group": 7,
+    "order": 4
+  },
+  "algorithms": {
+    "title": "Algorithms",
+    "field": "Discrete mathematics",
+    "group": 7,
+    "order": 5
+  },
+  "probability": {
+    "title": "Probability",
+    "field": "Probability & statistics",
+    "group": 8,
+    "order": 0
+  },
+  "distributions": {
+    "title": "Distributions",
+    "field": "Probability & statistics",
+    "group": 8,
+    "order": 1
+  },
+  "random-walks": {
+    "title": "Random walks",
+    "field": "Probability & statistics",
+    "group": 8,
+    "order": 2
+  },
+  "limit-theorems": {
+    "title": "Limit theorems",
+    "field": "Probability & statistics",
+    "group": 8,
+    "order": 3
+  },
+  "statistics": {
+    "title": "Statistics",
+    "field": "Probability & statistics",
+    "group": 8,
+    "order": 4
+  },
+  "inference": {
+    "title": "Inference",
+    "field": "Probability & statistics",
+    "group": 8,
+    "order": 5
+  },
+  "regression": {
+    "title": "Regression",
+    "field": "Probability & statistics",
+    "group": 8,
+    "order": 6
+  },
+  "topology": {
+    "title": "Topology",
+    "field": "Topology",
+    "group": 9,
+    "order": 0
+  },
+  "manifolds": {
+    "title": "Manifolds",
+    "field": "Topology",
+    "group": 9,
+    "order": 1
+  },
+  "surfaces": {
+    "title": "Surfaces",
+    "field": "Topology",
+    "group": 9,
+    "order": 2
+  },
+  "knots": {
+    "title": "Knots",
+    "field": "Topology",
+    "group": 9,
+    "order": 3
+  },
+  "algebraic-topology": {
+    "title": "Algebraic topology",
+    "field": "Topology",
+    "group": 9,
+    "order": 4
+  },
+  "logic": {
+    "title": "Logic",
+    "field": "Foundations",
+    "group": 10,
+    "order": 0
+  },
+  "set-theory": {
+    "title": "Set theory",
+    "field": "Foundations",
+    "group": 10,
+    "order": 1
+  },
+  "proof": {
+    "title": "Proof",
+    "field": "Foundations",
+    "group": 10,
+    "order": 2
+  },
+  "induction": {
+    "title": "Induction",
+    "field": "Foundations",
+    "group": 10,
+    "order": 3
+  },
+  "infinity": {
+    "title": "Infinity",
+    "field": "Foundations",
+    "group": 10,
+    "order": 4
+  },
+  "foundations": {
+    "title": "Foundations",
+    "field": "Foundations",
+    "group": 10,
+    "order": 5
+  },
+  "numerical-analysis": {
+    "title": "Numerical analysis",
+    "field": "Applied mathematics",
+    "group": 11,
+    "order": 0
+  },
+  "optimization": {
+    "title": "Optimization",
+    "field": "Applied mathematics",
+    "group": 11,
+    "order": 1
+  },
+  "game-theory": {
+    "title": "Game theory",
+    "field": "Applied mathematics",
+    "group": 11,
+    "order": 2
+  },
+  "information-theory": {
+    "title": "Information theory",
+    "field": "Applied mathematics",
+    "group": 11,
+    "order": 3
+  },
+  "mechanics": {
+    "title": "Mechanics",
+    "field": "Applied mathematics",
+    "group": 11,
+    "order": 4
+  },
+  "mathematical-physics": {
+    "title": "Mathematical physics",
+    "field": "Applied mathematics",
+    "group": 11,
+    "order": 5
+  },
+  "modeling": {
+    "title": "Modeling",
+    "field": "Applied mathematics",
+    "group": 11,
+    "order": 6
+  },
+  "vectors": {
+    "title": "Vectors",
+    "field": "Applied mathematics",
+    "group": 11,
+    "order": 7
+  }
+}

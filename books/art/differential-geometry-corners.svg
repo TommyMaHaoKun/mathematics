@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="207" viewBox="0 0 480 207">
+<path d="M117,99 81.48,21.3 25.98,29.44 26.72,99Z" stroke="none" stroke-width="0" fill="#EDF5F3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M357,99 397.7,158.2 445.06,141.92 445.06,28.7 265.24,28.7 265.24,99Z" stroke="none" stroke-width="0" fill="#EDF5F3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M26.72,99 117,99" stroke="#00645F" stroke-width="2.4" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M117,99 81.62,21.6" stroke="#00645F" stroke-width="2.4" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M71.86,99 63.86,102.36 63.86,95.64Z" stroke="#00645F" stroke-width="0.4" fill="#00645F" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M88.34,36.31 94.72,42.19 88.61,44.98Z" stroke="#00645F" stroke-width="0.4" fill="#00645F" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M117,99 195.44,99" stroke="#486069" stroke-width="1.35" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="5 4"/>
+<path d="M151.04,99 151,97.3 150.87,95.6 150.66,93.91 150.36,92.24 149.98,90.58 149.52,88.94 148.98,87.33 148.35,85.75 147.65,84.2 146.87,82.68 146.02,81.21 145.1,79.78 144.1,78.4 143.04,77.07 141.91,75.8 140.72,74.59 139.47,73.43 138.16,72.34 136.81,71.32 135.4,70.36 133.94,69.48 132.45,68.67 130.91,67.93 129.34,67.28 127.74,66.7 126.11,66.2 124.46,65.79 122.8,65.46 121.11,65.21 119.42,65.05 117.72,64.97 116.02,64.97 114.32,65.07 112.63,65.24 110.94,65.5 109.28,65.85 107.63,66.27 106.01,66.78 104.41,67.37 102.85,68.04" stroke="#A24423" stroke-width="1.75" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M102.85,68.04 108.52,63 110.42,68.56Z" stroke="#A24423" stroke-width="0.4" fill="#A24423" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="117" cy="99" r="3" stroke="none" stroke-width="0" fill="#192D36"/>
+<path d="M107.02,77.17 106.33,77.5 105.66,77.85 104.99,78.22 104.34,78.61 103.7,79.02 103.07,79.45 102.46,79.91 101.86,80.38 101.28,80.87 100.71,81.37 100.16,81.9 99.63,82.44 99.11,83 98.61,83.58 98.13,84.17 97.67,84.77 97.23,85.39 96.81,86.03 96.41,86.68 96.03,87.33 95.67,88.01 95.33,88.69 95.01,89.38 94.72,90.08 94.45,90.79 94.2,91.51 93.97,92.24 93.77,92.97 93.59,93.71 93.43,94.46 93.3,95.21 93.19,95.96 93.11,96.72 93.05,97.48 93.01,98.24 93,99" stroke="#315E93" stroke-width="1.65" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="71.12" y="73.43" fill="#315E93" text-anchor="middle" font-size="17" font-family="Libertinus Serif" font-style="italic">I</text>
+<text x="151.78" y="65.61" fill="#A24423" text-anchor="middle" font-size="18" font-family="Libertinus Serif" font-style="italic">δ</text>
+<path d="M266.72,99 357,99" stroke="#00645F" stroke-width="2.4" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M357,99 397.67,158.15" stroke="#00645F" stroke-width="2.4" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M311.86,99 303.86,102.36 303.86,95.64Z" stroke="#00645F" stroke-width="0.4" fill="#00645F" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M389.94,146.91 382.64,142.22 388.18,138.42Z" stroke="#00645F" stroke-width="0.4" fill="#00645F" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M357,99 435.44,99" stroke="#486069" stroke-width="1.35" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="5 4"/>
+<path d="M391.04,99 391.03,99.82 391,100.65 390.95,101.47 390.88,102.29 390.79,103.11 390.68,103.93 390.55,104.74 390.4,105.55 390.23,106.36 390.05,107.16 389.84,107.96 389.61,108.75 389.37,109.54 389.1,110.32 388.82,111.09 388.52,111.86 388.2,112.62 387.86,113.37 387.5,114.11 387.13,114.85 386.73,115.57 386.32,116.29 385.9,116.99 385.45,117.69 384.99,118.37 384.51,119.04 384.02,119.7 383.51,120.35 382.99,120.99 382.45,121.61 381.89,122.22 381.32,122.81 380.74,123.4 380.14,123.96 379.53,124.52 378.91,125.05 378.27,125.58 377.62,126.08 376.96,126.58 376.28,127.05" stroke="#A24423" stroke-width="1.75" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M376.28,127.05 380.07,120.47 383.64,125.15Z" stroke="#A24423" stroke-width="0.4" fill="#A24423" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="357" cy="99" r="3" stroke="none" stroke-width="0" fill="#192D36"/>
+<path d="M379.66,131.96 383.27,129.17 386.53,125.98 389.42,122.44 391.87,118.59 393.88,114.49 395.4,110.19 396.43,105.74 396.94,101.21 396.93,96.64 396.4,92.11 395.36,87.66 393.82,83.37 391.8,79.27 389.32,75.44 386.43,71.91 383.15,68.73 379.53,65.95 375.62,63.6 371.47,61.71 367.13,60.3 362.65,59.4 358.1,59.02 353.54,59.15 349.02,59.8 344.61,60.97 340.36,62.63 336.32,64.76 332.56,67.34 329.11,70.33 326.02,73.69 323.34,77.39 321.1,81.36 319.32,85.57 318.04,89.95 317.26,94.44 317,99" stroke="#315E93" stroke-width="1.65" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="337.76" y="50.49" fill="#315E93" text-anchor="middle" font-size="17" font-family="Libertinus Serif" font-style="italic">I</text>
+<text x="411.76" y="130.73" fill="#A24423" text-anchor="middle" font-size="18" font-family="Libertinus Serif" font-style="italic">δ</text>
+<text x="115" y="198" fill="#486069" text-anchor="middle" font-size="17" font-family="Libertinus Serif">positive turn</text>
+<text x="351" y="198" fill="#486069" text-anchor="middle" font-size="17" font-family="Libertinus Serif">negative turn</text>
+</svg>

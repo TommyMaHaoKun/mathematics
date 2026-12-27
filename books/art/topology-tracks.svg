@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 195" font-family="Arial, sans-serif" font-size="20" stroke-linecap="round" stroke-linejoin="round">
+<g transform="translate(74 83)" >
+<path d="M-54 0 L54 0" stroke="#076b68" stroke-width="8" fill="none" />
+<ellipse cx="-54" cy="0" rx="6" ry="6" stroke="#ffffff" stroke-width="1.5" fill="#076b68" />
+<ellipse cx="54" cy="0" rx="6" ry="6" stroke="#ffffff" stroke-width="1.5" fill="#076b68" />
+<ellipse cx="0" cy="0" rx="10" ry="10" stroke="#ffffff" stroke-width="3" fill="#ab4727" />
+<text x="0" y="85" text-anchor="middle" fill="#193640" font-size="20" >A   straight</text>
+</g>
+<g transform="translate(225 83)" >
+<path d="M-51 34 C-88 -58 -26 -47 0 0 S89 53 51 -34" stroke="#076b68" stroke-width="8" fill="none" />
+<ellipse cx="-51" cy="34" rx="6" ry="6" stroke="#ffffff" stroke-width="1.5" fill="#076b68" />
+<ellipse cx="51" cy="-34" rx="6" ry="6" stroke="#ffffff" stroke-width="1.5" fill="#076b68" />
+<ellipse cx="0" cy="0" rx="10" ry="10" stroke="#ffffff" stroke-width="3" fill="#ab4727" />
+<text x="0" y="85" text-anchor="middle" fill="#193640" font-size="20" >B   bent</text>
+</g>
+<g transform="translate(374 83)" >
+<ellipse cx="0" cy="0" rx="50" ry="50" stroke="#076b68" stroke-width="8" fill="none" />
+<ellipse cx="0" cy="-50" rx="10" ry="10" stroke="#ffffff" stroke-width="3" fill="#ab4727" />
+<text x="0" y="85" text-anchor="middle" fill="#193640" font-size="20" >C   ring</text>
+</g>
+<g transform="translate(525 83)" >
+<path d="M-46 -41 L0 0 L46 -41 M0 0 V51" stroke="#076b68" stroke-width="8" fill="none" />
+<ellipse cx="-46" cy="-41" rx="6" ry="6" stroke="#ffffff" stroke-width="1.5" fill="#076b68" />
+<ellipse cx="46" cy="-41" rx="6" ry="6" stroke="#ffffff" stroke-width="1.5" fill="#076b68" />
+<ellipse cx="0" cy="51" rx="6" ry="6" stroke="#ffffff" stroke-width="1.5" fill="#076b68" />
+<ellipse cx="0" cy="0" rx="10" ry="10" stroke="#ffffff" stroke-width="3" fill="#ab4727" />
+<text x="0" y="85" text-anchor="middle" fill="#193640" font-size="20" >D   fork</text>
+</g>
+</svg>

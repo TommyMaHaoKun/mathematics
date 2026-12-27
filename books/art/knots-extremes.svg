@@ -1,0 +1,82 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 306" font-family="Arial, sans-serif" font-size="20" stroke-linecap="round" stroke-linejoin="round">
+<g transform="translate(44 42)" >
+<path d="M0 0 V-17 Q0 -35 18 -35 H90.5 Q108.5 -35 108.5 -17 V207 Q108.5 225 90.5 225 H18 Q0 225 0 207 V190" stroke="#076b68" stroke-width="4.1" fill="none" />
+<path d="M64 0 V-4.94 Q64 -19 78.06 -19 H78.44 Q92.5 -19 92.5 -4.94 V194.94 Q92.5 209 78.44 209 H78.06 Q64 209 64 194.94 V190" stroke="#076b68" stroke-width="4.1" fill="none" />
+<g transform="translate(0 0)" >
+<path d="M0 0 L0 38" stroke="#076b68" stroke-width="4.1" fill="none" />
+<path d="M64 0 L64 38" stroke="#076b68" stroke-width="4.1" fill="none" />
+</g>
+<g transform="translate(0 38)" >
+<path d="M0 0 L0 38" stroke="#076b68" stroke-width="4.1" fill="none" />
+<path d="M64 0 L64 38" stroke="#076b68" stroke-width="4.1" fill="none" />
+</g>
+<g transform="translate(0 76)" >
+<path d="M0 0 L0 38" stroke="#076b68" stroke-width="4.1" fill="none" />
+<path d="M64 0 L64 38" stroke="#076b68" stroke-width="4.1" fill="none" />
+</g>
+<g transform="translate(0 114)" >
+<path d="M0 0 L0 38" stroke="#076b68" stroke-width="4.1" fill="none" />
+<path d="M64 0 L64 38" stroke="#076b68" stroke-width="4.1" fill="none" />
+</g>
+<g transform="translate(0 152)" >
+<path d="M0 0 L0 38" stroke="#076b68" stroke-width="4.1" fill="none" />
+<path d="M64 0 L64 38" stroke="#076b68" stroke-width="4.1" fill="none" />
+</g>
+<text x="55" y="250" text-anchor="middle" fill="#193640" font-size="20" >all A</text>
+</g><g transform="translate(244 42)" >
+<path d="M0 0 V-17 Q0 -35 18 -35 H90.5 Q108.5 -35 108.5 -17 V207 Q108.5 225 90.5 225 H18 Q0 225 0 207 V190" stroke="#076b68" stroke-width="4.1" fill="none" />
+<path d="M64 0 V-4.94 Q64 -19 78.06 -19 H78.44 Q92.5 -19 92.5 -4.94 V194.94 Q92.5 209 78.44 209 H78.06 Q64 209 64 194.94 V190" stroke="#076b68" stroke-width="4.1" fill="none" />
+<g transform="translate(0 0)" >
+<path d="M64 0 C64 14.82 0 23.18 0 38" stroke="#076b68" stroke-width="4.1" fill="none" />
+<path d="M11.48 10.85 L16.1 12.94 L21.15 14.98 L26.5 17 L32 19 L37.5 21 L42.85 23.02 L47.9 25.06 L52.52 27.15" stroke="#ffffff" stroke-width="14.1" fill="none" />
+<path d="M0 0 C0 14.82 64 23.18 64 38" stroke="#076b68" stroke-width="4.1" fill="none" />
+</g>
+<g transform="translate(0 38)" >
+<path d="M64 0 C64 14.82 0 23.18 0 38" stroke="#076b68" stroke-width="4.1" fill="none" />
+<path d="M11.48 10.85 L16.1 12.94 L21.15 14.98 L26.5 17 L32 19 L37.5 21 L42.85 23.02 L47.9 25.06 L52.52 27.15" stroke="#ffffff" stroke-width="14.1" fill="none" />
+<path d="M0 0 C0 14.82 64 23.18 64 38" stroke="#076b68" stroke-width="4.1" fill="none" />
+</g>
+<g transform="translate(0 76)" >
+<path d="M64 0 C64 14.82 0 23.18 0 38" stroke="#076b68" stroke-width="4.1" fill="none" />
+<path d="M11.48 10.85 L16.1 12.94 L21.15 14.98 L26.5 17 L32 19 L37.5 21 L42.85 23.02 L47.9 25.06 L52.52 27.15" stroke="#ffffff" stroke-width="14.1" fill="none" />
+<path d="M0 0 C0 14.82 64 23.18 64 38" stroke="#076b68" stroke-width="4.1" fill="none" />
+</g>
+<g transform="translate(0 114)" >
+<path d="M64 0 C64 14.82 0 23.18 0 38" stroke="#076b68" stroke-width="4.1" fill="none" />
+<path d="M11.48 10.85 L16.1 12.94 L21.15 14.98 L26.5 17 L32 19 L37.5 21 L42.85 23.02 L47.9 25.06 L52.52 27.15" stroke="#ffffff" stroke-width="14.1" fill="none" />
+<path d="M0 0 C0 14.82 64 23.18 64 38" stroke="#076b68" stroke-width="4.1" fill="none" />
+</g>
+<g transform="translate(0 152)" >
+<path d="M64 0 C64 14.82 0 23.18 0 38" stroke="#076b68" stroke-width="4.1" fill="none" />
+<path d="M11.48 10.85 L16.1 12.94 L21.15 14.98 L26.5 17 L32 19 L37.5 21 L42.85 23.02 L47.9 25.06 L52.52 27.15" stroke="#ffffff" stroke-width="14.1" fill="none" />
+<path d="M0 0 C0 14.82 64 23.18 64 38" stroke="#076b68" stroke-width="4.1" fill="none" />
+</g>
+<text x="55" y="250" text-anchor="middle" fill="#193640" font-size="20" >T(2, 5)</text>
+</g><g transform="translate(444 42)" >
+<path d="M0 0 V-17 Q0 -35 18 -35 H90.5 Q108.5 -35 108.5 -17 V207 Q108.5 225 90.5 225 H18 Q0 225 0 207 V190" stroke="#076b68" stroke-width="4.1" fill="none" />
+<path d="M64 0 V-4.94 Q64 -19 78.06 -19 H78.44 Q92.5 -19 92.5 -4.94 V194.94 Q92.5 209 78.44 209 H78.06 Q64 209 64 194.94 V190" stroke="#076b68" stroke-width="4.1" fill="none" />
+<g transform="translate(0 0)" >
+<path d="M0 0 C0 19.76 64 19.76 64 0" stroke="#ab4727" stroke-width="4.1" fill="none" />
+<path d="M0 38 C0 18.24 64 18.24 64 38" stroke="#ab4727" stroke-width="4.1" fill="none" />
+</g>
+<g transform="translate(0 38)" >
+<path d="M0 0 C0 19.76 64 19.76 64 0" stroke="#ab4727" stroke-width="4.1" fill="none" />
+<path d="M0 38 C0 18.24 64 18.24 64 38" stroke="#ab4727" stroke-width="4.1" fill="none" />
+</g>
+<g transform="translate(0 76)" >
+<path d="M0 0 C0 19.76 64 19.76 64 0" stroke="#ab4727" stroke-width="4.1" fill="none" />
+<path d="M0 38 C0 18.24 64 18.24 64 38" stroke="#ab4727" stroke-width="4.1" fill="none" />
+</g>
+<g transform="translate(0 114)" >
+<path d="M0 0 C0 19.76 64 19.76 64 0" stroke="#ab4727" stroke-width="4.1" fill="none" />
+<path d="M0 38 C0 18.24 64 18.24 64 38" stroke="#ab4727" stroke-width="4.1" fill="none" />
+</g>
+<g transform="translate(0 152)" >
+<path d="M0 0 C0 19.76 64 19.76 64 0" stroke="#ab4727" stroke-width="4.1" fill="none" />
+<path d="M0 38 C0 18.24 64 18.24 64 38" stroke="#ab4727" stroke-width="4.1" fill="none" />
+</g>
+<text x="55" y="250" text-anchor="middle" fill="#193640" font-size="20" >all B</text>
+</g>
+<path d="M221 140 L192.8 140" stroke="#526873" stroke-width="2.5" fill="none" /><path d="M185 140 L198 146 L195.14 140 L198 134 Z" stroke="#526873" stroke-width="1" fill="#526873" />
+<path d="M384 140 L412.2 140" stroke="#526873" stroke-width="2.5" fill="none" /><path d="M420 140 L407 134 L409.86 140 L407 146 Z" stroke="#526873" stroke-width="1" fill="#526873" />
+</svg>

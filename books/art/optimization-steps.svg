@@ -1,0 +1,23 @@
+<svg viewBox="0 0 550 227" xmlns="http://www.w3.org/2000/svg" font-family="Arial, sans-serif" font-size="19" fill="#152e36">
+<defs><marker id="at" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto"><path d="M0,0L7,3.5L0,7L1.8,3.5Z" fill="#08655f"/></marker><marker id="ar" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto"><path d="M0,0L7,3.5L0,7L1.8,3.5Z" fill="#a04429"/></marker><marker id="am" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto"><path d="M0,0L7,3.5L0,7L1.8,3.5Z" fill="#607179"/></marker><marker id="ai" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto"><path d="M0,0L7,3.5L0,7L1.8,3.5Z" fill="#152e36"/></marker></defs>
+<line x1="35" y1="113" x2="241" y2="113" stroke="#607179" stroke-width="1.6"></line>
+<circle cx="35" cy="34" r="4" fill="#08655f"></circle>
+<circle cx="66" cy="69.55" r="4" fill="#08655f"></circle>
+<circle cx="97" cy="89.1" r="4" fill="#08655f"></circle>
+<circle cx="128" cy="99.86" r="4" fill="#08655f"></circle>
+<circle cx="159" cy="105.77" r="4" fill="#08655f"></circle>
+<circle cx="190" cy="109.02" r="4" fill="#08655f"></circle>
+<circle cx="221" cy="110.81" r="4" fill="#08655f"></circle>
+<path d="M35,34L66,69.55L97,89.1L128,99.86L159,105.77L190,109.02L221,110.81" fill="none" stroke="#08655f" stroke-width="2"></path>
+<text x="137" y="219" text-anchor="middle" font-size="19" fill="#08655f">One-sided error</text>
+<line x1="307" y1="113" x2="513" y2="113" stroke="#607179" stroke-width="1.6"></line>
+<circle cx="307" cy="192" r="4" fill="#a04429"></circle>
+<circle cx="338" cy="53.75" r="4" fill="#a04429"></circle>
+<circle cx="369" cy="157.44" r="4" fill="#a04429"></circle>
+<circle cx="400" cy="79.67" r="4" fill="#a04429"></circle>
+<circle cx="431" cy="138" r="4" fill="#a04429"></circle>
+<circle cx="462" cy="94.25" r="4" fill="#a04429"></circle>
+<circle cx="493" cy="127.06" r="4" fill="#a04429"></circle>
+<path d="M307,192L338,53.75L369,157.44L400,79.67L431,138L462,94.25L493,127.06" fill="none" stroke="#a04429" stroke-width="2"></path>
+<text x="409" y="219" text-anchor="middle" font-size="19" fill="#a04429">Alternating error</text>
+</svg>

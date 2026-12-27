@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="544" height="182" viewBox="0 0 544 182" font-family="Arial, sans-serif" text-anchor="middle" stroke-linecap="round" stroke-linejoin="round">
+<circle cx="49" cy="85" r="18" fill="#FFFFFF" stroke="#A24423" stroke-width="2"/>
+<text x="49" y="91.72" text-anchor="middle" fill="#A24423" font-size="21" font-family="Times New Roman, serif" font-style="italic">I</text>
+<circle cx="495" cy="85" r="18" fill="#FFFFFF" stroke="#00645F" stroke-width="2"/>
+<text x="495" y="91.72" text-anchor="middle" fill="#00645F" font-size="21" font-family="Times New Roman, serif" font-style="italic">T</text>
+<circle cx="272" cy="30" r="17" fill="#FFFFFF" stroke="#192D36" stroke-width="2"/>
+<text x="272" y="36.72" text-anchor="middle" fill="#192D36" font-size="21" font-family="Times New Roman, serif" font-style="italic">A</text>
+<path d="M70 75 L 246.16 30.47" fill="none" stroke="#A24423" stroke-width="2"/>
+<path d="M240.29 36.22 L248 30 L238.26 28.19 Z" fill="#A24423" stroke="#A24423" stroke-width="1"/>
+<path d="M296 30 L 472.16 74.53" fill="none" stroke="#00645F" stroke-width="2"/>
+<path d="M464.26 76.81 L474 75 L466.29 68.78 Z" fill="#00645F" stroke="#00645F" stroke-width="1"/>
+<circle cx="272" cy="87" r="17" fill="#FFFFFF" stroke="#192D36" stroke-width="2"/>
+<text x="272" y="93.72" text-anchor="middle" fill="#192D36" font-size="21" font-family="Times New Roman, serif" font-style="italic">B</text>
+<path d="M70 85 L 246.1 86.98" fill="none" stroke="#A24423" stroke-width="2"/>
+<path d="M238.95 91.04 L248 87 L239.05 82.76 Z" fill="#A24423" stroke="#A24423" stroke-width="1"/>
+<path d="M296 87 L 472.1 85.02" fill="none" stroke="#00645F" stroke-width="2"/>
+<path d="M465.05 89.24 L474 85 L464.95 80.96 Z" fill="#00645F" stroke="#00645F" stroke-width="1"/>
+<circle cx="272" cy="144" r="17" fill="#FFFFFF" stroke="#192D36" stroke-width="2"/>
+<text x="272" y="150.72" text-anchor="middle" fill="#192D36" font-size="21" font-family="Times New Roman, serif" font-style="italic">C</text>
+<path d="M70 95 L 246.17 143.5" fill="none" stroke="#A24423" stroke-width="2"/>
+<path d="M238.22 145.6 L248 144 L240.42 137.62 Z" fill="#A24423" stroke="#A24423" stroke-width="1"/>
+<path d="M296 144 L 472.17 95.5" fill="none" stroke="#00645F" stroke-width="2"/>
+<path d="M466.42 101.38 L474 95 L464.22 93.4 Z" fill="#00645F" stroke="#00645F" stroke-width="1"/>
+<text x="49" y="137" text-anchor="middle" fill="#A24423" font-size="17">initial</text>
+<text x="495" y="137" text-anchor="middle" fill="#00645F" font-size="17">terminal</text>
+</svg>

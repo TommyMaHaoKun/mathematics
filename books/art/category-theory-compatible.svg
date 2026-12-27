@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="560" height="200" viewBox="0 0 560 200" font-family="Arial, sans-serif" text-anchor="middle" stroke-linecap="round" stroke-linejoin="round">
+<rect x="24" y="34" width="86" height="34" rx="6" fill="#EDF5F3" stroke="none" stroke-width="1.5"/>
+<text x="67" y="57.08" text-anchor="middle" fill="#00645F" font-size="19">1</text>
+<rect x="24" y="126" width="86" height="34" rx="6" fill="#EDF5F3" stroke="none" stroke-width="1.5"/>
+<text x="67" y="149.08" text-anchor="middle" fill="#192D36" font-size="19">1</text>
+<rect x="165" y="34" width="86" height="34" rx="6" fill="#EDF5F3" stroke="none" stroke-width="1.5"/>
+<text x="208" y="57.08" text-anchor="middle" fill="#00645F" font-size="19">10</text>
+<path d="M157 51 L 119.9 51" fill="none" stroke="#00645F" stroke-width="2"/>
+<path d="M127 46.86 L118 51 L127 55.14 Z" fill="#00645F" stroke="#00645F" stroke-width="1"/>
+<path d="M157 143 L 119.9 143" fill="none" stroke="#00645F" stroke-width="2"/>
+<path d="M127 138.86 L118 143 L127 147.14 Z" fill="#00645F" stroke="#00645F" stroke-width="1"/>
+<rect x="165" y="126" width="86" height="34" rx="6" fill="#EDF5F3" stroke="none" stroke-width="1.5"/>
+<text x="208" y="149.08" text-anchor="middle" fill="#192D36" font-size="19">10</text>
+<rect x="306" y="34" width="86" height="34" rx="6" fill="#EDF5F3" stroke="none" stroke-width="1.5"/>
+<text x="349" y="57.08" text-anchor="middle" fill="#00645F" font-size="19">101</text>
+<path d="M298 51 L 260.9 51" fill="none" stroke="#00645F" stroke-width="2"/>
+<path d="M268 46.86 L259 51 L268 55.14 Z" fill="#00645F" stroke="#00645F" stroke-width="1"/>
+<path d="M298 143 L 260.9 143" fill="none" stroke="#A24423" stroke-width="2"/>
+<path d="M268 138.86 L259 143 L268 147.14 Z" fill="#A24423" stroke="#A24423" stroke-width="1"/>
+<rect x="306" y="126" width="86" height="34" rx="6" fill="#FBEEE6" stroke="none" stroke-width="1.5"/>
+<text x="349" y="149.08" text-anchor="middle" fill="#A24423" font-size="19">111</text>
+<rect x="447" y="34" width="86" height="34" rx="6" fill="#EDF5F3" stroke="none" stroke-width="1.5"/>
+<text x="490" y="57.08" text-anchor="middle" fill="#00645F" font-size="19">1011</text>
+<path d="M439 51 L 401.9 51" fill="none" stroke="#00645F" stroke-width="2"/>
+<path d="M409 46.86 L400 51 L409 55.14 Z" fill="#00645F" stroke="#00645F" stroke-width="1"/>
+<path d="M439 143 L 401.9 143" fill="none" stroke="#00645F" stroke-width="2"/>
+<path d="M409 138.86 L400 143 L409 147.14 Z" fill="#00645F" stroke="#00645F" stroke-width="1"/>
+<rect x="447" y="126" width="86" height="34" rx="6" fill="#EDF5F3" stroke="none" stroke-width="1.5"/>
+<text x="490" y="149.08" text-anchor="middle" fill="#192D36" font-size="19">1110</text>
+<text x="281" y="96" text-anchor="middle" fill="#486069" font-size="17">drop the last bit</text>
+<text x="281" y="191" text-anchor="middle" fill="#A24423" font-size="17">111 loses its last bit to give 11</text>
+</svg>

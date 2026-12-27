@@ -1,0 +1,17 @@
+<svg viewBox="0 0 550 177" xmlns="http://www.w3.org/2000/svg" font-family="Arial, sans-serif" font-size="19" fill="#152e36">
+<defs><marker id="at" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto"><path d="M0,0L7,3.5L0,7L1.8,3.5Z" fill="#08655f"/></marker><marker id="ar" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto"><path d="M0,0L7,3.5L0,7L1.8,3.5Z" fill="#a04429"/></marker><marker id="am" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto"><path d="M0,0L7,3.5L0,7L1.8,3.5Z" fill="#607179"/></marker><marker id="ai" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto"><path d="M0,0L7,3.5L0,7L1.8,3.5Z" fill="#152e36"/></marker></defs>
+<line x1="58" y1="44" x2="485" y2="44" stroke="#607179" stroke-width="2"></line>
+<circle cx="168" cy="44" r="5" fill="#a04429"></circle>
+<text x="168" y="31" text-anchor="middle" font-size="19" fill="#a04429">Rival bid</text>
+<circle cx="363" cy="44" r="5" fill="#08655f"></circle>
+<text x="363" y="31" text-anchor="middle" font-size="19" fill="#08655f">Value</text>
+<line x1="169" y1="44" x2="362" y2="44" stroke="#08655f" stroke-width="4"></line>
+<text x="264" y="73" text-anchor="middle" font-size="19" fill="#08655f">Winning gives a gain</text>
+<line x1="58" y1="129" x2="485" y2="129" stroke="#607179" stroke-width="2"></line>
+<circle cx="168" cy="129" r="5" fill="#08655f"></circle>
+<text x="168" y="116" text-anchor="middle" font-size="19" fill="#08655f">Value</text>
+<circle cx="363" cy="129" r="5" fill="#a04429"></circle>
+<text x="363" y="116" text-anchor="middle" font-size="19" fill="#a04429">Rival bid</text>
+<line x1="169" y1="129" x2="362" y2="129" stroke="#a04429" stroke-width="4"></line>
+<text x="264" y="158" text-anchor="middle" font-size="19" fill="#a04429">Losing avoids a cost</text>
+</svg>

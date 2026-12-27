@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 612 146" stroke-linecap="round" stroke-linejoin="round">
+<title>The first four moves cover one half, one quarter, one eighth and one sixteenth of the original distance.</title>
+<rect x="32" y="50" width="272" height="43" rx="1" stroke="#FFFFFF" fill="#00645F" stroke-width="1.4"/>
+<text x="168" y="33" fill="#1A3540" font-family="Libertinus Serif" font-size="22" text-anchor="middle">1/2</text>
+<rect x="304" y="50" width="136" height="43" rx="1" stroke="#FFFFFF" fill="#3269A3" stroke-width="1.4"/>
+<text x="372" y="33" fill="#1A3540" font-family="Libertinus Serif" font-size="22" text-anchor="middle">1/4</text>
+<rect x="440" y="50" width="68" height="43" rx="1" stroke="#FFFFFF" fill="#00645F" stroke-width="1.4"/>
+<text x="474" y="33" fill="#1A3540" font-family="Libertinus Serif" font-size="22" text-anchor="middle">1/8</text>
+<rect x="508" y="50" width="34" height="43" rx="1" stroke="#FFFFFF" fill="#3269A3" stroke-width="1.4"/>
+<text x="525" y="33" fill="#1A3540" font-family="Libertinus Serif" font-size="22" text-anchor="middle">1/16</text>
+<rect x="542" y="50" width="34" height="43" rx="1" stroke="#FFFFFF" fill="#FDF0DA" stroke-width="1.4"/>
+<path d="M576 19L576 105" stroke="#A6401D" fill="none" stroke-width="4"/>
+<path d="M542 99v9h34v-9" stroke="#A6401D" fill="none" stroke-width="2"/>
+<text x="561" y="136" fill="#A6401D" font-family="Libertinus Serif" font-size="22" text-anchor="middle">1/16 left</text>
+<text x="32" y="125" fill="#1A3540" font-family="Libertinus Serif" font-size="20" text-anchor="middle">0</text>
+<text x="302" y="125" fill="#1A3540" font-family="Libertinus Serif" font-size="20" text-anchor="middle">1/2</text>
+<text x="439" y="125" fill="#1A3540" font-family="Libertinus Serif" font-size="20" text-anchor="middle">3/4</text>
+</svg>

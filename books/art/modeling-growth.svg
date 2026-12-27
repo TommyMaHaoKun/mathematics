@@ -1,0 +1,49 @@
+<svg viewBox="0 0 555 237" xmlns="http://www.w3.org/2000/svg" font-family="Arial, sans-serif" font-size="19" fill="#152e36">
+<defs><marker id="at" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto"><path d="M0,0L7,3.5L0,7L1.8,3.5Z" fill="#08655f"/></marker><marker id="ar" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto"><path d="M0,0L7,3.5L0,7L1.8,3.5Z" fill="#a04429"/></marker><marker id="am" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto"><path d="M0,0L7,3.5L0,7L1.8,3.5Z" fill="#607179"/></marker><marker id="ai" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto"><path d="M0,0L7,3.5L0,7L1.8,3.5Z" fill="#152e36"/></marker></defs>
+<line x1="59" y1="197" x2="59" y2="12" stroke="#607179" stroke-width="2" marker-end="url(#am)"></line>
+<line x1="59" y1="197" x2="535" y2="197" stroke="#607179" stroke-width="2" marker-end="url(#am)"></line>
+<text x="59" y="221" text-anchor="middle" font-size="19" fill="#152e36">0</text>
+<line x1="59" y1="197" x2="59" y2="202" stroke="#607179" stroke-width="2"></line>
+<text x="131" y="221" text-anchor="middle" font-size="19" fill="#152e36">1</text>
+<line x1="131" y1="197" x2="131" y2="202" stroke="#607179" stroke-width="2"></line>
+<text x="203" y="221" text-anchor="middle" font-size="19" fill="#152e36">2</text>
+<line x1="203" y1="197" x2="203" y2="202" stroke="#607179" stroke-width="2"></line>
+<text x="275" y="221" text-anchor="middle" font-size="19" fill="#152e36">3</text>
+<line x1="275" y1="197" x2="275" y2="202" stroke="#607179" stroke-width="2"></line>
+<text x="347" y="221" text-anchor="middle" font-size="19" fill="#152e36">4</text>
+<line x1="347" y1="197" x2="347" y2="202" stroke="#607179" stroke-width="2"></line>
+<text x="419" y="221" text-anchor="middle" font-size="19" fill="#152e36">5</text>
+<line x1="419" y1="197" x2="419" y2="202" stroke="#607179" stroke-width="2"></line>
+<text x="491" y="221" text-anchor="middle" font-size="19" fill="#152e36">6</text>
+<line x1="491" y1="197" x2="491" y2="202" stroke="#607179" stroke-width="2"></line>
+<line x1="59" y1="163" x2="497" y2="163" stroke="#cfdcde" stroke-width="1"></line>
+<text x="52" y="169" text-anchor="end" font-size="17" fill="#607179">20</text>
+<line x1="59" y1="129" x2="497" y2="129" stroke="#cfdcde" stroke-width="1"></line>
+<text x="52" y="135" text-anchor="end" font-size="17" fill="#607179">40</text>
+<line x1="59" y1="95" x2="497" y2="95" stroke="#cfdcde" stroke-width="1"></line>
+<text x="52" y="101" text-anchor="end" font-size="17" fill="#607179">60</text>
+<line x1="59" y1="61" x2="497" y2="61" stroke="#cfdcde" stroke-width="1"></line>
+<text x="52" y="67" text-anchor="end" font-size="17" fill="#607179">80</text>
+<line x1="59" y1="27" x2="497" y2="27" stroke="#cfdcde" stroke-width="1"></line>
+<text x="52" y="33" text-anchor="end" font-size="17" fill="#607179">100</text>
+<circle cx="59" cy="183.4" r="4" fill="#08655f"></circle>
+<circle cx="131" cy="176.6" r="4" fill="#08655f"></circle>
+<circle cx="203" cy="166.4" r="4" fill="#08655f"></circle>
+<circle cx="275" cy="151.1" r="4" fill="#08655f"></circle>
+<circle cx="347" cy="128.15" r="4" fill="#08655f"></circle>
+<circle cx="419" cy="93.73" r="4" fill="#08655f"></circle>
+<circle cx="491" cy="42.09" r="4" fill="#08655f"></circle>
+<path d="M59,183.4L131,176.6L203,166.4L275,151.1L347,128.15L419,93.73L491,42.09" fill="none" stroke="#08655f" stroke-width="2.6"></path>
+<circle cx="59" cy="183.4" r="4" fill="#a04429"></circle>
+<circle cx="131" cy="177.14" r="4" fill="#a04429"></circle>
+<circle cx="203" cy="168.38" r="4" fill="#a04429"></circle>
+<circle cx="275" cy="156.47" r="4" fill="#a04429"></circle>
+<circle cx="347" cy="141.04" r="4" fill="#a04429"></circle>
+<circle cx="419" cy="122.27" r="4" fill="#a04429"></circle>
+<circle cx="491" cy="101.33" r="4" fill="#a04429"></circle>
+<path d="M59,183.4L131,177.14L203,168.38L275,156.47L347,141.04L419,122.27L491,101.33" fill="none" stroke="#a04429" stroke-width="2.6"></path>
+<text x="372" y="66" text-anchor="middle" font-size="19" fill="#08655f">50% per round</text>
+<text x="405" y="173" text-anchor="middle" font-size="19" fill="#a04429">Limited growth</text>
+<text x="515" y="182" text-anchor="middle" font-size="19" fill="#152e36">Round</text>
+<text x="74" y="21" font-size="18">Informed</text>
+</svg>

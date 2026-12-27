@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 591 202" font-family="Arial, sans-serif" stroke-linejoin="round" stroke-linecap="round">
+<text x="5" y="39" font-size="18" fill="#4d636c" text-anchor="start">Start</text>
+<rect x="98" y="5" width="69" height="50" fill="#dcefeb" stroke="#07645f" stroke-width="1.4" rx="6"/>
+<text x="132.5" y="37" font-size="20" fill="#07645f" text-anchor="middle">U1</text>
+<rect x="180" y="5" width="69" height="50" fill="#dcefeb" stroke="#07645f" stroke-width="1.4" rx="6"/>
+<text x="214.5" y="37" font-size="20" fill="#07645f" text-anchor="middle">U2</text>
+<rect x="262" y="5" width="69" height="50" fill="#dcefeb" stroke="#07645f" stroke-width="1.4" rx="6"/>
+<text x="296.5" y="37" font-size="20" fill="#07645f" text-anchor="middle">U3</text>
+<rect x="344" y="5" width="69" height="50" fill="#dcefeb" stroke="#07645f" stroke-width="1.4" rx="6"/>
+<text x="378.5" y="37" font-size="20" fill="#07645f" text-anchor="middle">U4</text>
+<rect x="426" y="5" width="69" height="50" fill="#dcefeb" stroke="#07645f" stroke-width="1.4" rx="6"/>
+<text x="460.5" y="37" font-size="20" fill="#07645f" text-anchor="middle">U5</text>
+<rect x="508" y="5" width="69" height="50" fill="#dcefeb" stroke="#07645f" stroke-width="1.4" rx="6"/>
+<text x="542.5" y="37" font-size="20" fill="#07645f" text-anchor="middle">U6</text>
+<text x="5" y="104" font-size="18" fill="#4d636c" text-anchor="start">Swap 3</text>
+<rect x="98" y="70" width="69" height="50" fill="#f8e5d7" stroke="#a04429" stroke-width="1.4" rx="6"/>
+<text x="132.5" y="102" font-size="20" fill="#a04429" text-anchor="middle">G1</text>
+<rect x="180" y="70" width="69" height="50" fill="#f8e5d7" stroke="#a04429" stroke-width="1.4" rx="6"/>
+<text x="214.5" y="102" font-size="20" fill="#a04429" text-anchor="middle">G2</text>
+<rect x="262" y="70" width="69" height="50" fill="#f8e5d7" stroke="#172f38" stroke-width="3" rx="6"/>
+<text x="296.5" y="102" font-size="20" fill="#a04429" text-anchor="middle">G3</text>
+<rect x="344" y="70" width="69" height="50" fill="#dcefeb" stroke="#07645f" stroke-width="1.4" rx="6"/>
+<text x="378.5" y="102" font-size="20" fill="#07645f" text-anchor="middle">U4</text>
+<rect x="426" y="70" width="69" height="50" fill="#dcefeb" stroke="#07645f" stroke-width="1.4" rx="6"/>
+<text x="460.5" y="102" font-size="20" fill="#07645f" text-anchor="middle">U5</text>
+<rect x="508" y="70" width="69" height="50" fill="#dcefeb" stroke="#07645f" stroke-width="1.4" rx="6"/>
+<text x="542.5" y="102" font-size="20" fill="#07645f" text-anchor="middle">U6</text>
+<text x="5" y="169" font-size="18" fill="#4d636c" text-anchor="start">Finish</text>
+<rect x="98" y="135" width="69" height="50" fill="#f8e5d7" stroke="#a04429" stroke-width="1.4" rx="6"/>
+<text x="132.5" y="167" font-size="20" fill="#a04429" text-anchor="middle">G1</text>
+<rect x="180" y="135" width="69" height="50" fill="#f8e5d7" stroke="#a04429" stroke-width="1.4" rx="6"/>
+<text x="214.5" y="167" font-size="20" fill="#a04429" text-anchor="middle">G2</text>
+<rect x="262" y="135" width="69" height="50" fill="#f8e5d7" stroke="#a04429" stroke-width="1.4" rx="6"/>
+<text x="296.5" y="167" font-size="20" fill="#a04429" text-anchor="middle">G3</text>
+<rect x="344" y="135" width="69" height="50" fill="#f8e5d7" stroke="#a04429" stroke-width="1.4" rx="6"/>
+<text x="378.5" y="167" font-size="20" fill="#a04429" text-anchor="middle">G4</text>
+<rect x="426" y="135" width="69" height="50" fill="#f8e5d7" stroke="#a04429" stroke-width="1.4" rx="6"/>
+<text x="460.5" y="167" font-size="20" fill="#a04429" text-anchor="middle">G5</text>
+<rect x="508" y="135" width="69" height="50" fill="#f8e5d7" stroke="#a04429" stroke-width="1.4" rx="6"/>
+<text x="542.5" y="167" font-size="20" fill="#a04429" text-anchor="middle">G6</text>
+</svg>

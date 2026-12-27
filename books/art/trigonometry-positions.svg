@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="478" height="259" viewBox="0 0 478 259">
+<circle cx="219" cy="128" r="92" stroke="#00645F" stroke-width="2.3" fill="#EDF5F3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 93,128 L 345,128" stroke="#486069" stroke-width="1.5" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 219,237 L 219,19" stroke="#486069" stroke-width="1.5" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="311" cy="128" r="3.8" stroke="none" stroke-width="1.5" fill="#00645F" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="363" y="134.21" fill="#192D36" font-family="Libertinus Serif" font-size="18" text-anchor="middle">0</text>
+<circle cx="298.674" cy="82" r="3.8" stroke="none" stroke-width="1.5" fill="#00645F" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 219,128 L 298.674,82" stroke="#486069" stroke-width="1.4" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="325.521" y="72.71" fill="#192D36" font-family="Libertinus Serif" font-size="18" text-anchor="middle">π/6</text>
+<circle cx="265" cy="48.326" r="3.8" stroke="none" stroke-width="1.5" fill="#00645F" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 219,128 L 265,48.326" stroke="#486069" stroke-width="1.4" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="280.5" y="27.689" fill="#192D36" font-family="Libertinus Serif" font-size="18" text-anchor="middle">π/3</text>
+<circle cx="219" cy="36" r="3.8" stroke="none" stroke-width="1.5" fill="#00645F" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="243" y="23.21" fill="#192D36" font-family="Libertinus Serif" font-size="18" text-anchor="middle">π/2</text>
+<circle cx="153.946" cy="62.946" r="3.8" stroke="none" stroke-width="1.5" fill="#00645F" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 219,128 L 153.946,62.946" stroke="#486069" stroke-width="1.4" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="132.026" y="47.236" fill="#192D36" font-family="Libertinus Serif" font-size="18" text-anchor="middle">3π/4</text>
+<circle cx="127" cy="128" r="3.8" stroke="none" stroke-width="1.5" fill="#00645F" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="81" y="134.21" fill="#192D36" font-family="Libertinus Serif" font-size="18" text-anchor="middle">π</text>
+<circle cx="153.946" cy="193.054" r="3.8" stroke="none" stroke-width="1.5" fill="#00645F" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 219,128 L 153.946,193.054" stroke="#486069" stroke-width="1.4" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="132.026" y="221.184" fill="#192D36" font-family="Libertinus Serif" font-size="18" text-anchor="middle">5π/4</text>
+<circle cx="219" cy="220" r="3.8" stroke="none" stroke-width="1.5" fill="#00645F" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="248" y="245.21" fill="#192D36" font-family="Libertinus Serif" font-size="18" text-anchor="middle">3π/2</text>
+<circle cx="284.054" cy="193.054" r="3.8" stroke="none" stroke-width="1.5" fill="#00645F" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 219,128 L 284.054,193.054" stroke="#486069" stroke-width="1.4" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="305.974" y="221.184" fill="#192D36" font-family="Libertinus Serif" font-size="18" text-anchor="middle">7π/4</text>
+<circle cx="219" cy="128" r="3.8" stroke="none" stroke-width="1.5" fill="#192D36" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="442" height="299" viewBox="0 0 442 299">
+<path d="M 31,264 L 31,29" stroke="#DBE8EA" stroke-width="1.1" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 78,264 L 78,29" stroke="#DBE8EA" stroke-width="1.1" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 125,264 L 125,29" stroke="#DBE8EA" stroke-width="1.1" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 172,264 L 172,29" stroke="#DBE8EA" stroke-width="1.1" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 219,264 L 219,29" stroke="#DBE8EA" stroke-width="1.1" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 266,264 L 266,29" stroke="#DBE8EA" stroke-width="1.1" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 313,264 L 313,29" stroke="#DBE8EA" stroke-width="1.1" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 360,264 L 360,29" stroke="#DBE8EA" stroke-width="1.1" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 407,264 L 407,29" stroke="#DBE8EA" stroke-width="1.1" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 31,264 L 407,264" stroke="#DBE8EA" stroke-width="1.1" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 31,217 L 407,217" stroke="#DBE8EA" stroke-width="1.1" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 31,170 L 407,170" stroke="#DBE8EA" stroke-width="1.1" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 31,123 L 407,123" stroke="#DBE8EA" stroke-width="1.1" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 31,76 L 407,76" stroke="#DBE8EA" stroke-width="1.1" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 31,29 L 407,29" stroke="#DBE8EA" stroke-width="1.1" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 25.6,264 L 415.48,264" stroke="#192D36" stroke-width="1.7" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 419,264 L 411,267.52 L 411,260.48 Z" stroke="none" stroke-width="0" fill="#192D36" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 31,269.4 L 31,20.52" stroke="#192D36" stroke-width="1.7" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 31,17 L 34.52,25 L 27.48,25 Z" stroke="none" stroke-width="0" fill="#192D36" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 78,261 L 78,267" stroke="#192D36" stroke-width="1.4" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="78" y="283.52" fill="#486069" font-family="Libertinus Serif" font-size="16" text-anchor="middle">1</text>
+<path d="M 125,261 L 125,267" stroke="#192D36" stroke-width="1.4" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="125" y="283.52" fill="#486069" font-family="Libertinus Serif" font-size="16" text-anchor="middle">2</text>
+<path d="M 172,261 L 172,267" stroke="#192D36" stroke-width="1.4" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="172" y="283.52" fill="#486069" font-family="Libertinus Serif" font-size="16" text-anchor="middle">3</text>
+<path d="M 219,261 L 219,267" stroke="#192D36" stroke-width="1.4" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="219" y="283.52" fill="#486069" font-family="Libertinus Serif" font-size="16" text-anchor="middle">4</text>
+<path d="M 266,261 L 266,267" stroke="#192D36" stroke-width="1.4" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="266" y="283.52" fill="#486069" font-family="Libertinus Serif" font-size="16" text-anchor="middle">5</text>
+<path d="M 313,261 L 313,267" stroke="#192D36" stroke-width="1.4" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="313" y="283.52" fill="#486069" font-family="Libertinus Serif" font-size="16" text-anchor="middle">6</text>
+<path d="M 360,261 L 360,267" stroke="#192D36" stroke-width="1.4" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="360" y="283.52" fill="#486069" font-family="Libertinus Serif" font-size="16" text-anchor="middle">7</text>
+<path d="M 407,261 L 407,267" stroke="#192D36" stroke-width="1.4" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="407" y="283.52" fill="#486069" font-family="Libertinus Serif" font-size="16" text-anchor="middle">8</text>
+<path d="M 28,217 L 34,217" stroke="#192D36" stroke-width="1.4" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="23" y="222.52" fill="#486069" font-family="Libertinus Serif" font-size="16" text-anchor="end">1</text>
+<path d="M 28,170 L 34,170" stroke="#192D36" stroke-width="1.4" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="23" y="175.52" fill="#486069" font-family="Libertinus Serif" font-size="16" text-anchor="end">2</text>
+<path d="M 28,123 L 34,123" stroke="#192D36" stroke-width="1.4" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="23" y="128.52" fill="#486069" font-family="Libertinus Serif" font-size="16" text-anchor="end">3</text>
+<path d="M 28,76 L 34,76" stroke="#192D36" stroke-width="1.4" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="23" y="81.52" fill="#486069" font-family="Libertinus Serif" font-size="16" text-anchor="end">4</text>
+<path d="M 28,29 L 34,29" stroke="#192D36" stroke-width="1.4" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="23" y="34.52" fill="#486069" font-family="Libertinus Serif" font-size="16" text-anchor="end">5</text>
+<text x="23" y="283.52" fill="#486069" font-family="Libertinus Serif" font-size="16" text-anchor="end">0</text>
+<text x="430" y="270.21" fill="#192D36" font-family="Libertinus Serif" font-size="18" text-anchor="middle" font-style="italic">x</text>
+<text x="45" y="23.21" fill="#192D36" font-family="Libertinus Serif" font-size="18" text-anchor="middle" font-style="italic">y</text>
+<path d="M 31,264 L 260.28,264" stroke="#00645F" stroke-width="3.4" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 266,264 L 253,269.72 L 253,258.28 Z" stroke="none" stroke-width="0" fill="#00645F" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 266,264 L 266,175.72" stroke="#A24423" stroke-width="3.4" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 266,170 L 271.72,183 L 260.28,183 Z" stroke="none" stroke-width="0" fill="#A24423" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 31,170 L 266,170" stroke="#A24423" stroke-width="1.8" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="5 4"/>
+<path d="M 108.31,234.26 L 169.89,234.26 L 169.89,254.26 L 108.31,254.26 Z" stroke="none" stroke-width="0" fill="white" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="139.1" y="250.47" fill="#00645F" font-family="Libertinus Serif" font-size="18" text-anchor="middle">5 across</text>
+<path d="M 292.63,204.65 L 323.97,204.65 L 323.97,224.65 L 292.63,224.65 Z" stroke="none" stroke-width="0" fill="white" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="308.3" y="220.86" fill="#A24423" font-family="Libertinus Serif" font-size="18" text-anchor="middle">2 up</text>
+<circle cx="266" cy="170" r="4.5" stroke="white" stroke-width="1.1" fill="#00645F" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="255.42" y="161.648" fill="#00645F" font-family="Libertinus Serif" font-size="18" text-anchor="middle" font-style="italic">S</text>
+<path d="M 306.67,132.74 L 352.23,132.74 L 352.23,152.74 L 306.67,152.74 Z" stroke="none" stroke-width="0" fill="white" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="329.45" y="148.95" fill="#00645F" font-family="Libertinus Serif" font-size="18" text-anchor="middle">(5, 2)</text>
+<circle cx="125" cy="29" r="4.5" stroke="white" stroke-width="1.1" fill="#335790" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="140.564" y="46.108" fill="#335790" font-family="Libertinus Serif" font-size="18" text-anchor="middle" font-style="italic">T</text>
+<path d="M 166.14,19 L 211.7,19 L 211.7,39 L 166.14,39 Z" stroke="none" stroke-width="0" fill="white" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="188.92" y="35.21" fill="#335790" font-family="Libertinus Serif" font-size="18" text-anchor="middle">(2, 5)</text>
+</svg>

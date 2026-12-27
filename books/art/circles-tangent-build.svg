@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="474" height="234" viewBox="0 0 474 234">
+<circle cx="139" cy="118" r="91" stroke="#00645F" stroke-width="2.2" fill="#EDF5F3" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="247" cy="118" r="108" stroke="#A24423" stroke-width="2.1" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="6 4"/>
+<path d="M 139,118 L 177.338,35.47 L 355,118 L 177.338,200.53 Z" stroke="#192D36" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 355,118 L 139,118" stroke="#486069" stroke-width="1.8" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 172.704,45.446 L 182.68,50.08 L 187.314,40.104" stroke="#00645F" stroke-width="1.9" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 172.704,190.554 L 182.68,185.92 L 187.314,195.896" stroke="#00645F" stroke-width="1.9" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="139" cy="118" r="3.8" stroke="none" stroke-width="1.5" fill="#192D36" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="122" y="124.21" fill="#192D36" font-family="Libertinus Serif" font-size="18" text-anchor="middle" font-style="italic">O</text>
+<circle cx="355" cy="118" r="3.8" stroke="none" stroke-width="1.5" fill="#192D36" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="372" y="124.21" fill="#192D36" font-family="Libertinus Serif" font-size="18" text-anchor="middle" font-style="italic">P</text>
+<circle cx="177.338" cy="35.47" r="3.8" stroke="none" stroke-width="1.5" fill="#192D36" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="177.338" y="24.68" fill="#192D36" font-family="Libertinus Serif" font-size="18" text-anchor="middle" font-style="italic">A</text>
+<circle cx="177.338" cy="200.53" r="3.8" stroke="none" stroke-width="1.5" fill="#192D36" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="177.338" y="223.74" fill="#192D36" font-family="Libertinus Serif" font-size="18" text-anchor="middle" font-style="italic">B</text>
+<circle cx="247" cy="118" r="3.8" stroke="none" stroke-width="1.5" fill="#192D36" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="247" y="141.21" fill="#192D36" font-family="Libertinus Serif" font-size="18" text-anchor="middle" font-style="italic">M</text>
+</svg>

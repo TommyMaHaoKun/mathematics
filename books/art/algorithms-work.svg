@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 567 285" fill="none" stroke-linejoin="round" stroke-linecap="round" font-family="sans-serif">
+<line x1="68" y1="225" x2="420" y2="225" stroke="#aac6c5" stroke-width="1.15"/>
+<text x="54" y="230" text-anchor="end" font-size="17" font-weight="400" fill="#47676d">0</text>
+<line x1="68" y1="177.6" x2="420" y2="177.6" stroke="#aac6c5" stroke-width="1.15"/>
+<text x="54" y="182.6" text-anchor="end" font-size="17" font-weight="400" fill="#47676d">30</text>
+<line x1="68" y1="130.2" x2="420" y2="130.2" stroke="#aac6c5" stroke-width="1.15"/>
+<text x="54" y="135.2" text-anchor="end" font-size="17" font-weight="400" fill="#47676d">60</text>
+<line x1="68" y1="82.8" x2="420" y2="82.8" stroke="#aac6c5" stroke-width="1.15"/>
+<text x="54" y="87.8" text-anchor="end" font-size="17" font-weight="400" fill="#47676d">90</text>
+<line x1="68" y1="35.4" x2="420" y2="35.4" stroke="#aac6c5" stroke-width="1.15"/>
+<text x="54" y="40.4" text-anchor="end" font-size="17" font-weight="400" fill="#47676d">120</text>
+<line x1="68" y1="225" x2="68" y2="35.4" stroke="#aac6c5" stroke-width="1.15"/>
+<text x="68" y="249" text-anchor="middle" font-size="17" font-weight="400" fill="#47676d">0</text>
+<line x1="156" y1="225" x2="156" y2="35.4" stroke="#aac6c5" stroke-width="1.15"/>
+<text x="156" y="249" text-anchor="middle" font-size="17" font-weight="400" fill="#47676d">4</text>
+<line x1="244" y1="225" x2="244" y2="35.4" stroke="#aac6c5" stroke-width="1.15"/>
+<text x="244" y="249" text-anchor="middle" font-size="17" font-weight="400" fill="#47676d">8</text>
+<line x1="332" y1="225" x2="332" y2="35.4" stroke="#aac6c5" stroke-width="1.15"/>
+<text x="332" y="249" text-anchor="middle" font-size="17" font-weight="400" fill="#47676d">12</text>
+<line x1="420" y1="225" x2="420" y2="35.4" stroke="#aac6c5" stroke-width="1.15"/>
+<text x="420" y="249" text-anchor="middle" font-size="17" font-weight="400" fill="#47676d">16</text>
+<line x1="68" y1="225" x2="420" y2="225" stroke="#18363b" stroke-width="2.1"/>
+<line x1="68" y1="225" x2="68" y2="35.4" stroke="#18363b" stroke-width="2.1"/>
+<text x="68" y="20" text-anchor="start" font-size="18" font-weight="700" fill="#18363b">Weight comparisons</text>
+<text x="244" y="277" text-anchor="middle" font-size="18" font-weight="700" fill="#18363b">Number of boxes</text>
+<polyline points="90,225 112,223.42 134,220.26 156,215.52 178,209.2 200,201.3 222,191.82 244,180.76 266,168.12 288,153.89999999999998 310,138.1 332,120.72 354,101.75999999999999 376,81.22 398,59.099999999999994 420,35.39999999999998" stroke="#a94527" stroke-width="3.1"/>
+<polyline points="90,225 112,223.42 134,221.84 156,220.26 178,218.68 200,217.1 222,215.52 244,213.94 266,212.36 288,210.78 310,209.2 332,207.62 354,206.04 376,204.46 398,202.88 420,201.3" stroke="#0b6763" stroke-width="3.1"/>
+<circle cx="156" cy="215.52" r="4.4" fill="#a94527" stroke="#a94527" stroke-width="1"/>
+<circle cx="156" cy="220.26" r="4.4" fill="#0b6763" stroke="#0b6763" stroke-width="1"/>
+<circle cx="244" cy="180.76" r="4.4" fill="#a94527" stroke="#a94527" stroke-width="1"/>
+<circle cx="244" cy="213.94" r="4.4" fill="#0b6763" stroke="#0b6763" stroke-width="1"/>
+<circle cx="332" cy="120.72" r="4.4" fill="#a94527" stroke="#a94527" stroke-width="1"/>
+<circle cx="332" cy="207.62" r="4.4" fill="#0b6763" stroke="#0b6763" stroke-width="1"/>
+<circle cx="420" cy="35.4" r="4.4" fill="#a94527" stroke="#a94527" stroke-width="1"/>
+<circle cx="420" cy="201.3" r="4.4" fill="#0b6763" stroke="#0b6763" stroke-width="1"/>
+<text x="435" y="42" text-anchor="start" font-size="18" font-weight="700" fill="#a94527">Every pair</text>
+<text x="435" y="67" text-anchor="start" font-size="18" font-weight="700" fill="#a94527">120</text>
+<text x="435" y="191" text-anchor="start" font-size="18" font-weight="700" fill="#0b6763">One scan</text>
+<text x="435" y="216" text-anchor="start" font-size="18" font-weight="700" fill="#0b6763">15</text>
+</svg>

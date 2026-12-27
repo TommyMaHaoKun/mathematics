@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 790 254">
+  <defs>
+    <pattern id="leaf" width="34" height="31" patternUnits="userSpaceOnUse">
+      <rect width="34" height="31" fill="#27897e"/>
+      <path d="M4 25Q25 34 28 4Q2 7 4 25" fill="#d9eddc"/>
+      <path d="M6 24L26 6" stroke="#27897e" stroke-width="2"/>
+    </pattern>
+    <pattern id="seed" width="26" height="26" patternUnits="userSpaceOnUse">
+      <rect width="26" height="26" fill="#ffebc6"/>
+      <circle cx="8" cy="8" r="3.3" fill="#d29251"/>
+      <circle cx="21" cy="21" r="3.3" fill="#d29251"/>
+    </pattern>
+    <g id="frame" fill="none">
+      <rect x="0" y="0" width="328" height="196" stroke="#283b4a" stroke-width="4"/>
+      <rect x="7" y="7" width="314" height="182" stroke="#543e32" stroke-width="2.2" stroke-dasharray="6 4"/>
+    </g>
+  </defs>
+  <g transform="translate(22 26)">
+    <rect width="328" height="196" fill="url(#seed)"/>
+    <rect width="82" height="196" fill="url(#leaf)"/>
+    <path d="M82 0V196M164 0V196M246 0V196" stroke="#32455a" stroke-width="3"/>
+    <use href="#frame"/>
+  </g>
+  <g transform="translate(440 26)">
+    <rect width="328" height="196" fill="url(#seed)"/>
+    <rect width="164" height="196" fill="url(#leaf)"/>
+    <path d="M164 0V196M246 0V196M246 98H328" stroke="#32455a" stroke-width="3"/>
+    <use href="#frame"/>
+  </g>
+</svg>

@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="489" height="257" viewBox="0 0 489 257">
+<circle cx="224" cy="135" r="96" stroke="#00645F" stroke-width="2.5" fill="#EDF5F3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 26.24,135 L 431.68,135" stroke="#192D36" stroke-width="1.6" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 435.2,135 L 427.2,138.52 L 427.2,131.48 Z" stroke="none" stroke-width="0" fill="#192D36" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 128,245.4 L 128,17.56" stroke="#192D36" stroke-width="1.6" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 128,14.04 L 131.52,22.04 L 124.48,22.04 Z" stroke="none" stroke-width="0" fill="#192D36" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="447.2" y="140.865" fill="#192D36" font-family="Libertinus Serif" font-size="17" text-anchor="middle" font-style="italic">x</text>
+<text x="140" y="19.905" fill="#192D36" font-family="Libertinus Serif" font-size="17" text-anchor="middle" font-style="italic">y</text>
+<path d="M 128,135 L 272,51.862" stroke="#A24423" stroke-width="2.4" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 224,135 L 272,51.862" stroke="#192D36" stroke-width="2.1" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 167,135 A 39 39 0 0 0 161.775,115.5" stroke="#A24423" stroke-width="2.1" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="183.058" y="126.457" fill="#A24423" font-family="Libertinus Serif" font-size="18" text-anchor="middle" font-style="italic">θ</text>
+<path d="M 248,135 A 24 24 0 0 0 236,114.215" stroke="#00645F" stroke-width="2.1" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="263.358" y="119.049" fill="#00645F" font-family="Libertinus Serif" font-size="17" text-anchor="middle">2θ</text>
+<circle cx="128" cy="135" r="3.8" stroke="none" stroke-width="1.5" fill="#192D36" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="113.445" y="153.423" fill="#192D36" font-family="Libertinus Serif" font-size="18" text-anchor="middle" font-style="italic">O</text>
+<circle cx="224" cy="135" r="3.8" stroke="none" stroke-width="1.5" fill="#192D36" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="224" y="159.21" fill="#192D36" font-family="Libertinus Serif" font-size="18" text-anchor="middle" font-style="italic">C</text>
+<circle cx="272" cy="51.862" r="3.8" stroke="none" stroke-width="1.5" fill="#192D36" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="282.833" y="43.696" fill="#192D36" font-family="Libertinus Serif" font-size="18" text-anchor="middle" font-style="italic">P</text>
+<text x="336.581" y="152.049" fill="#192D36" font-family="Libertinus Serif" font-size="17" text-anchor="middle">4</text>
+</svg>

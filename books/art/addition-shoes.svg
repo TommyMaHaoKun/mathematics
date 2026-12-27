@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 620 270">
+  <defs>
+    <g id="shoe" stroke="#123f4a" stroke-width="3.2" stroke-linejoin="round">
+      <path d="M0 8q35 -20 53 5Q57 30 59 48Q73 55 96 61Q107 64 106 79Q108 93 100 94H4q-5 -3 -3 -13l4 -13Z" fill="#f7f1da"/>
+      <path d="M0 5Q26 -5 53 4Q52 42 65 49L82 55Q83 70 78 78Q29 77 2 74L0 56Z" fill="currentColor"/>
+      <path d="M27 13l-4 35m2 -24l31 -3m-32 17l34 -3m-33 17l37 -5m-39 18l49 -9" stroke="#fff8ed" fill="none" stroke-width="5"/>
+      <path d="M1 77Q45 81 106 79M0 15q28 -8 54 0" fill="none"/>
+    </g>
+    <g id="shelf">
+      <rect x="3" y="107" width="614" height="15" rx="4" fill="#22555a"/>
+      <path d="M10 118h600" stroke="#53928a" stroke-width="2.2"/>
+    </g>
+  </defs>
+  <rect x="7" y="1" width="606" height="257" rx="20" fill="#f5f0e4"/>
+  <use href="#shoe" transform="translate(17 10)" color="#bb5428"/>
+  <use href="#shoe" transform="translate(137 10)" color="#0f797b"/>
+  <use href="#shoe" transform="translate(257 10)" color="#987232"/>
+  <use href="#shoe" transform="translate(377 10)" color="#4276a1"/>
+  <use href="#shoe" transform="translate(497 10)" color="#9c4f77"/>
+  <use href="#shelf"/>
+  <use href="#shoe" transform="translate(123 145) scale(-1 1)" color="#bb5428"/>
+  <use href="#shoe" transform="translate(243 145) scale(-1 1)" color="#0f797b"/>
+  <use href="#shoe" transform="translate(363 145) scale(-1 1)" color="#987232"/>
+  <use href="#shoe" transform="translate(483 145) scale(-1 1)" color="#4276a1"/>
+  <use href="#shoe" transform="translate(603 145) scale(-1 1)" color="#9c4f77"/>
+  <use href="#shelf" transform="translate(0 135)"/>
+</svg>

@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 237" font-family="Arial, sans-serif" font-size="20" stroke-linecap="round" stroke-linejoin="round">
+<g transform="translate(143 107)" >
+<ellipse cx="0" cy="0" rx="85" ry="85" stroke="#076b68" stroke-width="3.2" fill="#d9efeb" />
+<path d="M85 0 L85 -22" stroke="#38538a" stroke-width="2.6" fill="none" /><path d="M85 -28 L80 -18 L85 -20.2 L90 -18 Z" stroke="#38538a" stroke-width="1" fill="#38538a" /><ellipse cx="85" cy="0" rx="4.5" ry="4.5" stroke="#ffffff" stroke-width="1.5" fill="#076b68" />
+<path d="M65.01 -54.76 L50.84 -71.59" stroke="#38538a" stroke-width="2.6" fill="none" /><path d="M46.97 -76.17 L49.59 -65.3 L52 -70.21 L57.24 -71.75 Z" stroke="#38538a" stroke-width="1" fill="#38538a" /><ellipse cx="65.01" cy="-54.76" rx="4.5" ry="4.5" stroke="#ffffff" stroke-width="1.5" fill="#076b68" />
+<path d="M6.01 -84.79 L-15.93 -86.34" stroke="#38538a" stroke-width="2.6" fill="none" /><path d="M-21.92 -86.77 L-12.3 -81.07 L-14.14 -86.22 L-11.59 -91.05 Z" stroke="#38538a" stroke-width="1" fill="#38538a" /><ellipse cx="6.01" cy="-84.79" rx="4.5" ry="4.5" stroke="#ffffff" stroke-width="1.5" fill="#076b68" />
+<path d="M-56.63 -63.38 L-73.04 -48.73" stroke="#38538a" stroke-width="2.6" fill="none" /><path d="M-77.51 -44.73 L-66.72 -47.66 L-71.7 -49.93 L-73.39 -55.12 Z" stroke="#38538a" stroke-width="1" fill="#38538a" /><ellipse cx="-56.63" cy="-63.38" rx="4.5" ry="4.5" stroke="#ffffff" stroke-width="1.5" fill="#076b68" />
+<path d="M-84.86 4.96 L-83.57 26.92" stroke="#38538a" stroke-width="2.6" fill="none" /><path d="M-83.22 32.91 L-78.81 22.64 L-83.68 25.13 L-88.8 23.22 Z" stroke="#38538a" stroke-width="1" fill="#38538a" /><ellipse cx="-84.86" cy="4.96" rx="4.5" ry="4.5" stroke="#ffffff" stroke-width="1.5" fill="#076b68" />
+<path d="M-48.86 69.55 L-30.86 82.2" stroke="#38538a" stroke-width="2.6" fill="none" /><path d="M-25.95 85.65 L-31.26 75.81 L-32.33 81.16 L-37.01 83.99 Z" stroke="#38538a" stroke-width="1" fill="#38538a" /><ellipse cx="-48.86" cy="69.55" rx="4.5" ry="4.5" stroke="#ffffff" stroke-width="1.5" fill="#076b68" />
+<path d="M24.11 81.51 L45.21 75.27" stroke="#38538a" stroke-width="2.6" fill="none" /><path d="M50.96 73.57 L39.95 71.61 L43.48 75.78 L42.79 81.2 Z" stroke="#38538a" stroke-width="1" fill="#38538a" /><ellipse cx="24.11" cy="81.51" rx="4.5" ry="4.5" stroke="#ffffff" stroke-width="1.5" fill="#076b68" />
+<path d="M61 0 A61 61 0 0 0 0 -61" stroke="#ab4727" stroke-width="2.5" fill="none" />
+<path d="M0 -61 L11 -56 L8.58 -61 L11 -66 Z" stroke="#ab4727" stroke-width="1" fill="#ab4727" />
+<text x="0" y="124" text-anchor="middle" fill="#193640" font-size="19" >rotation</text>
+</g>
+<g transform="translate(448 107)" >
+<path d="M-103 78 L109.2 78" stroke="#526873" stroke-width="1.8" fill="none" /><path d="M117 78 L104 72 L106.86 78 L104 84 Z" stroke="#526873" stroke-width="1" fill="#526873" />
+<path d="M-79 90 L-79 -92.2" stroke="#526873" stroke-width="1.8" fill="none" /><path d="M-79 -100 L-85 -87 L-79 -89.86 L-73 -87 Z" stroke="#526873" stroke-width="1" fill="#526873" />
+<path d="M68 -93 L68 86" stroke="#ab4727" stroke-width="2.2" fill="none" stroke-dasharray="6 6"/>
+<path d="M-79 52 L-76.62 51.57 L-74.23 51.13 L-71.85 50.67 L-69.47 50.2 L-67.08 49.71 L-64.7 49.2 L-62.32 48.67 L-59.94 48.13 L-57.55 47.56 L-55.17 46.97 L-52.79 46.36 L-50.4 45.72 L-48.02 45.06 L-45.64 44.37 L-43.25 43.65 L-40.87 42.89 L-38.49 42.11 L-36.1 41.29 L-33.72 40.43 L-31.34 39.53 L-28.95 38.58 L-26.57 37.59 L-24.19 36.54 L-21.81 35.44 L-19.42 34.28 L-17.04 33.06 L-14.66 31.76 L-12.27 30.39 L-9.89 28.93 L-7.51 27.38 L-5.12 25.73 L-2.74 23.97 L-0.36 22.09 L2.03 20.07 L4.41 17.9 L6.79 15.56 L9.17 13.03 L11.56 10.28 L13.94 7.3 L16.32 4.04 L18.71 0.46 L21.09 -3.48 L23.47 -7.84 L25.86 -12.69 L28.24 -18.13 L30.62 -24.25 L33.01 -31.22 L35.39 -39.2 L37.77 -48.44 L40.15 -59.26 L42.54 -72.11 L44.92 -87.61" stroke="#076b68" stroke-width="3.5" fill="none" />
+<ellipse cx="-79" cy="52" rx="5.5" ry="5.5" stroke="#ffffff" stroke-width="1.5" fill="#076b68" />
+<text x="-96" y="59" text-anchor="middle" fill="#193640" font-size="17" >1</text>
+<text x="-59" y="-79" text-anchor="middle" fill="#193640" font-size="20" >x</text>
+<text x="108" y="102" text-anchor="middle" fill="#526873" font-size="19" >t</text>
+<text x="69" y="102" text-anchor="middle" fill="#ab4727" font-size="18" >1</text>
+<text x="-7" y="124" text-anchor="middle" fill="#193640" font-size="19" >escape in finite time</text>
+</g>
+</svg>

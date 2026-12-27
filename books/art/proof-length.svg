@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 455 177" stroke-linecap="round" stroke-linejoin="round">
+<title>A unit square and an arc that transfers its diagonal length to a number line.</title>
+<rect x="46" y="12" width="120" height="120" rx="0" stroke="#00645F" fill="#DBF0EC" stroke-width="2.5"/>
+<path d="M12 132L426 132" stroke="#1A3540" fill="none" stroke-width="2"/>
+<path d="M434 132L423 127.38L423 136.62Z" stroke="#1A3540" fill="#1A3540" stroke-width="1"/>
+<path d="M46 132L166 12" stroke="#A6401D" fill="none" stroke-width="3"/>
+<path d="M166 12A169.706 169.706 0 0 1 215.706 132" stroke="#A6401D" fill="none" stroke-width="2" stroke-dasharray="7 6"/>
+<path d="M46 127L46 138" stroke="#1A3540" fill="none" stroke-width="2"/>
+<text x="46" y="162" fill="#1A3540" font-family="Libertinus Serif" font-size="22" text-anchor="middle">0</text>
+<path d="M166 127L166 138" stroke="#1A3540" fill="none" stroke-width="2"/>
+<text x="166" y="162" fill="#1A3540" font-family="Libertinus Serif" font-size="22" text-anchor="middle">1</text>
+<path d="M286 127L286 138" stroke="#1A3540" fill="none" stroke-width="2"/>
+<text x="286" y="162" fill="#1A3540" font-family="Libertinus Serif" font-size="22" text-anchor="middle">2</text>
+<path d="M406 127L406 138" stroke="#1A3540" fill="none" stroke-width="2"/>
+<text x="406" y="162" fill="#1A3540" font-family="Libertinus Serif" font-size="22" text-anchor="middle">3</text>
+<path d="M215.706 127L215.706 138" stroke="#1A3540" fill="none" stroke-width="2"/>
+<text x="215.706" y="162" fill="#A6401D" font-family="Libertinus Serif" font-size="22" text-anchor="middle">√2</text>
+<text x="27" y="79" fill="#1A3540" font-family="Libertinus Serif" font-size="21" text-anchor="middle">1</text>
+<circle cx="215.706" cy="132" r="5" fill="#A6401D" stroke="none" stroke-width="1.5"/>
+<text x="322" y="61" fill="#A6401D" font-family="Libertinus Serif" font-size="21" text-anchor="middle">Same distance</text>
+<text x="322" y="89" fill="#A6401D" font-family="Libertinus Serif" font-size="21" text-anchor="middle">from zero</text>
+</svg>

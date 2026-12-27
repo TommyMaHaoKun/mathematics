@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 236" font-family="Arial, sans-serif" font-size="20" stroke-linecap="round" stroke-linejoin="round">
+<g transform="translate(147 159)" >
+<rect x="-117" y="-129" width="234" height="129" rx="0" stroke="none" stroke-width="0" fill="#d9efeb" />
+<path d="M-117 0 L117 0" stroke="#076b68" stroke-width="3.8" fill="none" />
+<path d="M0 0 L0 45.2" stroke="#ab4727" stroke-width="3.3" fill="none" /><path d="M0 53 L6 40 L0 42.86 L-6 40 Z" stroke="#ab4727" stroke-width="1" fill="#ab4727" />
+<path d="M0 0 L74.2 0" stroke="#38538a" stroke-width="3.3" fill="none" /><path d="M82 0 L69 -6 L71.86 0 L69 6 Z" stroke="#38538a" stroke-width="1" fill="#38538a" />
+<path d="M0 0 L34.75 -75.91" stroke="#076b68" stroke-width="3.3" fill="none" /><path d="M38 -83 L27.13 -73.68 L33.78 -73.78 L38.04 -68.68 Z" stroke="#076b68" stroke-width="1" fill="#076b68" />
+<ellipse cx="0" cy="0" rx="6" ry="6" stroke="#ffffff" stroke-width="1.5" fill="#193640" />
+<text x="-9" y="-90" text-anchor="middle" fill="#076b68" font-size="18" >inward</text>
+<text x="67" y="24" text-anchor="middle" fill="#38538a" font-size="18" >tangent</text>
+<text x="-46" y="47" text-anchor="middle" fill="#ab4727" font-size="18" >outward</text>
+<text x="-20" y="-139" text-anchor="middle" fill="#193640" font-size="19" >half-plane</text>
+</g>
+<g transform="translate(443 119)" >
+<ellipse cx="0" cy="0" rx="72" ry="72" stroke="#076b68" stroke-width="3.5" fill="#d9efeb" />
+<ellipse cx="0" cy="0" rx="31" ry="31" stroke="#076b68" stroke-width="2.8" fill="#ffffff" />
+<path d="M72 0 L125.2 0" stroke="#ab4727" stroke-width="3.4" fill="none" /><path d="M133 0 L120 -6 L122.86 0 L120 6 Z" stroke="#ab4727" stroke-width="1" fill="#ab4727" />
+<path d="M72 0 L72 -47.2" stroke="#38538a" stroke-width="3.3" fill="none" /><path d="M72 -55 L66 -42 L72 -44.86 L78 -42 Z" stroke="#38538a" stroke-width="1" fill="#38538a" />
+<ellipse cx="72" cy="0" rx="5" ry="5" stroke="#ffffff" stroke-width="1.5" fill="#193640" />
+<path d="M31 0 L-4.2 0" stroke="#ab4727" stroke-width="3.4" fill="none" /><path d="M-12 0 L1 6 L-1.86 0 L1 -6 Z" stroke="#ab4727" stroke-width="1" fill="#ab4727" />
+<path d="M31 0 L31 39.2" stroke="#38538a" stroke-width="3.3" fill="none" /><path d="M31 47 L37 34 L31 36.86 L25 34 Z" stroke="#38538a" stroke-width="1" fill="#38538a" />
+<ellipse cx="31" cy="0" rx="5" ry="5" stroke="#ffffff" stroke-width="1.5" fill="#193640" />
+<text x="60" y="-92" text-anchor="middle" fill="#193640" font-size="18" >outer rim</text>
+<text x="-1" y="107" text-anchor="middle" fill="#193640" font-size="18" >opposite on the inner rim</text>
+</g>
+</svg>

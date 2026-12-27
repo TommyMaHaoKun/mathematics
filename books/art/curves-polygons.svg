@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="170" viewBox="0 0 512 170">
+<path d="M 155,102 L 17,102" stroke="#B9CFCC" stroke-width="1.5" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 155,102 A 69 69 0 0 0 17,102" stroke="#00645F" stroke-width="2.4" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 155,102 L 86,33 L 17,102" stroke="#A24423" stroke-width="2.1" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="155" cy="102" r="3.7" stroke="#FFFFFF" stroke-width="1.5" fill="#192D36" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="86" cy="33" r="3.7" stroke="#FFFFFF" stroke-width="1.5" fill="#192D36" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="17" cy="102" r="3.7" stroke="#FFFFFF" stroke-width="1.5" fill="#192D36" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="86" y="140.21" fill="#192D36" font-family="Libertinus Serif" font-size="18" text-anchor="middle">2 chords</text>
+<path d="M 325,102 L 187,102" stroke="#B9CFCC" stroke-width="1.5" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 325,102 A 69 69 0 0 0 187,102" stroke="#00645F" stroke-width="2.4" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 325,102 L 304.79,53.21 L 256,33 L 207.21,53.21 L 187,102" stroke="#A24423" stroke-width="2.1" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="325" cy="102" r="3.7" stroke="#FFFFFF" stroke-width="1.5" fill="#192D36" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="304.79" cy="53.21" r="3.7" stroke="#FFFFFF" stroke-width="1.5" fill="#192D36" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="256" cy="33" r="3.7" stroke="#FFFFFF" stroke-width="1.5" fill="#192D36" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="207.21" cy="53.21" r="3.7" stroke="#FFFFFF" stroke-width="1.5" fill="#192D36" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="187" cy="102" r="3.7" stroke="#FFFFFF" stroke-width="1.5" fill="#192D36" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="256" y="140.21" fill="#192D36" font-family="Libertinus Serif" font-size="18" text-anchor="middle">4 chords</text>
+<path d="M 495,102 L 357,102" stroke="#B9CFCC" stroke-width="1.5" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 495,102 A 69 69 0 0 0 357,102" stroke="#00645F" stroke-width="2.4" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 495,102 L 489.748,75.595 L 474.79,53.21 L 452.405,38.252 L 426,33 L 399.595,38.252 L 377.21,53.21 L 362.252,75.595 L 357,102" stroke="#A24423" stroke-width="2.1" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="495" cy="102" r="3.7" stroke="#FFFFFF" stroke-width="1.5" fill="#192D36" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="489.748" cy="75.595" r="3.7" stroke="#FFFFFF" stroke-width="1.5" fill="#192D36" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="474.79" cy="53.21" r="3.7" stroke="#FFFFFF" stroke-width="1.5" fill="#192D36" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="452.405" cy="38.252" r="3.7" stroke="#FFFFFF" stroke-width="1.5" fill="#192D36" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="426" cy="33" r="3.7" stroke="#FFFFFF" stroke-width="1.5" fill="#192D36" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="399.595" cy="38.252" r="3.7" stroke="#FFFFFF" stroke-width="1.5" fill="#192D36" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="377.21" cy="53.21" r="3.7" stroke="#FFFFFF" stroke-width="1.5" fill="#192D36" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="362.252" cy="75.595" r="3.7" stroke="#FFFFFF" stroke-width="1.5" fill="#192D36" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="357" cy="102" r="3.7" stroke="#FFFFFF" stroke-width="1.5" fill="#192D36" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="426" y="140.21" fill="#192D36" font-family="Libertinus Serif" font-size="18" text-anchor="middle">8 chords</text>
+</svg>

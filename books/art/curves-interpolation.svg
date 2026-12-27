@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="467" height="184" viewBox="0 0 467 184">
+<path d="M 54,132 L 405,45" stroke="#486069" stroke-width="2.3" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 140.307,104.426 L 143.193,116.074" stroke="#486069" stroke-width="1.6" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 228.057,82.676 L 230.943,94.324" stroke="#486069" stroke-width="1.6" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 315.807,60.926 L 318.693,72.574" stroke="#486069" stroke-width="1.6" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 54,132 L 141.75,110.25" stroke="#00645F" stroke-width="3.4" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="54" cy="132" r="3.8" stroke="none" stroke-width="1.5" fill="#192D36" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="405" cy="45" r="3.8" stroke="none" stroke-width="1.5" fill="#192D36" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="54" y="161.865" fill="#192D36" font-family="Libertinus Serif" font-size="17" text-anchor="middle">A = (−1, 1)</text>
+<text x="405" y="28.865" fill="#192D36" font-family="Libertinus Serif" font-size="17" text-anchor="middle">B = (5, 3)</text>
+<circle cx="141.75" cy="110.25" r="5" stroke="#FFFFFF" stroke-width="1.5" fill="#A24423" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="141.75" y="90.46" fill="#A24423" font-family="Libertinus Serif" font-size="18" text-anchor="middle">Q = (½, 1½)</text>
+<text x="273.375" y="115.49" fill="#486069" font-family="Libertinus Serif" font-size="17" text-anchor="middle">three quarters</text>
+</svg>

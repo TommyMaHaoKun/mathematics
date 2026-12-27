@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="530" height="197" viewBox="0 0 530 197" font-family="Arial, sans-serif" text-anchor="middle" stroke-linecap="round" stroke-linejoin="round">
+<text x="130" y="44" text-anchor="middle" fill="#192D36" font-size="23" font-family="Times New Roman, serif" font-style="italic">S</text>
+<text x="400" y="44" text-anchor="middle" fill="#192D36" font-size="23" font-family="Times New Roman, serif" font-style="italic">1</text>
+<text x="130" y="167" text-anchor="middle" fill="#192D36" font-size="23" font-family="Times New Roman, serif" font-style="italic">G</text>
+<text x="400" y="167" text-anchor="middle" fill="#192D36" font-size="23" font-family="Times New Roman, serif" font-style="italic">Ω</text>
+<path d="M155 37 L 373.1 37" fill="none" stroke="#00645F" stroke-width="2"/>
+<path d="M366 41.14 L375 37 L366 32.86 Z" fill="#00645F" stroke="#00645F" stroke-width="1"/>
+<text x="265" y="23" text-anchor="middle" fill="#00645F" font-size="17">unique</text>
+<path d="M155 160 L 373.1 160" fill="none" stroke="#295D8F" stroke-width="2" stroke-dasharray="6 5"/>
+<path d="M366 164.14 L375 160 L366 155.86 Z" fill="#295D8F" stroke="#295D8F" stroke-width="1"/>
+<text x="265" y="145" text-anchor="middle" fill="#295D8F" font-size="22" font-family="Times New Roman, serif" font-style="italic">χ<tspan dy="5.06" font-size="16.06">S</tspan><tspan dy="-5.06" font-size="1"> </tspan></text>
+<path d="M130 59 L 130 136.1" fill="none" stroke="#A24423" stroke-width="2"/>
+<path d="M125.86 129 L130 138 L134.14 129 Z" fill="#A24423" stroke="#A24423" stroke-width="1"/>
+<text x="109" y="105" text-anchor="middle" fill="#A24423" font-size="21" font-family="Times New Roman, serif" font-style="italic">m</text>
+<path d="M400 59 L 400 136.1" fill="none" stroke="#A24423" stroke-width="2"/>
+<path d="M395.86 129 L400 138 L404.14 129 Z" fill="#A24423" stroke="#A24423" stroke-width="1"/>
+<text x="445" y="105" text-anchor="middle" fill="#A24423" font-size="17">true</text>
+<path d="M130 59 L152 59 L152 37" fill="none" stroke="#486069" stroke-width="1.6"/>
+</svg>

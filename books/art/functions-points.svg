@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="552" height="298" viewBox="0 0 552 298">
+<g stroke-linejoin="round" stroke-linecap="round" font-family="Arial, sans-serif" font-size="21" fill="#16343e">
+<line x1="55" y1="268" x2="55" y2="31" stroke="#c4d4d6" stroke-width="1.2" />
+<line x1="169.25" y1="268" x2="169.25" y2="31" stroke="#c4d4d6" stroke-width="1.2" />
+<line x1="283.5" y1="268" x2="283.5" y2="31" stroke="#c4d4d6" stroke-width="1.2" />
+<line x1="397.75" y1="268" x2="397.75" y2="31" stroke="#c4d4d6" stroke-width="1.2" />
+<line x1="512" y1="268" x2="512" y2="31" stroke="#c4d4d6" stroke-width="1.2" />
+<line x1="55" y1="268" x2="512" y2="268" stroke="#c4d4d6" stroke-width="1.2" />
+<line x1="55" y1="208.75" x2="512" y2="208.75" stroke="#c4d4d6" stroke-width="1.2" />
+<line x1="55" y1="149.5" x2="512" y2="149.5" stroke="#c4d4d6" stroke-width="1.2" />
+<line x1="55" y1="90.25" x2="512" y2="90.25" stroke="#c4d4d6" stroke-width="1.2" />
+<line x1="55" y1="31" x2="512" y2="31" stroke="#c4d4d6" stroke-width="1.2" />
+<line x1="52" y1="268" x2="525" y2="268" stroke="#16343e" stroke-width="2" />
+<path d="M517.76,271.41 525,268 517.76,264.59" fill="none" stroke="#16343e" stroke-width="2" />
+<line x1="55" y1="271" x2="55" y2="18" stroke="#16343e" stroke-width="2" />
+<path d="M58.41,25.24 55,18 51.59,25.24" fill="none" stroke="#16343e" stroke-width="2" />
+<line x1="55" y1="264" x2="55" y2="272" stroke="#627980" stroke-width="1.5" />
+<text x="169.25" y="292" font-size="18" fill="#627980" text-anchor="middle" >1</text>
+<line x1="169.25" y1="264" x2="169.25" y2="272" stroke="#627980" stroke-width="1.5" />
+<text x="283.5" y="292" font-size="18" fill="#627980" text-anchor="middle" >2</text>
+<line x1="283.5" y1="264" x2="283.5" y2="272" stroke="#627980" stroke-width="1.5" />
+<text x="397.75" y="292" font-size="18" fill="#627980" text-anchor="middle" >3</text>
+<line x1="397.75" y1="264" x2="397.75" y2="272" stroke="#627980" stroke-width="1.5" />
+<text x="512" y="292" font-size="18" fill="#627980" text-anchor="middle" >4</text>
+<line x1="512" y1="264" x2="512" y2="272" stroke="#627980" stroke-width="1.5" />
+<line x1="51" y1="268" x2="59" y2="268" stroke="#627980" stroke-width="1.5" />
+<text x="46" y="215.05" font-size="18" fill="#627980" text-anchor="end" >60</text>
+<line x1="51" y1="208.75" x2="59" y2="208.75" stroke="#627980" stroke-width="1.5" />
+<text x="46" y="155.8" font-size="18" fill="#627980" text-anchor="end" >120</text>
+<line x1="51" y1="149.5" x2="59" y2="149.5" stroke="#627980" stroke-width="1.5" />
+<text x="46" y="96.55" font-size="18" fill="#627980" text-anchor="end" >180</text>
+<line x1="51" y1="90.25" x2="59" y2="90.25" stroke="#627980" stroke-width="1.5" />
+<text x="46" y="37.3" font-size="18" fill="#627980" text-anchor="end" >240</text>
+<line x1="51" y1="31" x2="59" y2="31" stroke="#627980" stroke-width="1.5" />
+<text x="47" y="291" font-size="18" fill="#627980" text-anchor="end" >0</text>
+<text x="536" y="274" font-size="20" fill="#16343e" text-anchor="middle" >n</text>
+<text x="69" y="22" font-size="20" fill="#16343e" text-anchor="start" >points</text>
+<line x1="55" y1="223.5625" x2="512" y2="164.3125" stroke="#b04a27" stroke-width="2.4" stroke-dasharray="7 6"/>
+<circle cx="55" cy="253.1875" r="5.5" fill="#00675f" stroke="#00675f" stroke-width="2"/>
+<rect x="49.2" y="217.7625" width="11.6" height="11.6" fill="#b04a27"/>
+<circle cx="169.25" cy="238.375" r="5.5" fill="#00675f" stroke="#00675f" stroke-width="2"/>
+<rect x="163.45" y="202.95" width="11.6" height="11.6" fill="#b04a27"/>
+<circle cx="283.5" cy="208.75" r="5.5" fill="#00675f" stroke="#00675f" stroke-width="2"/>
+<rect x="277.7" y="188.1375" width="11.6" height="11.6" fill="#b04a27"/>
+<circle cx="397.75" cy="149.5" r="5.5" fill="#00675f" stroke="#00675f" stroke-width="2"/>
+<rect x="391.95" y="173.325" width="11.6" height="11.6" fill="#b04a27"/>
+<circle cx="512" cy="31" r="5.5" fill="#00675f" stroke="#00675f" stroke-width="2"/>
+<rect x="506.2" y="158.5125" width="11.6" height="11.6" fill="#b04a27"/>
+<text x="260.5" y="174.9375" font-size="21" fill="#b04a27" text-anchor="start" >A</text>
+<text x="397.75" y="132.5" font-size="21" fill="#00675f" text-anchor="middle" >B</text>
+
+</g>
+</svg>

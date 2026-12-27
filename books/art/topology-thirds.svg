@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 244" font-family="Arial, sans-serif" font-size="20" stroke-linecap="round" stroke-linejoin="round">
+<text x="18" y="30" text-anchor="middle" fill="#526873" font-size="20" >0</text>
+<path d="M54 24 L546 24" stroke="#076b68" stroke-width="6" fill="none" />
+<path d="M54 30 L54 71" stroke="#bed0d2" stroke-width="1.6" fill="none" stroke-dasharray="3 4"/><path d="M546 30 L546 71" stroke="#bed0d2" stroke-width="1.6" fill="none" stroke-dasharray="3 4"/>
+
+
+<text x="18" y="84" text-anchor="middle" fill="#526873" font-size="20" >1</text>
+<path d="M54 78 L218 78" stroke="#076b68" stroke-width="6" fill="none" />
+<path d="M54 84 L54 125" stroke="#bed0d2" stroke-width="1.6" fill="none" stroke-dasharray="3 4"/><path d="M218 84 L218 125" stroke="#bed0d2" stroke-width="1.6" fill="none" stroke-dasharray="3 4"/>
+<text x="136" y="66" text-anchor="middle" fill="#076b68" font-size="19" >0</text>
+
+<path d="M382 78 L546 78" stroke="#ab4727" stroke-width="6" fill="none" />
+<path d="M382 84 L382 125" stroke="#bed0d2" stroke-width="1.6" fill="none" stroke-dasharray="3 4"/><path d="M546 84 L546 125" stroke="#bed0d2" stroke-width="1.6" fill="none" stroke-dasharray="3 4"/>
+<text x="464" y="66" text-anchor="middle" fill="#ab4727" font-size="19" >1</text>
+
+<text x="18" y="138" text-anchor="middle" fill="#526873" font-size="20" >2</text>
+<path d="M54 132 L108.67 132" stroke="#076b68" stroke-width="6" fill="none" />
+<path d="M54 138 L54 179" stroke="#bed0d2" stroke-width="1.6" fill="none" stroke-dasharray="3 4"/><path d="M108.67 138 L108.67 179" stroke="#bed0d2" stroke-width="1.6" fill="none" stroke-dasharray="3 4"/>
+
+<text x="81.33" y="120" text-anchor="middle" fill="#076b68" font-size="18" >00</text>
+<path d="M163.33 132 L218 132" stroke="#076b68" stroke-width="6" fill="none" />
+<path d="M163.33 138 L163.33 179" stroke="#bed0d2" stroke-width="1.6" fill="none" stroke-dasharray="3 4"/><path d="M218 138 L218 179" stroke="#bed0d2" stroke-width="1.6" fill="none" stroke-dasharray="3 4"/>
+
+<text x="190.67" y="120" text-anchor="middle" fill="#076b68" font-size="18" >01</text>
+<path d="M382 132 L436.67 132" stroke="#ab4727" stroke-width="6" fill="none" />
+<path d="M382 138 L382 179" stroke="#bed0d2" stroke-width="1.6" fill="none" stroke-dasharray="3 4"/><path d="M436.67 138 L436.67 179" stroke="#bed0d2" stroke-width="1.6" fill="none" stroke-dasharray="3 4"/>
+
+<text x="409.33" y="120" text-anchor="middle" fill="#ab4727" font-size="18" >10</text>
+<path d="M491.33 132 L546 132" stroke="#076b68" stroke-width="6" fill="none" />
+<path d="M491.33 138 L491.33 179" stroke="#bed0d2" stroke-width="1.6" fill="none" stroke-dasharray="3 4"/><path d="M546 138 L546 179" stroke="#bed0d2" stroke-width="1.6" fill="none" stroke-dasharray="3 4"/>
+
+<text x="518.67" y="120" text-anchor="middle" fill="#076b68" font-size="18" >11</text>
+<text x="18" y="192" text-anchor="middle" fill="#526873" font-size="20" >3</text>
+<path d="M54 186 L72.22 186" stroke="#076b68" stroke-width="6" fill="none" />
+
+
+
+<path d="M90.44 186 L108.67 186" stroke="#076b68" stroke-width="6" fill="none" />
+
+
+
+<path d="M163.33 186 L181.56 186" stroke="#076b68" stroke-width="6" fill="none" />
+
+
+
+<path d="M199.78 186 L218 186" stroke="#076b68" stroke-width="6" fill="none" />
+
+
+
+<path d="M382 186 L400.22 186" stroke="#ab4727" stroke-width="6" fill="none" />
+
+
+
+<path d="M418.44 186 L436.67 186" stroke="#076b68" stroke-width="6" fill="none" />
+
+
+
+<path d="M491.33 186 L509.56 186" stroke="#076b68" stroke-width="6" fill="none" />
+
+
+
+<path d="M527.78 186 L546 186" stroke="#076b68" stroke-width="6" fill="none" />
+
+
+
+<text x="54" y="225" text-anchor="middle" fill="#526873" font-size="20" >0</text>
+<text x="218" y="225" text-anchor="middle" fill="#526873" font-size="20" >⅓</text>
+<text x="382" y="225" text-anchor="middle" fill="#526873" font-size="20" >⅔</text>
+<text x="546" y="225" text-anchor="middle" fill="#526873" font-size="20" >1</text>
+<text x="391.11" y="173" text-anchor="middle" fill="#ab4727" font-size="18" >100</text>
+</svg>

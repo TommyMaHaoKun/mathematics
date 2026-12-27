@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 363" font-family="Arial, sans-serif" font-size="20" stroke-linecap="round" stroke-linejoin="round">
+<g transform="translate(207 205)" >
+<ellipse cx="0" cy="-99.3" rx="90.04" ry="90.04" stroke="#076b68" stroke-width="2.1" fill="#48ad9c" fill-opacity=".18"/>
+<ellipse cx="86" cy="49.65" rx="90.04" ry="90.04" stroke="#076b68" stroke-width="2.1" fill="#48ad9c" fill-opacity=".18"/>
+<ellipse cx="-86" cy="49.65" rx="90.04" ry="90.04" stroke="#076b68" stroke-width="2.1" fill="#48ad9c" fill-opacity=".18"/>
+<path d="M0 -99.3 L86 49.65 L-86 49.65 Z" stroke="#193640" stroke-width="2.2" fill="none" />
+<ellipse cx="0" cy="-99.3" rx="5.1" ry="5.1" stroke="#ffffff" stroke-width="1.5" fill="#193640" />
+<ellipse cx="86" cy="49.65" rx="5.1" ry="5.1" stroke="#ffffff" stroke-width="1.5" fill="#193640" />
+<ellipse cx="-86" cy="49.65" rx="5.1" ry="5.1" stroke="#ffffff" stroke-width="1.5" fill="#193640" />
+<path d="M0 0 L29.15 49.65" stroke="#ab4727" stroke-width="2" fill="none" stroke-dasharray="6 6"/>
+<path d="M60.08 102.35 L33.09 56.38" stroke="#ab4727" stroke-width="3.5" fill="none" /><path d="M29.15 49.65 L30.55 63.9 L34.28 58.4 L40.9 57.83 Z" stroke="#ab4727" stroke-width="1" fill="#ab4727" />
+<ellipse cx="29.15" cy="49.65" rx="5.6" ry="5.6" stroke="#ffffff" stroke-width="1.5" fill="#38538a" />
+<ellipse cx="60.08" cy="102.35" rx="5.6" ry="5.6" stroke="#ffffff" stroke-width="1.5" fill="#ab4727" />
+<ellipse cx="0" cy="0" rx="3.6" ry="3.6" stroke="#ffffff" stroke-width="1.5" fill="#193640" />
+</g>
+<g transform="translate(402 92)" >
+<ellipse cx="0" cy="0" rx="3.6" ry="3.6" stroke="#ffffff" stroke-width="1.5" fill="#193640" />
+<text x="18" y="7" text-anchor="start" fill="#193640" font-size="19" >center g</text>
+<ellipse cx="0" cy="58" rx="5.6" ry="5.6" stroke="#ffffff" stroke-width="1.5" fill="#ab4727" />
+<text x="18" y="65" text-anchor="start" fill="#ab4727" font-size="19" >position x</text>
+<ellipse cx="0" cy="114" rx="5.6" ry="5.6" stroke="#ffffff" stroke-width="1.5" fill="#38538a" />
+<text x="18" y="121" text-anchor="start" fill="#38538a" font-size="19" >target y</text>
+<path d="M-6 168 L6 168" stroke="#193640" stroke-width="2.2" fill="none" />
+<text x="18" y="175" text-anchor="start" fill="#193640" font-size="19" >triangle edge</text>
+</g>
+</svg>

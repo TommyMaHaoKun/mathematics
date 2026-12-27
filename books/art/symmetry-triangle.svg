@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 541 215" fill="none" stroke-linejoin="round" stroke-linecap="round" font-family="sans-serif">
+<g transform="translate(138 113)"><polygon points="0,-90 77.94,45 -77.94,45" fill="#e5f3f0" stroke="#0b6763" stroke-width="2.8"/>
+<line x1="24.499" y1="-47.564" x2="53.441" y2="2.564" stroke="#a94527" stroke-width="4"/>
+<polygon points="53.44053901383475,2.5644440193442577 40.55344424713911,-5.111674040860768 53.236754178924016,-12.434171641477924" fill="#a94527" stroke="#a94527" stroke-width="1"/>
+<line x1="28.94" y1="45" x2="-28.94" y2="45" stroke="#a94527" stroke-width="4"/>
+<polygon points="-28.939999999999998,45 -15.84883238531373,37.67734129675639 -15.848832385313727,52.322658703243604" fill="#a94527" stroke="#a94527" stroke-width="1"/>
+<line x1="-53.441" y1="2.564" x2="-24.499" y2="-47.564" stroke="#a94527" stroke-width="4"/>
+<polygon points="-24.49946098616525,-47.56444401934426 -24.703245821075985,-32.565828358522076 -37.38655575286089,-39.88832595913923" fill="#a94527" stroke="#a94527" stroke-width="1"/>
+<text x="0" y="90" text-anchor="middle" font-size="20" font-weight="700" fill="#47676d">Clockwise rim</text></g>
+<g transform="translate(402 113)"><polygon points="0,-90 77.94,45 -77.94,45" fill="#e5f3f0" stroke="#0b6763" stroke-width="2.8"/>
+<circle cx="0" cy="-90" r="10" fill="#a94527" stroke="#a94527" stroke-width="1"/>
+<line x1="0" y1="-111" x2="0" y2="61" stroke="#47676d" stroke-width="2" stroke-dasharray="7 5"/>
+<text x="0" y="90" text-anchor="middle" font-size="20" font-weight="700" fill="#47676d">One marked corner</text></g>
+</svg>

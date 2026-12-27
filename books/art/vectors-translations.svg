@@ -1,0 +1,45 @@
+<svg viewBox="0 0 550 232" xmlns="http://www.w3.org/2000/svg" font-family="Arial, sans-serif" font-size="19" fill="#152e36">
+<defs><marker id="at" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto"><path d="M0,0L7,3.5L0,7L1.8,3.5Z" fill="#08655f"/></marker><marker id="ar" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto"><path d="M0,0L7,3.5L0,7L1.8,3.5Z" fill="#a04429"/></marker><marker id="am" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto"><path d="M0,0L7,3.5L0,7L1.8,3.5Z" fill="#607179"/></marker><marker id="ai" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto"><path d="M0,0L7,3.5L0,7L1.8,3.5Z" fill="#152e36"/></marker></defs>
+<line x1="50" y1="15" x2="50" y2="213" stroke="#cfdcde" stroke-width="1"></line>
+<line x1="83" y1="15" x2="83" y2="213" stroke="#cfdcde" stroke-width="1"></line>
+<line x1="116" y1="15" x2="116" y2="213" stroke="#cfdcde" stroke-width="1"></line>
+<line x1="149" y1="15" x2="149" y2="213" stroke="#cfdcde" stroke-width="1"></line>
+<line x1="182" y1="15" x2="182" y2="213" stroke="#cfdcde" stroke-width="1"></line>
+<line x1="215" y1="15" x2="215" y2="213" stroke="#cfdcde" stroke-width="1"></line>
+<line x1="248" y1="15" x2="248" y2="213" stroke="#cfdcde" stroke-width="1"></line>
+<line x1="281" y1="15" x2="281" y2="213" stroke="#cfdcde" stroke-width="1"></line>
+<line x1="314" y1="15" x2="314" y2="213" stroke="#cfdcde" stroke-width="1"></line>
+<line x1="347" y1="15" x2="347" y2="213" stroke="#cfdcde" stroke-width="1"></line>
+<line x1="380" y1="15" x2="380" y2="213" stroke="#cfdcde" stroke-width="1"></line>
+<line x1="413" y1="15" x2="413" y2="213" stroke="#cfdcde" stroke-width="1"></line>
+<line x1="446" y1="15" x2="446" y2="213" stroke="#cfdcde" stroke-width="1"></line>
+<line x1="479" y1="15" x2="479" y2="213" stroke="#cfdcde" stroke-width="1"></line>
+<line x1="512" y1="15" x2="512" y2="213" stroke="#cfdcde" stroke-width="1"></line>
+<line x1="545" y1="15" x2="545" y2="213" stroke="#cfdcde" stroke-width="1"></line>
+<line x1="50" y1="15" x2="545" y2="15" stroke="#cfdcde" stroke-width="1"></line>
+<line x1="50" y1="48" x2="545" y2="48" stroke="#cfdcde" stroke-width="1"></line>
+<line x1="50" y1="81" x2="545" y2="81" stroke="#cfdcde" stroke-width="1"></line>
+<line x1="50" y1="114" x2="545" y2="114" stroke="#cfdcde" stroke-width="1"></line>
+<line x1="50" y1="147" x2="545" y2="147" stroke="#cfdcde" stroke-width="1"></line>
+<line x1="50" y1="180" x2="545" y2="180" stroke="#cfdcde" stroke-width="1"></line>
+<line x1="50" y1="213" x2="545" y2="213" stroke="#cfdcde" stroke-width="1"></line>
+<line x1="83" y1="180" x2="215" y2="114" stroke="#08655f" stroke-width="3" marker-end="url(#at)"></line>
+<line x1="314" y1="114" x2="446" y2="48" stroke="#08655f" stroke-width="3" marker-end="url(#at)"></line>
+<line x1="446" y1="180" x2="314" y2="180" stroke="#a04429" stroke-width="3" marker-end="url(#ar)"></line>
+<circle cx="83" cy="180" r="3.5" fill="#152e36"></circle>
+<text x="70" y="203" text-anchor="middle" font-size="19" fill="#152e36">A</text>
+<circle cx="215" cy="114" r="3.5" fill="#152e36"></circle>
+<text x="232" y="110" text-anchor="middle" font-size="19" fill="#152e36">B</text>
+<circle cx="314" cy="114" r="3.5" fill="#152e36"></circle>
+<text x="297" y="117" text-anchor="middle" font-size="19" fill="#152e36">C</text>
+<circle cx="446" cy="48" r="3.5" fill="#152e36"></circle>
+<text x="462" y="44" text-anchor="middle" font-size="19" fill="#152e36">D</text>
+<circle cx="446" cy="180" r="3.5" fill="#152e36"></circle>
+<text x="461" y="201" text-anchor="middle" font-size="19" fill="#152e36">E</text>
+<circle cx="314" cy="180" r="3.5" fill="#152e36"></circle>
+<text x="302" y="201" text-anchor="middle" font-size="19" fill="#152e36">F</text>
+<line x1="83" y1="180" x2="215" y2="180" stroke="#607179" stroke-width="1.8" stroke-dasharray="5 4"></line>
+<line x1="215" y1="180" x2="215" y2="114" stroke="#607179" stroke-width="1.8" stroke-dasharray="5 4"></line>
+<text x="145" y="203" text-anchor="middle" font-size="19" fill="#152e36">4</text>
+<text x="231" y="154" text-anchor="middle" font-size="19" fill="#152e36">2</text>
+</svg>

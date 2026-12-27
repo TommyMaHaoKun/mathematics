@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 244" stroke-linecap="round" stroke-linejoin="round">
+<title>Two generic points of the union of the axes. Each specializes to closed points on its own component. The origin is common to both.</title>
+<rect x="90" y="7" width="110" height="55" rx="21" stroke="#00645F" fill="#DBF0EC" stroke-width="2"/>
+<text x="145" y="42" fill="#00645F" font-family="Libertinus Serif" font-size="25" text-anchor="middle">(y)</text>
+<path d="M130 69L68.4217 144.573" stroke="#476270" fill="none" stroke-width="1.9"/>
+<path d="M64 150L73.5727 144.901L67.0607 139.595Z" stroke="#476270" fill="#476270" stroke-width="1"/>
+<path d="M149.167 69L165.955 143.173" stroke="#476270" fill="none" stroke-width="1.9"/>
+<path d="M167.5 150L169.389 139.32L161.196 141.174Z" stroke="#476270" fill="#476270" stroke-width="1"/>
+<path d="M170.833 69L278.799 145.938" stroke="#476270" fill="none" stroke-width="1.9"/>
+<path d="M284.5 150L278.794 140.776L273.919 147.617Z" stroke="#476270" fill="#476270" stroke-width="1"/>
+<rect x="400" y="7" width="110" height="55" rx="21" stroke="#00645F" fill="#DBF0EC" stroke-width="2"/>
+<text x="455" y="42" fill="#00645F" font-family="Libertinus Serif" font-size="25" text-anchor="middle">(x)</text>
+<path d="M429.167 69L321.201 145.938" stroke="#476270" fill="none" stroke-width="1.9"/>
+<path d="M315.5 150L326.081 147.617L321.206 140.776Z" stroke="#476270" fill="#476270" stroke-width="1"/>
+<path d="M450.833 69L434.045 143.173" stroke="#476270" fill="none" stroke-width="1.9"/>
+<path d="M432.5 150L438.804 141.174L430.611 139.32Z" stroke="#476270" fill="#476270" stroke-width="1"/>
+<path d="M470 69L531.578 144.573" stroke="#476270" fill="none" stroke-width="1.9"/>
+<path d="M536 150L532.939 139.595L526.427 144.901Z" stroke="#476270" fill="#476270" stroke-width="1"/>
+<circle cx="55" cy="166" r="7" fill="#00645F" stroke="none" stroke-width="1.5"/>
+<text x="55" y="205" fill="#1A3540" font-family="Libertinus Serif" font-size="23" text-anchor="middle">(−1, 0)</text>
+<circle cx="170" cy="166" r="7" fill="#00645F" stroke="none" stroke-width="1.5"/>
+<text x="170" y="205" fill="#1A3540" font-family="Libertinus Serif" font-size="23" text-anchor="middle">(1, 0)</text>
+<circle cx="300" cy="166" r="7" fill="#A6401D" stroke="none" stroke-width="1.5"/>
+<text x="300" y="205" fill="#1A3540" font-family="Libertinus Serif" font-size="23" text-anchor="middle">(0, 0)</text>
+<circle cx="430" cy="166" r="7" fill="#00645F" stroke="none" stroke-width="1.5"/>
+<text x="430" y="205" fill="#1A3540" font-family="Libertinus Serif" font-size="23" text-anchor="middle">(0, 1)</text>
+<circle cx="545" cy="166" r="7" fill="#00645F" stroke="none" stroke-width="1.5"/>
+<text x="545" y="205" fill="#1A3540" font-family="Libertinus Serif" font-size="23" text-anchor="middle">(0, −1)</text>
+<text x="300" y="238" fill="#476270" font-family="Libertinus Serif" font-size="21" text-anchor="middle">closed points</text>
+</svg>

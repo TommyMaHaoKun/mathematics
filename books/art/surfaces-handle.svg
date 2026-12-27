@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 245" font-family="Arial, sans-serif" font-size="20" stroke-linecap="round" stroke-linejoin="round">
+<defs><radialGradient id="ball" cx="30%" cy="25%" r="85%"><stop stop-color="#f0f7f4"/><stop offset="1" stop-color="#a0cfca"/></radialGradient><linearGradient id="bridge" x1="0" y1="0" x2="0.7" y2="1"><stop stop-color="#c6e4e2"/><stop offset=".5" stop-color="#6ba8a2"/><stop offset="1" stop-color="#267a74"/></linearGradient></defs>
+<g transform="translate(96 127)" >
+<ellipse cx="0" cy="0" rx="78" ry="78" stroke="#076b68" stroke-width="2.7" fill="url(#ball)" />
+
+
+<text x="0" y="109" text-anchor="middle" fill="#193640" font-size="20" >sphere</text>
+</g>
+<g transform="translate(297 127)" >
+<ellipse cx="0" cy="0" rx="78" ry="78" stroke="#076b68" stroke-width="2.7" fill="url(#ball)" />
+<ellipse cx="-41" cy="-34" rx="17.5" ry="12" stroke="#ab4727" stroke-width="2.4" fill="#ffffff" />
+<ellipse cx="41" cy="-34" rx="17.5" ry="12" stroke="#ab4727" stroke-width="2.4" fill="#ffffff" />
+
+<text x="0" y="109" text-anchor="middle" fill="#193640" font-size="20" >two openings</text>
+</g>
+<g transform="translate(498 127)" >
+<ellipse cx="0" cy="0" rx="78" ry="78" stroke="#076b68" stroke-width="2.7" fill="url(#ball)" />
+<ellipse cx="-41" cy="-34" rx="17.5" ry="12" stroke="#ab4727" stroke-width="2.4" fill="#ffffff" />
+<ellipse cx="41" cy="-34" rx="17.5" ry="12" stroke="#ab4727" stroke-width="2.4" fill="#ffffff" />
+<path d="M-58.5 -34 L-58.5 -49 A58.5 58.5 0 0 1 58.5 -49 L58.5 -34 A17.5 12 0 0 1 23.5 -34 L23.5 -49 A23.5 23.5 0 0 0 -23.5 -49 L-23.5 -34 A17.5 12 0 0 1 -58.5 -34 Z" stroke="#076b68" stroke-width="2.5" fill="url(#bridge)" />
+<path d="M-58.5 -34 a17.5 12 0 0 0 35 0" stroke="#ab4727" stroke-width="2.5" fill="none" />
+<path d="M23.5 -34 a17.5 12 0 0 0 35 0" stroke="#ab4727" stroke-width="2.5" fill="none" />
+<text x="0" y="109" text-anchor="middle" fill="#193640" font-size="20" >one handle</text>
+</g>
+<path d="M179 127 L204 127" stroke="#526873" stroke-width="2.4" fill="none" /><path d="M210 127 L200 122 L202.2 127 L200 132 Z" stroke="#526873" stroke-width="1" fill="#526873" />
+<path d="M380 127 L405 127" stroke="#526873" stroke-width="2.4" fill="none" /><path d="M411 127 L401 122 L403.2 127 L401 132 Z" stroke="#526873" stroke-width="1" fill="#526873" />
+</svg>

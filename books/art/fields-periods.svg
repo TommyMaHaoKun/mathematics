@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="565" height="264" viewBox="0 0 565 264">
+<g stroke-linejoin="round" stroke-linecap="round" font-family="Arial, sans-serif" font-size="21" fill="#16343e">
+<line x1="247.67032967032966" y1="47" x2="175.8901098901099" y2="93" stroke="#627980" stroke-width="1.9" />
+<line x1="316.57142857142856" y1="47" x2="388.8571428571429" y2="93" stroke="#627980" stroke-width="1.9" />
+<line x1="122.02298850574712" y1="139" x2="89.97701149425288" y2="180" stroke="#627980" stroke-width="1.9" />
+<line x1="157.97701149425288" y1="139" x2="190.02298850574712" y2="180" stroke="#627980" stroke-width="1.9" />
+<line x1="407.28735632183907" y1="139" x2="375.71264367816093" y2="180" stroke="#627980" stroke-width="1.9" />
+<line x1="443.2413793103448" y1="139" x2="475.7586206896552" y2="180" stroke="#627980" stroke-width="1.9" />
+<rect x="237.5" y="6" width="89" height="38" rx="5" fill="#ffffff" stroke="#16343e" stroke-width="1.6"/>
+<text x="282" y="32" font-size="20" fill="#16343e" text-anchor="middle" >−1</text>
+<rect x="85" y="96" width="110" height="40" rx="5" fill="#e1f3ef" stroke="#00675f" stroke-width="1.6"/>
+<text x="140" y="123" font-size="20" fill="#00675f" text-anchor="middle" >A</text>
+<rect x="370" y="96" width="110" height="40" rx="5" fill="#fae9df" stroke="#b04a27" stroke-width="1.6"/>
+<text x="425" y="123" font-size="20" fill="#b04a27" text-anchor="middle" >B</text>
+<rect x="12" y="183" width="120" height="40" rx="5" fill="#e1f3ef" stroke="#00675f" stroke-width="1.6"/>
+<text x="72" y="210" font-size="20" fill="#00675f" text-anchor="middle" >c₁ + c₄</text>
+<rect x="148" y="183" width="120" height="40" rx="5" fill="#e1f3ef" stroke="#00675f" stroke-width="1.6"/>
+<text x="208" y="210" font-size="20" fill="#00675f" text-anchor="middle" >c₂ + c₈</text>
+<rect x="298" y="183" width="120" height="40" rx="5" fill="#fae9df" stroke="#b04a27" stroke-width="1.6"/>
+<text x="358" y="210" font-size="20" fill="#b04a27" text-anchor="middle" >c₃ + c₅</text>
+<rect x="434" y="183" width="120" height="40" rx="5" fill="#fae9df" stroke="#b04a27" stroke-width="1.6"/>
+<text x="494" y="210" font-size="20" fill="#b04a27" text-anchor="middle" >c₆ + c₇</text>
+<text x="72" y="252" font-size="20" fill="#00675f" text-anchor="middle" >C</text>
+<text x="208" y="252" font-size="20" fill="#00675f" text-anchor="middle" >D</text>
+<text x="358" y="252" font-size="20" fill="#b04a27" text-anchor="middle" >E</text>
+<text x="494" y="252" font-size="20" fill="#b04a27" text-anchor="middle" >F</text>
+
+</g>
+</svg>

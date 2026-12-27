@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 215" font-family="Arial, sans-serif" font-size="20" stroke-linecap="round" stroke-linejoin="round">
+<g transform="translate(57 50)" >
+<path d="M0 0 L0 6" stroke="#076b68" stroke-width="4.9" fill="none" />
+<path d="M0 80 L0 86" stroke="#076b68" stroke-width="4.9" fill="none" />
+<path d="M69 0 L69 6" stroke="#076b68" stroke-width="4.9" fill="none" />
+<path d="M69 80 L69 86" stroke="#076b68" stroke-width="4.9" fill="none" />
+<g transform="translate(0 6)" >
+<path d="M0 0 L0 74" stroke="#076b68" stroke-width="4.9" fill="none" />
+<path d="M69 0 L69 74" stroke="#076b68" stroke-width="4.9" fill="none" />
+</g>
+<text x="34" y="150" text-anchor="middle" fill="#193640" font-size="23" >I</text>
+</g>
+<g transform="translate(191 50)" >
+<path d="M0 0 L0 6" stroke="#076b68" stroke-width="4.9" fill="none" />
+<path d="M0 80 L0 86" stroke="#076b68" stroke-width="4.9" fill="none" />
+<path d="M69 0 L69 6" stroke="#076b68" stroke-width="4.9" fill="none" />
+<path d="M69 80 L69 86" stroke="#076b68" stroke-width="4.9" fill="none" />
+<g transform="translate(0 6)" >
+<path d="M0 0 C0 38.48 69 38.48 69 0" stroke="#ab4727" stroke-width="4.9" fill="none" />
+<path d="M0 74 C0 35.52 69 35.52 69 74" stroke="#ab4727" stroke-width="4.9" fill="none" />
+</g>
+<text x="34" y="150" text-anchor="middle" fill="#193640" font-size="23" >E</text>
+</g>
+<g transform="translate(339 18)" >
+<path d="M0 0 L0 6" stroke="#076b68" stroke-width="4.9" fill="none" />
+<path d="M0 130 L0 136" stroke="#076b68" stroke-width="4.9" fill="none" />
+<path d="M68 0 L68 6" stroke="#076b68" stroke-width="4.9" fill="none" />
+<path d="M68 130 L68 136" stroke="#076b68" stroke-width="4.9" fill="none" />
+<g transform="translate(0 6)" >
+<path d="M0 0 C0 32.24 68 32.24 68 0" stroke="#ab4727" stroke-width="4.9" fill="none" />
+<path d="M0 62 C0 29.76 68 29.76 68 62" stroke="#ab4727" stroke-width="4.9" fill="none" />
+</g>
+<path d="M-14 68 L82 68" stroke="#bed0d2" stroke-width="1.6" fill="none" stroke-dasharray="6 6"/>
+<g transform="translate(0 68)" >
+<path d="M0 0 C0 32.24 68 32.24 68 0" stroke="#ab4727" stroke-width="4.9" fill="none" />
+<path d="M0 62 C0 29.76 68 29.76 68 62" stroke="#ab4727" stroke-width="4.9" fill="none" />
+</g>
+<text x="34" y="182" text-anchor="middle" fill="#193640" font-size="22" >E²</text>
+</g>
+<path d="M433 86 L467.2 86" stroke="#526873" stroke-width="2.5" fill="none" /><path d="M475 86 L462 80 L464.86 86 L462 92 Z" stroke="#526873" stroke-width="1" fill="#526873" />
+<g transform="translate(506 38)" >
+<path d="M0 0 L0 6" stroke="#076b68" stroke-width="4.9" fill="none" />
+<path d="M0 104 L0 110" stroke="#076b68" stroke-width="4.9" fill="none" />
+<path d="M69 0 L69 6" stroke="#076b68" stroke-width="4.9" fill="none" />
+<path d="M69 104 L69 110" stroke="#076b68" stroke-width="4.9" fill="none" />
+<g transform="translate(0 6)" >
+<path d="M0 0 C0 50.96 69 50.96 69 0" stroke="#ab4727" stroke-width="4.9" fill="none" />
+<path d="M0 98 C0 47.04 69 47.04 69 98" stroke="#ab4727" stroke-width="4.9" fill="none" />
+</g>
+<text x="34" y="162" text-anchor="middle" fill="#193640" font-size="23" >δ E</text>
+</g>
+</svg>

@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 166" stroke-linecap="round" stroke-linejoin="round">
+<title>Four choices without a ribbon and their four matches with a ribbon.</title>
+<rect x="154" y="8" width="90" height="46" rx="12" stroke="#00645F" fill="#DBF0EC" stroke-width="2"/>
+<text x="199" y="37" fill="#00645F" font-family="Libertinus Serif" font-size="22" text-anchor="middle">∅</text>
+<path d="M199 58L199 100" stroke="#A6401D" fill="none" stroke-width="2.5"/>
+<path d="M199 108L203.62 97L194.38 97Z" stroke="#A6401D" fill="#A6401D" stroke-width="1"/>
+<rect x="154" y="112" width="90" height="46" rx="12" stroke="#A6401D" fill="#FDF0DA" stroke-width="2"/>
+<text x="199" y="141" fill="#A6401D" font-family="Libertinus Serif" font-size="22" text-anchor="middle">{r}</text>
+<rect x="255" y="8" width="90" height="46" rx="12" stroke="#00645F" fill="#DBF0EC" stroke-width="2"/>
+<text x="300" y="37" fill="#00645F" font-family="Libertinus Serif" font-size="22" text-anchor="middle">{b}</text>
+<path d="M300 58L300 100" stroke="#A6401D" fill="none" stroke-width="2.5"/>
+<path d="M300 108L304.62 97L295.38 97Z" stroke="#A6401D" fill="#A6401D" stroke-width="1"/>
+<rect x="255" y="112" width="90" height="46" rx="12" stroke="#A6401D" fill="#FDF0DA" stroke-width="2"/>
+<text x="300" y="141" fill="#A6401D" font-family="Libertinus Serif" font-size="22" text-anchor="middle">{r, b}</text>
+<rect x="356" y="8" width="90" height="46" rx="12" stroke="#00645F" fill="#DBF0EC" stroke-width="2"/>
+<text x="401" y="37" fill="#00645F" font-family="Libertinus Serif" font-size="22" text-anchor="middle">{s}</text>
+<path d="M401 58L401 100" stroke="#A6401D" fill="none" stroke-width="2.5"/>
+<path d="M401 108L405.62 97L396.38 97Z" stroke="#A6401D" fill="#A6401D" stroke-width="1"/>
+<rect x="356" y="112" width="90" height="46" rx="12" stroke="#A6401D" fill="#FDF0DA" stroke-width="2"/>
+<text x="401" y="141" fill="#A6401D" font-family="Libertinus Serif" font-size="22" text-anchor="middle">{r, s}</text>
+<rect x="457" y="8" width="90" height="46" rx="12" stroke="#00645F" fill="#DBF0EC" stroke-width="2"/>
+<text x="502" y="37" fill="#00645F" font-family="Libertinus Serif" font-size="22" text-anchor="middle">{b, s}</text>
+<path d="M502 58L502 100" stroke="#A6401D" fill="none" stroke-width="2.5"/>
+<path d="M502 108L506.62 97L497.38 97Z" stroke="#A6401D" fill="#A6401D" stroke-width="1"/>
+<rect x="457" y="112" width="90" height="46" rx="12" stroke="#A6401D" fill="#FDF0DA" stroke-width="2"/>
+<text x="502" y="141" fill="#A6401D" font-family="Libertinus Serif" font-size="22" text-anchor="middle">{r, b, s}</text>
+<text x="70" y="38" fill="#00645F" font-family="Libertinus Serif" font-size="22" text-anchor="middle">No ribbon</text>
+<text x="70" y="141" fill="#A6401D" font-family="Libertinus Serif" font-size="22" text-anchor="middle">With ribbon</text>
+</svg>

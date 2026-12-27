@@ -1,0 +1,706 @@
+{
+  "counting": {
+    "ages": [
+      4,
+      6
+    ],
+    "pages": 26,
+    "lessons": 10
+  },
+  "comparing-amounts": {
+    "ages": [
+      5,
+      7
+    ],
+    "pages": 24,
+    "lessons": 9
+  },
+  "zero": {
+    "ages": [
+      5,
+      8
+    ],
+    "pages": 24,
+    "lessons": 9
+  },
+  "patterns": {
+    "ages": [
+      5,
+      8
+    ],
+    "pages": 26,
+    "lessons": 10
+  },
+  "shapes": {
+    "ages": [
+      5,
+      8
+    ],
+    "pages": 26,
+    "lessons": 10
+  },
+  "measurement": {
+    "ages": [
+      7,
+      10
+    ],
+    "pages": 30,
+    "lessons": 12
+  },
+  "number-line": {
+    "ages": [
+      7,
+      10
+    ],
+    "pages": 26,
+    "lessons": 10
+  },
+  "sorting-data": {
+    "ages": [
+      6,
+      9
+    ],
+    "pages": 34,
+    "lessons": 13
+  },
+  "addition": {
+    "ages": [
+      6,
+      8
+    ],
+    "pages": 41,
+    "lessons": 12
+  },
+  "subtraction": {
+    "ages": [
+      6,
+      9
+    ],
+    "pages": 46,
+    "lessons": 12
+  },
+  "multiplication": {
+    "ages": [
+      8,
+      10
+    ],
+    "pages": 50,
+    "lessons": 13
+  },
+  "division": {
+    "ages": [
+      8,
+      11
+    ],
+    "pages": 50,
+    "lessons": 13
+  },
+  "fractions": {
+    "ages": [
+      9,
+      12
+    ],
+    "pages": 59,
+    "lessons": 15
+  },
+  "decimals": {
+    "ages": [
+      9,
+      12
+    ],
+    "pages": 54,
+    "lessons": 14
+  },
+  "ratios": {
+    "ages": [
+      10,
+      13
+    ],
+    "pages": 57,
+    "lessons": 14
+  },
+  "percentages": {
+    "ages": [
+      10,
+      13
+    ],
+    "pages": 56,
+    "lessons": 14
+  },
+  "powers": {
+    "ages": [
+      11,
+      14
+    ],
+    "pages": 58,
+    "lessons": 15
+  },
+  "natural-numbers": {
+    "ages": [
+      8,
+      10
+    ],
+    "pages": 31,
+    "lessons": 11
+  },
+  "integers": {
+    "ages": [
+      11,
+      13
+    ],
+    "pages": 36,
+    "lessons": 12
+  },
+  "primes": {
+    "ages": [
+      11,
+      14
+    ],
+    "pages": 44,
+    "lessons": 12
+  },
+  "modular-arithmetic": {
+    "ages": [
+      14,
+      17
+    ],
+    "pages": 46,
+    "lessons": 12
+  },
+  "number-theory": {
+    "ages": [
+      16,
+      19
+    ],
+    "pages": 70,
+    "lessons": 15
+  },
+  "algebraic-number-theory": {
+    "ages": [
+      19,
+      24
+    ],
+    "pages": 74,
+    "lessons": 16
+  },
+  "riemann-hypothesis": {
+    "ages": [
+      20,
+      25
+    ],
+    "pages": 75,
+    "lessons": 18
+  },
+  "equations": {
+    "ages": [
+      12,
+      15
+    ],
+    "pages": 37,
+    "lessons": 13
+  },
+  "functions": {
+    "ages": [
+      13,
+      16
+    ],
+    "pages": 52,
+    "lessons": 15
+  },
+  "polynomials": {
+    "ages": [
+      14,
+      17
+    ],
+    "pages": 52,
+    "lessons": 14
+  },
+  "logarithms": {
+    "ages": [
+      14,
+      17
+    ],
+    "pages": 44,
+    "lessons": 12
+  },
+  "linear-algebra": {
+    "ages": [
+      16,
+      21
+    ],
+    "pages": 93,
+    "lessons": 24
+  },
+  "group-theory": {
+    "ages": [
+      17,
+      22
+    ],
+    "pages": 81,
+    "lessons": 21
+  },
+  "rings": {
+    "ages": [
+      17,
+      22
+    ],
+    "pages": 94,
+    "lessons": 24
+  },
+  "fields": {
+    "ages": [
+      18,
+      23
+    ],
+    "pages": 102,
+    "lessons": 24
+  },
+  "category-theory": {
+    "ages": [
+      18,
+      23
+    ],
+    "pages": 111,
+    "lessons": 22
+  },
+  "euclidean-geometry": {
+    "ages": [
+      12,
+      15
+    ],
+    "pages": 46,
+    "lessons": 12
+  },
+  "triangles": {
+    "ages": [
+      13,
+      16
+    ],
+    "pages": 52,
+    "lessons": 12
+  },
+  "pythagorean-theorem": {
+    "ages": [
+      12,
+      15
+    ],
+    "pages": 49,
+    "lessons": 12
+  },
+  "circles": {
+    "ages": [
+      13,
+      16
+    ],
+    "pages": 60,
+    "lessons": 12
+  },
+  "coordinates": {
+    "ages": [
+      12,
+      15
+    ],
+    "pages": 59,
+    "lessons": 12
+  },
+  "trigonometry": {
+    "ages": [
+      15,
+      18
+    ],
+    "pages": 65,
+    "lessons": 13
+  },
+  "curves": {
+    "ages": [
+      16,
+      20
+    ],
+    "pages": 80,
+    "lessons": 13
+  },
+  "differential-geometry": {
+    "ages": [
+      18,
+      22
+    ],
+    "pages": 104,
+    "lessons": 20
+  },
+  "algebraic-geometry": {
+    "ages": [
+      19,
+      24
+    ],
+    "pages": 94,
+    "lessons": 20
+  },
+  "sequences": {
+    "ages": [
+      13,
+      16
+    ],
+    "pages": 44,
+    "lessons": 12
+  },
+  "calculus": {
+    "ages": [
+      16,
+      19
+    ],
+    "pages": 92,
+    "lessons": 26
+  },
+  "real-analysis": {
+    "ages": [
+      18,
+      22
+    ],
+    "pages": 60,
+    "lessons": 16
+  },
+  "series": {
+    "ages": [
+      17,
+      21
+    ],
+    "pages": 51,
+    "lessons": 14
+  },
+  "fourier-analysis": {
+    "ages": [
+      18,
+      23
+    ],
+    "pages": 62,
+    "lessons": 17
+  },
+  "complex-analysis": {
+    "ages": [
+      18,
+      23
+    ],
+    "pages": 69,
+    "lessons": 19
+  },
+  "measure-theory": {
+    "ages": [
+      19,
+      23
+    ],
+    "pages": 68,
+    "lessons": 18
+  },
+  "functional-analysis": {
+    "ages": [
+      20,
+      24
+    ],
+    "pages": 76,
+    "lessons": 20
+  },
+  "differential-equations": {
+    "ages": [
+      17,
+      20
+    ],
+    "pages": 55,
+    "lessons": 15
+  },
+  "heat-equation": {
+    "ages": [
+      18,
+      21
+    ],
+    "pages": 56,
+    "lessons": 15
+  },
+  "waves": {
+    "ages": [
+      16,
+      19
+    ],
+    "pages": 60,
+    "lessons": 16
+  },
+  "dynamical-systems": {
+    "ages": [
+      17,
+      20
+    ],
+    "pages": 60,
+    "lessons": 16
+  },
+  "fractals": {
+    "ages": [
+      14,
+      17
+    ],
+    "pages": 56,
+    "lessons": 15
+  },
+  "calculus-of-variations": {
+    "ages": [
+      18,
+      22
+    ],
+    "pages": 68,
+    "lessons": 16
+  },
+  "combinatorics": {
+    "ages": [
+      13,
+      16
+    ],
+    "pages": 35,
+    "lessons": 12
+  },
+  "graph-theory": {
+    "ages": [
+      14,
+      17
+    ],
+    "pages": 39,
+    "lessons": 13
+  },
+  "symmetry": {
+    "ages": [
+      12,
+      15
+    ],
+    "pages": 40,
+    "lessons": 12
+  },
+  "order-theory": {
+    "ages": [
+      16,
+      19
+    ],
+    "pages": 39,
+    "lessons": 12
+  },
+  "discrete-geometry": {
+    "ages": [
+      15,
+      18
+    ],
+    "pages": 45,
+    "lessons": 12
+  },
+  "algorithms": {
+    "ages": [
+      14,
+      17
+    ],
+    "pages": 57,
+    "lessons": 13
+  },
+  "probability": {
+    "ages": [
+      12,
+      15
+    ],
+    "pages": 32,
+    "lessons": 12
+  },
+  "distributions": {
+    "ages": [
+      16,
+      19
+    ],
+    "pages": 35,
+    "lessons": 13
+  },
+  "random-walks": {
+    "ages": [
+      16,
+      20
+    ],
+    "pages": 36,
+    "lessons": 13
+  },
+  "limit-theorems": {
+    "ages": [
+      18,
+      22
+    ],
+    "pages": 38,
+    "lessons": 13
+  },
+  "statistics": {
+    "ages": [
+      12,
+      15
+    ],
+    "pages": 36,
+    "lessons": 13
+  },
+  "inference": {
+    "ages": [
+      17,
+      21
+    ],
+    "pages": 42,
+    "lessons": 15
+  },
+  "regression": {
+    "ages": [
+      17,
+      21
+    ],
+    "pages": 45,
+    "lessons": 15
+  },
+  "topology": {
+    "ages": [
+      16,
+      20
+    ],
+    "pages": 50,
+    "lessons": 13
+  },
+  "manifolds": {
+    "ages": [
+      17,
+      21
+    ],
+    "pages": 55,
+    "lessons": 14
+  },
+  "surfaces": {
+    "ages": [
+      14,
+      18
+    ],
+    "pages": 46,
+    "lessons": 12
+  },
+  "knots": {
+    "ages": [
+      15,
+      19
+    ],
+    "pages": 59,
+    "lessons": 13
+  },
+  "algebraic-topology": {
+    "ages": [
+      17,
+      22
+    ],
+    "pages": 82,
+    "lessons": 16
+  },
+  "logic": {
+    "ages": [
+      13,
+      16
+    ],
+    "pages": 32,
+    "lessons": 12
+  },
+  "set-theory": {
+    "ages": [
+      13,
+      17
+    ],
+    "pages": 34,
+    "lessons": 13
+  },
+  "proof": {
+    "ages": [
+      14,
+      18
+    ],
+    "pages": 36,
+    "lessons": 14
+  },
+  "induction": {
+    "ages": [
+      15,
+      18
+    ],
+    "pages": 36,
+    "lessons": 14
+  },
+  "infinity": {
+    "ages": [
+      16,
+      19
+    ],
+    "pages": 36,
+    "lessons": 14
+  },
+  "foundations": {
+    "ages": [
+      18,
+      23
+    ],
+    "pages": 42,
+    "lessons": 16
+  },
+  "numerical-analysis": {
+    "ages": [
+      17,
+      22
+    ],
+    "pages": 40,
+    "lessons": 15
+  },
+  "optimization": {
+    "ages": [
+      17,
+      22
+    ],
+    "pages": 38,
+    "lessons": 14
+  },
+  "game-theory": {
+    "ages": [
+      16,
+      20
+    ],
+    "pages": 38,
+    "lessons": 14
+  },
+  "information-theory": {
+    "ages": [
+      17,
+      22
+    ],
+    "pages": 39,
+    "lessons": 15
+  },
+  "mechanics": {
+    "ages": [
+      16,
+      21
+    ],
+    "pages": 42,
+    "lessons": 16
+  },
+  "mathematical-physics": {
+    "ages": [
+      18,
+      23
+    ],
+    "pages": 49,
+    "lessons": 18
+  },
+  "modeling": {
+    "ages": [
+      15,
+      19
+    ],
+    "pages": 38,
+    "lessons": 14
+  },
+  "vectors": {
+    "ages": [
+      14,
+      18
+    ],
+    "pages": 34,
+    "lessons": 13
+  }
+}

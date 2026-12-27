@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="548" height="113" viewBox="0 0 548 113">
+<g stroke-linejoin="round" stroke-linecap="round" font-family="Arial, sans-serif" font-size="21" fill="#16343e">
+<rect x="11.5" y="16.5" width="87" height="51" rx="5" fill="#e5f1fa" stroke="#205b84" stroke-width="1.6"/>
+<text x="55" y="49" font-size="22" fill="#205b84" text-anchor="middle" >S₄</text>
+<text x="55" y="95" font-size="19" fill="#627980" text-anchor="middle" >24</text>
+<line x1="103" y1="42" x2="152" y2="42" stroke="#b04a27" stroke-width="2" />
+<path d="M142.95,46.26 152,42 142.95,37.74" fill="none" stroke="#b04a27" stroke-width="2" />
+<text x="127.5" y="26" font-size="20" fill="#b04a27" text-anchor="middle" >2</text>
+<rect x="156.5" y="16.5" width="87" height="51" rx="5" fill="#e1f3ef" stroke="#00675f" stroke-width="1.6"/>
+<text x="200" y="49" font-size="22" fill="#00675f" text-anchor="middle" >A₄</text>
+<text x="200" y="95" font-size="19" fill="#627980" text-anchor="middle" >12</text>
+<line x1="248" y1="42" x2="297" y2="42" stroke="#b04a27" stroke-width="2" />
+<path d="M287.95,46.26 297,42 287.95,37.74" fill="none" stroke="#b04a27" stroke-width="2" />
+<text x="272.5" y="26" font-size="20" fill="#b04a27" text-anchor="middle" >3</text>
+<rect x="301.5" y="16.5" width="87" height="51" rx="5" fill="#e5f1fa" stroke="#205b84" stroke-width="1.6"/>
+<text x="345" y="49" font-size="22" fill="#205b84" text-anchor="middle" >V₄</text>
+<text x="345" y="95" font-size="19" fill="#627980" text-anchor="middle" >4</text>
+<line x1="393" y1="42" x2="442" y2="42" stroke="#b04a27" stroke-width="2" />
+<path d="M432.95,46.26 442,42 432.95,37.74" fill="none" stroke="#b04a27" stroke-width="2" />
+<text x="417.5" y="26" font-size="20" fill="#b04a27" text-anchor="middle" >4</text>
+<rect x="446.5" y="16.5" width="87" height="51" rx="5" fill="#e1f3ef" stroke="#00675f" stroke-width="1.6"/>
+<text x="490" y="49" font-size="22" fill="#00675f" text-anchor="middle" >{e}</text>
+<text x="490" y="95" font-size="19" fill="#627980" text-anchor="middle" >1</text>
+
+</g>
+</svg>

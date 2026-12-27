@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="557" height="222" viewBox="0 0 557 222">
+<g stroke-linejoin="round" stroke-linecap="round" font-family="Arial, sans-serif" font-size="21" fill="#16343e">
+<circle cx="95" cy="93" r="74" fill="none" stroke="#c4d4d6" stroke-width="1.7"/>
+<path d="M95,19 37.14,46.86 22.86,109.47 62.89,159.67 127.11,159.67 167.14,109.47 152.86,46.86 95,19" fill="#fae9df" stroke="#b04a27" stroke-width="2.4" />
+<circle cx="95" cy="19" r="2.9" fill="#b04a27" stroke="#b04a27" stroke-width="2"/>
+<circle cx="37.14447029736579" cy="46.86175466245371" r="2.9" fill="#b04a27" stroke="#b04a27" stroke-width="2"/>
+<circle cx="22.855334498545048" cy="109.46654911276725" r="2.9" fill="#b04a27" stroke="#b04a27" stroke-width="2"/>
+<circle cx="62.89260330530069" cy="159.671696224779" r="2.9" fill="#b04a27" stroke="#b04a27" stroke-width="2"/>
+<circle cx="127.10739669469929" cy="159.67169622477903" r="2.9" fill="#b04a27" stroke="#b04a27" stroke-width="2"/>
+<circle cx="167.14466550145494" cy="109.46654911276728" r="2.9" fill="#b04a27" stroke="#b04a27" stroke-width="2"/>
+<circle cx="152.85552970263421" cy="46.861754662453734" r="2.9" fill="#b04a27" stroke="#b04a27" stroke-width="2"/>
+<text x="95" y="101" font-size="20" fill="#b04a27" text-anchor="middle" >n = 7</text>
+<text x="95" y="203" font-size="19" fill="#b04a27" text-anchor="middle" >φ(n) = 6</text>
+<circle cx="279" cy="93" r="74" fill="none" stroke="#c4d4d6" stroke-width="1.7"/>
+<path d="M279,19 226.67,40.67 205,93 226.67,145.33 279,167 331.33,145.33 353,93 331.33,40.67 279,19" fill="#e1f3ef" stroke="#00675f" stroke-width="2.4" />
+<circle cx="279" cy="19" r="2.9" fill="#00675f" stroke="#00675f" stroke-width="2"/>
+<circle cx="226.6740981921955" cy="40.67409819219548" r="2.9" fill="#00675f" stroke="#00675f" stroke-width="2"/>
+<circle cx="205" cy="92.99999999999999" r="2.9" fill="#00675f" stroke="#00675f" stroke-width="2"/>
+<circle cx="226.67409819219546" cy="145.3259018078045" r="2.9" fill="#00675f" stroke="#00675f" stroke-width="2"/>
+<circle cx="279" cy="167" r="2.9" fill="#00675f" stroke="#00675f" stroke-width="2"/>
+<circle cx="331.3259018078045" cy="145.32590180780454" r="2.9" fill="#00675f" stroke="#00675f" stroke-width="2"/>
+<circle cx="353" cy="93.00000000000001" r="2.9" fill="#00675f" stroke="#00675f" stroke-width="2"/>
+<circle cx="331.32590180780454" cy="40.674098192195494" r="2.9" fill="#00675f" stroke="#00675f" stroke-width="2"/>
+<text x="279" y="101" font-size="20" fill="#00675f" text-anchor="middle" >n = 8</text>
+<text x="279" y="203" font-size="19" fill="#00675f" text-anchor="middle" >φ(n) = 4</text>
+<circle cx="463" cy="93" r="74" fill="none" stroke="#c4d4d6" stroke-width="1.7"/>
+<path d="M463,19 415.43,36.31 390.12,80.15 398.91,130 437.69,162.54 488.31,162.54 527.09,130 535.88,80.15 510.57,36.31 463,19" fill="#fae9df" stroke="#b04a27" stroke-width="2.4" />
+<circle cx="463" cy="19" r="2.9" fill="#b04a27" stroke="#b04a27" stroke-width="2"/>
+<circle cx="415.4337168831961" cy="36.312711209195626" r="2.9" fill="#b04a27" stroke="#b04a27" stroke-width="2"/>
+<circle cx="390.1242262770966" cy="80.15003485264717" r="2.9" fill="#b04a27" stroke="#b04a27" stroke-width="2"/>
+<circle cx="398.9141201199515" cy="129.99999999999997" r="2.9" fill="#b04a27" stroke="#b04a27" stroke-width="2"/>
+<circle cx="437.6905093939005" cy="162.53725393815722" r="2.9" fill="#b04a27" stroke="#b04a27" stroke-width="2"/>
+<circle cx="488.3094906060994" cy="162.53725393815722" r="2.9" fill="#b04a27" stroke="#b04a27" stroke-width="2"/>
+<circle cx="527.0858798800484" cy="130.00000000000003" r="2.9" fill="#b04a27" stroke="#b04a27" stroke-width="2"/>
+<circle cx="535.8757737229034" cy="80.15003485264718" r="2.9" fill="#b04a27" stroke="#b04a27" stroke-width="2"/>
+<circle cx="510.5662831168039" cy="36.31271120919564" r="2.9" fill="#b04a27" stroke="#b04a27" stroke-width="2"/>
+<text x="463" y="101" font-size="20" fill="#b04a27" text-anchor="middle" >n = 9</text>
+<text x="463" y="203" font-size="19" fill="#b04a27" text-anchor="middle" >φ(n) = 6</text>
+
+</g>
+</svg>

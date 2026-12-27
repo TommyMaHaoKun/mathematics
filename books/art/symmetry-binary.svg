@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 557 331" fill="none" stroke-linejoin="round" stroke-linecap="round" font-family="sans-serif">
+<g transform="translate(52 21)"><g transform="translate(0 0)"><rect x="0" y="0" width="86" height="86" rx="0" fill="#f3f7f6" stroke="#0b6763" stroke-width="2.4"/>
+<circle cx="0" cy="0" r="11" fill="#ffffff" stroke="#18363b" stroke-width="2.3"/>
+<circle cx="86" cy="0" r="11" fill="#ffffff" stroke="#18363b" stroke-width="2.3"/>
+<circle cx="86" cy="86" r="11" fill="#ffffff" stroke="#18363b" stroke-width="2.3"/>
+<circle cx="0" cy="86" r="11" fill="#ffffff" stroke="#18363b" stroke-width="2.3"/></g>
+<text x="43" y="133" text-anchor="middle" font-size="19" font-weight="700" fill="#18363b">None</text></g>
+<g transform="translate(238 21)"><g transform="translate(0 0)"><rect x="0" y="0" width="86" height="86" rx="0" fill="#f3f7f6" stroke="#0b6763" stroke-width="2.4"/>
+<circle cx="0" cy="0" r="11" fill="#18363b" stroke="#18363b" stroke-width="2.3"/>
+<circle cx="86" cy="0" r="11" fill="#ffffff" stroke="#18363b" stroke-width="2.3"/>
+<circle cx="86" cy="86" r="11" fill="#ffffff" stroke="#18363b" stroke-width="2.3"/>
+<circle cx="0" cy="86" r="11" fill="#ffffff" stroke="#18363b" stroke-width="2.3"/></g>
+<text x="43" y="133" text-anchor="middle" font-size="19" font-weight="700" fill="#18363b">One</text></g>
+<g transform="translate(424 21)"><g transform="translate(0 0)"><rect x="0" y="0" width="86" height="86" rx="0" fill="#f3f7f6" stroke="#0b6763" stroke-width="2.4"/>
+<circle cx="0" cy="0" r="11" fill="#18363b" stroke="#18363b" stroke-width="2.3"/>
+<circle cx="86" cy="0" r="11" fill="#18363b" stroke="#18363b" stroke-width="2.3"/>
+<circle cx="86" cy="86" r="11" fill="#ffffff" stroke="#18363b" stroke-width="2.3"/>
+<circle cx="0" cy="86" r="11" fill="#ffffff" stroke="#18363b" stroke-width="2.3"/></g>
+<text x="43" y="133" text-anchor="middle" font-size="19" font-weight="700" fill="#18363b">Two neighbors</text></g>
+<g transform="translate(52 186)"><g transform="translate(0 0)"><rect x="0" y="0" width="86" height="86" rx="0" fill="#f3f7f6" stroke="#0b6763" stroke-width="2.4"/>
+<circle cx="0" cy="0" r="11" fill="#18363b" stroke="#18363b" stroke-width="2.3"/>
+<circle cx="86" cy="0" r="11" fill="#ffffff" stroke="#18363b" stroke-width="2.3"/>
+<circle cx="86" cy="86" r="11" fill="#18363b" stroke="#18363b" stroke-width="2.3"/>
+<circle cx="0" cy="86" r="11" fill="#ffffff" stroke="#18363b" stroke-width="2.3"/></g>
+<text x="43" y="133" text-anchor="middle" font-size="19" font-weight="700" fill="#18363b">Two opposite</text></g>
+<g transform="translate(238 186)"><g transform="translate(0 0)"><rect x="0" y="0" width="86" height="86" rx="0" fill="#f3f7f6" stroke="#0b6763" stroke-width="2.4"/>
+<circle cx="0" cy="0" r="11" fill="#18363b" stroke="#18363b" stroke-width="2.3"/>
+<circle cx="86" cy="0" r="11" fill="#18363b" stroke="#18363b" stroke-width="2.3"/>
+<circle cx="86" cy="86" r="11" fill="#18363b" stroke="#18363b" stroke-width="2.3"/>
+<circle cx="0" cy="86" r="11" fill="#ffffff" stroke="#18363b" stroke-width="2.3"/></g>
+<text x="43" y="133" text-anchor="middle" font-size="19" font-weight="700" fill="#18363b">Three</text></g>
+<g transform="translate(424 186)"><g transform="translate(0 0)"><rect x="0" y="0" width="86" height="86" rx="0" fill="#f3f7f6" stroke="#0b6763" stroke-width="2.4"/>
+<circle cx="0" cy="0" r="11" fill="#18363b" stroke="#18363b" stroke-width="2.3"/>
+<circle cx="86" cy="0" r="11" fill="#18363b" stroke="#18363b" stroke-width="2.3"/>
+<circle cx="86" cy="86" r="11" fill="#18363b" stroke="#18363b" stroke-width="2.3"/>
+<circle cx="0" cy="86" r="11" fill="#18363b" stroke="#18363b" stroke-width="2.3"/></g>
+<text x="43" y="133" text-anchor="middle" font-size="19" font-weight="700" fill="#18363b">Four</text></g>
+</svg>

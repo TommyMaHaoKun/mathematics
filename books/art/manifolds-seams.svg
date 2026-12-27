@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 244" font-family="Arial, sans-serif" font-size="20" stroke-linecap="round" stroke-linejoin="round">
+<g transform="translate(47 33)" >
+<rect x="0" y="0" width="205" height="159" rx="0" stroke="#526873" stroke-width="2.3" fill="#d9efeb" />
+<path d="M34.17 0 L34.17 159" stroke="#bed0d2" stroke-width="1.5" fill="none" />
+<path d="M68.33 0 L68.33 159" stroke="#bed0d2" stroke-width="1.5" fill="none" />
+<path d="M102.5 0 L102.5 159" stroke="#bed0d2" stroke-width="1.5" fill="none" />
+<path d="M136.67 0 L136.67 159" stroke="#bed0d2" stroke-width="1.5" fill="none" />
+<path d="M170.83 0 L170.83 159" stroke="#bed0d2" stroke-width="1.5" fill="none" />
+<path d="M0 39.75 L205 39.75" stroke="#bed0d2" stroke-width="1.6" fill="none" />
+<path d="M0 79.5 L205 79.5" stroke="#bed0d2" stroke-width="1.6" fill="none" />
+<path d="M0 119.25 L205 119.25" stroke="#bed0d2" stroke-width="1.6" fill="none" />
+<path d="M0 0 L205 0" stroke="#ab4727" stroke-width="3.1" fill="none" />
+<path d="M0 159 L205 159" stroke="#ab4727" stroke-width="3.1" fill="none" />
+<path d="M0 0 L0 159" stroke="#076b68" stroke-width="3.1" fill="none" />
+<path d="M205 0 L205 159" stroke="#076b68" stroke-width="3.1" fill="none" />
+<path d="M0 72 L-7 87 L0 83.7 L7 87 Z" stroke="#076b68" stroke-width="1" fill="#076b68" />
+<path d="M205 72 L198 87 L205 83.7 L212 87 Z" stroke="#076b68" stroke-width="1" fill="#076b68" />
+<text x="102" y="-11" text-anchor="middle" fill="#ab4727" font-size="19" >north pole</text>
+<text x="102" y="187" text-anchor="middle" fill="#ab4727" font-size="19" >south pole</text>
+<text x="-15" y="86" text-anchor="middle" fill="#193640" font-size="18" >0</text>
+<text x="229" y="86" text-anchor="middle" fill="#193640" font-size="18" >2π</text>
+</g>
+<path d="M303 109 L340.2 109" stroke="#526873" stroke-width="2.6" fill="none" /><path d="M348 109 L335 103 L337.86 109 L335 115 Z" stroke="#526873" stroke-width="1" fill="#526873" />
+<g transform="translate(473 112)" >
+<ellipse cx="0" cy="0" rx="91" ry="91" stroke="#076b68" stroke-width="2.5" fill="#d9efeb" />
+<path d="M0 -91 L-4.12 -90.88 L-8.24 -90.5 L-12.33 -89.88 L-16.38 -89.01 L-20.4 -87.9 L-24.35 -86.55 L-28.24 -84.96 L-32.05 -83.13 L-35.78 -81.08 L-39.4 -78.81 L-42.92 -76.32 L-46.32 -73.62 L-49.59 -70.72 L-52.73 -67.63 L-55.72 -64.35 L-58.56 -60.89 L-61.24 -57.27 L-63.76 -53.49 L-66.09 -49.56 L-68.25 -45.5 L-70.22 -41.31 L-71.99 -37.01 L-73.57 -32.61 L-74.95 -28.12 L-76.12 -23.55 L-77.08 -18.92 L-77.84 -14.24 L-78.37 -9.51 L-78.7 -4.76 L-78.81 0 L-78.7 4.76 L-78.37 9.51 L-77.84 14.24 L-77.08 18.92 L-76.12 23.55 L-74.95 28.12 L-73.57 32.61 L-71.99 37.01 L-70.22 41.31 L-68.25 45.5 L-66.09 49.56 L-63.76 53.49 L-61.24 57.27 L-58.56 60.89 L-55.72 64.35 L-52.73 67.63 L-49.59 70.72 L-46.32 73.62 L-42.92 76.32 L-39.4 78.81 L-35.78 81.08 L-32.05 83.13 L-28.24 84.96 L-24.35 86.55 L-20.4 87.9 L-16.38 89.01 L-12.33 89.88 L-8.24 90.5 L-4.12 90.88 L0 91" stroke="#526873" stroke-width="1.7" fill="none" />
+<path d="M0 -91 L0 -90.88 L0 -90.5 L0 -89.88 L0 -89.01 L0 -87.9 L0 -86.55 L0 -84.96 L0 -83.13 L0 -81.08 L0 -78.81 L0 -76.32 L0 -73.62 L0 -70.72 L0 -67.63 L0 -64.35 L0 -60.89 L0 -57.27 L0 -53.49 L0 -49.56 L0 -45.5 L0 -41.31 L0 -37.01 L0 -32.61 L0 -28.12 L0 -23.55 L0 -18.92 L0 -14.24 L0 -9.51 L0 -4.76 L0 0 L0 4.76 L0 9.51 L0 14.24 L0 18.92 L0 23.55 L0 28.12 L0 32.61 L0 37.01 L0 41.31 L0 45.5 L0 49.56 L0 53.49 L0 57.27 L0 60.89 L0 64.35 L0 67.63 L0 70.72 L0 73.62 L0 76.32 L0 78.81 L0 81.08 L0 83.13 L0 84.96 L0 86.55 L0 87.9 L0 89.01 L0 89.88 L0 90.5 L0 90.88 L0 91" stroke="#526873" stroke-width="1.7" fill="none" />
+<path d="M0 -91 L4.12 -90.88 L8.24 -90.5 L12.33 -89.88 L16.38 -89.01 L20.4 -87.9 L24.35 -86.55 L28.24 -84.96 L32.05 -83.13 L35.78 -81.08 L39.4 -78.81 L42.92 -76.32 L46.32 -73.62 L49.59 -70.72 L52.73 -67.63 L55.72 -64.35 L58.56 -60.89 L61.24 -57.27 L63.76 -53.49 L66.09 -49.56 L68.25 -45.5 L70.22 -41.31 L71.99 -37.01 L73.57 -32.61 L74.95 -28.12 L76.12 -23.55 L77.08 -18.92 L77.84 -14.24 L78.37 -9.51 L78.7 -4.76 L78.81 0 L78.7 4.76 L78.37 9.51 L77.84 14.24 L77.08 18.92 L76.12 23.55 L74.95 28.12 L73.57 32.61 L71.99 37.01 L70.22 41.31 L68.25 45.5 L66.09 49.56 L63.76 53.49 L61.24 57.27 L58.56 60.89 L55.72 64.35 L52.73 67.63 L49.59 70.72 L46.32 73.62 L42.92 76.32 L39.4 78.81 L35.78 81.08 L32.05 83.13 L28.24 84.96 L24.35 86.55 L20.4 87.9 L16.38 89.01 L12.33 89.88 L8.24 90.5 L4.12 90.88 L0 91" stroke="#526873" stroke-width="1.7" fill="none" />
+<path d="M-64.35 64.35 L64.35 64.35" stroke="#526873" stroke-width="1.7" fill="none" />
+<path d="M-91 0 L91 0" stroke="#526873" stroke-width="1.7" fill="none" />
+<path d="M-64.35 -64.35 L64.35 -64.35" stroke="#526873" stroke-width="1.7" fill="none" />
+<path d="M0 -91 L0 91" stroke="#076b68" stroke-width="3.1" fill="none" />
+<path d="M0 -31 L-6 -17 L0 -20.08 L6 -17 Z" stroke="#076b68" stroke-width="1" fill="#076b68" />
+<ellipse cx="0" cy="-91" rx="6" ry="6" stroke="#ffffff" stroke-width="1.5" fill="#ab4727" />
+<ellipse cx="0" cy="91" rx="6" ry="6" stroke="#ffffff" stroke-width="1.5" fill="#ab4727" />
+<text x="0" y="125" text-anchor="middle" fill="#193640" font-size="18" >one shared seam</text>
+</g>
+</svg>

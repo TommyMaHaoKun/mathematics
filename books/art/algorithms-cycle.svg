@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 623 276" fill="none" stroke-linejoin="round" stroke-linecap="round" font-family="sans-serif">
+<path d="M 457 129 C 470 269 190 279 190 172" stroke="#a94527" stroke-width="4.2" fill="none"/>
+<line x1="190" y1="185" x2="190" y2="169" stroke="#a94527" stroke-width="4.2"/>
+<polygon points="190,169 195.36994971571198,178.60018958410328 184.63005028428802,178.60018958410325" fill="#a94527" stroke="#a94527" stroke-width="1"/>
+<line x1="62.245" y1="87.192" x2="170.748" y2="135.907" stroke="#aac6c5" stroke-width="2.2"/>
+<polygon points="170.74761635442493,135.90709305708876 158.79404507282322,136.96167051544202 163.59291023774526,126.27328901175201" fill="#aac6c5" stroke="#aac6c5" stroke-width="1"/>
+<line x1="63.596" y1="75.001" x2="169.248" y2="53.439" stroke="#aac6c5" stroke-width="2.2"/>
+<polygon points="169.24834989507497,53.43911226631123 160.15831770235417,61.2730968677321 157.815535426925,49.79346371812928" fill="#aac6c5" stroke="#aac6c5" stroke-width="1"/>
+<line x1="63.879" y1="203.807" x2="302.934" y2="177.434" stroke="#aac6c5" stroke-width="2.2"/>
+<polygon points="302.933872527512,177.4343414649364 293.1664663424853,184.4055520066359 291.88172027294416,172.7599505375694" fill="#aac6c5" stroke="#aac6c5" stroke-width="1"/>
+<line x1="210.517" y1="149.369" x2="303.336" y2="170.15" stroke="#a94527" stroke-width="4.85"/>
+<polygon points="303.33628228460225,170.14991394431394 291.83650265805557,173.57848048747184 294.39618012595827,162.14525446417306" fill="#a94527" stroke="#a94527" stroke-width="1"/>
+<line x1="210.538" y1="53.276" x2="434.313" y2="102.253" stroke="#aac6c5" stroke-width="2.2"/>
+<polygon points="434.3133536325943,102.25348871958668 422.8300885971458,105.73696745866992 425.3351035259791,94.29164062865553" fill="#aac6c5" stroke="#aac6c5" stroke-width="1"/>
+<line x1="342.751" y1="165.786" x2="436.296" y2="117.228" stroke="#a94527" stroke-width="4.85"/>
+<polygon points="436.29640428281255,117.22782067762401 429.7000715244163,127.25221064113342 424.302245210887,116.85345700771677" fill="#a94527" stroke="#a94527" stroke-width="1"/>
+<line x1="476" y1="107" x2="557.8" y2="107" stroke="#0b6763" stroke-width="3.2"/>
+<polygon points="557.8,107 547.3270659082509,112.8581269625949 547.3270659082509,101.1418730374051" fill="#0b6763" stroke="#0b6763" stroke-width="1"/>
+<circle cx="44" cy="79" r="20" fill="#f3f7f6" stroke="#aac6c5" stroke-width="2.4"/>
+<text x="44" y="85.46" text-anchor="middle" font-size="19" font-weight="700" fill="#47676d">A</text>
+<text x="45" y="48" text-anchor="middle" font-size="18" font-weight="700" fill="#47676d">done</text>
+<circle cx="44" cy="206" r="20" fill="#f3f7f6" stroke="#aac6c5" stroke-width="2.4"/>
+<text x="44" y="212.46" text-anchor="middle" font-size="19" font-weight="700" fill="#47676d">B</text>
+<text x="45" y="249" text-anchor="middle" font-size="18" font-weight="700" fill="#47676d">done</text>
+<circle cx="191" cy="145" r="20" fill="#fcecdf" stroke="#a94527" stroke-width="2.4"/>
+<text x="191" y="151.46" text-anchor="middle" font-size="19" font-weight="700" fill="#a94527">C</text>
+<circle cx="191" cy="49" r="20" fill="#f3f7f6" stroke="#aac6c5" stroke-width="2.4"/>
+<text x="191" y="55.46" text-anchor="middle" font-size="19" font-weight="700" fill="#47676d">D</text>
+<text x="191" y="18" text-anchor="middle" font-size="18" font-weight="700" fill="#47676d">done</text>
+<circle cx="325" cy="175" r="20" fill="#fcecdf" stroke="#a94527" stroke-width="2.4"/>
+<text x="325" y="181.46" text-anchor="middle" font-size="19" font-weight="700" fill="#a94527">E</text>
+<circle cx="456" cy="107" r="20" fill="#fcecdf" stroke="#a94527" stroke-width="2.4"/>
+<text x="456" y="113.46" text-anchor="middle" font-size="19" font-weight="700" fill="#a94527">F</text>
+<circle cx="580" cy="107" r="20" fill="#ffffff" stroke="#0b6763" stroke-width="2.4"/>
+<text x="580" y="113.46" text-anchor="middle" font-size="19" font-weight="700" fill="#18363b">G</text>
+<text x="579" y="155" text-anchor="middle" font-size="18" font-weight="700" fill="#47676d">waiting</text>
+<text x="328" y="265" text-anchor="middle" font-size="18" font-weight="700" fill="#a94527">New rule</text>
+</svg>

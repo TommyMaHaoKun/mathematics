@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="535" height="287" viewBox="0 0 535 287">
+<g stroke-linejoin="round" stroke-linecap="round" font-family="Arial, sans-serif" font-size="21" fill="#16343e">
+<line x1="40" y1="239" x2="512" y2="239" stroke="#627980" stroke-width="2" stroke-dasharray="7 6"/>
+<line x1="57" y1="239" x2="453" y2="239" stroke="#00675f" stroke-width="3.5" />
+<path d="M443.05,243.69 453,239 443.05,234.31" fill="none" stroke="#00675f" stroke-width="3.5" />
+<line x1="57" y1="239" x2="354" y2="44" stroke="#16343e" stroke-width="3.6" />
+<path d="M348.25,53.38 354,44 343.11,45.55" fill="none" stroke="#16343e" stroke-width="3.6" />
+<line x1="354" y1="44" x2="57" y2="44" stroke="#627980" stroke-width="2.8" />
+<path d="M66.95,39.31 57,44 66.95,48.69" fill="none" stroke="#627980" stroke-width="2.8" />
+<line x1="57" y1="239" x2="57" y2="44" stroke="#b04a27" stroke-width="3.5" />
+<path d="M61.69,53.95 57,44 52.31,53.95" fill="none" stroke="#b04a27" stroke-width="3.5" />
+<line x1="354" y1="44" x2="354" y2="239" stroke="#627980" stroke-width="2.4" stroke-dasharray="7 6"/>
+<path d="M333,239 333,218 354,218" fill="none" stroke="#627980" stroke-width="1.7" />
+<text x="219" y="25" font-size="19" fill="#627980" text-anchor="middle" >subtract the projection</text>
+<text x="205" y="118" font-size="24" fill="#16343e" text-anchor="middle" >a₂</text>
+<text x="214" y="266" font-size="20" fill="#00675f" text-anchor="middle" >projection</text>
+<text x="449" y="265" font-size="23" fill="#00675f" text-anchor="middle" >a₁</text>
+<text x="36" y="157" font-size="23" fill="#b04a27" text-anchor="middle" >w₂</text>
+
+<text x="57" y="268" font-size="19" fill="#627980" text-anchor="middle" >0</text>
+
+</g>
+</svg>

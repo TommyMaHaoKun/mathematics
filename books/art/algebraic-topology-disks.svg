@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 307" font-family="Arial, sans-serif" font-size="20" stroke-linecap="round" stroke-linejoin="round">
+<g transform="translate(145 149)" >
+<ellipse cx="0" cy="-66.97" rx="58.7" ry="58.7" stroke="#076b68" stroke-width="2.1" fill="#48ad9c" fill-opacity=".18"/>
+<ellipse cx="58" cy="33.49" rx="58.7" ry="58.7" stroke="#076b68" stroke-width="2.1" fill="#48ad9c" fill-opacity=".18"/>
+<ellipse cx="-58" cy="33.49" rx="58.7" ry="58.7" stroke="#076b68" stroke-width="2.1" fill="#48ad9c" fill-opacity=".18"/>
+<path d="M0 -66.97 L58 33.49 L-58 33.49 Z" stroke="#193640" stroke-width="2.2" fill="none" />
+<ellipse cx="0" cy="-66.97" rx="5.1" ry="5.1" stroke="#ffffff" stroke-width="1.5" fill="#193640" />
+<ellipse cx="58" cy="33.49" rx="5.1" ry="5.1" stroke="#ffffff" stroke-width="1.5" fill="#193640" />
+<ellipse cx="-58" cy="33.49" rx="5.1" ry="5.1" stroke="#ffffff" stroke-width="1.5" fill="#193640" />
+<ellipse cx="0" cy="0" rx="2.5" ry="2.5" stroke="none" stroke-width="0" fill="#193640" />
+<text x="0" y="139" text-anchor="middle" fill="#526873" font-size="19" >r = 1.012</text>
+</g>
+<g transform="translate(452 149)" >
+<ellipse cx="0" cy="-66.97" rx="69.6" ry="69.6" stroke="#076b68" stroke-width="2.1" fill="#48ad9c" fill-opacity=".18"/>
+<ellipse cx="58" cy="33.49" rx="69.6" ry="69.6" stroke="#076b68" stroke-width="2.1" fill="#48ad9c" fill-opacity=".18"/>
+<ellipse cx="-58" cy="33.49" rx="69.6" ry="69.6" stroke="#076b68" stroke-width="2.1" fill="#48ad9c" fill-opacity=".18"/>
+<path d="M0 -66.97 L58 33.49 L-58 33.49 Z" stroke="#193640" stroke-width="2.2" fill="none" />
+<ellipse cx="0" cy="-66.97" rx="5.1" ry="5.1" stroke="#ffffff" stroke-width="1.5" fill="#193640" />
+<ellipse cx="58" cy="33.49" rx="5.1" ry="5.1" stroke="#ffffff" stroke-width="1.5" fill="#193640" />
+<ellipse cx="-58" cy="33.49" rx="5.1" ry="5.1" stroke="#ffffff" stroke-width="1.5" fill="#193640" />
+<ellipse cx="0" cy="0" rx="2.5" ry="2.5" stroke="none" stroke-width="0" fill="#193640" />
+<text x="0" y="139" text-anchor="middle" fill="#526873" font-size="19" >r = 1.2</text>
+</g>
+</svg>

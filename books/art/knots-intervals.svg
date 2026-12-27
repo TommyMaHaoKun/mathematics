@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 247" font-family="Arial, sans-serif" font-size="20" stroke-linecap="round" stroke-linejoin="round">
+<path d="M148.8 28 L148.8 234" stroke="#bed0d2" stroke-width="1.25" fill="none" />
+<text x="148.8" y="21" text-anchor="middle" fill="#526873" font-size="15.4" >−28</text>
+<path d="M178.4 28 L178.4 234" stroke="#bed0d2" stroke-width="1.25" fill="none" />
+<text x="178.4" y="21" text-anchor="middle" fill="#526873" font-size="15.4" >−24</text>
+<path d="M208 28 L208 234" stroke="#bed0d2" stroke-width="1.25" fill="none" />
+<text x="208" y="21" text-anchor="middle" fill="#526873" font-size="15.4" >−20</text>
+<path d="M237.6 28 L237.6 234" stroke="#bed0d2" stroke-width="1.25" fill="none" />
+<text x="237.6" y="21" text-anchor="middle" fill="#526873" font-size="15.4" >−16</text>
+<path d="M267.2 28 L267.2 234" stroke="#bed0d2" stroke-width="1.25" fill="none" />
+<text x="267.2" y="21" text-anchor="middle" fill="#526873" font-size="15.4" >−12</text>
+<path d="M296.8 28 L296.8 234" stroke="#bed0d2" stroke-width="1.25" fill="none" />
+<text x="296.8" y="21" text-anchor="middle" fill="#526873" font-size="15.4" >−8</text>
+<path d="M326.4 28 L326.4 234" stroke="#bed0d2" stroke-width="1.25" fill="none" />
+<text x="326.4" y="21" text-anchor="middle" fill="#526873" font-size="15.4" >−4</text>
+<path d="M356 28 L356 234" stroke="#526873" stroke-width="1.7" fill="none" />
+<text x="356" y="21" text-anchor="middle" fill="#193640" font-size="15.4" >0</text>
+<path d="M385.6 28 L385.6 234" stroke="#bed0d2" stroke-width="1.25" fill="none" />
+<text x="385.6" y="21" text-anchor="middle" fill="#526873" font-size="15.4" >4</text>
+<path d="M415.2 28 L415.2 234" stroke="#bed0d2" stroke-width="1.25" fill="none" />
+<text x="415.2" y="21" text-anchor="middle" fill="#526873" font-size="15.4" >8</text>
+<path d="M444.8 28 L444.8 234" stroke="#bed0d2" stroke-width="1.25" fill="none" />
+<text x="444.8" y="21" text-anchor="middle" fill="#526873" font-size="15.4" >12</text>
+<path d="M474.4 28 L474.4 234" stroke="#bed0d2" stroke-width="1.25" fill="none" />
+<text x="474.4" y="21" text-anchor="middle" fill="#526873" font-size="15.4" >16</text>
+<path d="M504 28 L504 234" stroke="#bed0d2" stroke-width="1.25" fill="none" />
+<text x="504" y="21" text-anchor="middle" fill="#526873" font-size="15.4" >20</text>
+<path d="M533.6 28 L533.6 234" stroke="#bed0d2" stroke-width="1.25" fill="none" />
+<text x="533.6" y="21" text-anchor="middle" fill="#526873" font-size="15.4" >24</text>
+<path d="M563.2 28 L563.2 234" stroke="#bed0d2" stroke-width="1.25" fill="none" />
+<text x="563.2" y="21" text-anchor="middle" fill="#526873" font-size="15.4" >28</text>
+<text x="45" y="58" text-anchor="middle" fill="#193640" font-size="19" >T+</text>
+<path d="M237.6 52 L326.4 52" stroke="#076b68" stroke-width="6" fill="none" />
+<ellipse cx="237.6" cy="52" rx="5.6" ry="5.6" stroke="#076b68" stroke-width="1" fill="#076b68" />
+<ellipse cx="326.4" cy="52" rx="5.6" ry="5.6" stroke="#076b68" stroke-width="1" fill="#076b68" />
+<ellipse cx="282" cy="52" rx="6.2" ry="6.2" stroke="#076b68" stroke-width="2.7" fill="#ffffff" />
+<text x="45" y="99" text-anchor="middle" fill="#193640" font-size="19" >T−</text>
+<path d="M385.6 93 L474.4 93" stroke="#ab4727" stroke-width="6" fill="none" />
+<ellipse cx="385.6" cy="93" rx="5.6" ry="5.6" stroke="#ab4727" stroke-width="1" fill="#ab4727" />
+<ellipse cx="474.4" cy="93" rx="5.6" ry="5.6" stroke="#ab4727" stroke-width="1" fill="#ab4727" />
+<ellipse cx="430" cy="93" rx="6.2" ry="6.2" stroke="#ab4727" stroke-width="2.7" fill="#ffffff" />
+<text x="45" y="140" text-anchor="middle" fill="#193640" font-size="19" >E</text>
+<path d="M296.8 134 L415.2 134" stroke="#38538a" stroke-width="6" fill="none" />
+<ellipse cx="296.8" cy="134" rx="5.6" ry="5.6" stroke="#38538a" stroke-width="1" fill="#38538a" />
+<ellipse cx="415.2" cy="134" rx="5.6" ry="5.6" stroke="#38538a" stroke-width="1" fill="#38538a" />
+<ellipse cx="356" cy="134" rx="6.2" ry="6.2" stroke="#38538a" stroke-width="2.7" fill="#ffffff" />
+<text x="45" y="181" text-anchor="middle" fill="#193640" font-size="19" >Q+</text>
+<path d="M148.8 175 L296.8 175" stroke="#076b68" stroke-width="6" fill="none" />
+<ellipse cx="148.8" cy="175" rx="5.6" ry="5.6" stroke="#076b68" stroke-width="1" fill="#076b68" />
+<ellipse cx="296.8" cy="175" rx="5.6" ry="5.6" stroke="#076b68" stroke-width="1" fill="#076b68" />
+<ellipse cx="222.8" cy="175" rx="6.2" ry="6.2" stroke="#076b68" stroke-width="2.7" fill="#ffffff" />
+<text x="45" y="222" text-anchor="middle" fill="#193640" font-size="19" >Q−</text>
+<path d="M415.2 216 L563.2 216" stroke="#ab4727" stroke-width="6" fill="none" />
+<ellipse cx="415.2" cy="216" rx="5.6" ry="5.6" stroke="#ab4727" stroke-width="1" fill="#ab4727" />
+<ellipse cx="563.2" cy="216" rx="5.6" ry="5.6" stroke="#ab4727" stroke-width="1" fill="#ab4727" />
+<ellipse cx="489.2" cy="216" rx="6.2" ry="6.2" stroke="#ab4727" stroke-width="2.7" fill="#ffffff" />
+<text x="70" y="21" text-anchor="middle" fill="#526873" font-size="16" >exponent</text>
+</svg>

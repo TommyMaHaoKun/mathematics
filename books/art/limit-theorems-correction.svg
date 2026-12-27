@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 594 263" font-family="Arial, sans-serif" stroke-linejoin="round" stroke-linecap="round">
+<text x="64" y="26" font-size="18" fill="#4d636c" text-anchor="start">Probability per unit of count</text>
+<text x="54" y="203.95" font-size="17" fill="#4d636c" text-anchor="end">0</text>
+<text x="54" y="169.51" font-size="17" fill="#4d636c" text-anchor="end">0.02</text>
+<text x="54" y="135.06" font-size="17" fill="#4d636c" text-anchor="end">0.04</text>
+<text x="54" y="100.62" font-size="17" fill="#4d636c" text-anchor="end">0.06</text>
+<text x="54" y="66.17" font-size="17" fill="#4d636c" text-anchor="end">0.08</text>
+<line x1="64" y1="43" x2="64" y2="198" stroke="#4d636c" stroke-width="1.6"/>
+<line x1="64" y1="198" x2="562" y2="198" stroke="#4d636c" stroke-width="1.6"/>
+<line x1="86.64" y1="198" x2="86.64" y2="203" stroke="#4d636c" stroke-width="1.7"/>
+<text x="86.64" y="223" font-size="17" fill="#4d636c" text-anchor="middle">35</text>
+<line x1="162.09" y1="198" x2="162.09" y2="203" stroke="#4d636c" stroke-width="1.7"/>
+<text x="162.09" y="223" font-size="17" fill="#4d636c" text-anchor="middle">40</text>
+<line x1="237.55" y1="198" x2="237.55" y2="203" stroke="#4d636c" stroke-width="1.7"/>
+<text x="237.55" y="223" font-size="17" fill="#4d636c" text-anchor="middle">45</text>
+<line x1="313" y1="198" x2="313" y2="203" stroke="#4d636c" stroke-width="1.7"/>
+<text x="313" y="223" font-size="17" fill="#4d636c" text-anchor="middle">50</text>
+<line x1="388.45" y1="198" x2="388.45" y2="203" stroke="#4d636c" stroke-width="1.7"/>
+<text x="388.45" y="223" font-size="17" fill="#4d636c" text-anchor="middle">55</text>
+<line x1="463.91" y1="198" x2="463.91" y2="203" stroke="#4d636c" stroke-width="1.7"/>
+<text x="463.91" y="223" font-size="17" fill="#4d636c" text-anchor="middle">60</text>
+<line x1="539.36" y1="198" x2="539.36" y2="203" stroke="#4d636c" stroke-width="1.7"/>
+<text x="539.36" y="223" font-size="17" fill="#4d636c" text-anchor="middle">65</text>
+<text x="313" y="250" font-size="18" fill="#4d636c" text-anchor="middle">Count of heads</text>
+<rect x="64" y="197.21" width="15.09" height="0.79" fill="#f1f5f5" stroke="#bdcfce" stroke-width="1.1" rx="0"/>
+<rect x="79.09" y="196.51" width="15.09" height="1.49" fill="#f1f5f5" stroke="#bdcfce" stroke-width="1.1" rx="0"/>
+<rect x="94.18" y="195.31" width="15.09" height="2.69" fill="#f1f5f5" stroke="#bdcfce" stroke-width="1.1" rx="0"/>
+<rect x="109.27" y="193.35" width="15.09" height="4.65" fill="#f1f5f5" stroke="#bdcfce" stroke-width="1.1" rx="0"/>
+<rect x="124.36" y="190.3" width="15.09" height="7.7" fill="#f1f5f5" stroke="#bdcfce" stroke-width="1.1" rx="0"/>
+<rect x="139.45" y="185.75" width="15.09" height="12.25" fill="#f1f5f5" stroke="#bdcfce" stroke-width="1.1" rx="0"/>
+<rect x="154.55" y="179.32" width="15.09" height="18.68" fill="#f1f5f5" stroke="#bdcfce" stroke-width="1.1" rx="0"/>
+<rect x="169.64" y="170.67" width="15.09" height="27.33" fill="#f1f5f5" stroke="#bdcfce" stroke-width="1.1" rx="0"/>
+<rect x="184.73" y="159.61" width="15.09" height="38.39" fill="#f1f5f5" stroke="#bdcfce" stroke-width="1.1" rx="0"/>
+<rect x="199.82" y="146.22" width="15.09" height="51.78" fill="#f1f5f5" stroke="#bdcfce" stroke-width="1.1" rx="0"/>
+<rect x="214.91" y="130.92" width="15.09" height="67.08" fill="#f1f5f5" stroke="#bdcfce" stroke-width="1.1" rx="0"/>
+<rect x="230" y="114.52" width="15.09" height="83.48" fill="#dcefeb" stroke="#07645f" stroke-width="1.1" rx="0"/>
+<rect x="245.09" y="98.18" width="15.09" height="99.82" fill="#dcefeb" stroke="#07645f" stroke-width="1.1" rx="0"/>
+<rect x="260.18" y="83.32" width="15.09" height="114.68" fill="#dcefeb" stroke="#07645f" stroke-width="1.1" rx="0"/>
+<rect x="275.27" y="71.37" width="15.09" height="126.63" fill="#dcefeb" stroke="#07645f" stroke-width="1.1" rx="0"/>
+<rect x="290.36" y="63.62" width="15.09" height="134.38" fill="#dcefeb" stroke="#07645f" stroke-width="1.1" rx="0"/>
+<rect x="305.45" y="60.93" width="15.09" height="137.07" fill="#dcefeb" stroke="#07645f" stroke-width="1.1" rx="0"/>
+<rect x="320.55" y="63.62" width="15.09" height="134.38" fill="#dcefeb" stroke="#07645f" stroke-width="1.1" rx="0"/>
+<rect x="335.64" y="71.37" width="15.09" height="126.63" fill="#dcefeb" stroke="#07645f" stroke-width="1.1" rx="0"/>
+<rect x="350.73" y="83.32" width="15.09" height="114.68" fill="#dcefeb" stroke="#07645f" stroke-width="1.1" rx="0"/>
+<rect x="365.82" y="98.18" width="15.09" height="99.82" fill="#dcefeb" stroke="#07645f" stroke-width="1.1" rx="0"/>
+<rect x="380.91" y="114.52" width="15.09" height="83.48" fill="#dcefeb" stroke="#07645f" stroke-width="1.1" rx="0"/>
+<rect x="396" y="130.92" width="15.09" height="67.08" fill="#f1f5f5" stroke="#bdcfce" stroke-width="1.1" rx="0"/>
+<rect x="411.09" y="146.22" width="15.09" height="51.78" fill="#f1f5f5" stroke="#bdcfce" stroke-width="1.1" rx="0"/>
+<rect x="426.18" y="159.61" width="15.09" height="38.39" fill="#f1f5f5" stroke="#bdcfce" stroke-width="1.1" rx="0"/>
+<rect x="441.27" y="170.67" width="15.09" height="27.33" fill="#f1f5f5" stroke="#bdcfce" stroke-width="1.1" rx="0"/>
+<rect x="456.36" y="179.32" width="15.09" height="18.68" fill="#f1f5f5" stroke="#bdcfce" stroke-width="1.1" rx="0"/>
+<rect x="471.45" y="185.75" width="15.09" height="12.25" fill="#f1f5f5" stroke="#bdcfce" stroke-width="1.1" rx="0"/>
+<rect x="486.55" y="190.3" width="15.09" height="7.7" fill="#f1f5f5" stroke="#bdcfce" stroke-width="1.1" rx="0"/>
+<rect x="501.64" y="193.35" width="15.09" height="4.65" fill="#f1f5f5" stroke="#bdcfce" stroke-width="1.1" rx="0"/>
+<rect x="516.73" y="195.31" width="15.09" height="2.69" fill="#f1f5f5" stroke="#bdcfce" stroke-width="1.1" rx="0"/>
+<rect x="531.82" y="196.51" width="15.09" height="1.49" fill="#f1f5f5" stroke="#bdcfce" stroke-width="1.1" rx="0"/>
+<rect x="546.91" y="197.21" width="15.09" height="0.79" fill="#f1f5f5" stroke="#bdcfce" stroke-width="1.1" rx="0"/>
+<path d="M64,197.41L66.77,197.33L69.53,197.25L72.3,197.15L75.07,197.05L77.83,196.93L80.6,196.8L83.37,196.66L86.13,196.5L88.9,196.33L91.67,196.14L94.43,195.93L97.2,195.7L99.97,195.45L102.73,195.17L105.5,194.87L108.27,194.54L111.03,194.18L113.8,193.79L116.57,193.36L119.33,192.9L122.1,192.4L124.87,191.86L127.63,191.28L130.4,190.65L133.17,189.97L135.93,189.25L138.7,188.47L141.47,187.63L144.23,186.74L147,185.78L149.77,184.76L152.53,183.68L155.3,182.53L158.07,181.31L160.83,180.02L163.6,178.65L166.37,177.2L169.13,175.68L171.9,174.08L174.67,172.4L177.43,170.64L180.2,168.8L182.97,166.87L185.73,164.87L188.5,162.78L191.27,160.6L194.03,158.35L196.8,156.02L199.57,153.61L202.33,151.13L205.1,148.57L207.87,145.94L210.63,143.25L213.4,140.5L216.17,137.69L218.93,134.83L221.7,131.91L224.47,128.96L227.23,125.98L230,122.96L232.77,119.93L235.53,116.88L238.3,113.82L241.07,110.77L243.83,107.73L246.6,104.7L249.37,101.71L252.13,98.75L254.9,95.84L257.67,92.98L260.43,90.2L263.2,87.48L265.97,84.85L268.73,82.31L271.5,79.87L274.27,77.55L277.03,75.34L279.8,73.26L282.57,71.32L285.33,69.52L288.1,67.87L290.87,66.37L293.63,65.04L296.4,63.87L299.17,62.88L301.93,62.06L304.7,61.42L307.47,60.96L310.23,60.68L313,60.59L315.77,60.68L318.53,60.96L321.3,61.42L324.07,62.06L326.83,62.88L329.6,63.87L332.37,65.04L335.13,66.37L337.9,67.87L340.67,69.52L343.43,71.32L346.2,73.26L348.97,75.34L351.73,77.55L354.5,79.87L357.27,82.31L360.03,84.85L362.8,87.48L365.57,90.2L368.33,92.98L371.1,95.84L373.87,98.75L376.63,101.71L379.4,104.7L382.17,107.73L384.93,110.77L387.7,113.82L390.47,116.88L393.23,119.93L396,122.96L398.77,125.98L401.53,128.96L404.3,131.91L407.07,134.83L409.83,137.69L412.6,140.5L415.37,143.25L418.13,145.94L420.9,148.57L423.67,151.13L426.43,153.61L429.2,156.02L431.97,158.35L434.73,160.6L437.5,162.78L440.27,164.87L443.03,166.87L445.8,168.8L448.57,170.64L451.33,172.4L454.1,174.08L456.87,175.68L459.63,177.2L462.4,178.65L465.17,180.02L467.93,181.31L470.7,182.53L473.47,183.68L476.23,184.76L479,185.78L481.77,186.74L484.53,187.63L487.3,188.47L490.07,189.25L492.83,189.97L495.6,190.65L498.37,191.28L501.13,191.86L503.9,192.4L506.67,192.9L509.43,193.36L512.2,193.79L514.97,194.18L517.73,194.54L520.5,194.87L523.27,195.17L526.03,195.45L528.8,195.7L531.57,195.93L534.33,196.14L537.1,196.33L539.87,196.5L542.63,196.66L545.4,196.8L548.17,196.93L550.93,197.05L553.7,197.15L556.47,197.25L559.23,197.33L562,197.41" stroke="#a04429" stroke-width="2.3" fill="none"/>
+<line x1="230" y1="60.22" x2="230" y2="198" stroke="#172f38" stroke-width="1.5" stroke-dasharray="6 5"/>
+<text x="230" y="54.19" font-size="17" fill="#172f38" text-anchor="middle">44.5</text>
+<line x1="396" y1="60.22" x2="396" y2="198" stroke="#172f38" stroke-width="1.5" stroke-dasharray="6 5"/>
+<text x="396" y="54.19" font-size="17" fill="#172f38" text-anchor="middle">55.5</text>
+</svg>

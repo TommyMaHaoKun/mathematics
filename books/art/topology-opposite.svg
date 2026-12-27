@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 232" font-family="Arial, sans-serif" font-size="20" stroke-linecap="round" stroke-linejoin="round">
+<ellipse cx="133" cy="111" rx="84" ry="84" stroke="#076b68" stroke-width="4" fill="none" />
+<path d="M49 111 L217 111" stroke="#526873" stroke-width="2" fill="none" stroke-dasharray="6 6"/>
+<ellipse cx="217" cy="111" rx="7" ry="7" stroke="#ffffff" stroke-width="1.5" fill="#ab4727" />
+<ellipse cx="49" cy="111" rx="7" ry="7" stroke="#ffffff" stroke-width="1.5" fill="#193640" />
+<text x="232" y="105" text-anchor="middle" fill="#ab4727" font-size="21" >P</text>
+<text x="21" y="105" text-anchor="middle" fill="#193640" font-size="21" >−P</text>
+<path d="M196.7 98.09 L196 95 L195.15 91.96 L194.15 88.96 L193.01 86.01 L191.72 83.13 L190.3 80.31 L188.74 77.56 L187.04 74.89 L185.22 72.3 L183.28 69.81 L181.22 67.41 L179.04 65.12 L176.76 62.93 L174.37 60.86 L171.88 58.91 L169.3 57.08 L166.64 55.38 L163.9 53.81 L161.08 52.38 L158.2 51.08 L155.25 49.93 L152.26 48.92" stroke="#ab4727" stroke-width="2.7" fill="none" />
+<path d="M152.26 48.92 L161.28 56.95 L160.45 51.46 L164.25 47.4 Z" stroke="#ab4727" stroke-width="1" fill="#ab4727" />
+<path d="M69.3 123.91 L70 127 L70.85 130.04 L71.85 133.04 L72.99 135.99 L74.28 138.87 L75.7 141.69 L77.26 144.44 L78.96 147.11 L80.78 149.7 L82.72 152.19 L84.78 154.59 L86.96 156.88 L89.24 159.07 L91.63 161.14 L94.12 163.09 L96.7 164.92 L99.36 166.62 L102.1 168.19 L104.92 169.62 L107.8 170.92 L110.75 172.07 L113.74 173.08" stroke="#193640" stroke-width="2.7" fill="none" />
+<path d="M113.74 173.08 L104.72 165.05 L105.55 170.54 L101.75 174.6 Z" stroke="#193640" stroke-width="1" fill="#193640" />
+<path d="M133 27 L133 195" stroke="#bed0d2" stroke-width="1.6" fill="none" stroke-dasharray="3 4"/>
+<ellipse cx="133" cy="27" rx="6" ry="6" stroke="#ab4727" stroke-width="2.6" fill="#ffffff" />
+<ellipse cx="133" cy="195" rx="6" ry="6" stroke="#193640" stroke-width="2.6" fill="#ffffff" />
+<path d="M312 111 L580.8 111" stroke="#526873" stroke-width="1.8" fill="none" /><path d="M588 111 L576 106 L578.64 111 L576 116 Z" stroke="#526873" stroke-width="1" fill="#526873" />
+<path d="M323 211 L323 15.2" stroke="#526873" stroke-width="1.8" fill="none" /><path d="M323 8 L318 20 L323 17.36 L328 20 Z" stroke="#526873" stroke-width="1" fill="#526873" />
+<text x="583" y="137" text-anchor="middle" fill="#526873" font-size="19" >t</text>
+<text x="354" y="23" text-anchor="middle" fill="#526873" font-size="19" >D(t)</text>
+<text x="300" y="118" text-anchor="middle" fill="#526873" font-size="18" >0</text>
+<path d="M323 39 L326.5 39.09 L330 39.35 L333.5 39.78 L337 40.38 L340.5 41.16 L344 42.1 L347.5 43.21 L351 44.48 L354.5 45.91 L358 47.5 L361.5 49.24 L365 51.13 L368.5 53.17 L372 55.34 L375.5 57.65 L379 60.09 L382.5 62.65 L386 65.32 L389.5 68.11 L393 71 L396.5 73.98 L400 77.06 L403.5 80.22 L407 83.45 L410.5 86.74 L414 90.1 L417.5 93.51 L421 96.95 L424.5 100.44 L428 103.94 L431.5 107.47 L435 111 L438.5 114.53 L442 118.06 L445.5 121.56 L449 125.05 L452.5 128.49 L456 131.9 L459.5 135.26 L463 138.55 L466.5 141.78 L470 144.94 L473.5 148.02 L477 151 L480.5 153.89 L484 156.68 L487.5 159.35 L491 161.91 L494.5 164.35 L498 166.66 L501.5 168.83 L505 170.87 L508.5 172.76 L512 174.5 L515.5 176.09 L519 177.52 L522.5 178.79 L526 179.9 L529.5 180.84 L533 181.62 L536.5 182.22 L540 182.65 L543.5 182.91 L547 183" stroke="#076b68" stroke-width="4" fill="none" />
+<ellipse cx="323" cy="39" rx="6" ry="6" stroke="#ffffff" stroke-width="1.5" fill="#ab4727" />
+<ellipse cx="547" cy="183" rx="6" ry="6" stroke="#ffffff" stroke-width="1.5" fill="#193640" />
+<ellipse cx="435" cy="111" rx="6" ry="6" stroke="#ffffff" stroke-width="1.5" fill="#076b68" />
+<text x="302" y="46" text-anchor="middle" fill="#ab4727" font-size="18" >2</text>
+<text x="549" y="210" text-anchor="middle" fill="#193640" font-size="18" >−2</text>
+<path d="M547 111 L547 173" stroke="#526873" stroke-width="1.6" fill="none" stroke-dasharray="6 6"/>
+<text x="547" y="95" text-anchor="middle" fill="#193640" font-size="20" >½</text>
+<text x="435" y="142" text-anchor="middle" fill="#193640" font-size="20" >¼</text>
+<text x="116" y="227" text-anchor="middle" fill="#526873" font-size="18" >half a turn</text>
+</svg>

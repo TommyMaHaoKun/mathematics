@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="524" height="271" viewBox="0 0 524 271">
+<g stroke-linejoin="round" stroke-linecap="round" font-family="Arial, sans-serif" font-size="21" fill="#16343e">
+<text x="71" y="32" font-size="20" fill="#00675f" text-anchor="middle" >content</text>
+<text x="382" y="32" font-size="20" fill="#b04a27" text-anchor="middle" >primitive part</text>
+<rect x="23" y="51.5" width="98" height="45" rx="5" fill="#e1f3ef" stroke="#00675f" stroke-width="1.6"/>
+<text x="72" y="81" font-size="20" fill="#00675f" text-anchor="middle" >6</text>
+<text x="198" y="80" font-size="23" fill="#16343e" text-anchor="middle" >×</text>
+<rect x="275.5" y="51.5" width="213" height="45" rx="5" fill="#fae9df" stroke="#b04a27" stroke-width="1.6"/>
+<text x="382" y="81" font-size="20" fill="#b04a27" text-anchor="middle" >2x + 1</text>
+<text x="72" y="118" font-size="20" fill="#627980" text-anchor="middle" >×</text>
+<text x="382" y="118" font-size="20" fill="#627980" text-anchor="middle" >×</text>
+<rect x="23" y="129.5" width="98" height="45" rx="5" fill="#e1f3ef" stroke="#00675f" stroke-width="1.6"/>
+<text x="72" y="159" font-size="20" fill="#00675f" text-anchor="middle" >10</text>
+<text x="198" y="158" font-size="23" fill="#16343e" text-anchor="middle" >×</text>
+<rect x="275.5" y="129.5" width="213" height="45" rx="5" fill="#fae9df" stroke="#b04a27" stroke-width="1.6"/>
+<text x="382" y="159" font-size="20" fill="#b04a27" text-anchor="middle" >3x − 2</text>
+<text x="72" y="196" font-size="20" fill="#627980" text-anchor="middle" >=</text>
+<text x="382" y="196" font-size="20" fill="#627980" text-anchor="middle" >=</text>
+<rect x="23" y="207.5" width="98" height="45" rx="5" fill="#e1f3ef" stroke="#00675f" stroke-width="1.6"/>
+<text x="72" y="237" font-size="20" fill="#00675f" text-anchor="middle" >60</text>
+<text x="198" y="236" font-size="23" fill="#16343e" text-anchor="middle" >×</text>
+<rect x="275.5" y="207.5" width="213" height="45" rx="5" fill="#fae9df" stroke="#b04a27" stroke-width="1.6"/>
+<text x="382" y="237" font-size="20" fill="#b04a27" text-anchor="middle" >6x² − x − 2</text>
+
+</g>
+</svg>

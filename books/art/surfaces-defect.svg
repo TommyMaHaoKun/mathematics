@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 229" font-family="Arial, sans-serif" font-size="20" stroke-linecap="round" stroke-linejoin="round">
+<g transform="translate(100 95)" >
+<path d="M0 0 L0 -59.2 L59.2 -59.2 L59.2 0 Z" stroke="#076b68" stroke-width="2" fill="#d9efeb" />
+<path d="M0 0 L59.2 0 L59.2 59.2 L0 59.2 Z" stroke="#076b68" stroke-width="2" fill="#d9efeb" />
+<path d="M0 0 L0 59.2 L-59.2 59.2 L-59.2 0 Z" stroke="#076b68" stroke-width="2" fill="#d9efeb" />
+<path d="M-59.2 0 V-59.2 H0" stroke="#ab4727" stroke-width="2" fill="none" stroke-dasharray="6 6"/>
+
+<ellipse cx="0" cy="0" rx="5" ry="5" stroke="#ffffff" stroke-width="1.5" fill="#193640" />
+<text x="0" y="92" text-anchor="middle" fill="#193640" font-size="21" >270°</text>
+<text x="0" y="123" text-anchor="middle" fill="#ab4727" font-size="19" >gap</text>
+</g>
+<g transform="translate(300 95)" >
+<path d="M0 0 L0 -59.2 L59.2 -59.2 L59.2 0 Z" stroke="#076b68" stroke-width="2" fill="#d9efeb" />
+<path d="M0 0 L59.2 0 L59.2 59.2 L0 59.2 Z" stroke="#076b68" stroke-width="2" fill="#d9efeb" />
+<path d="M0 0 L0 59.2 L-59.2 59.2 L-59.2 0 Z" stroke="#076b68" stroke-width="2" fill="#d9efeb" />
+<path d="M0 0 L-59.2 0 L-59.2 -59.2 L0 -59.2 Z" stroke="#076b68" stroke-width="2" fill="#d9efeb" />
+
+
+<ellipse cx="0" cy="0" rx="5" ry="5" stroke="#ffffff" stroke-width="1.5" fill="#193640" />
+<text x="0" y="92" text-anchor="middle" fill="#193640" font-size="21" >360°</text>
+<text x="0" y="123" text-anchor="middle" fill="#076b68" font-size="19" >flat</text>
+</g>
+<g transform="translate(500 95)" >
+<path d="M0 0 L0 -59.2 L59.2 -59.2 L59.2 0 Z" stroke="#076b68" stroke-width="2" fill="#d9efeb" />
+<path d="M0 0 L59.2 0 L59.2 59.2 L0 59.2 Z" stroke="#076b68" stroke-width="2" fill="#d9efeb" />
+<path d="M0 0 L0 59.2 L-59.2 59.2 L-59.2 0 Z" stroke="#076b68" stroke-width="2" fill="#d9efeb" />
+<path d="M0 0 L-59.2 0 L-59.2 -59.2 L0 -59.2 Z" stroke="#076b68" stroke-width="2" fill="#d9efeb" />
+<path d="M0 0 L0 -59.2 L59.2 -59.2 L59.2 0 Z" stroke="#ab4727" stroke-width="2" fill="#fae6d7" />
+
+<path d="M0 -11.84 L11.84 0" stroke="#ab4727" stroke-width="1.4" fill="none" />
+<path d="M0 -23.68 L23.68 0" stroke="#ab4727" stroke-width="1.4" fill="none" />
+<path d="M0 -35.52 L35.52 0" stroke="#ab4727" stroke-width="1.4" fill="none" />
+<path d="M0 -47.36 L47.36 0" stroke="#ab4727" stroke-width="1.4" fill="none" />
+<path d="M0 -59.2 L59.2 0" stroke="#ab4727" stroke-width="1.4" fill="none" />
+<path d="M11.84 -59.2 L59.2 -11.84" stroke="#ab4727" stroke-width="1.4" fill="none" />
+<path d="M23.68 -59.2 L59.2 -23.68" stroke="#ab4727" stroke-width="1.4" fill="none" />
+<path d="M35.52 -59.2 L59.2 -35.52" stroke="#ab4727" stroke-width="1.4" fill="none" />
+<path d="M47.36 -59.2 L59.2 -47.36" stroke="#ab4727" stroke-width="1.4" fill="none" />
+<text x="31" y="-70" text-anchor="middle" fill="#ab4727" font-size="18" >1 + 5</text>
+<ellipse cx="0" cy="0" rx="5" ry="5" stroke="#ffffff" stroke-width="1.5" fill="#193640" />
+<text x="0" y="92" text-anchor="middle" fill="#193640" font-size="21" >450°</text>
+<text x="0" y="123" text-anchor="middle" fill="#ab4727" font-size="19" >overlap</text>
+</g>
+</svg>

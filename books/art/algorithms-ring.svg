@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 527 290" fill="none" stroke-linejoin="round" stroke-linecap="round" font-family="sans-serif">
+<line x1="191.98" y1="67.001" x2="218.824" y2="82.499" stroke="#aac6c5" stroke-width="2.8"/>
+<polygon points="218.82357786264845,82.49936716056017 208.824505690128,82.36314789346795 213.70647747367673,73.90778502400433" fill="#aac6c5" stroke="#aac6c5" stroke-width="1"/>
+<line x1="245.67" y1="128" x2="245.67" y2="159" stroke="#aac6c5" stroke-width="2.8"/>
+<polygon points="245.67,159 240.78822753117092,150.2725549235425 250.55177246882906,150.2725549235425" fill="#aac6c5" stroke="#aac6c5" stroke-width="1"/>
+<line x1="219.69" y1="205.001" x2="192.846" y2="220.499" stroke="#aac6c5" stroke-width="2.8"/>
+<polygon points="192.84642213735154,220.49936716056015 197.9635225263233,211.9077850240043 202.84549430987198,220.36314789346795" fill="#aac6c5" stroke="#aac6c5" stroke-width="1"/>
+<line x1="140.02" y1="220.999" x2="113.176" y2="205.501" stroke="#aac6c5" stroke-width="2.8"/>
+<polygon points="113.17642213735155,205.50063283943982 123.17549430987201,205.63685210653202 118.29352252632327,214.09221497599566" fill="#aac6c5" stroke="#aac6c5" stroke-width="1"/>
+<line x1="86.33" y1="160" x2="86.33" y2="129" stroke="#aac6c5" stroke-width="2.8"/>
+<polygon points="86.33,129 91.21177246882907,137.7274450764575 81.44822753117093,137.7274450764575" fill="#aac6c5" stroke="#aac6c5" stroke-width="1"/>
+<line x1="112.31" y1="82.999" x2="139.154" y2="67.501" stroke="#aac6c5" stroke-width="2.8"/>
+<polygon points="139.15357786264846,67.50063283943983 134.03647747367674,76.09221497599567 129.15450569012802,67.63685210653205" fill="#aac6c5" stroke="#aac6c5" stroke-width="1"/>
+<circle cx="166" cy="52" r="25" fill="#e5f3f0" stroke="#0b6763" stroke-width="2.2"/>
+<text x="166" y="59" text-anchor="middle" font-size="21" font-weight="700" fill="#18363b">E</text>
+<text x="166" y="17" text-anchor="middle" font-size="18" font-weight="700" fill="#47676d">0</text>
+<circle cx="245.67" cy="98" r="25" fill="#e5f3f0" stroke="#0b6763" stroke-width="2.2"/>
+<text x="245.67" y="105" text-anchor="middle" font-size="21" font-weight="700" fill="#18363b">F</text>
+<text x="281.18" y="83.5" text-anchor="middle" font-size="18" font-weight="700" fill="#47676d">1</text>
+<circle cx="245.67" cy="190" r="25" fill="#ffffff" stroke="#a94527" stroke-width="2.7" stroke-dasharray="5 4"/>
+<text x="245.67" y="197" text-anchor="middle" font-size="21" font-weight="700" fill="#18363b"/>
+<text x="281.18" y="216.5" text-anchor="middle" font-size="18" font-weight="700" fill="#47676d">2</text>
+<circle cx="166" cy="236" r="25" fill="#f3f7f6" stroke="#aac6c5" stroke-width="2.2"/>
+<text x="166" y="243" text-anchor="middle" font-size="21" font-weight="700" fill="#18363b"/>
+<text x="166" y="283" text-anchor="middle" font-size="18" font-weight="700" fill="#47676d">3</text>
+<circle cx="86.33" cy="190" r="25" fill="#fcecdf" stroke="#a94527" stroke-width="2.7"/>
+<text x="86.33" y="197" text-anchor="middle" font-size="21" font-weight="700" fill="#a94527">C</text>
+<text x="50.82" y="216.5" text-anchor="middle" font-size="18" font-weight="700" fill="#47676d">4</text>
+<circle cx="86.33" cy="98" r="25" fill="#e5f3f0" stroke="#0b6763" stroke-width="2.2"/>
+<text x="86.33" y="105" text-anchor="middle" font-size="21" font-weight="700" fill="#18363b">D</text>
+<text x="50.82" y="83.5" text-anchor="middle" font-size="18" font-weight="700" fill="#47676d">5</text>
+<text x="166" y="140" text-anchor="middle" font-size="19" font-weight="700" fill="#18363b">6 slots</text>
+<text x="166" y="164" text-anchor="middle" font-size="18" font-weight="700" fill="#47676d">size 4</text>
+<text x="420" y="62" text-anchor="middle" font-size="19" font-weight="700" fill="#a94527">Front at slot 4</text>
+<text x="420" y="126" text-anchor="middle" font-size="18" font-weight="700" fill="#18363b">Queue order</text>
+<rect x="325" y="143" width="45" height="38" rx="5" fill="#fcecdf" stroke="#a94527" stroke-width="2"/>
+<text x="347.5" y="169" text-anchor="middle" font-size="20" font-weight="700" fill="#a94527">C</text>
+
+
+<rect x="374" y="143" width="45" height="38" rx="5" fill="#e5f3f0" stroke="#0b6763" stroke-width="2"/>
+<text x="396.5" y="169" text-anchor="middle" font-size="20" font-weight="700" fill="#18363b">D</text>
+
+
+<rect x="423" y="143" width="45" height="38" rx="5" fill="#e5f3f0" stroke="#0b6763" stroke-width="2"/>
+<text x="445.5" y="169" text-anchor="middle" font-size="20" font-weight="700" fill="#18363b">E</text>
+
+
+<rect x="472" y="143" width="45" height="38" rx="5" fill="#e5f3f0" stroke="#0b6763" stroke-width="2"/>
+<text x="494.5" y="169" text-anchor="middle" font-size="20" font-weight="700" fill="#18363b">F</text>
+
+
+<text x="420" y="233" text-anchor="middle" font-size="18" font-weight="700" fill="#a94527">Next write</text>
+<text x="420" y="256" text-anchor="middle" font-size="18" font-weight="700" fill="#a94527">at slot 2</text>
+</svg>

@@ -1,0 +1,18 @@
+<svg viewBox="0 0 552 246" xmlns="http://www.w3.org/2000/svg" font-family="Arial, sans-serif" font-size="19" fill="#152e36">
+<defs><marker id="at" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto"><path d="M0,0L7,3.5L0,7L1.8,3.5Z" fill="#08655f"/></marker><marker id="ar" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto"><path d="M0,0L7,3.5L0,7L1.8,3.5Z" fill="#a04429"/></marker><marker id="am" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto"><path d="M0,0L7,3.5L0,7L1.8,3.5Z" fill="#607179"/></marker><marker id="ai" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto"><path d="M0,0L7,3.5L0,7L1.8,3.5Z" fill="#152e36"/></marker></defs>
+<line x1="80" y1="183" x2="408" y2="137" stroke="#607179" stroke-width="8"></line>
+<line x1="408" y1="40" x2="408" y2="210" stroke="#cfdcde" stroke-width="1.5" stroke-dasharray="5 4"></line>
+<circle cx="80" cy="183" r="7" fill="#ffffff" stroke="#607179" stroke-width="2"></circle>
+<line x1="408" y1="137" x2="408" y2="25" stroke="#a04429" stroke-width="3" marker-end="url(#ar)"></line>
+<circle cx="408" cy="137" r="4" fill="#a04429"></circle>
+<line x1="80" y1="183" x2="80" y2="219" stroke="#cfdcde" stroke-width="1.5"></line>
+<line x1="244" y1="214" x2="81" y2="214" stroke="#08655f" stroke-width="2" marker-end="url(#at)"></line>
+<line x1="244" y1="214" x2="407" y2="214" stroke="#08655f" stroke-width="2" marker-end="url(#at)"></line>
+<text x="244" y="236" text-anchor="middle" font-size="19" fill="#08655f">Lever arm</text>
+<text x="428" y="31" text-anchor="start" font-size="19" fill="#a04429">Force</text>
+<text x="65" y="169" text-anchor="end" font-size="19" fill="#152e36">Axis</text>
+<text x="242" y="133" text-anchor="middle" font-size="19" fill="#152e36">Position r</text>
+
+<line x1="396" y1="213" x2="396" y2="201" stroke="#08655f" stroke-width="1.6"></line>
+<line x1="396" y1="201" x2="408" y2="201" stroke="#08655f" stroke-width="1.6"></line>
+</svg>

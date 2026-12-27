@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 257" font-family="Arial, sans-serif" font-size="20" stroke-linecap="round" stroke-linejoin="round">
+<g transform="translate(151 119)" >
+<ellipse cx="0" cy="0" rx="88" ry="88" stroke="#076b68" stroke-width="2.6" fill="#d9efeb" />
+<path d="M-51.04 36.08 L81.57 -33.03" stroke="#ab4727" stroke-width="3.3" fill="none" />
+<path d="M81.57 -33.03 L97.89 -41.53" stroke="#ab4727" stroke-width="2.6" fill="none" /><path d="M103.74 -44.58 L91.67 -43.93 L96.13 -40.61 L96.29 -35.06 Z" stroke="#ab4727" stroke-width="1" fill="#ab4727" />
+<ellipse cx="-51.04" cy="36.08" rx="6" ry="6" stroke="#ffffff" stroke-width="1.5" fill="#38538a" /><text x="-41" y="57" text-anchor="middle" fill="#38538a" font-size="20" >y</text>
+<ellipse cx="11.44" cy="3.52" rx="6" ry="6" stroke="#ffffff" stroke-width="1.5" fill="#193640" /><text x="16.44" y="-10.48" text-anchor="middle" fill="#193640" font-size="20" >x</text>
+<ellipse cx="81.57" cy="-33.03" rx="6" ry="6" stroke="#ffffff" stroke-width="1.5" fill="#ab4727" /><text x="101" y="-51.03" text-anchor="middle" fill="#ab4727" font-size="19" >r(x)</text>
+<text x="0" y="123" text-anchor="middle" fill="#526873" font-size="19" >inside</text>
+</g>
+<g transform="translate(441 119)" >
+<ellipse cx="0" cy="0" rx="88" ry="88" stroke="#076b68" stroke-width="2.6" fill="#d9efeb" />
+<path d="M-46.64 39.6 L84.48 -24.64" stroke="#ab4727" stroke-width="3.3" fill="none" />
+<path d="M84.48 -24.64 L101 -32.74" stroke="#ab4727" stroke-width="2.6" fill="none" /><path d="M106.93 -35.64 L94.85 -35.29 L99.23 -31.86 L99.25 -26.31 Z" stroke="#ab4727" stroke-width="1" fill="#ab4727" />
+<ellipse cx="-46.64" cy="39.6" rx="6" ry="6" stroke="#ffffff" stroke-width="1.5" fill="#38538a" /><text x="-36" y="60" text-anchor="middle" fill="#38538a" font-size="20" >y</text>
+<ellipse cx="84.48" cy="-24.64" rx="6" ry="6" stroke="#ffffff" stroke-width="1.5" fill="#ab4727" /><text x="116" y="-46" text-anchor="middle" fill="#ab4727" font-size="19" >x = r(x)</text>
+<text x="0" y="123" text-anchor="middle" fill="#526873" font-size="19" >on the rim</text>
+</g>
+</svg>

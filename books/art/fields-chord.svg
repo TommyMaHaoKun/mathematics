@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="508" height="278" viewBox="0 0 508 278">
+<g stroke-linejoin="round" stroke-linecap="round" font-family="Arial, sans-serif" font-size="21" fill="#16343e">
+<circle cx="184" cy="148" r="118" fill="none" stroke="#c4d4d6" stroke-width="1.7"/>
+<path d="M302,148 220.46,35.78 88.54,78.64 88.54,217.36 220.46,260.22 302,148" fill="#e1f3ef" stroke="#00675f" stroke-width="2.4" />
+<circle cx="302" cy="148" r="3.4" fill="#00675f" stroke="#00675f" stroke-width="2"/>
+<circle cx="220.46400533624382" cy="35.775331077171884" r="3.4" fill="#00675f" stroke="#00675f" stroke-width="2"/>
+<circle cx="88.53599466375621" cy="78.64134022948815" r="3.4" fill="#00675f" stroke="#00675f" stroke-width="2"/>
+<circle cx="88.53599466375618" cy="217.35865977051182" r="3.4" fill="#00675f" stroke="#00675f" stroke-width="2"/>
+<circle cx="220.46400533624376" cy="260.22466892282813" r="3.4" fill="#00675f" stroke="#00675f" stroke-width="2"/>
+<line x1="51" y1="148" x2="330" y2="148" stroke="#627980" stroke-width="1.5" />
+<line x1="184" y1="267" x2="184" y2="24" stroke="#627980" stroke-width="1.5" />
+<line x1="184" y1="148" x2="220.46400533624382" y2="35.775331077171884" stroke="#00675f" stroke-width="2" />
+<line x1="220.46400533624382" y1="35.775331077171884" x2="220.46400533624382" y2="148" stroke="#b04a27" stroke-width="2.5" stroke-dasharray="7 6"/>
+<line x1="302" y1="148" x2="220.46400533624382" y2="35.775331077171884" stroke="#b04a27" stroke-width="3" />
+<circle cx="184" cy="148" r="4" fill="#627980" stroke="#627980" stroke-width="2"/>
+<circle cx="302" cy="148" r="4" fill="#b04a27" stroke="#b04a27" stroke-width="2"/>
+<circle cx="220.46400533624382" cy="35.775331077171884" r="4" fill="#b04a27" stroke="#b04a27" stroke-width="2"/>
+<path d="M216,148 A32,32,0,0,0,193.88854382,117.56619148" fill="none" stroke="#00675f" stroke-width="1.7"/>
+<path d="M220.464,138 H230.464 V148" fill="none" stroke="#b04a27" stroke-width="1.6"/>
+<circle cx="220.464" cy="148" r="3.6" fill="#b04a27"/>
+<text x="200.2" y="142" font-size="18" fill="#00675f" text-anchor="middle">θ</text>
+<text x="171" y="171" font-size="19" fill="#627980" text-anchor="middle" >O</text>
+<text x="321" y="172" font-size="20" fill="#b04a27" text-anchor="middle" >A</text>
+<text x="228.46400533624382" y="26.775331077171884" font-size="21" fill="#b04a27" text-anchor="middle" >B</text>
+<text x="221.46400533624382" y="175" font-size="20" fill="#b04a27" text-anchor="middle" >P</text>
+<text x="358" y="65" font-size="20" fill="#16343e" text-anchor="start" >θ = 2π / n</text>
+<text x="358" y="118" font-size="20" fill="#16343e" text-anchor="start" >x(P) = cos θ</text>
+<text x="358" y="176" font-size="20" fill="#b04a27" text-anchor="start" >AB² =</text>
+<text x="358" y="205" font-size="20" fill="#b04a27" text-anchor="start" >2 − 2 cos θ</text>
+
+</g>
+</svg>

@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 385 267" fill="none" stroke-linejoin="round" stroke-linecap="round" font-family="sans-serif">
+<line x1="46" y1="229" x2="94" y2="112" stroke="#aac6c5" stroke-width="2.2"/>
+<line x1="46" y1="229" x2="190" y2="34" stroke="#aac6c5" stroke-width="2.2"/>
+<line x1="46" y1="229" x2="286" y2="151" stroke="#aac6c5" stroke-width="2.2"/>
+<line x1="142" y1="229" x2="94" y2="112" stroke="#aac6c5" stroke-width="2.2"/>
+<line x1="142" y1="229" x2="190" y2="34" stroke="#aac6c5" stroke-width="2.2"/>
+<line x1="142" y1="229" x2="286" y2="151" stroke="#aac6c5" stroke-width="2.2"/>
+<line x1="238" y1="229" x2="94" y2="112" stroke="#aac6c5" stroke-width="2.2"/>
+<line x1="238" y1="229" x2="190" y2="34" stroke="#aac6c5" stroke-width="2.2"/>
+<line x1="238" y1="229" x2="286" y2="151" stroke="#aac6c5" stroke-width="2.2"/>
+<line x1="334" y1="229" x2="94" y2="112" stroke="#aac6c5" stroke-width="2.2"/>
+<line x1="334" y1="229" x2="190" y2="34" stroke="#aac6c5" stroke-width="2.2"/>
+<line x1="334" y1="229" x2="286" y2="151" stroke="#aac6c5" stroke-width="2.2"/>
+<line x1="94" y1="112" x2="190" y2="34" stroke="#aac6c5" stroke-width="2.2"/>
+<line x1="94" y1="112" x2="286" y2="151" stroke="#aac6c5" stroke-width="2.2"/>
+<line x1="190" y1="34" x2="286" y2="151" stroke="#aac6c5" stroke-width="2.2"/>
+<line x1="17.2" y1="229" x2="362.8" y2="229" stroke="#a94527" stroke-width="3.4"/>
+<circle cx="46" cy="229" r="5.7" fill="#a94527" stroke="#a94527" stroke-width="1.8"/>
+<text x="46" y="255" text-anchor="middle" font-size="19" font-weight="700" fill="#a94527">A</text>
+<circle cx="142" cy="229" r="5.7" fill="#a94527" stroke="#a94527" stroke-width="1.8"/>
+<text x="142" y="255" text-anchor="middle" font-size="19" font-weight="700" fill="#a94527">B</text>
+<circle cx="238" cy="229" r="5.7" fill="#a94527" stroke="#a94527" stroke-width="1.8"/>
+<text x="238" y="255" text-anchor="middle" font-size="19" font-weight="700" fill="#a94527">C</text>
+<circle cx="334" cy="229" r="5.7" fill="#a94527" stroke="#a94527" stroke-width="1.8"/>
+<text x="334" y="255" text-anchor="middle" font-size="19" font-weight="700" fill="#a94527">D</text>
+<circle cx="94" cy="112" r="5.7" fill="#0b6763" stroke="#0b6763" stroke-width="1.8"/>
+<text x="82" y="102" text-anchor="middle" font-size="19" font-weight="700" fill="#0b6763">E</text>
+<circle cx="190" cy="34" r="5.7" fill="#0b6763" stroke="#0b6763" stroke-width="1.8"/>
+<text x="190" y="22" text-anchor="middle" font-size="19" font-weight="700" fill="#0b6763">F</text>
+<circle cx="286" cy="151" r="5.7" fill="#0b6763" stroke="#0b6763" stroke-width="1.8"/>
+<text x="303" y="147" text-anchor="middle" font-size="19" font-weight="700" fill="#0b6763">G</text>
+</svg>

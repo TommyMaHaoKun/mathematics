@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="594" height="243" viewBox="0 0 594 243">
+<g stroke-linejoin="round" stroke-linecap="round" font-family="Arial, sans-serif" font-size="21" fill="#16343e">
+<text x="297" y="26" font-size="21" fill="#00675f" text-anchor="middle" >one octave</text>
+<line x1="33" y1="50" x2="561" y2="50" stroke="#627980" stroke-width="2.4" />
+<line x1="33" y1="45" x2="33" y2="84" stroke="#00675f" stroke-width="3" />
+<text x="33" y="106" font-size="18" fill="#00675f" text-anchor="middle" >0</text>
+<line x1="77" y1="45" x2="77" y2="70" stroke="#627980" stroke-width="1.7" />
+<text x="77" y="106" font-size="18" fill="#627980" text-anchor="middle" >1</text>
+<line x1="121" y1="45" x2="121" y2="70" stroke="#627980" stroke-width="1.7" />
+<text x="121" y="106" font-size="18" fill="#627980" text-anchor="middle" >2</text>
+<line x1="165" y1="45" x2="165" y2="70" stroke="#627980" stroke-width="1.7" />
+<text x="165" y="106" font-size="18" fill="#627980" text-anchor="middle" >3</text>
+<line x1="209" y1="45" x2="209" y2="84" stroke="#00675f" stroke-width="3" />
+<text x="209" y="106" font-size="18" fill="#00675f" text-anchor="middle" >4</text>
+<line x1="253" y1="45" x2="253" y2="70" stroke="#627980" stroke-width="1.7" />
+<text x="253" y="106" font-size="18" fill="#627980" text-anchor="middle" >5</text>
+<line x1="297" y1="45" x2="297" y2="70" stroke="#627980" stroke-width="1.7" />
+<text x="297" y="106" font-size="18" fill="#627980" text-anchor="middle" >6</text>
+<line x1="341" y1="45" x2="341" y2="84" stroke="#00675f" stroke-width="3" />
+<text x="341" y="106" font-size="18" fill="#00675f" text-anchor="middle" >7</text>
+<line x1="385" y1="45" x2="385" y2="70" stroke="#627980" stroke-width="1.7" />
+<text x="385" y="106" font-size="18" fill="#627980" text-anchor="middle" >8</text>
+<line x1="429" y1="45" x2="429" y2="70" stroke="#627980" stroke-width="1.7" />
+<text x="429" y="106" font-size="18" fill="#627980" text-anchor="middle" >9</text>
+<line x1="473" y1="45" x2="473" y2="70" stroke="#627980" stroke-width="1.7" />
+<text x="473" y="106" font-size="18" fill="#627980" text-anchor="middle" >10</text>
+<line x1="517" y1="45" x2="517" y2="70" stroke="#627980" stroke-width="1.7" />
+<text x="517" y="106" font-size="18" fill="#627980" text-anchor="middle" >11</text>
+<line x1="561" y1="45" x2="561" y2="84" stroke="#00675f" stroke-width="3" />
+<text x="561" y="106" font-size="18" fill="#00675f" text-anchor="middle" >12</text>
+<text x="33" y="186" font-size="19" fill="#b04a27" text-anchor="middle" >1</text>
+<line x1="33" y1="157" x2="33" y2="123" stroke="#b04a27" stroke-width="2.4" />
+<path d="M37.26,132.05 33,123 28.74,132.05" fill="none" stroke="#b04a27" stroke-width="2.4" />
+<text x="202.9780341005273" y="186" font-size="19" fill="#b04a27" text-anchor="middle" >5/4</text>
+<line x1="202.9780341005273" y1="157" x2="202.9780341005273" y2="123" stroke="#b04a27" stroke-width="2.4" />
+<path d="M207.24,132.05 202.98,123 198.72,132.05" fill="none" stroke="#b04a27" stroke-width="2.4" />
+<text x="341.8602003807705" y="186" font-size="19" fill="#b04a27" text-anchor="middle" >3/2</text>
+<line x1="341.8602003807705" y1="157" x2="341.8602003807705" y2="123" stroke="#b04a27" stroke-width="2.4" />
+<path d="M346.12,132.05 341.86,123 337.6,132.05" fill="none" stroke="#b04a27" stroke-width="2.4" />
+<text x="561" y="186" font-size="19" fill="#b04a27" text-anchor="middle" >2</text>
+<line x1="561" y1="157" x2="561" y2="123" stroke="#b04a27" stroke-width="2.4" />
+<path d="M565.26,132.05 561,123 556.74,132.05" fill="none" stroke="#b04a27" stroke-width="2.4" />
+<text x="297" y="222" font-size="19" fill="#627980" text-anchor="middle" >target frequency ratios</text>
+
+</g>
+</svg>

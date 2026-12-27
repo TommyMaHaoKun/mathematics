@@ -1,0 +1,19 @@
+<svg viewBox="0 0 555 226" xmlns="http://www.w3.org/2000/svg" font-family="Arial, sans-serif" font-size="19" fill="#152e36">
+<defs><marker id="at" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto"><path d="M0,0L7,3.5L0,7L1.8,3.5Z" fill="#08655f"/></marker><marker id="ar" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto"><path d="M0,0L7,3.5L0,7L1.8,3.5Z" fill="#a04429"/></marker><marker id="am" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto"><path d="M0,0L7,3.5L0,7L1.8,3.5Z" fill="#607179"/></marker><marker id="ai" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto"><path d="M0,0L7,3.5L0,7L1.8,3.5Z" fill="#152e36"/></marker></defs>
+<line x1="54" y1="186" x2="519" y2="186" stroke="#607179" stroke-width="1.7" marker-end="url(#am)"></line>
+<line x1="54" y1="186" x2="54" y2="8" stroke="#607179" stroke-width="1.7" marker-end="url(#am)"></line>
+<path d="M54,186L58.33,182.84L62.66,179.68L66.99,176.52L71.32,173.36L75.65,170.2L79.98,167.04L84.31,163.89L88.64,160.73L92.97,157.58L97.3,154.43L101.63,151.29L105.96,148.15L110.29,145.01L114.62,141.88L118.95,138.76L123.28,135.65L127.61,132.54L131.94,129.45L136.27,126.37L140.6,123.31L144.93,120.25L149.26,117.22L153.59,114.2L157.92,111.21L162.25,108.23L166.58,105.28L170.91,102.36L175.24,99.46L179.57,96.6L183.9,93.76L188.23,90.96L192.56,88.19L196.89,85.47L201.22,82.78L205.55,80.14L209.88,77.55L214.21,75L218.54,72.51L222.87,70.07L227.2,67.69L231.53,65.37L235.86,63.11L240.19,60.92L244.52,58.8L248.85,56.76L253.18,54.79L257.51,52.9L261.84,51.09L266.17,49.38L270.5,47.75L274.83,46.22L279.16,44.78L283.49,43.45L287.82,42.23L292.15,41.12L296.48,40.12L300.81,39.24L305.14,38.48L309.47,37.85L313.8,37.35L318.13,36.99L322.46,36.77L326.79,36.7L331.12,36.78L335.45,37.01L339.78,37.4L344.11,37.96L348.44,38.69L352.77,39.59L357.1,40.67L361.43,41.94L365.76,43.4L370.09,45.06L374.42,46.92L378.75,48.98L383.08,51.26L387.41,53.76L391.74,56.49L396.07,59.44L400.4,62.63L404.73,66.07L409.06,69.75L413.39,73.69L417.72,77.89L422.05,82.35L426.38,87.09L430.71,92.12L435.04,97.42L439.37,103.03L443.7,108.93L448.03,115.14L452.36,121.66L456.69,128.5L461.02,135.68L465.35,143.18L469.68,151.03L474.01,159.23L478.34,167.79L482.67,176.71L487,186" fill="none" stroke="#08655f" stroke-width="2.6"></path>
+<path d="M54,186L162.25,111.94L270.5,52.69L378.75,52.69L487,186" fill="none" stroke="#a04429" stroke-width="2.1"></path>
+<circle cx="54" cy="186" r="4.5" fill="#a04429"></circle>
+<circle cx="162.25" cy="111.94" r="4.5" fill="#a04429"></circle>
+<circle cx="270.5" cy="52.69" r="4.5" fill="#a04429"></circle>
+<circle cx="378.75" cy="52.69" r="4.5" fill="#a04429"></circle>
+<circle cx="487" cy="186" r="4.5" fill="#a04429"></circle>
+<text x="54" y="211" text-anchor="middle" font-size="19" fill="#152e36">0</text>
+<text x="162.25" y="211" text-anchor="middle" font-size="19" fill="#152e36">¼</text>
+<text x="270.5" y="211" text-anchor="middle" font-size="19" fill="#152e36">½</text>
+<text x="378.75" y="211" text-anchor="middle" font-size="19" fill="#152e36">¾</text>
+<text x="487" y="211" text-anchor="middle" font-size="19" fill="#152e36">1</text>
+<text x="325" y="21" text-anchor="middle" font-size="19" fill="#08655f">Reference curve</text>
+<text x="245" y="152" text-anchor="middle" font-size="19" fill="#a04429">Four intervals</text>
+</svg>

@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 469 344" fill="none" stroke-linejoin="round" stroke-linecap="round" font-family="sans-serif">
+<line x1="43" y1="307" x2="43" y2="19" stroke="#aac6c5" stroke-width="1.5"/>
+<text x="43" y="331" text-anchor="middle" font-size="17" font-weight="400" fill="#47676d">0</text>
+<line x1="91" y1="307" x2="91" y2="19" stroke="#aac6c5" stroke-width="1.5"/>
+<text x="91" y="331" text-anchor="middle" font-size="17" font-weight="400" fill="#47676d">1</text>
+<line x1="139" y1="307" x2="139" y2="19" stroke="#aac6c5" stroke-width="1.5"/>
+<text x="139" y="331" text-anchor="middle" font-size="17" font-weight="400" fill="#47676d">2</text>
+<line x1="187" y1="307" x2="187" y2="19" stroke="#aac6c5" stroke-width="1.5"/>
+<text x="187" y="331" text-anchor="middle" font-size="17" font-weight="400" fill="#47676d">3</text>
+<line x1="235" y1="307" x2="235" y2="19" stroke="#aac6c5" stroke-width="1.5"/>
+<text x="235" y="331" text-anchor="middle" font-size="17" font-weight="400" fill="#47676d">4</text>
+<line x1="283" y1="307" x2="283" y2="19" stroke="#aac6c5" stroke-width="1.5"/>
+<text x="283" y="331" text-anchor="middle" font-size="17" font-weight="400" fill="#47676d">5</text>
+<line x1="331" y1="307" x2="331" y2="19" stroke="#aac6c5" stroke-width="1.5"/>
+<text x="331" y="331" text-anchor="middle" font-size="17" font-weight="400" fill="#47676d">6</text>
+<line x1="379" y1="307" x2="379" y2="19" stroke="#aac6c5" stroke-width="1.5"/>
+<text x="379" y="331" text-anchor="middle" font-size="17" font-weight="400" fill="#47676d">7</text>
+<line x1="427" y1="307" x2="427" y2="19" stroke="#aac6c5" stroke-width="1.5"/>
+<text x="427" y="331" text-anchor="middle" font-size="17" font-weight="400" fill="#47676d">8</text>
+<line x1="43" y1="307" x2="427" y2="307" stroke="#aac6c5" stroke-width="1.5"/>
+<text x="21" y="313" text-anchor="middle" font-size="17" font-weight="400" fill="#47676d">0</text>
+<line x1="43" y1="259" x2="427" y2="259" stroke="#aac6c5" stroke-width="1.5"/>
+<text x="21" y="265" text-anchor="middle" font-size="17" font-weight="400" fill="#47676d">1</text>
+<line x1="43" y1="211" x2="427" y2="211" stroke="#aac6c5" stroke-width="1.5"/>
+<text x="21" y="217" text-anchor="middle" font-size="17" font-weight="400" fill="#47676d">2</text>
+<line x1="43" y1="163" x2="427" y2="163" stroke="#aac6c5" stroke-width="1.5"/>
+<text x="21" y="169" text-anchor="middle" font-size="17" font-weight="400" fill="#47676d">3</text>
+<line x1="43" y1="115" x2="427" y2="115" stroke="#aac6c5" stroke-width="1.5"/>
+<text x="21" y="121" text-anchor="middle" font-size="17" font-weight="400" fill="#47676d">4</text>
+<line x1="43" y1="67" x2="427" y2="67" stroke="#aac6c5" stroke-width="1.5"/>
+<text x="21" y="73" text-anchor="middle" font-size="17" font-weight="400" fill="#47676d">5</text>
+<line x1="43" y1="19" x2="427" y2="19" stroke="#aac6c5" stroke-width="1.5"/>
+<text x="21" y="25" text-anchor="middle" font-size="17" font-weight="400" fill="#47676d">6</text>
+<polygon points="91,259 187,259 91,163" fill="#e5f3f0" stroke="#0b6763" stroke-width="3"/>
+<polygon points="283,163 379,163 283,67" fill="#fcecdf" stroke="#a94527" stroke-width="3"/>
+<line x1="91" y1="259" x2="283" y2="163" stroke="#18363b" stroke-width="3"/>
+<polygon points="283,163 276.252557000627,172.92330655427978 271.01288895695234,162.44397046693055" fill="#18363b" stroke="#18363b" stroke-width="1"/>
+<line x1="187" y1="259" x2="379" y2="163" stroke="#47676d" stroke-width="2.5"/>
+<polygon points="379,163 372.252557000627,172.92330655427978 367.01288895695234,162.44397046693055" fill="#47676d" stroke="#47676d" stroke-width="1"/>
+<line x1="91" y1="163" x2="283" y2="67" stroke="#47676d" stroke-width="2.5"/>
+<polygon points="283,67 276.252557000627,76.92330655427978 271.01288895695234,66.44397046693055" fill="#47676d" stroke="#47676d" stroke-width="1"/>
+<line x1="187" y1="259" x2="379" y2="259" stroke="#47676d" stroke-width="2" stroke-dasharray="5 5"/>
+<line x1="379" y1="259" x2="379" y2="163" stroke="#47676d" stroke-width="2" stroke-dasharray="5 5"/>
+<text x="284" y="283" text-anchor="middle" font-size="18" font-weight="700" fill="#18363b">4 right</text>
+<text x="406" y="201" text-anchor="middle" font-size="18" font-weight="700" fill="#18363b">2 up</text>
+<text x="68" y="268" text-anchor="middle" font-size="20" font-weight="700" fill="#0b6763">A</text>
+<text x="295" y="185" text-anchor="middle" font-size="20" font-weight="700" fill="#a94527">A′</text>
+</svg>

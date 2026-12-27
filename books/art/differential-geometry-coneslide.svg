@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="229" viewBox="0 0 480 229">
+<path d="M114,111 206,111 205.86,105.84 205.42,100.7 204.7,95.59 203.69,90.53 202.4,85.53 200.84,80.61 199,75.79 196.89,71.08 194.52,66.5 191.9,62.05 189.03,57.76 185.93,53.64 182.6,49.7 179.05,45.95 175.3,42.4 171.36,39.07 167.24,35.97 162.95,33.1 158.5,30.48 153.92,28.11 149.21,26 144.39,24.16 139.47,22.6 134.47,21.31 129.41,20.3 124.3,19.58 119.16,19.14 114,19 108.84,19.14 103.7,19.58 98.59,20.3 93.53,21.31 88.53,22.6 83.61,24.16 78.79,26 74.08,28.11 69.5,30.48 65.05,33.1 60.76,35.97 56.64,39.07 52.7,42.4 48.95,45.95 45.4,49.7 42.07,53.64 38.97,57.76 36.1,62.05 33.48,66.5 31.11,71.08 29,75.79 27.16,80.61 25.6,85.53 24.31,90.53 23.3,95.59 22.58,100.7 22.14,105.84 22,111 22.14,116.16 22.58,121.3 23.3,126.41 24.31,131.47 25.6,136.47 27.16,141.39 29,146.21 31.11,150.92 33.48,155.5 36.1,159.95 38.97,164.24 42.07,168.36 45.4,172.3 48.95,176.05 52.7,179.6 56.64,182.93 60.76,186.03 65.05,188.9 69.5,191.52 74.08,193.89 78.79,196 83.61,197.84 88.53,199.4 93.53,200.69 98.59,201.7 103.7,202.42 108.84,202.86 114,203Z" stroke="#00645F" stroke-width="1.6" fill="#EDF5F3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M177.48,111 177.32,106.47 176.83,101.97 176.03,97.51 174.91,93.12 173.48,88.82 171.74,84.63 169.72,80.58 167.4,76.68 164.82,72.96 161.97,69.43 158.89,66.11 155.57,63.03 152.04,60.18 148.32,57.6 144.42,55.28 140.37,53.26 136.18,51.52 131.88,50.09 127.49,48.97 123.03,48.17 118.53,47.68 114,47.52 109.47,47.68 104.97,48.17 100.51,48.97 96.12,50.09 91.82,51.52 87.63,53.26 83.58,55.28 79.68,57.6 75.96,60.18 72.43,63.03 69.11,66.11 66.03,69.43 63.18,72.96 60.6,76.68 58.28,80.58 56.26,84.63 54.52,88.82 53.09,93.12 51.97,97.51 51.17,101.97 50.68,106.47 50.52,111 50.68,115.53 51.17,120.03 51.97,124.49 53.09,128.88 54.52,133.18 56.26,137.37 58.28,141.42 60.6,145.32 63.18,149.04 66.03,152.57 69.11,155.89 72.43,158.97 75.96,161.82 79.68,164.4 83.58,166.72 87.63,168.74 91.82,170.48 96.12,171.91 100.51,173.03 104.97,173.83 109.47,174.32 114,174.48" stroke="#486069" stroke-width="1.6" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M86.07,53.99 91.78,47.46 94.74,53.49Z" stroke="#486069" stroke-width="0.4" fill="#486069" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="177.48" cy="111" r="2.8" stroke="none" stroke-width="0" fill="#192D36"/>
+<path d="M177.48,111 200.93,104.26" stroke="#A24423" stroke-width="2.2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M204.39,103.26 197.63,108.7 195.77,102.24Z" stroke="#A24423" stroke-width="0.4" fill="#A24423" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="158.89" cy="66.11" r="2.8" stroke="none" stroke-width="0" fill="#192D36"/>
+<path d="M158.89,66.11 182.34,59.37" stroke="#A24423" stroke-width="2.2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M185.8,58.37 179.04,63.81 177.18,57.36Z" stroke="#A24423" stroke-width="0.4" fill="#A24423" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="114" cy="47.52" r="2.8" stroke="none" stroke-width="0" fill="#192D36"/>
+<path d="M114,47.52 137.45,40.78" stroke="#A24423" stroke-width="2.2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M140.91,39.78 134.15,45.22 132.29,38.76Z" stroke="#A24423" stroke-width="0.4" fill="#A24423" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="69.11" cy="66.11" r="2.8" stroke="none" stroke-width="0" fill="#192D36"/>
+<path d="M69.11,66.11 92.56,59.37" stroke="#A24423" stroke-width="2.2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M96.02,58.37 89.26,63.81 87.41,57.36Z" stroke="#A24423" stroke-width="0.4" fill="#A24423" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="50.52" cy="111" r="2.8" stroke="none" stroke-width="0" fill="#192D36"/>
+<path d="M50.52,111 73.97,104.26" stroke="#A24423" stroke-width="2.2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M77.43,103.26 70.67,108.7 68.81,102.24Z" stroke="#A24423" stroke-width="0.4" fill="#A24423" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="69.11" cy="155.89" r="2.8" stroke="none" stroke-width="0" fill="#192D36"/>
+<path d="M69.11,155.89 92.56,149.14" stroke="#A24423" stroke-width="2.2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M96.02,148.15 89.26,153.59 87.41,147.13Z" stroke="#A24423" stroke-width="0.4" fill="#A24423" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="114" cy="174.48" r="2.8" stroke="none" stroke-width="0" fill="#192D36"/>
+<path d="M114,174.48 137.45,167.74" stroke="#315E93" stroke-width="2.2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M140.91,166.74 134.15,172.18 132.29,165.72Z" stroke="#315E93" stroke-width="0.4" fill="#315E93" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M133,111 132.98,111.83 132.93,112.66 132.84,113.48 132.71,114.3 132.55,115.11 132.35,115.92 132.12,116.71 131.85,117.5 131.55,118.27 131.22,119.03 130.85,119.77 130.45,120.5 130.02,121.21 129.56,121.9 129.07,122.57 128.55,123.21 128.01,123.84 127.44,124.44 126.84,125.01 126.21,125.55 125.57,126.07 124.9,126.56 124.21,127.02 123.5,127.45 122.77,127.85 122.03,128.22 121.27,128.55 120.5,128.85 119.71,129.12 118.92,129.35 118.11,129.55 117.3,129.71 116.48,129.84 115.66,129.93 114.83,129.98 114,130" stroke="#A24423" stroke-width="1.6" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="146.23" y="148.73" fill="#A24423" text-anchor="middle" font-size="17" font-family="Libertinus Serif" font-style="italic">π/2</text>
+<text x="177.48" y="131.83" fill="#192D36" text-anchor="middle" font-size="18" font-family="Libertinus Serif" font-style="italic">A</text>
+<text x="96" y="194.31" fill="#192D36" text-anchor="middle" font-size="18" font-family="Libertinus Serif" font-style="italic">A′</text>
+<path d="M275.48,153 451.56,153" stroke="#B8D3D1" stroke-width="1.6" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M395.36,141.39 394.82,139.64 394.2,137.92 393.5,136.22 392.74,134.56 391.9,132.93 390.98,131.34 390.01,129.79 388.96,128.29 387.85,126.83 386.68,125.42 385.44,124.07 384.15,122.77 382.81,121.52 381.41,120.34 379.96,119.22 378.46,118.16 376.92,117.17 375.33,116.25 373.71,115.4 372.05,114.62 370.36,113.91 368.64,113.28 366.9,112.72 365.13,112.24 363.34,111.84 361.54,111.51 359.72,111.27 357.9,111.1 356.07,111.01 354.24,111.01 352.4,111.08 350.58,111.23 348.76,111.47 346.96,111.78 345.16,112.17 343.39,112.64" stroke="#192D36" stroke-width="1.55" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M355,153 436.4,129.59" stroke="#A24423" stroke-width="2.4" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M440.29,128.47 432.69,134.59 430.6,127.33Z" stroke="#A24423" stroke-width="0.4" fill="#A24423" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M355,153 331.59,71.6" stroke="#315E93" stroke-width="2.4" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M330.47,67.71 336.59,75.31 329.33,77.4Z" stroke="#315E93" stroke-width="0.4" fill="#315E93" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="355" cy="153" r="3.5" stroke="none" stroke-width="0" fill="#192D36"/>
+<text x="444.29" y="117.66" fill="#A24423" text-anchor="middle" font-size="16" font-family="Libertinus Serif">start</text>
+<text x="330.47" y="58.89" fill="#315E93" text-anchor="middle" font-size="16" font-family="Libertinus Serif">finish</text>
+<text x="389.08" y="102.42" fill="#192D36" text-anchor="middle" font-size="17" font-family="Libertinus Serif" font-style="italic">π/2</text>
+<text x="115" y="222" fill="#486069" text-anchor="middle" font-size="17" font-family="Libertinus Serif">after cutting the cone</text>
+<text x="359" y="222" fill="#486069" text-anchor="middle" font-size="17" font-family="Libertinus Serif">edges joined again</text>
+</svg>

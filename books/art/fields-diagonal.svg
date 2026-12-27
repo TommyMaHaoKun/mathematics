@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="504" height="228" viewBox="0 0 504 228">
+<g stroke-linejoin="round" stroke-linecap="round" font-family="Arial, sans-serif" font-size="21" fill="#16343e">
+<rect x="46" y="29" width="159" height="159" rx="0" fill="#e1f3ef" stroke="#00675f" stroke-width="2"/>
+<line x1="46" y1="188" x2="205" y2="29" stroke="#b04a27" stroke-width="3" />
+<text x="125" y="215" font-size="21" fill="#00675f" text-anchor="middle" >1</text>
+<text x="27" y="116" font-size="21" fill="#00675f" text-anchor="middle" >1</text>
+<text x="113" y="92" font-size="22" fill="#b04a27" text-anchor="middle" >d</text>
+<path d="M178,188 178,161 205,161" fill="none" stroke="#00675f" stroke-width="1.7" />
+<line x1="232" y1="110" x2="288" y2="110" stroke="#627980" stroke-width="2.1" />
+<path d="M278.05,114.69 288,110 278.05,105.31" fill="none" stroke="#627980" stroke-width="2.1" />
+<text x="393" y="38" font-size="24" fill="#b04a27" text-anchor="middle" >d² = 2</text>
+<text x="393" y="89" font-size="21" fill="#16343e" text-anchor="middle" >d = a / b ?</text>
+<text x="393" y="135" font-size="21" fill="#00675f" text-anchor="middle" >a² = 2b²</text>
+<text x="393" y="180" font-size="19" fill="#16343e" text-anchor="middle" >a and b both even</text>
+
+</g>
+</svg>

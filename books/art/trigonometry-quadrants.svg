@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="474" height="259" viewBox="0 0 474 259">
+<circle cx="236" cy="131" r="98" stroke="#00645F" stroke-width="2.1" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 90,131 L 378.04,131" stroke="#192D36" stroke-width="1.7" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 382,131 L 373,134.96 L 373,127.04 Z" stroke="none" stroke-width="0" fill="#192D36" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 236,246 L 236,10.52" stroke="#192D36" stroke-width="1.7" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 236,7 L 239.52,15 L 232.48,15 Z" stroke="none" stroke-width="0" fill="#192D36" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 236,131 L 320.87,82" stroke="#A24423" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="320.87" cy="82" r="3.8" stroke="none" stroke-width="1.5" fill="#A24423" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="347.717" y="72.365" fill="#192D36" font-family="Libertinus Serif" font-size="17" text-anchor="middle">30°</text>
+<path d="M 236,131 L 151.13,82" stroke="#A24423" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="151.13" cy="82" r="3.8" stroke="none" stroke-width="1.5" fill="#A24423" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="124.283" y="72.365" fill="#192D36" font-family="Libertinus Serif" font-size="17" text-anchor="middle">150°</text>
+<path d="M 236,131 L 151.13,180" stroke="#A24423" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="151.13" cy="180" r="3.8" stroke="none" stroke-width="1.5" fill="#A24423" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="124.283" y="201.365" fill="#192D36" font-family="Libertinus Serif" font-size="17" text-anchor="middle">210°</text>
+<path d="M 236,131 L 320.87,180" stroke="#A24423" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="320.87" cy="180" r="3.8" stroke="none" stroke-width="1.5" fill="#A24423" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="347.717" y="201.365" fill="#192D36" font-family="Libertinus Serif" font-size="17" text-anchor="middle">330°</text>
+<path d="M 320.87,82 L 151.13,82 L 151.13,180 L 320.87,180 Z" stroke="#486069" stroke-width="1.5" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="5 4"/>
+<text x="224.589" y="161.68" fill="#192D36" font-family="Libertinus Serif" font-size="18" text-anchor="middle" font-style="italic">O</text>
+<text x="267" y="26.52" fill="#486069" font-family="Libertinus Serif" font-size="16" text-anchor="middle">(0, 1)</text>
+<text x="267" y="246.52" fill="#486069" font-family="Libertinus Serif" font-size="16" text-anchor="middle">(0, −1)</text>
+<text x="371" y="150.52" fill="#486069" font-family="Libertinus Serif" font-size="16" text-anchor="middle">(1, 0)</text>
+<text x="101" y="150.52" fill="#486069" font-family="Libertinus Serif" font-size="16" text-anchor="middle">(−1, 0)</text>
+</svg>

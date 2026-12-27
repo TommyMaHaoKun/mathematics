@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 545 189" fill="none" stroke-linejoin="round" stroke-linecap="round" font-family="sans-serif">
+<text x="100" y="44" text-anchor="end" font-size="18" font-weight="700" fill="#47676d">Typed</text>
+<text x="100" y="102" text-anchor="end" font-size="18" font-weight="700" fill="#47676d">Wanted</text>
+<text x="100" y="144" text-anchor="end" font-size="18" font-weight="700" fill="#47676d">Action</text>
+<text x="100" y="173" text-anchor="end" font-size="18" font-weight="700" fill="#47676d">Cost</text>
+<rect x="113" y="14" width="62" height="41" rx="5" fill="#e5f3f0" stroke="#0b6763" stroke-width="2"/>
+<text x="144" y="41.85" text-anchor="middle" font-size="21" font-weight="700" fill="#18363b">C</text>
+
+
+<rect x="183" y="14" width="62" height="41" rx="5" fill="#fcecdf" stroke="#a94527" stroke-width="2"/>
+<text x="214" y="41.85" text-anchor="middle" font-size="21" font-weight="700" fill="#a94527">–</text>
+
+
+<rect x="253" y="14" width="62" height="41" rx="5" fill="#e5f3f0" stroke="#0b6763" stroke-width="2"/>
+<text x="284" y="41.85" text-anchor="middle" font-size="21" font-weight="700" fill="#18363b">A</text>
+
+
+<rect x="323" y="14" width="62" height="41" rx="5" fill="#fcecdf" stroke="#a94527" stroke-width="2"/>
+<text x="354" y="41.85" text-anchor="middle" font-size="21" font-weight="700" fill="#a94527">R</text>
+
+
+<rect x="393" y="14" width="62" height="41" rx="5" fill="#e5f3f0" stroke="#0b6763" stroke-width="2"/>
+<text x="424" y="41.85" text-anchor="middle" font-size="21" font-weight="700" fill="#18363b">T</text>
+
+
+<rect x="463" y="14" width="62" height="41" rx="5" fill="#fcecdf" stroke="#a94527" stroke-width="2"/>
+<text x="494" y="41.85" text-anchor="middle" font-size="21" font-weight="700" fill="#a94527">–</text>
+
+
+<rect x="113" y="73" width="62" height="41" rx="5" fill="#e5f3f0" stroke="#0b6763" stroke-width="2"/>
+<text x="144" y="100.85" text-anchor="middle" font-size="21" font-weight="700" fill="#18363b">C</text>
+
+
+<rect x="183" y="73" width="62" height="41" rx="5" fill="#fcecdf" stroke="#a94527" stroke-width="2"/>
+<text x="214" y="100.85" text-anchor="middle" font-size="21" font-weight="700" fill="#a94527">H</text>
+
+
+<rect x="253" y="73" width="62" height="41" rx="5" fill="#e5f3f0" stroke="#0b6763" stroke-width="2"/>
+<text x="284" y="100.85" text-anchor="middle" font-size="21" font-weight="700" fill="#18363b">A</text>
+
+
+<rect x="323" y="73" width="62" height="41" rx="5" fill="#fcecdf" stroke="#a94527" stroke-width="2"/>
+<text x="354" y="100.85" text-anchor="middle" font-size="21" font-weight="700" fill="#a94527">–</text>
+
+
+<rect x="393" y="73" width="62" height="41" rx="5" fill="#e5f3f0" stroke="#0b6763" stroke-width="2"/>
+<text x="424" y="100.85" text-anchor="middle" font-size="21" font-weight="700" fill="#18363b">T</text>
+
+
+<rect x="463" y="73" width="62" height="41" rx="5" fill="#fcecdf" stroke="#a94527" stroke-width="2"/>
+<text x="494" y="100.85" text-anchor="middle" font-size="21" font-weight="700" fill="#a94527">S</text>
+
+
+<text x="144" y="144" text-anchor="middle" font-size="17" font-weight="700" fill="#0b6763">keep</text>
+<text x="144" y="173" text-anchor="middle" font-size="18" font-weight="700" fill="#0b6763">0</text>
+<text x="214" y="144" text-anchor="middle" font-size="17" font-weight="700" fill="#a94527">insert</text>
+<text x="214" y="173" text-anchor="middle" font-size="18" font-weight="700" fill="#a94527">1</text>
+<text x="284" y="144" text-anchor="middle" font-size="17" font-weight="700" fill="#0b6763">keep</text>
+<text x="284" y="173" text-anchor="middle" font-size="18" font-weight="700" fill="#0b6763">0</text>
+<text x="354" y="144" text-anchor="middle" font-size="17" font-weight="700" fill="#a94527">delete</text>
+<text x="354" y="173" text-anchor="middle" font-size="18" font-weight="700" fill="#a94527">1</text>
+<text x="424" y="144" text-anchor="middle" font-size="17" font-weight="700" fill="#0b6763">keep</text>
+<text x="424" y="173" text-anchor="middle" font-size="18" font-weight="700" fill="#0b6763">0</text>
+<text x="494" y="144" text-anchor="middle" font-size="17" font-weight="700" fill="#a94527">insert</text>
+<text x="494" y="173" text-anchor="middle" font-size="18" font-weight="700" fill="#a94527">1</text>
+</svg>

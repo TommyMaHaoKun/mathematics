@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 158" stroke-linecap="round" stroke-linejoin="round">
+<title>Al has three handshakes, Bo and Di have two, and Cy has one.</title>
+<path d="M200 35L375 35" stroke="#1A3540" fill="none" stroke-width="2.5"/>
+<path d="M200 35L45 114" stroke="#1A3540" fill="none" stroke-width="2.5"/>
+<path d="M375 35L278 124" stroke="#1A3540" fill="none" stroke-width="2.5"/>
+<path d="M200 35L278 124" stroke="#1A3540" fill="none" stroke-width="2.5"/>
+<circle cx="200" cy="35" r="26" fill="#FDF0DA" stroke="#A6401D" stroke-width="2"/>
+<text x="200" y="42.32" fill="#A6401D" font-family="Libertinus Serif" font-size="24" text-anchor="middle">Al</text>
+<circle cx="375" cy="35" r="26" fill="#DBF0EC" stroke="#00645F" stroke-width="2"/>
+<text x="375" y="42.32" fill="#00645F" font-family="Libertinus Serif" font-size="24" text-anchor="middle">Bo</text>
+<circle cx="45" cy="114" r="26" fill="#FDF0DA" stroke="#A6401D" stroke-width="2"/>
+<text x="45" y="121.32" fill="#A6401D" font-family="Libertinus Serif" font-size="24" text-anchor="middle">Cy</text>
+<circle cx="278" cy="124" r="26" fill="#DBF0EC" stroke="#00645F" stroke-width="2"/>
+<text x="278" y="131.32" fill="#00645F" font-family="Libertinus Serif" font-size="24" text-anchor="middle">Di</text>
+<text x="147" y="39" fill="#A6401D" font-family="Libertinus Serif" font-size="24" text-anchor="middle">3</text>
+<text x="428" y="39" fill="#00645F" font-family="Libertinus Serif" font-size="24" text-anchor="middle">2</text>
+<text x="96" y="133" fill="#A6401D" font-family="Libertinus Serif" font-size="24" text-anchor="middle">1</text>
+<text x="328" y="133" fill="#00645F" font-family="Libertinus Serif" font-size="24" text-anchor="middle">2</text>
+</svg>

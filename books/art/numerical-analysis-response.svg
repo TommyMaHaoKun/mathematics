@@ -1,0 +1,36 @@
+<svg viewBox="0 0 558 236" xmlns="http://www.w3.org/2000/svg" font-family="Arial, sans-serif" font-size="19" fill="#152e36">
+<defs><marker id="at" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto"><path d="M0,0L7,3.5L0,7L1.8,3.5Z" fill="#08655f"/></marker><marker id="ar" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto"><path d="M0,0L7,3.5L0,7L1.8,3.5Z" fill="#a04429"/></marker><marker id="am" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto"><path d="M0,0L7,3.5L0,7L1.8,3.5Z" fill="#607179"/></marker><marker id="ai" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto"><path d="M0,0L7,3.5L0,7L1.8,3.5Z" fill="#152e36"/></marker></defs>
+<line x1="31" y1="111" x2="527" y2="111" stroke="#607179" stroke-width="1.6"></line>
+<text x="48" y="224" text-anchor="middle" font-size="19" fill="#152e36">0</text>
+<text x="113" y="224" text-anchor="middle" font-size="19" fill="#152e36">1</text>
+<text x="178" y="224" text-anchor="middle" font-size="19" fill="#152e36">2</text>
+<text x="243" y="224" text-anchor="middle" font-size="19" fill="#152e36">3</text>
+<text x="308" y="224" text-anchor="middle" font-size="19" fill="#152e36">4</text>
+<text x="373" y="224" text-anchor="middle" font-size="19" fill="#152e36">5</text>
+<text x="438" y="224" text-anchor="middle" font-size="19" fill="#152e36">6</text>
+<text x="503" y="224" text-anchor="middle" font-size="19" fill="#152e36">7</text>
+<path d="M48,51L113,141L178,96L243,118.5L308,107.25L373,112.88L438,110.06L503,111.47" fill="none" stroke="#a04429" stroke-width="2.4"></path>
+<circle cx="48" cy="51" r="4" fill="#a04429"></circle>
+<circle cx="113" cy="141" r="4" fill="#a04429"></circle>
+<circle cx="178" cy="96" r="4" fill="#a04429"></circle>
+<circle cx="243" cy="118.5" r="4" fill="#a04429"></circle>
+<circle cx="308" cy="107.25" r="4" fill="#a04429"></circle>
+<circle cx="373" cy="112.88" r="4" fill="#a04429"></circle>
+<circle cx="438" cy="110.06" r="4" fill="#a04429"></circle>
+<circle cx="503" cy="111.47" r="4" fill="#a04429"></circle>
+<path d="M48,51L113,87L178,101.4L243,107.16L308,109.46L373,110.39L438,110.75L503,110.9" fill="none" stroke="#08655f" stroke-width="2.4"></path>
+<circle cx="48" cy="51" r="4" fill="#08655f"></circle>
+<circle cx="113" cy="87" r="4" fill="#08655f"></circle>
+<circle cx="178" cy="101.4" r="4" fill="#08655f"></circle>
+<circle cx="243" cy="107.16" r="4" fill="#08655f"></circle>
+<circle cx="308" cy="109.46" r="4" fill="#08655f"></circle>
+<circle cx="373" cy="110.39" r="4" fill="#08655f"></circle>
+<circle cx="438" cy="110.75" r="4" fill="#08655f"></circle>
+<circle cx="503" cy="110.9" r="4" fill="#08655f"></circle>
+<text x="225" y="46" text-anchor="middle" font-size="19" fill="#08655f">Backward Euler</text>
+<text x="234" y="178" text-anchor="middle" font-size="19" fill="#a04429">Forward Euler</text>
+<text x="26" y="57" font-size="17" text-anchor="end">1</text>
+<text x="26" y="117" font-size="17" text-anchor="end">0</text>
+<text x="30" y="147" font-size="17" text-anchor="end">−½</text>
+<text x="485" y="188" font-size="18" text-anchor="middle">Step</text>
+</svg>

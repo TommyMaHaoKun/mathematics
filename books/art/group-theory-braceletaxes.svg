@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="608" height="258" viewBox="0 0 608 258">
+<g stroke-linejoin="round" stroke-linecap="round" font-family="Arial, sans-serif" font-size="21" fill="#16343e">
+<circle cx="102" cy="111" r="71" fill="none" stroke="#627980" stroke-width="2.2"/>
+<path d="M102,40 163.49,146.5 40.51,146.5 102,40" fill="none" stroke="#00675f" stroke-width="1.6" stroke-dasharray="7 6"/>
+<path d="M163.49,75.5 102,182 40.51,75.5 163.49,75.5" fill="none" stroke="#b04a27" stroke-width="1.6" stroke-dasharray="7 6"/>
+<circle cx="102" cy="40" r="15" fill="#ffffff" stroke="#00675f" stroke-width="2.2"/>
+<text x="102" y="47" font-size="19" fill="#00675f" text-anchor="middle" >A</text>
+<circle cx="163.48780366869514" cy="75.5" r="15" fill="#ffffff" stroke="#b04a27" stroke-width="2.2"/>
+<text x="163.48780366869514" y="82.5" font-size="19" fill="#b04a27" text-anchor="middle" >B</text>
+<circle cx="163.48780366869516" cy="146.5" r="15" fill="#ffffff" stroke="#00675f" stroke-width="2.2"/>
+<text x="163.48780366869516" y="153.5" font-size="19" fill="#00675f" text-anchor="middle" >A</text>
+<circle cx="102.00000000000001" cy="182" r="15" fill="#ffffff" stroke="#b04a27" stroke-width="2.2"/>
+<text x="102.00000000000001" y="189" font-size="19" fill="#b04a27" text-anchor="middle" >B</text>
+<circle cx="40.51219633130488" cy="146.50000000000003" r="15" fill="#ffffff" stroke="#00675f" stroke-width="2.2"/>
+<text x="40.51219633130488" y="153.50000000000003" font-size="19" fill="#00675f" text-anchor="middle" >A</text>
+<circle cx="40.51219633130486" cy="75.5" r="15" fill="#ffffff" stroke="#b04a27" stroke-width="2.2"/>
+<text x="40.51219633130486" y="82.5" font-size="19" fill="#b04a27" text-anchor="middle" >B</text>
+<text x="102" y="240" font-size="20" fill="#16343e" text-anchor="middle" >two-step turn</text>
+<circle cx="303" cy="111" r="71" fill="none" stroke="#627980" stroke-width="2.2"/>
+<line x1="303" y1="8" x2="303" y2="213" stroke="#b04a27" stroke-width="2" stroke-dasharray="7 6"/>
+<circle cx="303" cy="40" r="15" fill="#ffffff" stroke="#00675f" stroke-width="2.2"/>
+<text x="303" y="47" font-size="19" fill="#00675f" text-anchor="middle" >A</text>
+<circle cx="364.48780366869516" cy="75.5" r="15" fill="#ffffff" stroke="#b04a27" stroke-width="2.2"/>
+<text x="364.48780366869516" y="82.5" font-size="19" fill="#b04a27" text-anchor="middle" >B</text>
+<circle cx="364.48780366869516" cy="146.5" r="15" fill="#ffffff" stroke="#205b84" stroke-width="2.2"/>
+<text x="364.48780366869516" y="153.5" font-size="19" fill="#205b84" text-anchor="middle" >C</text>
+<circle cx="303" cy="182" r="15" fill="#ffffff" stroke="#627980" stroke-width="2.2"/>
+<text x="303" y="189" font-size="19" fill="#627980" text-anchor="middle" >D</text>
+<circle cx="241.5121963313049" cy="146.50000000000003" r="15" fill="#ffffff" stroke="#205b84" stroke-width="2.2"/>
+<text x="241.5121963313049" y="153.50000000000003" font-size="19" fill="#205b84" text-anchor="middle" >C</text>
+<circle cx="241.51219633130486" cy="75.5" r="15" fill="#ffffff" stroke="#b04a27" stroke-width="2.2"/>
+<text x="241.51219633130486" y="82.5" font-size="19" fill="#b04a27" text-anchor="middle" >B</text>
+<text x="303" y="240" font-size="20" fill="#16343e" text-anchor="middle" >vertex axis</text>
+<circle cx="504" cy="111" r="71" fill="none" stroke="#627980" stroke-width="2.2"/>
+<line x1="405" y1="111" x2="603" y2="111" stroke="#b04a27" stroke-width="2" stroke-dasharray="7 6"/>
+<circle cx="504" cy="40" r="15" fill="#ffffff" stroke="#00675f" stroke-width="2.2"/>
+<text x="504" y="47" font-size="19" fill="#00675f" text-anchor="middle" >A</text>
+<circle cx="565.4878036686952" cy="75.5" r="15" fill="#ffffff" stroke="#b04a27" stroke-width="2.2"/>
+<text x="565.4878036686952" y="82.5" font-size="19" fill="#b04a27" text-anchor="middle" >B</text>
+<circle cx="565.4878036686952" cy="146.5" r="15" fill="#ffffff" stroke="#b04a27" stroke-width="2.2"/>
+<text x="565.4878036686952" y="153.5" font-size="19" fill="#b04a27" text-anchor="middle" >B</text>
+<circle cx="504" cy="182" r="15" fill="#ffffff" stroke="#00675f" stroke-width="2.2"/>
+<text x="504" y="189" font-size="19" fill="#00675f" text-anchor="middle" >A</text>
+<circle cx="442.5121963313049" cy="146.50000000000003" r="15" fill="#ffffff" stroke="#205b84" stroke-width="2.2"/>
+<text x="442.5121963313049" y="153.50000000000003" font-size="19" fill="#205b84" text-anchor="middle" >C</text>
+<circle cx="442.51219633130484" cy="75.5" r="15" fill="#ffffff" stroke="#205b84" stroke-width="2.2"/>
+<text x="442.51219633130484" y="82.5" font-size="19" fill="#205b84" text-anchor="middle" >C</text>
+<text x="504" y="240" font-size="20" fill="#16343e" text-anchor="middle" >edge axis</text>
+
+</g>
+</svg>

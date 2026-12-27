@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="468" height="224" viewBox="0 0 468 224">
+<path d="M 55,28 L 95,124 L 415,194 Z" stroke="none" stroke-width="0" fill="#EDF5F3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 55,28 L 415,194" stroke="#486069" stroke-width="1.8" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="6 4"/>
+<path d="M 206,124 L 448,124" stroke="#486069" stroke-width="1.65" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="5 4"/>
+<path d="M 20,124 L 206,124" stroke="#00645F" stroke-width="4.4" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 55,28 L 95,124 L 415,194" stroke="#A24423" stroke-width="2.15" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 55,28 L 206,124 L 415,194" stroke="#00645F" stroke-width="2.25" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 206,124 L 264.227,161.018" stroke="#192D36" stroke-width="1.65" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="4 3"/>
+<circle cx="55" cy="28" r="3.8" stroke="none" stroke-width="1.5" fill="#192D36" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="41.501" y="18.123" fill="#192D36" font-family="Libertinus Serif" font-size="18" text-anchor="middle" font-style="italic">A</text>
+<circle cx="415" cy="194" r="3.8" stroke="none" stroke-width="1.5" fill="#192D36" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="433.187" y="210.71" fill="#192D36" font-family="Libertinus Serif" font-size="18" text-anchor="middle" font-style="italic">B′</text>
+<circle cx="263.193" cy="124" r="3.8" stroke="none" stroke-width="1.5" fill="#486069" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="271.398" y="110.879" fill="#486069" font-family="Libertinus Serif" font-size="18" text-anchor="middle" font-style="italic">S</text>
+<circle cx="206" cy="124" r="3.8" stroke="none" stroke-width="1.5" fill="#00645F" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="197.795" y="110.879" fill="#00645F" font-family="Libertinus Serif" font-size="18" text-anchor="middle" font-style="italic">E</text>
+<circle cx="95" cy="124" r="3.8" stroke="none" stroke-width="1.5" fill="#A24423" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="84.819" y="148.577" fill="#A24423" font-family="Libertinus Serif" font-size="18" text-anchor="middle" font-style="italic">Q</text>
+<circle cx="264.227" cy="161.018" r="3.8" stroke="none" stroke-width="1.5" fill="#192D36" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="276.272" y="184.431" fill="#192D36" font-family="Libertinus Serif" font-size="18" text-anchor="middle" font-style="italic">T</text>
+<text x="89" y="191.865" fill="#00645F" font-family="Libertinus Serif" font-size="17" text-anchor="middle">open stretch</text>
+</svg>

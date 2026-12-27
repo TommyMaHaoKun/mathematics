@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 181" stroke-linecap="round" stroke-linejoin="round">
+<title>A selection of four pairs of colors and the four reversed pairs.</title>
+<rect x="72" y="26" width="36" height="36" rx="4" stroke="#A6401D" fill="#FFFFFF" stroke-width="2"/>
+<text x="90" y="51" fill="#A6401D" font-family="Libertinus Serif" font-size="23" text-anchor="middle">r</text>
+<rect x="125" y="26" width="36" height="36" rx="4" stroke="#3269A3" fill="#FFFFFF" stroke-width="2"/>
+<text x="143" y="51" fill="#3269A3" font-family="Libertinus Serif" font-size="23" text-anchor="middle">b</text>
+<rect x="178" y="26" width="36" height="36" rx="4" stroke="#8B5C08" fill="#FFFFFF" stroke-width="2"/>
+<text x="196" y="51" fill="#8B5C08" font-family="Libertinus Serif" font-size="23" text-anchor="middle">g</text>
+<rect x="19" y="74" width="36" height="36" rx="4" stroke="#A6401D" fill="#FFFFFF" stroke-width="2"/>
+<text x="37" y="99" fill="#A6401D" font-family="Libertinus Serif" font-size="23" text-anchor="middle">r</text>
+<rect x="68" y="73" width="44" height="38" rx="3" stroke="#A7C7C5" fill="#FFFFFF" stroke-width="1"/>
+<path d="M82 92h16" stroke="#476270" fill="none" stroke-width="2"/>
+<rect x="121" y="73" width="44" height="38" rx="3" stroke="#A7C7C5" fill="#FFFFFF" stroke-width="1"/>
+<circle cx="143" cy="92" r="7" fill="#00645F" stroke="none" stroke-width="1.5"/>
+<rect x="174" y="73" width="44" height="38" rx="3" stroke="#A7C7C5" fill="#FFFFFF" stroke-width="1"/>
+<circle cx="196" cy="92" r="7" fill="#00645F" stroke="none" stroke-width="1.5"/>
+<rect x="19" y="120" width="36" height="36" rx="4" stroke="#3269A3" fill="#FFFFFF" stroke-width="2"/>
+<text x="37" y="145" fill="#3269A3" font-family="Libertinus Serif" font-size="23" text-anchor="middle">b</text>
+<rect x="68" y="119" width="44" height="38" rx="3" stroke="#A7C7C5" fill="#FFFFFF" stroke-width="1"/>
+<circle cx="90" cy="138" r="7" fill="#00645F" stroke="none" stroke-width="1.5"/>
+<rect x="121" y="119" width="44" height="38" rx="3" stroke="#A7C7C5" fill="#FFFFFF" stroke-width="1"/>
+<path d="M135 138h16" stroke="#476270" fill="none" stroke-width="2"/>
+<rect x="174" y="119" width="44" height="38" rx="3" stroke="#A7C7C5" fill="#FFFFFF" stroke-width="1"/>
+<circle cx="196" cy="138" r="11" fill="#FDF0DA" stroke="#A6401D" stroke-width="2.5"/>
+<rect x="422" y="1" width="36" height="36" rx="4" stroke="#A6401D" fill="#FFFFFF" stroke-width="2"/>
+<text x="440" y="26" fill="#A6401D" font-family="Libertinus Serif" font-size="23" text-anchor="middle">r</text>
+<rect x="475" y="1" width="36" height="36" rx="4" stroke="#3269A3" fill="#FFFFFF" stroke-width="2"/>
+<text x="493" y="26" fill="#3269A3" font-family="Libertinus Serif" font-size="23" text-anchor="middle">b</text>
+<rect x="369" y="49" width="36" height="36" rx="4" stroke="#A6401D" fill="#FFFFFF" stroke-width="2"/>
+<text x="387" y="74" fill="#A6401D" font-family="Libertinus Serif" font-size="23" text-anchor="middle">r</text>
+<rect x="418" y="48" width="44" height="38" rx="3" stroke="#A7C7C5" fill="#FFFFFF" stroke-width="1"/>
+<path d="M432 67h16" stroke="#476270" fill="none" stroke-width="2"/>
+<rect x="471" y="48" width="44" height="38" rx="3" stroke="#A7C7C5" fill="#FFFFFF" stroke-width="1"/>
+<circle cx="493" cy="67" r="7" fill="#00645F" stroke="none" stroke-width="1.5"/>
+<rect x="369" y="95" width="36" height="36" rx="4" stroke="#3269A3" fill="#FFFFFF" stroke-width="2"/>
+<text x="387" y="120" fill="#3269A3" font-family="Libertinus Serif" font-size="23" text-anchor="middle">b</text>
+<rect x="418" y="94" width="44" height="38" rx="3" stroke="#A7C7C5" fill="#FFFFFF" stroke-width="1"/>
+<circle cx="440" cy="113" r="7" fill="#00645F" stroke="none" stroke-width="1.5"/>
+<rect x="471" y="94" width="44" height="38" rx="3" stroke="#A7C7C5" fill="#FFFFFF" stroke-width="1"/>
+<path d="M485 113h16" stroke="#476270" fill="none" stroke-width="2"/>
+<rect x="369" y="141" width="36" height="36" rx="4" stroke="#8B5C08" fill="#FFFFFF" stroke-width="2"/>
+<text x="387" y="166" fill="#8B5C08" font-family="Libertinus Serif" font-size="23" text-anchor="middle">g</text>
+<rect x="418" y="140" width="44" height="38" rx="3" stroke="#A7C7C5" fill="#FFFFFF" stroke-width="1"/>
+<circle cx="440" cy="159" r="7" fill="#00645F" stroke="none" stroke-width="1.5"/>
+<rect x="471" y="140" width="44" height="38" rx="3" stroke="#A7C7C5" fill="#FFFFFF" stroke-width="1"/>
+<circle cx="493" cy="159" r="11" fill="#FDF0DA" stroke="#A6401D" stroke-width="2.5"/>
+<path d="M250 93L341 93" stroke="#1A3540" fill="none" stroke-width="2.2"/>
+<path d="M350 93L338 87.96L338 98.04Z" stroke="#1A3540" fill="#1A3540" stroke-width="1"/>
+<text x="300" y="78" fill="#1A3540" font-family="Libertinus Serif" font-size="23" text-anchor="middle">Swap</text>
+<text x="300" y="121" fill="#1A3540" font-family="Libertinus Serif" font-size="22" text-anchor="middle">the roles</text>
+</svg>

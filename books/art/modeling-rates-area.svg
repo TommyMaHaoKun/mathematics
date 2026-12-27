@@ -1,0 +1,27 @@
+<svg viewBox="0 0 560 220" xmlns="http://www.w3.org/2000/svg" font-family="Arial, sans-serif" font-size="19" fill="#152e36">
+<defs><marker id="at" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto"><path d="M0,0L7,3.5L0,7L1.8,3.5Z" fill="#08655f"/></marker><marker id="ar" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto"><path d="M0,0L7,3.5L0,7L1.8,3.5Z" fill="#a04429"/></marker><marker id="am" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto"><path d="M0,0L7,3.5L0,7L1.8,3.5Z" fill="#607179"/></marker><marker id="ai" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto"><path d="M0,0L7,3.5L0,7L1.8,3.5Z" fill="#152e36"/></marker></defs>
+<line x1="51" y1="181" x2="51" y2="17" stroke="#607179" stroke-width="1.8" marker-end="url(#am)"></line>
+<line x1="51" y1="181" x2="534" y2="181" stroke="#607179" stroke-width="1.8" marker-end="url(#am)"></line>
+<rect x="51" y="153" width="107" height="28" stroke="#08655f" fill="#e1f1ef" stroke-width="1.5"></rect>
+<text x="158" y="205" text-anchor="middle" font-size="19" fill="#152e36">1</text>
+<rect x="158" y="125" width="107" height="56" stroke="#08655f" fill="#e1f1ef" stroke-width="1.5"></rect>
+<text x="265" y="205" text-anchor="middle" font-size="19" fill="#152e36">2</text>
+<rect x="265" y="97" width="107" height="84" stroke="#08655f" fill="#e1f1ef" stroke-width="1.5"></rect>
+<text x="372" y="205" text-anchor="middle" font-size="19" fill="#152e36">3</text>
+<rect x="372" y="69" width="107" height="112" stroke="#08655f" fill="#e1f1ef" stroke-width="1.5"></rect>
+<text x="479" y="205" text-anchor="middle" font-size="19" fill="#152e36">4</text>
+<path d="M51,153L158,125L265,97L372,69L479,41" fill="none" stroke="#a04429" stroke-width="2.8"></path>
+<circle cx="51" cy="153" r="4" fill="#a04429"></circle>
+<circle cx="158" cy="125" r="4" fill="#a04429"></circle>
+<circle cx="265" cy="97" r="4" fill="#a04429"></circle>
+<circle cx="372" cy="69" r="4" fill="#a04429"></circle>
+<circle cx="479" cy="41" r="4" fill="#a04429"></circle>
+<text x="41" y="187" text-anchor="end" font-size="19" fill="#607179">0</text>
+<text x="41" y="159" text-anchor="end" font-size="19" fill="#607179">1</text>
+<text x="41" y="131" text-anchor="end" font-size="19" fill="#607179">2</text>
+<text x="41" y="103" text-anchor="end" font-size="19" fill="#607179">3</text>
+<text x="41" y="75" text-anchor="end" font-size="19" fill="#607179">4</text>
+<text x="41" y="47" text-anchor="end" font-size="19" fill="#607179">5</text>
+<text x="154" y="25" text-anchor="middle" font-size="19" fill="#152e36">Liters per minute</text>
+<text x="518" y="163" text-anchor="middle" font-size="19" fill="#152e36">Minutes</text>
+</svg>

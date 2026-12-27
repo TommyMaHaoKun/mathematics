@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="518" height="340" viewBox="0 0 518 340">
+<g stroke-linejoin="round" stroke-linecap="round" font-family="Arial, sans-serif" font-size="21" fill="#16343e">
+<line x1="84.7625" y1="54" x2="62.237500000000004" y2="88" stroke="#627980" stroke-width="1.9" />
+<line x1="127.8875" y1="54" x2="169.1125" y2="88" stroke="#627980" stroke-width="1.9" />
+<line x1="47" y1="134" x2="47" y2="168" stroke="#627980" stroke-width="1.9" />
+<line x1="154.5" y1="133.66666666666666" x2="89.5" y2="168.33333333333334" stroke="#627980" stroke-width="1.9" />
+<line x1="197" y1="134" x2="197" y2="168" stroke="#627980" stroke-width="1.9" />
+<line x1="67.1951219512195" y1="214" x2="98.8048780487805" y2="250" stroke="#627980" stroke-width="1.9" />
+<line x1="175.1219512195122" y1="214" x2="140.8780487804878" y2="250" stroke="#627980" stroke-width="1.9" />
+<rect x="56.5" y="11" width="87" height="40" rx="5" fill="#e1f3ef" stroke="#00675f" stroke-width="1.6"/>
+<text x="100" y="38" font-size="20" fill="#00675f" text-anchor="middle" >2¹²</text>
+<rect x="7.5" y="91" width="79" height="40" rx="5" fill="#e1f3ef" stroke="#00675f" stroke-width="1.6"/>
+<text x="47" y="118" font-size="20" fill="#00675f" text-anchor="middle" >2⁴</text>
+<rect x="157.5" y="91" width="79" height="40" rx="5" fill="#e1f3ef" stroke="#00675f" stroke-width="1.6"/>
+<text x="197" y="118" font-size="20" fill="#00675f" text-anchor="middle" >2⁶</text>
+<rect x="7.5" y="171" width="79" height="40" rx="5" fill="#e1f3ef" stroke="#00675f" stroke-width="1.6"/>
+<text x="47" y="198" font-size="20" fill="#00675f" text-anchor="middle" >2²</text>
+<rect x="157.5" y="171" width="79" height="40" rx="5" fill="#e1f3ef" stroke="#00675f" stroke-width="1.6"/>
+<text x="197" y="198" font-size="20" fill="#00675f" text-anchor="middle" >2³</text>
+<rect x="77" y="253" width="84" height="40" rx="5" fill="#e1f3ef" stroke="#00675f" stroke-width="1.6"/>
+<text x="119" y="280" font-size="20" fill="#00675f" text-anchor="middle" >2</text>
+<text x="117" y="322" font-size="20" fill="#00675f" text-anchor="middle" >field size</text>
+<line x1="259" y1="13" x2="259" y2="326" stroke="#c4d4d6" stroke-width="1.5" stroke-dasharray="7 6"/>
+<line x1="362.7625" y1="54" x2="340.2375" y2="88" stroke="#627980" stroke-width="1.9" />
+<line x1="405.8875" y1="54" x2="447.1125" y2="88" stroke="#627980" stroke-width="1.9" />
+<line x1="325" y1="134" x2="325" y2="168" stroke="#627980" stroke-width="1.9" />
+<line x1="438" y1="130.73333333333332" x2="362" y2="171.26666666666668" stroke="#627980" stroke-width="1.9" />
+<line x1="475" y1="134" x2="475" y2="168" stroke="#627980" stroke-width="1.9" />
+<line x1="345.1951219512195" y1="214" x2="376.8048780487805" y2="250" stroke="#627980" stroke-width="1.9" />
+<line x1="453.1219512195122" y1="214" x2="418.8780487804878" y2="250" stroke="#627980" stroke-width="1.9" />
+<rect x="344" y="11" width="68" height="40" rx="5" fill="#e5f1fa" stroke="#205b84" stroke-width="1.6"/>
+<text x="378" y="38" font-size="20" fill="#205b84" text-anchor="middle" >12</text>
+<rect x="291" y="91" width="68" height="40" rx="5" fill="#e5f1fa" stroke="#205b84" stroke-width="1.6"/>
+<text x="325" y="118" font-size="20" fill="#205b84" text-anchor="middle" >4</text>
+<rect x="441" y="91" width="68" height="40" rx="5" fill="#e5f1fa" stroke="#205b84" stroke-width="1.6"/>
+<text x="475" y="118" font-size="20" fill="#205b84" text-anchor="middle" >6</text>
+<rect x="291" y="171" width="68" height="40" rx="5" fill="#e5f1fa" stroke="#205b84" stroke-width="1.6"/>
+<text x="325" y="198" font-size="20" fill="#205b84" text-anchor="middle" >2</text>
+<rect x="441" y="171" width="68" height="40" rx="5" fill="#e5f1fa" stroke="#205b84" stroke-width="1.6"/>
+<text x="475" y="198" font-size="20" fill="#205b84" text-anchor="middle" >3</text>
+<rect x="363" y="253" width="68" height="40" rx="5" fill="#e5f1fa" stroke="#205b84" stroke-width="1.6"/>
+<text x="397" y="280" font-size="20" fill="#205b84" text-anchor="middle" >1</text>
+<text x="393" y="322" font-size="20" fill="#205b84" text-anchor="middle" >degree over 𝔽₂</text>
+
+</g>
+</svg>

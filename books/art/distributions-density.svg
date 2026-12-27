@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 594 242" font-family="Arial, sans-serif" stroke-linejoin="round" stroke-linecap="round">
+<text x="56" y="30" font-size="18" fill="#4d636c" text-anchor="start">Uniform density</text>
+<text x="46" y="186.95" font-size="17" fill="#4d636c" text-anchor="end">0</text>
+<text x="46" y="75.28" font-size="17" fill="#4d636c" text-anchor="end">0.125</text>
+<line x1="56" y1="47" x2="56" y2="181" stroke="#4d636c" stroke-width="1.6"/>
+<line x1="56" y1="181" x2="274" y2="181" stroke="#4d636c" stroke-width="1.6"/>
+<line x1="56" y1="181" x2="56" y2="186" stroke="#4d636c" stroke-width="1.7"/>
+<text x="56" y="206" font-size="17" fill="#4d636c" text-anchor="middle">0</text>
+<line x1="110.5" y1="181" x2="110.5" y2="186" stroke="#4d636c" stroke-width="1.7"/>
+<text x="110.5" y="206" font-size="17" fill="#4d636c" text-anchor="middle">2</text>
+<line x1="165" y1="181" x2="165" y2="186" stroke="#4d636c" stroke-width="1.7"/>
+<text x="165" y="206" font-size="17" fill="#4d636c" text-anchor="middle">4</text>
+<line x1="219.5" y1="181" x2="219.5" y2="186" stroke="#4d636c" stroke-width="1.7"/>
+<text x="219.5" y="206" font-size="17" fill="#4d636c" text-anchor="middle">6</text>
+<line x1="274" y1="181" x2="274" y2="186" stroke="#4d636c" stroke-width="1.7"/>
+<text x="274" y="206" font-size="17" fill="#4d636c" text-anchor="middle">8</text>
+<text x="165" y="233" font-size="18" fill="#4d636c" text-anchor="middle">Wait in minutes</text>
+<rect x="110.5" y="69.33" width="109" height="111.67" fill="#dcefeb" stroke="none" stroke-width="1.5" rx="0"/>
+<path d="M56,69.33L274,69.33L274,181" stroke="#07645f" stroke-width="2.6" fill="none"/>
+<line x1="110.5" y1="181" x2="110.5" y2="69.33" stroke="#07645f" stroke-width="1.8" stroke-dasharray="6 5"/>
+<line x1="219.5" y1="181" x2="219.5" y2="69.33" stroke="#07645f" stroke-width="1.8" stroke-dasharray="6 5"/>
+<text x="165" y="127.4" font-size="20" fill="#07645f" text-anchor="middle">1/2</text>
+<text x="349" y="30" font-size="18" fill="#4d636c" text-anchor="start">Rising density</text>
+<text x="339" y="186.95" font-size="17" fill="#4d636c" text-anchor="end">0</text>
+<text x="339" y="131.12" font-size="17" fill="#4d636c" text-anchor="end">0.5</text>
+<text x="339" y="75.28" font-size="17" fill="#4d636c" text-anchor="end">1</text>
+<line x1="349" y1="47" x2="349" y2="181" stroke="#4d636c" stroke-width="1.6"/>
+<line x1="349" y1="181" x2="567" y2="181" stroke="#4d636c" stroke-width="1.6"/>
+<line x1="349" y1="181" x2="349" y2="186" stroke="#4d636c" stroke-width="1.7"/>
+<text x="349" y="206" font-size="17" fill="#4d636c" text-anchor="middle">0</text>
+<line x1="403.5" y1="181" x2="403.5" y2="186" stroke="#4d636c" stroke-width="1.7"/>
+<text x="403.5" y="206" font-size="17" fill="#4d636c" text-anchor="middle">0.5</text>
+<line x1="458" y1="181" x2="458" y2="186" stroke="#4d636c" stroke-width="1.7"/>
+<text x="458" y="206" font-size="17" fill="#4d636c" text-anchor="middle">1</text>
+<line x1="512.5" y1="181" x2="512.5" y2="186" stroke="#4d636c" stroke-width="1.7"/>
+<text x="512.5" y="206" font-size="17" fill="#4d636c" text-anchor="middle">1.5</text>
+<line x1="567" y1="181" x2="567" y2="186" stroke="#4d636c" stroke-width="1.7"/>
+<text x="567" y="206" font-size="17" fill="#4d636c" text-anchor="middle">2</text>
+<text x="458" y="233" font-size="18" fill="#4d636c" text-anchor="middle">Value x</text>
+<path d="M349,181L458,125.17L458,181" stroke="none" stroke-width="0" fill="#f8e5d7"/>
+<line x1="458" y1="181" x2="458" y2="125.17" stroke="#a04429" stroke-width="1.8" stroke-dasharray="6 5"/>
+<line x1="349" y1="125.17" x2="458" y2="125.17" stroke="#4d636c" stroke-width="1.5" stroke-dasharray="6 5"/>
+<path d="M349,181L567,69.33L567,181" stroke="#a04429" stroke-width="2.6" fill="none"/>
+<text x="425.3" y="170.95" font-size="19" fill="#a04429" text-anchor="middle">1/4</text>
+</svg>

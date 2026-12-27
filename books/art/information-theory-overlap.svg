@@ -1,0 +1,19 @@
+<svg viewBox="0 0 548 202" xmlns="http://www.w3.org/2000/svg" font-family="Arial, sans-serif" font-size="19" fill="#152e36">
+<defs><marker id="at" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto"><path d="M0,0L7,3.5L0,7L1.8,3.5Z" fill="#08655f"/></marker><marker id="ar" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto"><path d="M0,0L7,3.5L0,7L1.8,3.5Z" fill="#a04429"/></marker><marker id="am" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto"><path d="M0,0L7,3.5L0,7L1.8,3.5Z" fill="#607179"/></marker><marker id="ai" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto"><path d="M0,0L7,3.5L0,7L1.8,3.5Z" fill="#152e36"/></marker></defs>
+<rect x="29" y="15" width="202" height="146" stroke="#cfdcde" fill="#ffffff" stroke-width="1.5"></rect>
+<circle cx="81" cy="73" r="33" fill="none" stroke="#08655f" stroke-width="1.9"></circle>
+<circle cx="81" cy="73" r="4" fill="#08655f"></circle>
+<circle cx="165" cy="66" r="33" fill="none" stroke="#08655f" stroke-width="1.9"></circle>
+<circle cx="165" cy="66" r="4" fill="#08655f"></circle>
+<circle cx="131" cy="129" r="31" fill="none" stroke="#08655f" stroke-width="1.9"></circle>
+<circle cx="131" cy="129" r="4" fill="#08655f"></circle>
+<text x="130" y="190" text-anchor="middle" font-size="19" fill="#08655f">Separated outputs</text>
+<rect x="316" y="15" width="202" height="146" stroke="#cfdcde" fill="#ffffff" stroke-width="1.5"></rect>
+<circle cx="366" cy="84" r="44" fill="none" stroke="#a04429" stroke-width="1.9"></circle>
+<circle cx="366" cy="84" r="4" fill="#a04429"></circle>
+<circle cx="423" cy="115" r="46" fill="none" stroke="#a04429" stroke-width="1.9"></circle>
+<circle cx="423" cy="115" r="4" fill="#a04429"></circle>
+<circle cx="459" cy="54" r="35" fill="none" stroke="#a04429" stroke-width="1.9"></circle>
+<circle cx="459" cy="54" r="4" fill="#a04429"></circle>
+<text x="417" y="190" text-anchor="middle" font-size="19" fill="#a04429">Ambiguous outputs</text>
+</svg>

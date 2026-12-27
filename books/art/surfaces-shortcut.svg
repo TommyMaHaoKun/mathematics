@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 275" font-family="Arial, sans-serif" font-size="20" stroke-linecap="round" stroke-linejoin="round">
+<g transform="translate(51 29)" >
+<rect x="0" y="0" width="199" height="199" rx="0" stroke="#526873" stroke-width="2.4" fill="#d9efeb" />
+<path d="M19.9 159.2 L179.1 19.9" stroke="#526873" stroke-width="2.3" fill="none" stroke-dasharray="6 6"/>
+<path d="M19.9 159.2 L0 189.05" stroke="#ab4727" stroke-width="3.8" fill="none" />
+<path d="M199 189.05 L192.37 199" stroke="#ab4727" stroke-width="3.8" fill="none" />
+<path d="M192.37 0 L179.1 19.9" stroke="#ab4727" stroke-width="3.8" fill="none" />
+<ellipse cx="19.9" cy="159.2" rx="6.5" ry="6.5" stroke="#ffffff" stroke-width="1.5" fill="#076b68" />
+<ellipse cx="179.1" cy="19.9" rx="6.5" ry="6.5" stroke="#ffffff" stroke-width="1.5" fill="#076b68" />
+<text x="23" y="144" text-anchor="middle" fill="#193640" font-size="20" >A</text>
+<text x="158" y="32" text-anchor="middle" fill="#193640" font-size="20" >B</text>
+<text x="97" y="236" text-anchor="middle" fill="#193640" font-size="20" >cross two seams</text>
+</g>
+<path d="M343 237.75 L343 36.5" stroke="#bed0d2" stroke-width="2" fill="none" />
+<path d="M458 237.75 L458 36.5" stroke="#bed0d2" stroke-width="2" fill="none" /><path d="M320 209 L596 209" stroke="#bed0d2" stroke-width="2" fill="none" />
+<path d="M573 237.75 L573 36.5" stroke="#bed0d2" stroke-width="2" fill="none" /><path d="M320 94 L596 94" stroke="#bed0d2" stroke-width="2" fill="none" />
+<path d="M469.5 186 L561.5 105.5" stroke="#526873" stroke-width="2.4" fill="none" stroke-dasharray="6 6"/>
+<path d="M469.5 186 L446.5 220.5" stroke="#ab4727" stroke-width="3.8" fill="none" />
+<ellipse cx="469.5" cy="186" rx="6.5" ry="6.5" stroke="#ffffff" stroke-width="1.5" fill="#076b68" />
+<ellipse cx="561.5" cy="105.5" rx="6.5" ry="6.5" stroke="#ffffff" stroke-width="1.5" fill="#076b68" />
+<ellipse cx="446.5" cy="220.5" rx="6.5" ry="6.5" stroke="#ffffff" stroke-width="1.5" fill="#076b68" />
+<text x="492" y="191" text-anchor="middle" fill="#193640" font-size="20" >A</text>
+<text x="542" y="136" text-anchor="middle" fill="#193640" font-size="20" >B</text>
+<text x="416" y="226" text-anchor="middle" fill="#193640" font-size="20" >B′</text>
+<text x="459" y="265" text-anchor="middle" fill="#193640" font-size="20" >aim at a copy</text>
+</svg>

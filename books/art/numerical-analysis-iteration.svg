@@ -1,0 +1,14 @@
+<svg viewBox="0 0 550 241" xmlns="http://www.w3.org/2000/svg" font-family="Arial, sans-serif" font-size="19" fill="#152e36">
+<defs><marker id="at" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto"><path d="M0,0L7,3.5L0,7L1.8,3.5Z" fill="#08655f"/></marker><marker id="ar" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto"><path d="M0,0L7,3.5L0,7L1.8,3.5Z" fill="#a04429"/></marker><marker id="am" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto"><path d="M0,0L7,3.5L0,7L1.8,3.5Z" fill="#607179"/></marker><marker id="ai" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto"><path d="M0,0L7,3.5L0,7L1.8,3.5Z" fill="#152e36"/></marker></defs>
+<line x1="43" y1="205" x2="262" y2="205" stroke="#607179" stroke-width="2"></line>
+<line x1="43" y1="205" x2="43" y2="10" stroke="#607179" stroke-width="2"></line>
+<line x1="43" y1="205" x2="231" y2="17" stroke="#607179" stroke-width="1.5" stroke-dasharray="6 4"></line>
+<line x1="43" y1="116" x2="244" y2="15.5" stroke="#08655f" stroke-width="2.7"></line>
+<path d="M43,205L43,116L132,116L132,71.5L176.5,71.5L176.5,49.25L198.75,49.25L198.75,38.13L209.88,38.13L209.88,32.56L215.44,32.56" fill="none" stroke="#a04429" stroke-width="2.4"></path>
+<circle cx="221" cy="27" r="4" fill="#152e36"></circle>
+<text x="224" y="229" text-anchor="middle" font-size="19" fill="#152e36">1</text>
+<text x="25" y="211" text-anchor="middle" font-size="19" fill="#152e36">0</text>
+<text x="319" y="54" text-anchor="start" font-size="19" fill="#08655f">y = (1 + x) / 2</text>
+<text x="319" y="100" text-anchor="start" font-size="19" fill="#607179">y = x</text>
+<text x="319" y="162" text-anchor="start" font-size="19" fill="#a04429">Iteration</text>
+</svg>

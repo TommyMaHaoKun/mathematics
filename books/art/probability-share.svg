@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 580 226" font-family="Arial, sans-serif" stroke-linejoin="round" stroke-linecap="round">
+<text x="135" y="22" font-size="19" fill="#4d636c" text-anchor="middle" font-weight="bold">Four equal slots</text>
+<line x1="12" y1="176" x2="263" y2="176" stroke="#4d636c" stroke-width="1.7"/>
+<rect x="25" y="144" width="42" height="32" fill="#dcefeb" stroke="#07645f" stroke-width="1.7" rx="0"/>
+<text x="46" y="166" font-size="18" fill="#07645f" text-anchor="middle">1</text>
+<text x="46" y="205" font-size="18" fill="#4d636c" text-anchor="middle">M</text>
+<rect x="85" y="144" width="42" height="32" fill="#dcefeb" stroke="#07645f" stroke-width="1.7" rx="0"/>
+<text x="106" y="166" font-size="18" fill="#07645f" text-anchor="middle">1</text>
+<text x="106" y="205" font-size="18" fill="#4d636c" text-anchor="middle">M</text>
+<text x="166" y="166" font-size="18" fill="#172f38" text-anchor="middle">0</text>
+<text x="166" y="205" font-size="18" fill="#4d636c" text-anchor="middle">S</text>
+<rect x="205" y="48" width="42" height="128" fill="#f8e5d7" stroke="#a04429" stroke-width="1.7" rx="0"/>
+<text x="226" y="38" font-size="18" fill="#a04429" text-anchor="middle">4</text>
+<text x="226" y="205" font-size="18" fill="#4d636c" text-anchor="middle">B</text>
+<line x1="12" y1="128" x2="263" y2="128" stroke="#a04429" stroke-width="1.6" stroke-dasharray="6 5"/>
+<text x="436" y="22" font-size="19" fill="#4d636c" text-anchor="middle" font-weight="bold">Equal shares</text>
+<line x1="313" y1="176" x2="564" y2="176" stroke="#4d636c" stroke-width="1.7"/>
+<rect x="326" y="128" width="42" height="48" fill="#f1f5f5" stroke="#4d636c" stroke-width="1.7" rx="0"/>
+<text x="347" y="118" font-size="18" fill="#172f38" text-anchor="middle">1.5</text>
+<text x="347" y="205" font-size="18" fill="#4d636c" text-anchor="middle">1</text>
+<rect x="386" y="128" width="42" height="48" fill="#f1f5f5" stroke="#4d636c" stroke-width="1.7" rx="0"/>
+<text x="407" y="118" font-size="18" fill="#172f38" text-anchor="middle">1.5</text>
+<text x="407" y="205" font-size="18" fill="#4d636c" text-anchor="middle">2</text>
+<rect x="446" y="128" width="42" height="48" fill="#f1f5f5" stroke="#4d636c" stroke-width="1.7" rx="0"/>
+<text x="467" y="118" font-size="18" fill="#172f38" text-anchor="middle">1.5</text>
+<text x="467" y="205" font-size="18" fill="#4d636c" text-anchor="middle">3</text>
+<rect x="506" y="128" width="42" height="48" fill="#f1f5f5" stroke="#4d636c" stroke-width="1.7" rx="0"/>
+<text x="527" y="118" font-size="18" fill="#172f38" text-anchor="middle">1.5</text>
+<text x="527" y="205" font-size="18" fill="#4d636c" text-anchor="middle">4</text>
+<line x1="313" y1="128" x2="564" y2="128" stroke="#a04429" stroke-width="1.6" stroke-dasharray="6 5"/>
+<path d="M275,114L299,114L290,106L299,114L290,122" stroke="#4d636c" stroke-width="2" fill="none"/>
+</svg>

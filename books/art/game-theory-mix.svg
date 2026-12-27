@@ -1,0 +1,17 @@
+<svg viewBox="0 0 552 234" xmlns="http://www.w3.org/2000/svg" font-family="Arial, sans-serif" font-size="19" fill="#152e36">
+<defs><marker id="at" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto"><path d="M0,0L7,3.5L0,7L1.8,3.5Z" fill="#08655f"/></marker><marker id="ar" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto"><path d="M0,0L7,3.5L0,7L1.8,3.5Z" fill="#a04429"/></marker><marker id="am" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto"><path d="M0,0L7,3.5L0,7L1.8,3.5Z" fill="#607179"/></marker><marker id="ai" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto"><path d="M0,0L7,3.5L0,7L1.8,3.5Z" fill="#152e36"/></marker></defs>
+<line x1="58" y1="191" x2="522.8" y2="191" stroke="#607179" stroke-width="1.8" marker-end="url(#am)"></line>
+<line x1="58" y1="191" x2="58" y2="13.4" stroke="#607179" stroke-width="1.8" marker-end="url(#am)"></line>
+<line x1="58" y1="191" x2="473" y2="43" stroke="#08655f" stroke-width="2.8"></line>
+<line x1="58" y1="117" x2="473" y2="191" stroke="#a04429" stroke-width="2.8"></line>
+<line x1="196.33" y1="141.67" x2="196.33" y2="191" stroke="#607179" stroke-width="1.4" stroke-dasharray="5 4"></line>
+<circle cx="196.33" cy="141.67" r="4" fill="#152e36"></circle>
+<text x="58" y="215" text-anchor="middle" font-size="19" fill="#152e36">0</text>
+<text x="196" y="215" text-anchor="middle" font-size="19" fill="#152e36">⅓</text>
+<text x="472" y="215" text-anchor="middle" font-size="19" fill="#152e36">1</text>
+<text x="500" y="215" text-anchor="middle" font-size="19" fill="#152e36">q</text>
+<text x="39" y="123" text-anchor="middle" font-size="19" fill="#152e36">2</text>
+<text x="39" y="49" text-anchor="middle" font-size="19" fill="#152e36">4</text>
+<text x="323" y="58" text-anchor="middle" font-size="19" fill="#08655f">Studio</text>
+<text x="346" y="146" text-anchor="middle" font-size="19" fill="#a04429">Hall</text>
+</svg>

@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="519" height="329" viewBox="0 0 519 329">
+<g stroke-linejoin="round" stroke-linecap="round" font-family="Arial, sans-serif" font-size="21" fill="#16343e">
+<line x1="255" y1="35" x2="143" y2="119" stroke="#627980" stroke-width="1.9" />
+<line x1="255" y1="35" x2="367" y2="119" stroke="#627980" stroke-width="1.9" />
+<line x1="143" y1="119" x2="143" y2="205" stroke="#627980" stroke-width="1.9" />
+<line x1="143" y1="119" x2="367" y2="205" stroke="#627980" stroke-width="1.9" />
+<line x1="367" y1="119" x2="367" y2="205" stroke="#627980" stroke-width="1.9" />
+<line x1="143" y1="205" x2="255" y2="292" stroke="#627980" stroke-width="1.9" />
+<line x1="367" y1="205" x2="255" y2="292" stroke="#627980" stroke-width="1.9" />
+<rect x="211.5" y="14.5" width="87" height="41" rx="5" fill="#e1f3ef" stroke="#00675f" stroke-width="1.6"/>
+<text x="255" y="42" font-size="20" fill="#00675f" text-anchor="middle" >⟨1⟩</text>
+<text x="310" y="41" font-size="17" fill="#b04a27" text-anchor="start" >size 12</text>
+<rect x="99.5" y="98.5" width="87" height="41" rx="5" fill="#e1f3ef" stroke="#00675f" stroke-width="1.6"/>
+<text x="143" y="126" font-size="20" fill="#00675f" text-anchor="middle" >⟨2⟩</text>
+<text x="198" y="125" font-size="17" fill="#b04a27" text-anchor="start" >size 6</text>
+<rect x="323.5" y="98.5" width="87" height="41" rx="5" fill="#e1f3ef" stroke="#00675f" stroke-width="1.6"/>
+<text x="367" y="126" font-size="20" fill="#00675f" text-anchor="middle" >⟨3⟩</text>
+<text x="422" y="125" font-size="17" fill="#b04a27" text-anchor="start" >size 4</text>
+<rect x="99.5" y="184.5" width="87" height="41" rx="5" fill="#e1f3ef" stroke="#00675f" stroke-width="1.6"/>
+<text x="143" y="212" font-size="20" fill="#00675f" text-anchor="middle" >⟨4⟩</text>
+<text x="198" y="211" font-size="17" fill="#b04a27" text-anchor="start" >size 3</text>
+<rect x="323.5" y="184.5" width="87" height="41" rx="5" fill="#e1f3ef" stroke="#00675f" stroke-width="1.6"/>
+<text x="367" y="212" font-size="20" fill="#00675f" text-anchor="middle" >⟨6⟩</text>
+<text x="422" y="211" font-size="17" fill="#b04a27" text-anchor="start" >size 2</text>
+<rect x="211.5" y="271.5" width="87" height="41" rx="5" fill="#e1f3ef" stroke="#00675f" stroke-width="1.6"/>
+<text x="255" y="299" font-size="20" fill="#00675f" text-anchor="middle" >⟨0⟩</text>
+<text x="310" y="298" font-size="17" fill="#b04a27" text-anchor="start" >size 1</text>
+
+</g>
+</svg>

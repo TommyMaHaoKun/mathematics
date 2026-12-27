@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 582 157" fill="none" stroke-linejoin="round" stroke-linecap="round" font-family="sans-serif">
+<g transform="translate(13 10)"><rect x="0" y="0" width="79" height="107" rx="6" fill="#f3f7f6" stroke="#aac6c5" stroke-width="2"/>
+<circle cx="39" cy="21" r="11" fill="#0b6763" stroke="#0b6763" stroke-width="1"/>
+<circle cx="39" cy="53" r="11" fill="#0b6763" stroke="#0b6763" stroke-width="1"/>
+<circle cx="39" cy="85" r="11" fill="#0b6763" stroke="#0b6763" stroke-width="1"/>
+<text x="39" y="137" text-anchor="middle" font-size="17" font-weight="700" fill="#47676d">Room 1</text></g>
+<g transform="translate(112 10)"><rect x="0" y="0" width="79" height="107" rx="6" fill="#f3f7f6" stroke="#aac6c5" stroke-width="2"/>
+<circle cx="39" cy="21" r="11" fill="#0b6763" stroke="#0b6763" stroke-width="1"/>
+<circle cx="39" cy="53" r="11" fill="#0b6763" stroke="#0b6763" stroke-width="1"/>
+<circle cx="39" cy="85" r="11" fill="#0b6763" stroke="#0b6763" stroke-width="1"/>
+<text x="39" y="137" text-anchor="middle" font-size="17" font-weight="700" fill="#47676d">Room 2</text></g>
+<g transform="translate(211 10)"><rect x="0" y="0" width="79" height="107" rx="6" fill="#f3f7f6" stroke="#aac6c5" stroke-width="2"/>
+<circle cx="39" cy="21" r="11" fill="#0b6763" stroke="#0b6763" stroke-width="1"/>
+<circle cx="39" cy="53" r="11" fill="#0b6763" stroke="#0b6763" stroke-width="1"/>
+<circle cx="39" cy="85" r="11" fill="#0b6763" stroke="#0b6763" stroke-width="1"/>
+<text x="39" y="137" text-anchor="middle" font-size="17" font-weight="700" fill="#47676d">Room 3</text></g>
+<g transform="translate(310 10)"><rect x="0" y="0" width="79" height="107" rx="6" fill="#f3f7f6" stroke="#aac6c5" stroke-width="2"/>
+<circle cx="39" cy="21" r="11" fill="#0b6763" stroke="#0b6763" stroke-width="1"/>
+<circle cx="39" cy="53" r="11" fill="#0b6763" stroke="#0b6763" stroke-width="1"/>
+<circle cx="39" cy="85" r="11" fill="#0b6763" stroke="#0b6763" stroke-width="1"/>
+<text x="39" y="137" text-anchor="middle" font-size="17" font-weight="700" fill="#47676d">Room 4</text></g>
+<g transform="translate(409 10)"><rect x="0" y="0" width="79" height="107" rx="6" fill="#f3f7f6" stroke="#aac6c5" stroke-width="2"/>
+<circle cx="39" cy="21" r="11" fill="#0b6763" stroke="#0b6763" stroke-width="1"/>
+<circle cx="39" cy="53" r="11" fill="#0b6763" stroke="#0b6763" stroke-width="1"/>
+<circle cx="39" cy="85" r="11" fill="#0b6763" stroke="#0b6763" stroke-width="1"/>
+<text x="39" y="137" text-anchor="middle" font-size="17" font-weight="700" fill="#47676d">Room 5</text></g>
+<line x1="537" y1="63" x2="495" y2="63" stroke="#a94527" stroke-width="2.6"/>
+<polygon points="495,63 503.7274450764575,58.11822753117092 503.7274450764575,67.88177246882907" fill="#a94527" stroke="#a94527" stroke-width="1"/>
+<circle cx="557" cy="63" r="16" fill="#fcecdf" stroke="#a94527" stroke-width="3"/>
+<text x="557" y="69" text-anchor="middle" font-size="17" font-weight="700" fill="#a94527">16</text>
+</svg>

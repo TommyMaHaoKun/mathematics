@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 231" font-family="Arial, sans-serif" font-size="20" stroke-linecap="round" stroke-linejoin="round">
+<g transform="translate(101 106)" >
+<path d="M-83 54 C-57 54 -44 44 -26 26 L26 -26 C94 -94 -94 -94 -26 -26 L26 26 C44 44 57 54 83 54" stroke="#076b68" stroke-width="5" fill="none" />
+<path d="M-17 17 L17 -17" stroke="#ffffff" stroke-width="15" fill="none" />
+<path d="M-17 17 L17 -17" stroke="#076b68" stroke-width="5" fill="none" />
+<path d="M-57 49 L-72.22 48.32 L-67.22 52.85 L-67.99 59.55 Z" stroke="#076b68" stroke-width="1" fill="#076b68" />
+<path d="M69 53 L56.05 44.98 L58.2 51.37 L54.26 56.84 Z" stroke="#076b68" stroke-width="1" fill="#076b68" />
+<text x="0" y="107" text-anchor="middle" fill="#193640" font-size="19" >positive curl</text>
+</g>
+<g transform="translate(312 106)" >
+<path d="M-76 54 L76 54" stroke="#076b68" stroke-width="5" fill="none" />
+<ellipse cx="0" cy="-20" rx="40" ry="40" stroke="#ab4727" stroke-width="5" fill="none" />
+<text x="0" y="107" text-anchor="middle" fill="#193640" font-size="19" >A choice</text>
+</g>
+<g transform="translate(504 106)" >
+<path d="M-78 54 C-32 54 -50 -60 0 -60 C50 -60 32 54 78 54" stroke="#076b68" stroke-width="5" fill="none" />
+<text x="0" y="107" text-anchor="middle" fill="#193640" font-size="19" >B choice</text>
+</g>
+</svg>

@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 284">
+  <defs>
+    <g id="pear" stroke="#524b25" stroke-width="3" stroke-linejoin="round" stroke-linecap="round">
+      <path d="M2 18Q-17 18 -18 41C-18 54 -34 61 -33 82C-32 116 36 113 34 79C32 58 17 50 17 35Q14 19 2 18Z" fill="currentColor"/>
+      <path d="M-16 62q-12 12 -6 24" stroke="#fff1a0" stroke-width="6" fill="none"/>
+      <path d="M0 20Q6 11 1 0" stroke-width="6"/>
+      <path d="M3 15Q15 -5 31 4Q26 21 3 15Z" fill="#56864e"/>
+    </g>
+    <g id="basket">
+      <ellipse cx="92" cy="232" rx="84" ry="19" fill="#d3dfce"/>
+      <path d="M13 115C13 73 170 69 171 115V163H13Z" fill="#8c5136" stroke="#653720" stroke-width="4"/>
+      <use href="#pear" transform="translate(98 9) rotate(7)" color="#abbd58"/>
+      <use href="#pear" transform="translate(30 41) rotate(-15)" color="#e2ab37"/>
+      <use href="#pear" transform="translate(144 36) rotate(16)" color="#c8ce55"/>
+      <path d="M6 104Q92 140 178 104L157 222Q89 251 28 223Z" fill="#d49860" stroke="#75412e" stroke-width="4"/>
+      <path d="M16 147Q88 177 171 145M21 176Q94 207 166 174M25 204Q91 232 159 204" stroke="#b66d3e" stroke-width="9" fill="none"/>
+      <path d="M38 116L56 230M75 124L84 233M114 122L110 233M152 113L138 228" stroke="#81462e" stroke-width="6" fill="none"/>
+      <path d="M4 98Q84 134 180 98L180 117Q90 154 4 117Z" fill="#f3c688" stroke="#75412e" stroke-width="4" stroke-linejoin="round"/>
+    </g>
+  </defs>
+  <path d="M4 233Q103 171 238 205L537 194Q704 155 796 229L794 270H4Z" fill="#eff4ec"/>
+  <use href="#basket" transform="translate(8 18)"/>
+  <use href="#basket" transform="translate(208 18)"/>
+  <use href="#basket" transform="translate(408 18)"/>
+  <use href="#basket" transform="translate(608 18)"/>
+</svg>

@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="553" height="219" viewBox="0 0 553 219" font-family="Arial, sans-serif" text-anchor="middle" stroke-linecap="round" stroke-linejoin="round">
+<text x="47" y="22" text-anchor="middle" fill="#192D36" font-size="18">Part</text>
+<text x="277" y="22" text-anchor="middle" fill="#192D36" font-size="18">Key</text>
+<text x="499" y="22" text-anchor="middle" fill="#192D36" font-size="18">Stand</text>
+<rect x="19.5" y="48" width="57" height="34" rx="6" fill="#EDF5F3" stroke="none" stroke-width="1.5"/>
+<text x="48" y="70.76" text-anchor="middle" fill="#00645F" font-size="18">P1</text>
+<path d="M86 65 L224 76" fill="none" stroke="#00645F" stroke-width="2"/>
+<rect x="470.5" y="48" width="57" height="34" rx="6" fill="#EDF5F3" stroke="none" stroke-width="1.5"/>
+<text x="499" y="70.76" text-anchor="middle" fill="#00645F" font-size="18">S1</text>
+<path d="M467 65 L331 76" fill="none" stroke="#00645F" stroke-width="2"/>
+<rect x="19.5" y="86" width="57" height="34" rx="6" fill="#EDF5F3" stroke="none" stroke-width="1.5"/>
+<text x="48" y="108.76" text-anchor="middle" fill="#00645F" font-size="18">P2</text>
+<path d="M86 103 L224 76" fill="none" stroke="#00645F" stroke-width="2"/>
+<rect x="470.5" y="86" width="57" height="34" rx="6" fill="#EDF5F3" stroke="none" stroke-width="1.5"/>
+<text x="499" y="108.76" text-anchor="middle" fill="#00645F" font-size="18">S2</text>
+<path d="M467 103 L331 76" fill="none" stroke="#00645F" stroke-width="2"/>
+<rect x="19.5" y="124" width="57" height="34" rx="6" fill="#FBEEE6" stroke="none" stroke-width="1.5"/>
+<text x="48" y="146.76" text-anchor="middle" fill="#A24423" font-size="18">P3</text>
+<path d="M86 141 L224 143" fill="none" stroke="#A24423" stroke-width="2"/>
+<rect x="470.5" y="124" width="57" height="34" rx="6" fill="#FBEEE6" stroke="none" stroke-width="1.5"/>
+<text x="499" y="146.76" text-anchor="middle" fill="#A24423" font-size="18">S3</text>
+<path d="M467 141 L331 143" fill="none" stroke="#A24423" stroke-width="2"/>
+<rect x="19.5" y="162" width="57" height="34" rx="6" fill="#E8F1FB" stroke="none" stroke-width="1.5"/>
+<text x="48" y="184.76" text-anchor="middle" fill="#295D8F" font-size="18">P4</text>
+<path d="M86 179 L224 194" fill="none" stroke="#295D8F" stroke-width="2"/>
+<rect x="470.5" y="162" width="57" height="34" rx="6" fill="#FBEEE6" stroke="none" stroke-width="1.5"/>
+<text x="499" y="184.76" text-anchor="middle" fill="#A24423" font-size="18">S4</text>
+<path d="M467 179 L331 143" fill="none" stroke="#A24423" stroke-width="2"/>
+<rect x="231.5" y="59" width="91" height="34" rx="6" fill="#EDF5F3" stroke="none" stroke-width="1.5"/>
+<text x="277" y="81.76" text-anchor="middle" fill="#00645F" font-size="18">reed</text>
+<rect x="231.5" y="126" width="91" height="34" rx="6" fill="#FBEEE6" stroke="none" stroke-width="1.5"/>
+<text x="277" y="148.76" text-anchor="middle" fill="#A24423" font-size="18">brass</text>
+<rect x="231.5" y="177" width="91" height="34" rx="6" fill="#E8F1FB" stroke="none" stroke-width="1.5"/>
+<text x="277" y="199.76" text-anchor="middle" fill="#295D8F" font-size="18">drum</text>
+</svg>

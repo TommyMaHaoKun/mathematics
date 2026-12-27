@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="570" height="161" viewBox="0 0 570 161" font-family="Arial, sans-serif" text-anchor="middle" stroke-linecap="round" stroke-linejoin="round">
+<path d="M285 12 L285 149" fill="none" stroke="#B9CFCC" stroke-width="1.35"/>
+<circle cx="35" cy="74" r="16" fill="#FFFFFF" stroke="#192D36" stroke-width="2"/>
+<text x="35" y="80.72" text-anchor="middle" fill="#192D36" font-size="21" font-family="Times New Roman, serif" font-style="italic">T</text>
+<circle cx="142" cy="74" r="16" fill="#FFFFFF" stroke="#192D36" stroke-width="2"/>
+<text x="142" y="80.72" text-anchor="middle" fill="#192D36" font-size="21" font-family="Times New Roman, serif" font-style="italic">A</text>
+<circle cx="249" cy="74" r="16" fill="#FFFFFF" stroke="#192D36" stroke-width="2"/>
+<text x="249" y="80.72" text-anchor="middle" fill="#192D36" font-size="21" font-family="Times New Roman, serif" font-style="italic">B</text>
+<path d="M54 65 Q88.5 23 121.79 63.53" fill="none" stroke="#00645F" stroke-width="2"/>
+<path d="M114.09 60.67 L123 65 L120.49 55.42 Z" fill="#00645F" stroke="#00645F" stroke-width="1"/>
+<path d="M54 83 Q88.5 125 121.79 84.47" fill="none" stroke="#00645F" stroke-width="2"/>
+<path d="M120.49 92.58 L123 83 L114.09 87.33 Z" fill="#00645F" stroke="#00645F" stroke-width="1"/>
+<text x="88" y="35" text-anchor="middle" fill="#00645F" font-size="20" font-family="Times New Roman, serif" font-style="italic">u</text>
+<text x="88" y="124" text-anchor="middle" fill="#00645F" font-size="20" font-family="Times New Roman, serif" font-style="italic">v</text>
+<path d="M164 74 L 225.1 74" fill="none" stroke="#A24423" stroke-width="2"/>
+<path d="M218 78.14 L227 74 L218 69.86 Z" fill="#A24423" stroke="#A24423" stroke-width="1"/>
+<text x="196" y="64" text-anchor="middle" fill="#A24423" font-size="20" font-family="Times New Roman, serif" font-style="italic">m</text>
+<text x="142" y="153" text-anchor="middle" fill="#486069" font-size="17">Compare m u and m v</text>
+<circle cx="320" cy="74" r="16" fill="#FFFFFF" stroke="#192D36" stroke-width="2"/>
+<text x="320" y="80.72" text-anchor="middle" fill="#192D36" font-size="21" font-family="Times New Roman, serif" font-style="italic">A</text>
+<circle cx="427" cy="74" r="16" fill="#FFFFFF" stroke="#192D36" stroke-width="2"/>
+<text x="427" y="80.72" text-anchor="middle" fill="#192D36" font-size="21" font-family="Times New Roman, serif" font-style="italic">B</text>
+<circle cx="534" cy="74" r="16" fill="#FFFFFF" stroke="#192D36" stroke-width="2"/>
+<text x="534" y="80.72" text-anchor="middle" fill="#192D36" font-size="21" font-family="Times New Roman, serif" font-style="italic">T</text>
+<path d="M446 65 Q480.5 23 513.79 63.53" fill="none" stroke="#00645F" stroke-width="2"/>
+<path d="M506.09 60.67 L515 65 L512.49 55.42 Z" fill="#00645F" stroke="#00645F" stroke-width="1"/>
+<path d="M446 83 Q480.5 125 513.79 84.47" fill="none" stroke="#00645F" stroke-width="2"/>
+<path d="M512.49 92.58 L515 83 L506.09 87.33 Z" fill="#00645F" stroke="#00645F" stroke-width="1"/>
+<text x="480" y="35" text-anchor="middle" fill="#00645F" font-size="20" font-family="Times New Roman, serif" font-style="italic">u</text>
+<text x="480" y="124" text-anchor="middle" fill="#00645F" font-size="20" font-family="Times New Roman, serif" font-style="italic">v</text>
+<path d="M342 74 L 403.1 74" fill="none" stroke="#A24423" stroke-width="2"/>
+<path d="M396 78.14 L405 74 L396 69.86 Z" fill="#A24423" stroke="#A24423" stroke-width="1"/>
+<text x="374" y="64" text-anchor="middle" fill="#A24423" font-size="20" font-family="Times New Roman, serif" font-style="italic">e</text>
+<text x="427" y="153" text-anchor="middle" fill="#486069" font-size="17">Compare u e and v e</text>
+</svg>

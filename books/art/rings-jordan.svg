@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="463" height="206" viewBox="0 0 463 206">
+<g stroke-linejoin="round" stroke-linecap="round" font-family="Arial, sans-serif" font-size="21" fill="#16343e">
+<text x="245" y="24" font-size="21" fill="#00675f" text-anchor="middle" >action of T − λI</text>
+<rect x="25" y="35.5" width="66" height="41" rx="5" fill="#e1f3ef" stroke="#00675f" stroke-width="1.6"/>
+<text x="58" y="63" font-size="20" fill="#00675f" text-anchor="middle" >u₃</text>
+<line x1="93" y1="56" x2="138" y2="56" stroke="#627980" stroke-width="2" />
+<path d="M128.95,60.26 138,56 128.95,51.74" fill="none" stroke="#627980" stroke-width="2" />
+<rect x="141" y="35.5" width="66" height="41" rx="5" fill="#e1f3ef" stroke="#00675f" stroke-width="1.6"/>
+<text x="174" y="63" font-size="20" fill="#00675f" text-anchor="middle" >u₂</text>
+<line x1="209" y1="56" x2="254" y2="56" stroke="#627980" stroke-width="2" />
+<path d="M244.95,60.26 254,56 244.95,51.74" fill="none" stroke="#627980" stroke-width="2" />
+<rect x="257" y="35.5" width="66" height="41" rx="5" fill="#e1f3ef" stroke="#00675f" stroke-width="1.6"/>
+<text x="290" y="63" font-size="20" fill="#00675f" text-anchor="middle" >u₁</text>
+<line x1="325" y1="56" x2="370" y2="56" stroke="#627980" stroke-width="2" />
+<path d="M360.95,60.26 370,56 360.95,51.74" fill="none" stroke="#627980" stroke-width="2" />
+<rect x="373" y="35.5" width="66" height="41" rx="5" fill="#fae9df" stroke="#b04a27" stroke-width="1.6"/>
+<text x="406" y="63" font-size="20" fill="#b04a27" text-anchor="middle" >0</text>
+<rect x="141" y="96.5" width="66" height="41" rx="5" fill="#e1f3ef" stroke="#00675f" stroke-width="1.6"/>
+<text x="174" y="124" font-size="20" fill="#00675f" text-anchor="middle" >v₂</text>
+<line x1="209" y1="117" x2="254" y2="117" stroke="#627980" stroke-width="2" />
+<path d="M244.95,121.26 254,117 244.95,112.74" fill="none" stroke="#627980" stroke-width="2" />
+<rect x="257" y="96.5" width="66" height="41" rx="5" fill="#e1f3ef" stroke="#00675f" stroke-width="1.6"/>
+<text x="290" y="124" font-size="20" fill="#00675f" text-anchor="middle" >v₁</text>
+<line x1="325" y1="117" x2="370" y2="117" stroke="#627980" stroke-width="2" />
+<path d="M360.95,121.26 370,117 360.95,112.74" fill="none" stroke="#627980" stroke-width="2" />
+<rect x="373" y="96.5" width="66" height="41" rx="5" fill="#fae9df" stroke="#b04a27" stroke-width="1.6"/>
+<text x="406" y="124" font-size="20" fill="#b04a27" text-anchor="middle" >0</text>
+<rect x="257" y="157.5" width="66" height="41" rx="5" fill="#e1f3ef" stroke="#00675f" stroke-width="1.6"/>
+<text x="290" y="185" font-size="20" fill="#00675f" text-anchor="middle" >w₁</text>
+<line x1="325" y1="178" x2="370" y2="178" stroke="#627980" stroke-width="2" />
+<path d="M360.95,182.26 370,178 360.95,173.74" fill="none" stroke="#627980" stroke-width="2" />
+<rect x="373" y="157.5" width="66" height="41" rx="5" fill="#fae9df" stroke="#b04a27" stroke-width="1.6"/>
+<text x="406" y="185" font-size="20" fill="#b04a27" text-anchor="middle" >0</text>
+
+</g>
+</svg>

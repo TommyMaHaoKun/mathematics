@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="470" height="254" viewBox="0 0 470 254">
+<path d="M 234,222 L 352.2,64.4 A 197 197 0 0 0 115.8,64.4 Z" stroke="#00645F" stroke-width="2.8" fill="#EDF5F3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 115.8,64.4 L 234,222 L 352.2,64.4 Z" stroke="#192D36" stroke-width="2.1" fill="#FFFFFF" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 115.8,64.4 L 234,25 L 352.2,64.4" stroke="#A24423" stroke-width="1.9" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 215.026,31.325 A 20 20 0 0 0 252.974,31.325" stroke="#A24423" stroke-width="2.2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 216.6,198.8 A 29 29 0 0 1 251.4,198.8" stroke="#00645F" stroke-width="2.2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="234" y="181.865" fill="#00645F" font-family="Libertinus Serif" font-size="17" text-anchor="middle" font-style="italic">θ</text>
+<circle cx="115.8" cy="64.4" r="3.8" stroke="none" stroke-width="1.5" fill="#192D36" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="99.8" y="70.61" fill="#192D36" font-family="Libertinus Serif" font-size="18" text-anchor="middle" font-style="italic">A</text>
+<circle cx="352.2" cy="64.4" r="3.8" stroke="none" stroke-width="1.5" fill="#192D36" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="368.2" y="70.61" fill="#192D36" font-family="Libertinus Serif" font-size="18" text-anchor="middle" font-style="italic">B</text>
+<circle cx="234" cy="25" r="3.8" stroke="none" stroke-width="1.5" fill="#192D36" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="234" y="15.21" fill="#192D36" font-family="Libertinus Serif" font-size="18" text-anchor="middle" font-style="italic">T</text>
+<circle cx="234" cy="222" r="3.8" stroke="none" stroke-width="1.5" fill="#192D36" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="234" y="244.21" fill="#192D36" font-family="Libertinus Serif" font-size="18" text-anchor="middle" font-style="italic">O</text>
+<text x="233" y="92.21" fill="#A24423" font-family="Libertinus Serif" font-size="18" text-anchor="middle">143.1°</text>
+<path d="M 233,74 L 234,47" stroke="#A24423" stroke-width="1.2" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="4 4"/>
+</svg>

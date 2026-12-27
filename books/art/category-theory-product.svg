@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="566" height="209" viewBox="0 0 566 209" font-family="Arial, sans-serif" text-anchor="middle" stroke-linecap="round" stroke-linejoin="round">
+<path d="M283 12 L283 197" fill="none" stroke="#B9CFCC" stroke-width="1.35"/>
+<text x="139" y="31" text-anchor="middle" fill="#192D36" font-size="23" font-family="Times New Roman, serif" font-style="italic">T</text>
+<text x="139" y="141" text-anchor="middle" fill="#192D36" font-size="23" font-family="Times New Roman, serif" font-style="italic">P</text>
+<text x="29" y="194" text-anchor="middle" fill="#192D36" font-size="23" font-family="Times New Roman, serif" font-style="italic">A</text>
+<text x="249" y="194" text-anchor="middle" fill="#192D36" font-size="23" font-family="Times New Roman, serif" font-style="italic">B</text>
+<path d="M139 44 L 139 113.1" fill="none" stroke="#295D8F" stroke-width="2" stroke-dasharray="6 5"/>
+<path d="M134.86 106 L139 115 L143.14 106 Z" fill="#295D8F" stroke="#295D8F" stroke-width="1"/>
+<text x="155" y="85" text-anchor="middle" fill="#295D8F" font-size="21" font-family="Times New Roman, serif" font-style="italic">h</text>
+<path d="M123 38 L 39.06 163.42" fill="none" stroke="#00645F" stroke-width="2"/>
+<path d="M39.57 155.22 L38 165 L46.45 159.82 Z" fill="#00645F" stroke="#00645F" stroke-width="1"/>
+<path d="M155 38 L 238.94 163.42" fill="none" stroke="#00645F" stroke-width="2"/>
+<path d="M231.55 159.82 L240 165 L238.43 155.22 Z" fill="#00645F" stroke="#00645F" stroke-width="1"/>
+<text x="61" y="95" text-anchor="middle" fill="#00645F" font-size="20" font-family="Times New Roman, serif" font-style="italic">f</text>
+<text x="217" y="95" text-anchor="middle" fill="#00645F" font-size="20" font-family="Times New Roman, serif" font-style="italic">g</text>
+<path d="M119 144 L 50.71 177.17" fill="none" stroke="#A24423" stroke-width="2"/>
+<path d="M55.29 170.34 L49 178 L58.9 177.79 Z" fill="#A24423" stroke="#A24423" stroke-width="1"/>
+<path d="M159 144 L 227.29 177.17" fill="none" stroke="#A24423" stroke-width="2"/>
+<path d="M219.1 177.79 L229 178 L222.71 170.34 Z" fill="#A24423" stroke="#A24423" stroke-width="1"/>
+<text x="90" y="182" text-anchor="middle" fill="#A24423" font-size="21" font-family="Times New Roman, serif" font-style="italic">p</text>
+<text x="188" y="182" text-anchor="middle" fill="#A24423" font-size="21" font-family="Times New Roman, serif" font-style="italic">q</text>
+<text x="423" y="31" text-anchor="middle" fill="#192D36" font-size="23" font-family="Times New Roman, serif" font-style="italic">T</text>
+<text x="423" y="141" text-anchor="middle" fill="#192D36" font-size="23" font-family="Times New Roman, serif" font-style="italic">S</text>
+<text x="313" y="194" text-anchor="middle" fill="#192D36" font-size="23" font-family="Times New Roman, serif" font-style="italic">A</text>
+<text x="533" y="194" text-anchor="middle" fill="#192D36" font-size="23" font-family="Times New Roman, serif" font-style="italic">B</text>
+<path d="M423 115 L 423 45.9" fill="none" stroke="#295D8F" stroke-width="2" stroke-dasharray="6 5"/>
+<path d="M427.14 53 L423 44 L418.86 53 Z" fill="#295D8F" stroke="#295D8F" stroke-width="1"/>
+<text x="439" y="85" text-anchor="middle" fill="#295D8F" font-size="21" font-family="Times New Roman, serif" font-style="italic">k</text>
+<path d="M322 165 L 405.94 39.58" fill="none" stroke="#00645F" stroke-width="2"/>
+<path d="M405.43 47.78 L407 38 L398.55 43.18 Z" fill="#00645F" stroke="#00645F" stroke-width="1"/>
+<path d="M524 165 L 440.06 39.58" fill="none" stroke="#00645F" stroke-width="2"/>
+<path d="M447.45 43.18 L439 38 L440.57 47.78 Z" fill="#00645F" stroke="#00645F" stroke-width="1"/>
+<text x="345" y="95" text-anchor="middle" fill="#00645F" font-size="20" font-family="Times New Roman, serif" font-style="italic">f</text>
+<text x="501" y="95" text-anchor="middle" fill="#00645F" font-size="20" font-family="Times New Roman, serif" font-style="italic">g</text>
+<path d="M333 178 L 401.29 144.83" fill="none" stroke="#A24423" stroke-width="2"/>
+<path d="M396.71 151.66 L403 144 L393.1 144.21 Z" fill="#A24423" stroke="#A24423" stroke-width="1"/>
+<path d="M513 178 L 444.71 144.83" fill="none" stroke="#A24423" stroke-width="2"/>
+<path d="M452.9 144.21 L443 144 L449.29 151.66 Z" fill="#A24423" stroke="#A24423" stroke-width="1"/>
+<text x="374" y="182" text-anchor="middle" fill="#A24423" font-size="21" font-family="Times New Roman, serif" font-style="italic">i</text>
+<text x="472" y="182" text-anchor="middle" fill="#A24423" font-size="21" font-family="Times New Roman, serif" font-style="italic">j</text>
+</svg>

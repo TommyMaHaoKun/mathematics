@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="338" height="287" viewBox="0 0 338 287">
+<path d="M 78,249 L 246,249 L 246,123 Z" stroke="#192D36" stroke-width="2.2" fill="#EDF5F3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 78,249 L 246,123 L 178.8,33.4 Z" stroke="#192D36" stroke-width="2.2" fill="#FCEDE4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 78,249 L 246,123" stroke="#00645F" stroke-width="2.5" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 232,249 L 232,235 L 246,235" stroke="#00645F" stroke-width="1.9" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 234,132 L 225,120 L 237,111" stroke="#A24423" stroke-width="1.9" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="78" cy="249" r="3.8" stroke="none" stroke-width="1.5" fill="#192D36" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="65.979" y="267.231" fill="#192D36" font-family="Libertinus Serif" font-size="18" text-anchor="middle" font-style="italic">A</text>
+<circle cx="246" cy="249" r="3.8" stroke="none" stroke-width="1.5" fill="#192D36" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="256.927" y="268.233" fill="#192D36" font-family="Libertinus Serif" font-size="18" text-anchor="middle" font-style="italic">B</text>
+<circle cx="246" cy="123" r="3.8" stroke="none" stroke-width="1.5" fill="#192D36" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="262.564" y="125.386" fill="#192D36" font-family="Libertinus Serif" font-size="18" text-anchor="middle" font-style="italic">C</text>
+<circle cx="178.8" cy="33.4" r="3.8" stroke="none" stroke-width="1.5" fill="#192D36" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="178.8" y="22.61" fill="#192D36" font-family="Libertinus Serif" font-size="18" text-anchor="middle" font-style="italic">D</text>
+<text x="158" y="272.21" fill="#192D36" font-family="Libertinus Serif" font-size="18" text-anchor="middle">12</text>
+<text x="264" y="193.21" fill="#192D36" font-family="Libertinus Serif" font-size="18" text-anchor="middle">9</text>
+<text x="226" y="74.21" fill="#192D36" font-family="Libertinus Serif" font-size="18" text-anchor="middle">8</text>
+<text x="112.094" y="140.131" fill="#A24423" font-family="Libertinus Serif" font-size="19" text-anchor="middle">?</text>
+</svg>

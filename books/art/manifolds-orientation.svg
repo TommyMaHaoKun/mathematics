@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 242" font-family="Arial, sans-serif" font-size="20" stroke-linecap="round" stroke-linejoin="round">
+<g transform="translate(133 112)" >
+<ellipse cx="0" cy="0" rx="88" ry="88" stroke="#bed0d2" stroke-width="2.3" fill="none" stroke-dasharray="6 6"/>
+<path d="M-105 0 L111 0" stroke="#bed0d2" stroke-width="1.5" fill="none" />
+<path d="M0 -95 L0 95" stroke="#bed0d2" stroke-width="1.5" fill="none" />
+<path d="M61 0 L108.8 0" stroke="#076b68" stroke-width="3.6" fill="none" /><path d="M116 0 L104 -6 L106.64 0 L104 6 Z" stroke="#076b68" stroke-width="1" fill="#076b68" />
+<path d="M61 0 L61 -39.2" stroke="#38538a" stroke-width="3.6" fill="none" /><path d="M61 -47 L55 -34 L61 -36.86 L67 -34 Z" stroke="#38538a" stroke-width="1" fill="#38538a" />
+<ellipse cx="61" cy="0" rx="6" ry="6" stroke="#ffffff" stroke-width="1.5" fill="#193640" />
+<text x="100" y="23" text-anchor="middle" fill="#076b68" font-size="20" >r</text>
+<text x="77" y="-56" text-anchor="middle" fill="#38538a" font-size="20" >s</text>
+<text x="0" y="122" text-anchor="middle" fill="#193640" font-size="19" >before inversion</text>
+</g>
+<path d="M268 112 L323.2 112" stroke="#526873" stroke-width="2.4" fill="none" /><path d="M331 112 L318 106 L320.86 112 L318 118 Z" stroke="#526873" stroke-width="1" fill="#526873" />
+<text x="299" y="93" text-anchor="middle" fill="#193640" font-size="20" >T</text>
+<g transform="translate(430 112)" >
+<ellipse cx="0" cy="0" rx="88" ry="88" stroke="#bed0d2" stroke-width="2.3" fill="none" stroke-dasharray="6 6"/>
+<path d="M-105 0 L146 0" stroke="#bed0d2" stroke-width="1.5" fill="none" />
+<path d="M0 -95 L0 95" stroke="#bed0d2" stroke-width="1.5" fill="none" />
+<path d="M127 0 L20.2 0" stroke="#076b68" stroke-width="3.6" fill="none" /><path d="M13 0 L25 6 L22.36 0 L25 -6 Z" stroke="#076b68" stroke-width="1" fill="#076b68" />
+<path d="M127 0 L127 -91.2" stroke="#38538a" stroke-width="3.6" fill="none" /><path d="M127 -99 L121 -86 L127 -88.86 L133 -86 Z" stroke="#38538a" stroke-width="1" fill="#38538a" />
+<ellipse cx="127" cy="0" rx="6" ry="6" stroke="#ffffff" stroke-width="1.5" fill="#193640" />
+<text x="32" y="24" text-anchor="middle" fill="#076b68" font-size="20" >r′</text>
+<text x="147" y="-82" text-anchor="middle" fill="#38538a" font-size="20" >s′</text>
+<text x="0" y="122" text-anchor="middle" fill="#193640" font-size="19" >after inversion</text>
+</g>
+</svg>

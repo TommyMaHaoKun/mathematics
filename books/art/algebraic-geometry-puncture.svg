@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 210" stroke-linecap="round" stroke-linejoin="round">
+<title>Remove either axis and take the union of the two open regions. Only the point where both coordinates vanish stays out.</title>
+<rect x="20" y="9" width="156" height="153" rx="1" stroke="#A7C7C5" fill="#DBF0EC" stroke-width="1"/>
+<path d="M98 10L98 161" stroke="#FFFFFF" fill="none" stroke-width="8"/>
+<path d="M21 84L175 84" stroke="#00645F" fill="none" stroke-width="1.9"/>
+<path d="M98 10L98 161" stroke="#A6401D" fill="none" stroke-width="1.9" stroke-dasharray="7 6"/>
+<circle cx="98" cy="84" r="6" fill="#FFFFFF" stroke="#A6401D" stroke-width="2"/>
+<text x="98" y="197" fill="#00645F" font-family="Libertinus Serif" font-size="23" text-anchor="middle">x ≠ 0</text>
+<rect x="222" y="9" width="156" height="153" rx="1" stroke="#A7C7C5" fill="#DBF0EC" stroke-width="1"/>
+<path d="M223 84L377 84" stroke="#FFFFFF" fill="none" stroke-width="8"/>
+<path d="M223 84L377 84" stroke="#A6401D" fill="none" stroke-width="1.9" stroke-dasharray="7 6"/>
+<path d="M300 10L300 161" stroke="#00645F" fill="none" stroke-width="1.9"/>
+<circle cx="300" cy="84" r="6" fill="#FFFFFF" stroke="#A6401D" stroke-width="2"/>
+<text x="300" y="197" fill="#00645F" font-family="Libertinus Serif" font-size="23" text-anchor="middle">y ≠ 0</text>
+<rect x="424" y="9" width="156" height="153" rx="1" stroke="#A7C7C5" fill="#DBF0EC" stroke-width="1"/>
+<path d="M425 84L579 84" stroke="#00645F" fill="none" stroke-width="1.9"/>
+<path d="M502 10L502 161" stroke="#00645F" fill="none" stroke-width="1.9"/>
+<circle cx="502" cy="84" r="6" fill="#FFFFFF" stroke="#A6401D" stroke-width="2"/>
+<text x="502" y="197" fill="#00645F" font-family="Libertinus Serif" font-size="23" text-anchor="middle">(x, y) ≠ (0, 0)</text>
+<text x="199" y="93" fill="#1A3540" font-family="Libertinus Serif" font-size="27" text-anchor="middle">∪</text>
+<text x="401" y="93" fill="#1A3540" font-family="Libertinus Serif" font-size="27" text-anchor="middle">=</text>
+</svg>

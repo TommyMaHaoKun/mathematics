@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="554" height="221" viewBox="0 0 554 221" font-family="Arial, sans-serif" text-anchor="middle" stroke-linecap="round" stroke-linejoin="round">
+<text x="66" y="35" text-anchor="middle" fill="#192D36" font-size="23" font-family="Times New Roman, serif" font-style="italic">F X</text>
+<text x="462" y="35" text-anchor="middle" fill="#192D36" font-size="23" font-family="Times New Roman, serif" font-style="italic">V</text>
+<path d="M111 28 L 422.1 28" fill="none" stroke="#295D8F" stroke-width="2" stroke-dasharray="6 5"/>
+<path d="M415 32.14 L424 28 L415 23.86 Z" fill="#295D8F" stroke="#295D8F" stroke-width="1"/>
+<text x="271" y="19" text-anchor="middle" fill="#295D8F" font-size="17">unique linear map T</text>
+<text x="66" y="121" text-anchor="middle" fill="#192D36" font-size="23" font-family="Times New Roman, serif" font-style="italic">U F X</text>
+<text x="462" y="121" text-anchor="middle" fill="#192D36" font-size="23" font-family="Times New Roman, serif" font-style="italic">U V</text>
+<path d="M111 114 L 422.1 114" fill="none" stroke="#00645F" stroke-width="2"/>
+<path d="M415 118.14 L424 114 L415 109.86 Z" fill="#00645F" stroke="#00645F" stroke-width="1"/>
+<text x="273" y="101" text-anchor="middle" fill="#00645F" font-size="21" font-family="Times New Roman, serif" font-style="italic">U T</text>
+<text x="264" y="209" text-anchor="middle" fill="#192D36" font-size="23" font-family="Times New Roman, serif" font-style="italic">X</text>
+<path d="M246 191 L 100.77 133.7" fill="none" stroke="#A24423" stroke-width="2"/>
+<path d="M108.89 132.45 L99 133 L105.85 140.15 Z" fill="#A24423" stroke="#A24423" stroke-width="1"/>
+<path d="M285 191 L 434.23 133.68" fill="none" stroke="#A24423" stroke-width="2"/>
+<path d="M429.08 140.09 L436 133 L426.11 132.36 Z" fill="#A24423" stroke="#A24423" stroke-width="1"/>
+<text x="144" y="191" text-anchor="middle" fill="#A24423" font-size="17">basis</text>
+<text x="390" y="192" text-anchor="middle" fill="#A24423" font-size="21" font-family="Times New Roman, serif" font-style="italic">u</text>
+<text x="268" y="70" text-anchor="middle" fill="#486069" font-size="16">as a function</text>
+</svg>

@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 171" stroke-linecap="round" stroke-linejoin="round">
+<title>Six integers in five remainder classes. Negative three and seventeen share a box.</title>
+<rect x="14" y="4" width="100" height="123" rx="8" stroke="#00645F" fill="#DBF0EC" stroke-width="2"/>
+<circle cx="64" cy="94" r="22" fill="#FFFFFF" stroke="#00645F" stroke-width="2"/>
+<text x="64" y="101.015" fill="#00645F" font-family="Libertinus Serif" font-size="23" text-anchor="middle">10</text>
+<text x="64" y="158" fill="#1A3540" font-family="Libertinus Serif" font-size="23" text-anchor="middle">r = 0</text>
+<rect x="132" y="4" width="100" height="123" rx="8" stroke="#00645F" fill="#DBF0EC" stroke-width="2"/>
+<circle cx="182" cy="94" r="22" fill="#FFFFFF" stroke="#00645F" stroke-width="2"/>
+<text x="182" y="101.015" fill="#00645F" font-family="Libertinus Serif" font-size="23" text-anchor="middle">6</text>
+<text x="182" y="158" fill="#1A3540" font-family="Libertinus Serif" font-size="23" text-anchor="middle">r = 1</text>
+<rect x="250" y="4" width="100" height="123" rx="8" stroke="#A6401D" fill="#FDF0DA" stroke-width="2"/>
+<circle cx="300" cy="94" r="22" fill="#FFFFFF" stroke="#A6401D" stroke-width="2"/>
+<text x="300" y="101.015" fill="#A6401D" font-family="Libertinus Serif" font-size="23" text-anchor="middle">−3</text>
+<circle cx="300" cy="39" r="22" fill="#FFFFFF" stroke="#A6401D" stroke-width="2"/>
+<text x="300" y="46.015" fill="#A6401D" font-family="Libertinus Serif" font-size="23" text-anchor="middle">17</text>
+<text x="300" y="158" fill="#1A3540" font-family="Libertinus Serif" font-size="23" text-anchor="middle">r = 2</text>
+<rect x="368" y="4" width="100" height="123" rx="8" stroke="#00645F" fill="#DBF0EC" stroke-width="2"/>
+<circle cx="418" cy="94" r="22" fill="#FFFFFF" stroke="#00645F" stroke-width="2"/>
+<text x="418" y="101.015" fill="#00645F" font-family="Libertinus Serif" font-size="23" text-anchor="middle">13</text>
+<text x="418" y="158" fill="#1A3540" font-family="Libertinus Serif" font-size="23" text-anchor="middle">r = 3</text>
+<rect x="486" y="4" width="100" height="123" rx="8" stroke="#00645F" fill="#DBF0EC" stroke-width="2"/>
+<circle cx="536" cy="94" r="22" fill="#FFFFFF" stroke="#00645F" stroke-width="2"/>
+<text x="536" y="101.015" fill="#00645F" font-family="Libertinus Serif" font-size="23" text-anchor="middle">9</text>
+<text x="536" y="158" fill="#1A3540" font-family="Libertinus Serif" font-size="23" text-anchor="middle">r = 4</text>
+</svg>

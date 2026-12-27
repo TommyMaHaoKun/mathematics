@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 590 240" font-family="Arial, sans-serif" stroke-linejoin="round" stroke-linecap="round">
+<path d="M18,215L159,102L567,102L426,215L18,215" stroke="#bdcfce" stroke-width="1.5" fill="#dcefeb"/>
+<line x1="101" y1="191" x2="371" y2="145" stroke="#07645f" stroke-width="2.6"/>
+<line x1="101" y1="191" x2="371" y2="18" stroke="#172f38" stroke-width="2.7"/>
+<path d="M371,18L359.13,19.86L364.35,28.01L371,18" stroke="#172f38" stroke-width="1.6" fill="#172f38"/>
+<line x1="101" y1="191" x2="371" y2="145" stroke="#07645f" stroke-width="3"/>
+<path d="M371,145L359.34,142.08L360.97,151.62L371,145" stroke="#07645f" stroke-width="1.6" fill="#07645f"/>
+<line x1="371" y1="145" x2="371" y2="18" stroke="#a04429" stroke-width="3"/>
+<path d="M371,18L366.16,29L375.84,29L371,18" stroke="#a04429" stroke-width="1.6" fill="#a04429"/>
+<path d="M356,147.6L356,132.6L371,130" stroke="#4d636c" stroke-width="1.8" fill="none"/>
+<circle cx="101" cy="191" r="4.2" fill="#172f38" stroke="none" stroke-width="1.5"/>
+<circle cx="371" cy="145" r="4.2" fill="#07645f" stroke="none" stroke-width="1.5"/>
+<circle cx="371" cy="18" r="4.2" fill="#172f38" stroke="none" stroke-width="1.5"/>
+<text x="82" y="193" font-size="18" fill="#172f38" text-anchor="end">0</text>
+<text x="353" y="23" font-size="18" fill="#172f38" text-anchor="end">Observation y</text>
+<text x="387" y="79" font-size="18" fill="#a04429" text-anchor="start">Residual</text>
+<text x="324" y="188" font-size="18" fill="#07645f" text-anchor="end">Fitted vector</text>
+<line x1="294" y1="170" x2="271" y2="163" stroke="#07645f" stroke-width="1.6"/>
+<text x="580" y="229" font-size="18" fill="#4d636c" text-anchor="end">Space of model predictions</text>
+</svg>

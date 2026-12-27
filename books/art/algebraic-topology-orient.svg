@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 176" font-family="Arial, sans-serif" font-size="20" stroke-linecap="round" stroke-linejoin="round">
+<g transform="translate(37 28)" >
+<path d="M0 91 L100 91 L50 5 Z" stroke="#076b68" stroke-width="2.2" fill="#d9efeb" />
+<text x="50" y="67.33" text-anchor="middle" fill="#193640" font-size="18" >a</text>
+<path d="M36 86.41 L58.6 86.41" stroke="#ab4727" stroke-width="2.1" fill="none" /><path d="M64 86.41 L55 82.21 L56.98 86.41 L55 90.61 Z" stroke="#ab4727" stroke-width="1" fill="#ab4727" />
+<path d="M78.04 62.4 L66.68 42.86" stroke="#ab4727" stroke-width="2.1" fill="none" /><path d="M63.96 38.19 L64.86 48.08 L67.49 44.26 L72.12 43.86 Z" stroke="#ab4727" stroke-width="1" fill="#ab4727" />
+<path d="M36.04 38.19 L24.68 57.73" stroke="#ab4727" stroke-width="2.1" fill="none" /><path d="M21.96 62.4 L30.12 56.73 L25.49 56.33 L22.86 52.5 Z" stroke="#ab4727" stroke-width="1" fill="#ab4727" />
+<path d="M50 5 L100 91 L150 5 Z" stroke="#076b68" stroke-width="2.2" fill="#e4ebf8" />
+<text x="100" y="38.67" text-anchor="middle" fill="#193640" font-size="18" >b</text>
+<path d="M71.96 33.6 L83.32 53.14" stroke="#ab4727" stroke-width="2.1" fill="none" /><path d="M86.04 57.81 L85.14 47.92 L82.51 51.74 L77.88 52.14 Z" stroke="#ab4727" stroke-width="1" fill="#ab4727" />
+<path d="M113.96 57.81 L125.32 38.27" stroke="#ab4727" stroke-width="2.1" fill="none" /><path d="M128.04 33.6 L119.88 39.27 L124.51 39.67 L127.14 43.5 Z" stroke="#ab4727" stroke-width="1" fill="#ab4727" />
+<path d="M114 9.59 L91.4 9.59" stroke="#ab4727" stroke-width="2.1" fill="none" /><path d="M86 9.59 L95 13.79 L93.02 9.59 L95 5.39 Z" stroke="#ab4727" stroke-width="1" fill="#ab4727" />
+<path d="M100 91 L200 91 L150 5 Z" stroke="#076b68" stroke-width="2.2" fill="#d9efeb" />
+<text x="150" y="67.33" text-anchor="middle" fill="#193640" font-size="18" >c</text>
+<path d="M136 86.41 L158.6 86.41" stroke="#ab4727" stroke-width="2.1" fill="none" /><path d="M164 86.41 L155 82.21 L156.98 86.41 L155 90.61 Z" stroke="#ab4727" stroke-width="1" fill="#ab4727" />
+<path d="M178.04 62.4 L166.68 42.86" stroke="#ab4727" stroke-width="2.1" fill="none" /><path d="M163.96 38.19 L164.86 48.08 L167.49 44.26 L172.12 43.86 Z" stroke="#ab4727" stroke-width="1" fill="#ab4727" />
+<path d="M136.04 38.19 L124.68 57.73" stroke="#ab4727" stroke-width="2.1" fill="none" /><path d="M121.96 62.4 L130.12 56.73 L125.49 56.33 L122.86 52.5 Z" stroke="#ab4727" stroke-width="1" fill="#ab4727" />
+<path d="M150 5 L200 91 L250 5 Z" stroke="#076b68" stroke-width="2.2" fill="#e4ebf8" />
+<text x="200" y="38.67" text-anchor="middle" fill="#193640" font-size="18" >d</text>
+<path d="M171.96 33.6 L183.32 53.14" stroke="#ab4727" stroke-width="2.1" fill="none" /><path d="M186.04 57.81 L185.14 47.92 L182.51 51.74 L177.88 52.14 Z" stroke="#ab4727" stroke-width="1" fill="#ab4727" />
+<path d="M213.96 57.81 L225.32 38.27" stroke="#ab4727" stroke-width="2.1" fill="none" /><path d="M228.04 33.6 L219.88 39.27 L224.51 39.67 L227.14 43.5 Z" stroke="#ab4727" stroke-width="1" fill="#ab4727" />
+<path d="M214 9.59 L191.4 9.59" stroke="#ab4727" stroke-width="2.1" fill="none" /><path d="M186 9.59 L195 13.79 L193.02 9.59 L195 5.39 Z" stroke="#ab4727" stroke-width="1" fill="#ab4727" />
+<path d="M200 91 L300 91 L250 5 Z" stroke="#076b68" stroke-width="2.2" fill="#d9efeb" />
+<text x="250" y="67.33" text-anchor="middle" fill="#193640" font-size="18" >e</text>
+<path d="M236 86.41 L258.6 86.41" stroke="#ab4727" stroke-width="2.1" fill="none" /><path d="M264 86.41 L255 82.21 L256.98 86.41 L255 90.61 Z" stroke="#ab4727" stroke-width="1" fill="#ab4727" />
+<path d="M278.04 62.4 L266.68 42.86" stroke="#ab4727" stroke-width="2.1" fill="none" /><path d="M263.96 38.19 L264.86 48.08 L267.49 44.26 L272.12 43.86 Z" stroke="#ab4727" stroke-width="1" fill="#ab4727" />
+<path d="M236.04 38.19 L224.68 57.73" stroke="#ab4727" stroke-width="2.1" fill="none" /><path d="M221.96 62.4 L230.12 56.73 L225.49 56.33 L222.86 52.5 Z" stroke="#ab4727" stroke-width="1" fill="#ab4727" />
+<text x="150" y="134" text-anchor="middle" fill="#526873" font-size="18" >successive face choices</text>
+</g>
+<g transform="translate(467 78)" >
+<path d="M-53 0 L0 -58 L0 58 Z" stroke="#076b68" stroke-width="2" fill="#d9efeb" />
+<path d="M53 0 L0 -58 L0 58 Z" stroke="#076b68" stroke-width="2" fill="#e4ebf8" />
+<path d="M-8 -19 L-8 12.4" stroke="#ab4727" stroke-width="3" fill="none" /><path d="M-8 19 L-3 8 L-8 10.42 L-13 8 Z" stroke="#ab4727" stroke-width="1" fill="#ab4727" />
+<path d="M8 19 L8 -12.4" stroke="#ab4727" stroke-width="3" fill="none" /><path d="M8 -19 L3 -8 L8 -10.42 L13 -8 Z" stroke="#ab4727" stroke-width="1" fill="#ab4727" />
+<text x="0" y="84" text-anchor="middle" fill="#526873" font-size="18" >shared edge</text>
+</g>
+</svg>

@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 222" font-family="Arial, sans-serif" font-size="20" stroke-linecap="round" stroke-linejoin="round">
+<g transform="translate(118 102)" >
+<ellipse cx="0" cy="0" rx="71" ry="71" stroke="#076b68" stroke-width="3.3" fill="none" />
+<path d="M63.62 -31.52 L-63.62 31.52" stroke="#bed0d2" stroke-width="2.1" fill="none" stroke-dasharray="6 6"/>
+<ellipse cx="63.62" cy="-31.52" rx="6.3" ry="6.3" stroke="#ffffff" stroke-width="1.5" fill="#ab4727" />
+<ellipse cx="-63.62" cy="31.52" rx="6.3" ry="6.3" stroke="#ffffff" stroke-width="1.5" fill="#38538a" />
+<text x="78" y="-43" text-anchor="middle" fill="#ab4727" font-size="20" >x</text>
+<text x="-79" y="48" text-anchor="middle" fill="#38538a" font-size="20" >−x</text>
+</g>
+<path d="M235 102 L342.2 102" stroke="#526873" stroke-width="2.6" fill="none" /><path d="M350 102 L337 96 L339.86 102 L337 108 Z" stroke="#526873" stroke-width="1" fill="#526873" />
+<text x="291" y="86" text-anchor="middle" fill="#526873" font-size="18" >double</text>
+<g transform="translate(473 102)" >
+<ellipse cx="0" cy="0" rx="71" ry="71" stroke="#076b68" stroke-width="3.3" fill="none" />
+<ellipse cx="43.01" cy="-56.49" rx="7.4" ry="7.4" stroke="#ffffff" stroke-width="1.5" fill="#ab4727" />
+<ellipse cx="43.01" cy="-56.49" rx="3.8" ry="3.8" stroke="#ffffff" stroke-width="1.1" fill="#38538a" />
+<text x="54" y="-69" text-anchor="middle" fill="#193640" font-size="19" >y</text>
+</g>
+<text x="119" y="211" text-anchor="middle" fill="#526873" font-size="18" >two choices</text>
+<text x="469" y="211" text-anchor="middle" fill="#526873" font-size="18" >one output</text>
+</svg>

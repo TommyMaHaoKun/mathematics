@@ -1,0 +1,90 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 590 249" font-family="Arial, sans-serif" stroke-linejoin="round" stroke-linecap="round">
+<text x="157.5" y="24" font-size="16" fill="#4d636c" text-anchor="middle">1</text>
+<text x="192.5" y="24" font-size="16" fill="#4d636c" text-anchor="middle">2</text>
+<text x="227.5" y="24" font-size="16" fill="#4d636c" text-anchor="middle">3</text>
+<text x="262.5" y="24" font-size="16" fill="#4d636c" text-anchor="middle">4</text>
+<text x="297.5" y="24" font-size="16" fill="#4d636c" text-anchor="middle">5</text>
+<text x="332.5" y="24" font-size="16" fill="#4d636c" text-anchor="middle">6</text>
+<text x="367.5" y="24" font-size="16" fill="#4d636c" text-anchor="middle">7</text>
+<text x="402.5" y="24" font-size="16" fill="#4d636c" text-anchor="middle">8</text>
+<text x="437.5" y="24" font-size="16" fill="#4d636c" text-anchor="middle">9</text>
+<text x="472.5" y="24" font-size="16" fill="#4d636c" text-anchor="middle">10</text>
+<text x="507.5" y="24" font-size="16" fill="#4d636c" text-anchor="middle">11</text>
+<text x="542.5" y="24" font-size="16" fill="#4d636c" text-anchor="middle">12</text>
+<text x="116" y="24" font-size="17" fill="#4d636c" text-anchor="end">Day</text>
+<text x="116" y="61" font-size="17" fill="#4d636c" text-anchor="end">First test</text>
+<rect x="142" y="40" width="31" height="31" fill="#dcefeb" stroke="#07645f" stroke-width="1.5" rx="2"/>
+<text x="157.5" y="61" font-size="15.5" fill="#07645f" text-anchor="middle">F</text>
+<rect x="177" y="40" width="31" height="31" fill="#dcefeb" stroke="#07645f" stroke-width="1.5" rx="2"/>
+<text x="192.5" y="61" font-size="15.5" fill="#07645f" text-anchor="middle">F</text>
+<rect x="212" y="40" width="31" height="31" fill="#dcefeb" stroke="#07645f" stroke-width="1.5" rx="2"/>
+<text x="227.5" y="61" font-size="15.5" fill="#07645f" text-anchor="middle">F</text>
+<rect x="247" y="40" width="31" height="31" fill="#dcefeb" stroke="#07645f" stroke-width="1.5" rx="2"/>
+<text x="262.5" y="61" font-size="15.5" fill="#07645f" text-anchor="middle">F</text>
+<rect x="282" y="40" width="31" height="31" fill="#dcefeb" stroke="#07645f" stroke-width="1.5" rx="2"/>
+<text x="297.5" y="61" font-size="15.5" fill="#07645f" text-anchor="middle">F</text>
+<rect x="317" y="40" width="31" height="31" fill="#dcefeb" stroke="#07645f" stroke-width="1.5" rx="2"/>
+<text x="332.5" y="61" font-size="15.5" fill="#07645f" text-anchor="middle">F</text>
+<rect x="352" y="40" width="31" height="31" fill="#f8e5d7" stroke="#a04429" stroke-width="1.5" rx="2"/>
+<text x="367.5" y="61" font-size="15.5" fill="#a04429" text-anchor="middle">T</text>
+<rect x="387" y="40" width="31" height="31" fill="#f8e5d7" stroke="#a04429" stroke-width="1.5" rx="2"/>
+<text x="402.5" y="61" font-size="15.5" fill="#a04429" text-anchor="middle">T</text>
+<rect x="422" y="40" width="31" height="31" fill="#ffffff" stroke="#bdcfce" stroke-width="1.5" rx="2"/>
+<rect x="457" y="40" width="31" height="31" fill="#ffffff" stroke="#bdcfce" stroke-width="1.5" rx="2"/>
+<rect x="492" y="40" width="31" height="31" fill="#ffffff" stroke="#bdcfce" stroke-width="1.5" rx="2"/>
+<rect x="527" y="40" width="31" height="31" fill="#ffffff" stroke="#bdcfce" stroke-width="1.5" rx="2"/>
+<text x="116" y="106" font-size="17" fill="#4d636c" text-anchor="end">Second</text>
+<rect x="142" y="85" width="31" height="31" fill="#dcefeb" stroke="#07645f" stroke-width="1.5" rx="2"/>
+<text x="157.5" y="106" font-size="15.5" fill="#07645f" text-anchor="middle">F</text>
+<rect x="177" y="85" width="31" height="31" fill="#dcefeb" stroke="#07645f" stroke-width="1.5" rx="2"/>
+<text x="192.5" y="106" font-size="15.5" fill="#07645f" text-anchor="middle">F</text>
+<rect x="212" y="85" width="31" height="31" fill="#dcefeb" stroke="#07645f" stroke-width="1.5" rx="2"/>
+<text x="227.5" y="106" font-size="15.5" fill="#07645f" text-anchor="middle">F</text>
+<rect x="247" y="85" width="31" height="31" fill="#dcefeb" stroke="#07645f" stroke-width="1.5" rx="2"/>
+<text x="262.5" y="106" font-size="15.5" fill="#07645f" text-anchor="middle">F</text>
+<rect x="282" y="85" width="31" height="31" fill="#dcefeb" stroke="#07645f" stroke-width="1.5" rx="2"/>
+<text x="297.5" y="106" font-size="15.5" fill="#07645f" text-anchor="middle">F</text>
+<rect x="317" y="85" width="31" height="31" fill="#dcefeb" stroke="#07645f" stroke-width="1.5" rx="2"/>
+<text x="332.5" y="106" font-size="15.5" fill="#07645f" text-anchor="middle">F</text>
+<rect x="352" y="85" width="31" height="31" fill="#dcefeb" stroke="#07645f" stroke-width="1.5" rx="2"/>
+<text x="367.5" y="106" font-size="15.5" fill="#07645f" text-anchor="middle">F</text>
+<rect x="387" y="85" width="31" height="31" fill="#dcefeb" stroke="#07645f" stroke-width="1.5" rx="2"/>
+<text x="402.5" y="106" font-size="15.5" fill="#07645f" text-anchor="middle">F</text>
+<rect x="422" y="85" width="31" height="31" fill="#f8e5d7" stroke="#a04429" stroke-width="1.5" rx="2"/>
+<text x="437.5" y="106" font-size="15.5" fill="#a04429" text-anchor="middle">T</text>
+<rect x="457" y="85" width="31" height="31" fill="#f8e5d7" stroke="#a04429" stroke-width="1.5" rx="2"/>
+<text x="472.5" y="106" font-size="15.5" fill="#a04429" text-anchor="middle">T</text>
+<rect x="492" y="85" width="31" height="31" fill="#ffffff" stroke="#bdcfce" stroke-width="1.5" rx="2"/>
+<rect x="527" y="85" width="31" height="31" fill="#ffffff" stroke="#bdcfce" stroke-width="1.5" rx="2"/>
+<text x="116" y="151" font-size="17" fill="#4d636c" text-anchor="end">Third</text>
+<rect x="142" y="130" width="31" height="31" fill="#dcefeb" stroke="#07645f" stroke-width="1.5" rx="2"/>
+<text x="157.5" y="151" font-size="15.5" fill="#07645f" text-anchor="middle">F</text>
+<rect x="177" y="130" width="31" height="31" fill="#dcefeb" stroke="#07645f" stroke-width="1.5" rx="2"/>
+<text x="192.5" y="151" font-size="15.5" fill="#07645f" text-anchor="middle">F</text>
+<rect x="212" y="130" width="31" height="31" fill="#dcefeb" stroke="#07645f" stroke-width="1.5" rx="2"/>
+<text x="227.5" y="151" font-size="15.5" fill="#07645f" text-anchor="middle">F</text>
+<rect x="247" y="130" width="31" height="31" fill="#dcefeb" stroke="#07645f" stroke-width="1.5" rx="2"/>
+<text x="262.5" y="151" font-size="15.5" fill="#07645f" text-anchor="middle">F</text>
+<rect x="282" y="130" width="31" height="31" fill="#dcefeb" stroke="#07645f" stroke-width="1.5" rx="2"/>
+<text x="297.5" y="151" font-size="15.5" fill="#07645f" text-anchor="middle">F</text>
+<rect x="317" y="130" width="31" height="31" fill="#dcefeb" stroke="#07645f" stroke-width="1.5" rx="2"/>
+<text x="332.5" y="151" font-size="15.5" fill="#07645f" text-anchor="middle">F</text>
+<rect x="352" y="130" width="31" height="31" fill="#dcefeb" stroke="#07645f" stroke-width="1.5" rx="2"/>
+<text x="367.5" y="151" font-size="15.5" fill="#07645f" text-anchor="middle">F</text>
+<rect x="387" y="130" width="31" height="31" fill="#dcefeb" stroke="#07645f" stroke-width="1.5" rx="2"/>
+<text x="402.5" y="151" font-size="15.5" fill="#07645f" text-anchor="middle">F</text>
+<rect x="422" y="130" width="31" height="31" fill="#dcefeb" stroke="#07645f" stroke-width="1.5" rx="2"/>
+<text x="437.5" y="151" font-size="15.5" fill="#07645f" text-anchor="middle">F</text>
+<rect x="457" y="130" width="31" height="31" fill="#dcefeb" stroke="#07645f" stroke-width="1.5" rx="2"/>
+<text x="472.5" y="151" font-size="15.5" fill="#07645f" text-anchor="middle">F</text>
+<rect x="492" y="130" width="31" height="31" fill="#f8e5d7" stroke="#a04429" stroke-width="1.5" rx="2"/>
+<text x="507.5" y="151" font-size="15.5" fill="#a04429" text-anchor="middle">T</text>
+<rect x="527" y="130" width="31" height="31" fill="#f8e5d7" stroke="#a04429" stroke-width="1.5" rx="2"/>
+<text x="542.5" y="151" font-size="15.5" fill="#a04429" text-anchor="middle">T</text>
+<rect x="64" y="205" width="25" height="25" fill="#dcefeb" stroke="#07645f" stroke-width="1.5" rx="2"/>
+<text x="103" y="224" font-size="17.5" fill="#07645f" text-anchor="start">Fitting</text>
+<rect x="218" y="205" width="25" height="25" fill="#f8e5d7" stroke="#a04429" stroke-width="1.5" rx="2"/>
+<text x="257" y="224" font-size="17.5" fill="#a04429" text-anchor="start">Testing</text>
+<rect x="380" y="205" width="25" height="25" fill="#ffffff" stroke="#bdcfce" stroke-width="1.5" rx="2"/>
+<text x="419" y="224" font-size="17.5" fill="#4d636c" text-anchor="start">Still in future</text>
+</svg>

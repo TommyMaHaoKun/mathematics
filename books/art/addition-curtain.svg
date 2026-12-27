@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 750 292">
+  <defs>
+    <g id="bird" stroke="#193d48" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round">
+      <path d="M45 92L46 143" stroke-width="8" stroke="#ab824f"/>
+      <path d="M4 46Q27 54 50 43Q64 37 68 43L72 30C57 -2 107 -10 106 15Q109 25 99 32Q89 47 104 52C120 85 72 94 47 88Q11 82 4 46" fill="#fffdf0"/>
+      <path d="M102 15L125 22Q120 28 100 26Z" fill="#f0aa50"/>
+      <circle cx="92" cy="12" r="2.6" fill="#1a3948"/>
+      <path d="M25 55Q51 36 74 55Q52 83 25 55" fill="#e9c990"/>
+    </g>
+    <g id="water">
+      <path d="M0 47q25 -4 55 -36q47 49 92 0q48 50 95 0q48 50 95 0q48 50 95 0q48 50 95 0q48 50 95 0q48 50 95 0l33 32v33H0" fill="#7cc9b9" stroke="#145761" stroke-width="3.4"/>
+    </g>
+    <g id="drape" stroke-linejoin="round" stroke="#77321e" stroke-width="4">
+      <path d="M1 0h218Q215 89 95 136q51 77 31 145H1Z" fill="#cf6240"/>
+      <path d="M18 4q8 111 54 134q-43 44 -54 137M75 3Q86 101 81 136Q72 167 79 279M146 2Q132 79 93 132" stroke="#ae462a" stroke-width="10" fill="none"/>
+      <path d="M58 123Q79 126 104 123L113 149Q86 154 57 149Z" fill="#f4cc6c"/>
+    </g>
+  </defs>
+  <rect x="0" y="0" width="750" height="287" fill="#d6eee7"/>
+  <circle cx="408" cy="83" r="42" fill="#ffe098"/>
+  <path d="M33 190Q142 138 282 137T511 167T727 126V250H33" fill="#9cc8b8"/>
+  <path d="M243 66q7 -23 34 -15q0 -20 25 -20q21 0 32 25q11 -5 25 10Z" fill="#ffffed"/>
+  <use href="#bird" transform="translate(140 144) rotate(-8) scale(.83)"/>
+  <use href="#bird" transform="translate(242 95) rotate(5) scale(1.15)"/>
+  <use href="#bird" transform="translate(492 134) scale(-.86 .86)"/>
+  <use href="#bird" transform="translate(634 82) scale(-1.25 1.25) rotate(-6)"/>
+  <use href="#water" transform="translate(0 205)"/>
+  <use href="#drape"/>
+  <use href="#drape" transform="translate(750 0) scale(-1 1)"/>
+  <path d="M4 0v19Q109 61 194 1Q285 59 380 1Q470 63 570 1Q670 54 747 20V0" stroke="#77321e" stroke-width="4" fill="#c54d32"/>
+  <rect x="4" y="256" width="742" height="31" rx="4" fill="#28656b" stroke="#153542" stroke-width="4"/>
+  <path d="M25 268H727" stroke="#73b5ad" stroke-width="4"/>
+</svg>

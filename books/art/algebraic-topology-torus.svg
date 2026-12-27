@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 251" font-family="Arial, sans-serif" font-size="20" stroke-linecap="round" stroke-linejoin="round">
+<g transform="translate(47 35)" >
+<path d="M0 -19 L0 143" stroke="#bed0d2" stroke-width="1.8" fill="none" />
+<path d="M124 -19 L124 143" stroke="#bed0d2" stroke-width="1.8" fill="none" />
+<path d="M248 -19 L248 143" stroke="#bed0d2" stroke-width="1.8" fill="none" />
+<path d="M-18 0 L267 0" stroke="#bed0d2" stroke-width="1.8" fill="none" />
+<path d="M-18 124 L267 124" stroke="#bed0d2" stroke-width="1.8" fill="none" />
+<path d="M0 124 L124 62" stroke="#ab4727" stroke-width="4.1" fill="none" /><path d="M69.44 89.28 L55.2 89.86 L60.37 93.81 L60.43 100.33 Z" stroke="#ab4727" stroke-width="1" fill="#ab4727" />
+<path d="M124 62 L248 0" stroke="#ab4727" stroke-width="4.1" fill="none" /><path d="M193.44 27.28 L179.2 27.86 L184.37 31.81 L184.43 38.33 Z" stroke="#ab4727" stroke-width="1" fill="#ab4727" />
+<ellipse cx="0" cy="124" rx="5.6" ry="5.6" stroke="#ffffff" stroke-width="1.5" fill="#193640" />
+<ellipse cx="248" cy="0" rx="5.6" ry="5.6" stroke="#ffffff" stroke-width="1.5" fill="#193640" />
+<ellipse cx="124" cy="62" rx="5.3" ry="5.3" stroke="#ffffff" stroke-width="1.5" fill="#38538a" />
+<text x="-5" y="151" text-anchor="middle" fill="#193640" font-size="17" >(0, 0)</text>
+<text x="248" y="-12" text-anchor="middle" fill="#193640" font-size="17" >(2, 1)</text>
+<text x="144" y="82" text-anchor="middle" fill="#38538a" font-size="19" >a</text>
+<text x="124" y="199" text-anchor="middle" fill="#526873" font-size="19" >in the plane</text>
+</g>
+<path d="M330 97 L370.2 97" stroke="#526873" stroke-width="2.6" fill="none" /><path d="M378 97 L365 91 L367.86 97 L365 103 Z" stroke="#526873" stroke-width="1" fill="#526873" />
+<g transform="translate(423 35)" >
+<rect x="0" y="0" width="124" height="124" rx="0" stroke="#bed0d2" stroke-width="1.5" fill="#f1f7f4" />
+<path d="M0 124 L124 62" stroke="#ab4727" stroke-width="4.1" fill="none" /><path d="M69.44 89.28 L55.2 89.86 L60.37 93.81 L60.43 100.33 Z" stroke="#ab4727" stroke-width="1" fill="#ab4727" /><path d="M0 62 L124 0" stroke="#ab4727" stroke-width="4.1" fill="none" /><path d="M69.44 27.28 L55.2 27.86 L60.37 31.81 L60.43 38.33 Z" stroke="#ab4727" stroke-width="1" fill="#ab4727" />
+<path d="M0 124 L124 124" stroke="#076b68" stroke-width="3.5" fill="none" />
+<path d="M69 124 L54 117 L57.3 124 L54 131 Z" stroke="#076b68" stroke-width="1" fill="#076b68" />
+<path d="M124 124 L124 0" stroke="#38538a" stroke-width="3.5" fill="none" />
+<path d="M124 0 L0 0" stroke="#076b68" stroke-width="3.5" fill="none" />
+<path d="M69 0 L54 -7 L57.3 0 L54 7 Z" stroke="#076b68" stroke-width="1" fill="#076b68" />
+<path d="M0 0 L0 124" stroke="#38538a" stroke-width="3.5" fill="none" /><ellipse cx="0" cy="124" rx="5.6" ry="5.6" stroke="#ffffff" stroke-width="1.5" fill="#193640" /><ellipse cx="124" cy="0" rx="5.6" ry="5.6" stroke="#ffffff" stroke-width="1.5" fill="#193640" /><path d="M0 37 L-5.8 50 L0 47.14 L5.8 50 Z" stroke="#38538a" stroke-width="1" fill="#38538a" /><path d="M124 37 L118.2 50 L124 47.14 L129.8 50 Z" stroke="#38538a" stroke-width="1" fill="#38538a" /><ellipse cx="0" cy="62" rx="5.2" ry="5.2" stroke="#ffffff" stroke-width="1.5" fill="#38538a" /><ellipse cx="124" cy="62" rx="5.2" ry="5.2" stroke="#ffffff" stroke-width="1.5" fill="#38538a" /><text x="-17" y="69" text-anchor="middle" fill="#193640" font-size="19" >a</text><text x="141" y="69" text-anchor="middle" fill="#193640" font-size="19" >a</text>
+<text x="62" y="199" text-anchor="middle" fill="#526873" font-size="19" >one square</text>
+</g>
+</svg>

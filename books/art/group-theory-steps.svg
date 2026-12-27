@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="540" height="257" viewBox="0 0 540 257">
+<g stroke-linejoin="round" stroke-linecap="round" font-family="Arial, sans-serif" font-size="21" fill="#16343e">
+<rect x="32.5" y="43.5" width="75" height="41" rx="5" fill="#e1f3ef" stroke="#00675f" stroke-width="1.6"/>
+<text x="70" y="71" font-size="20" fill="#00675f" text-anchor="middle" >e</text>
+<rect x="32.5" y="164.5" width="75" height="41" rx="5" fill="#fae9df" stroke="#b04a27" stroke-width="1.6"/>
+<text x="70" y="192" font-size="20" fill="#b04a27" text-anchor="middle" >s</text>
+<line x1="70" y1="92" x2="70" y2="158" stroke="#627980" stroke-width="2" />
+<text x="87" y="130" font-size="19" fill="#627980" text-anchor="middle" >s</text>
+<line x1="113" y1="64" x2="160" y2="64" stroke="#00675f" stroke-width="2" />
+<path d="M150.95,68.26 160,64 150.95,59.74" fill="none" stroke="#00675f" stroke-width="2" />
+<text x="136.5" y="54" font-size="19" fill="#00675f" text-anchor="middle" >r</text>
+<line x1="160" y1="185" x2="113" y2="185" stroke="#b04a27" stroke-width="2" />
+<path d="M122.05,180.74 113,185 122.05,189.26" fill="none" stroke="#b04a27" stroke-width="2" />
+<text x="136.5" y="175" font-size="19" fill="#b04a27" text-anchor="middle" >r</text>
+<rect x="165.5" y="43.5" width="75" height="41" rx="5" fill="#e1f3ef" stroke="#00675f" stroke-width="1.6"/>
+<text x="203" y="71" font-size="20" fill="#00675f" text-anchor="middle" >r</text>
+<rect x="165.5" y="164.5" width="75" height="41" rx="5" fill="#fae9df" stroke="#b04a27" stroke-width="1.6"/>
+<text x="203" y="192" font-size="20" fill="#b04a27" text-anchor="middle" >rs</text>
+<line x1="203" y1="92" x2="203" y2="158" stroke="#627980" stroke-width="2" />
+<text x="220" y="130" font-size="19" fill="#627980" text-anchor="middle" >s</text>
+<line x1="246" y1="64" x2="293" y2="64" stroke="#00675f" stroke-width="2" />
+<path d="M283.95,68.26 293,64 283.95,59.74" fill="none" stroke="#00675f" stroke-width="2" />
+<text x="269.5" y="54" font-size="19" fill="#00675f" text-anchor="middle" >r</text>
+<line x1="293" y1="185" x2="246" y2="185" stroke="#b04a27" stroke-width="2" />
+<path d="M255.05,180.74 246,185 255.05,189.26" fill="none" stroke="#b04a27" stroke-width="2" />
+<text x="269.5" y="175" font-size="19" fill="#b04a27" text-anchor="middle" >r</text>
+<rect x="298.5" y="43.5" width="75" height="41" rx="5" fill="#e1f3ef" stroke="#00675f" stroke-width="1.6"/>
+<text x="336" y="71" font-size="20" fill="#00675f" text-anchor="middle" >r²</text>
+<rect x="298.5" y="164.5" width="75" height="41" rx="5" fill="#fae9df" stroke="#b04a27" stroke-width="1.6"/>
+<text x="336" y="192" font-size="20" fill="#b04a27" text-anchor="middle" >r²s</text>
+<line x1="336" y1="92" x2="336" y2="158" stroke="#627980" stroke-width="2" />
+<text x="353" y="130" font-size="19" fill="#627980" text-anchor="middle" >s</text>
+<line x1="379" y1="64" x2="426" y2="64" stroke="#00675f" stroke-width="2" />
+<path d="M416.95,68.26 426,64 416.95,59.74" fill="none" stroke="#00675f" stroke-width="2" />
+<text x="402.5" y="54" font-size="19" fill="#00675f" text-anchor="middle" >r</text>
+<line x1="426" y1="185" x2="379" y2="185" stroke="#b04a27" stroke-width="2" />
+<path d="M388.05,180.74 379,185 388.05,189.26" fill="none" stroke="#b04a27" stroke-width="2" />
+<text x="402.5" y="175" font-size="19" fill="#b04a27" text-anchor="middle" >r</text>
+<rect x="431.5" y="43.5" width="75" height="41" rx="5" fill="#e1f3ef" stroke="#00675f" stroke-width="1.6"/>
+<text x="469" y="71" font-size="20" fill="#00675f" text-anchor="middle" >r³</text>
+<rect x="431.5" y="164.5" width="75" height="41" rx="5" fill="#fae9df" stroke="#b04a27" stroke-width="1.6"/>
+<text x="469" y="192" font-size="20" fill="#b04a27" text-anchor="middle" >r³s</text>
+<line x1="469" y1="92" x2="469" y2="158" stroke="#627980" stroke-width="2" />
+<text x="486" y="130" font-size="19" fill="#627980" text-anchor="middle" >s</text>
+<path d="M469 35 Q268 -20 70 35" fill="none" stroke="#00675f" stroke-width="2.1" />
+<path d="M78,25 70,35 82,38" fill="none" stroke="#00675f" stroke-width="2.1" />
+<text x="268" y="29" font-size="19" fill="#00675f" text-anchor="middle" >r</text>
+<path d="M70 214 Q268 272 469 214" fill="none" stroke="#b04a27" stroke-width="2.1" />
+<path d="M461,224 469,214 457,211" fill="none" stroke="#b04a27" stroke-width="2.1" />
+<text x="268" y="235" font-size="19" fill="#b04a27" text-anchor="middle" >r</text>
+
+</g>
+</svg>

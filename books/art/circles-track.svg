@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="495" height="202" viewBox="0 0 495 202">
+<path d="M 105,20 A 81 81 0 0 0 105,182" stroke="#A24423" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 390,182 A 81 81 0 0 0 390,20" stroke="#A24423" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 105,20 L 390,20" stroke="#A24423" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 105,182 L 390,182" stroke="#A24423" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 105,38 A 63 63 0 0 0 105,164" stroke="#00645F" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 390,164 A 63 63 0 0 0 390,38" stroke="#00645F" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 105,38 L 390,38" stroke="#00645F" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 105,164 L 390,164" stroke="#00645F" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="105" cy="101" r="3.8" stroke="none" stroke-width="1.5" fill="#192D36" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="91" y="107.21" fill="#192D36" font-family="Libertinus Serif" font-size="18" text-anchor="middle" font-style="italic">P</text>
+<circle cx="390" cy="101" r="3.8" stroke="none" stroke-width="1.5" fill="#192D36" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="404" y="107.21" fill="#192D36" font-family="Libertinus Serif" font-size="18" text-anchor="middle" font-style="italic">Q</text>
+<path d="M 105,101 L 105,20" stroke="#192D36" stroke-width="2.3" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 390,101 L 390,182" stroke="#192D36" stroke-width="2.3" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="122" y="77.865" fill="#00645F" font-family="Libertinus Serif" font-size="17" text-anchor="middle">7</text>
+<text x="143" y="34.52" fill="#192D36" font-family="Libertinus Serif" font-size="16" text-anchor="middle">2 m</text>
+<text x="246" y="108.21" fill="#192D36" font-family="Libertinus Serif" font-size="18" text-anchor="middle">two equal straights</text>
+<text x="372" y="137.865" fill="#00645F" font-family="Libertinus Serif" font-size="17" text-anchor="middle">7</text>
+<text x="353" y="178.52" fill="#192D36" font-family="Libertinus Serif" font-size="16" text-anchor="middle">2 m</text>
+</svg>

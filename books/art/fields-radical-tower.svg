@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="528" height="313" viewBox="0 0 528 313">
+<g stroke-linejoin="round" stroke-linecap="round" font-family="Arial, sans-serif" font-size="21" fill="#16343e">
+<line x1="233.39669421487605" y1="260" x2="134.93388429752065" y2="186" stroke="#627980" stroke-width="1.9" />
+<line x1="293.08264462809916" y1="260" x2="387.91735537190084" y2="185" stroke="#627980" stroke-width="1.9" />
+<line x1="103" y1="138" x2="103" y2="66" stroke="#b04a27" stroke-width="2" />
+<path d="M107.26,75.05 103,66 98.74,75.05" fill="none" stroke="#b04a27" stroke-width="2" />
+<text x="58" y="107" font-size="18" fill="#b04a27" text-anchor="middle" >bᵐ = a</text>
+<line x1="162" y1="162" x2="361.5" y2="162" stroke="#627980" stroke-width="2" />
+<path d="M352.45,166.26 361.5,162 352.45,157.74" fill="none" stroke="#627980" stroke-width="2" />
+<text x="260" y="151" font-size="18" fill="#627980" text-anchor="middle" >contained in</text>
+<line x1="171" y1="42" x2="361.5" y2="42" stroke="#627980" stroke-width="2" />
+<path d="M352.45,46.26 361.5,42 352.45,37.74" fill="none" stroke="#627980" stroke-width="2" />
+<text x="260" y="31" font-size="18" fill="#627980" text-anchor="middle" >contained in</text>
+<line x1="417" y1="139" x2="417" y2="65" stroke="#00675f" stroke-width="2" />
+<path d="M421.26,74.05 417,65 412.74,74.05" fill="none" stroke="#00675f" stroke-width="2" />
+<text x="370" y="103" font-size="18" fill="#00675f" text-anchor="middle" >all roots</text>
+<rect x="219" y="263" width="90" height="40" rx="5" fill="#e1f3ef" stroke="#00675f" stroke-width="1.6"/>
+<text x="264" y="290" font-size="20" fill="#00675f" text-anchor="middle" >F</text>
+<rect x="47" y="141" width="112" height="42" rx="5" fill="#fae9df" stroke="#b04a27" stroke-width="1.6"/>
+<text x="103" y="169" font-size="20" fill="#b04a27" text-anchor="middle" >K</text>
+<rect x="38" y="21" width="130" height="42" rx="5" fill="#fae9df" stroke="#b04a27" stroke-width="1.6"/>
+<text x="103" y="49" font-size="20" fill="#b04a27" text-anchor="middle" >K(b)</text>
+<rect x="364.5" y="142" width="105" height="40" rx="5" fill="#e1f3ef" stroke="#00675f" stroke-width="1.6"/>
+<text x="417" y="169" font-size="20" fill="#00675f" text-anchor="middle" >M</text>
+<rect x="364.5" y="22" width="105" height="40" rx="5" fill="#e1f3ef" stroke="#00675f" stroke-width="1.6"/>
+<text x="417" y="49" font-size="20" fill="#00675f" text-anchor="middle" >M′</text>
+<text x="135" y="258" font-size="18" fill="#b04a27" text-anchor="middle" >original tower</text>
+<text x="396" y="258" font-size="18" fill="#00675f" text-anchor="middle" >Galois tower</text>
+
+</g>
+</svg>

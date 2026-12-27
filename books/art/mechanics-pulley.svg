@@ -1,0 +1,38 @@
+<svg viewBox="0 0 559 253" xmlns="http://www.w3.org/2000/svg" font-family="Arial, sans-serif" font-size="19" fill="#152e36">
+<defs><marker id="at" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto"><path d="M0,0L7,3.5L0,7L1.8,3.5Z" fill="#08655f"/></marker><marker id="ar" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto"><path d="M0,0L7,3.5L0,7L1.8,3.5Z" fill="#a04429"/></marker><marker id="am" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto"><path d="M0,0L7,3.5L0,7L1.8,3.5Z" fill="#607179"/></marker><marker id="ai" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto"><path d="M0,0L7,3.5L0,7L1.8,3.5Z" fill="#152e36"/></marker></defs>
+<line x1="31" y1="12" x2="267" y2="12" stroke="#152e36" stroke-width="4"></line>
+<line x1="47" y1="11" x2="47" y2="137" stroke="#08655f" stroke-width="3"></line>
+<line x1="117" y1="137" x2="117" y2="47" stroke="#08655f" stroke-width="3"></line>
+<circle cx="82" cy="137" r="35" fill="#e1f1ef" stroke="#cfdcde" stroke-width="1.5"></circle>
+<circle cx="152" cy="47" r="35" fill="#e1f1ef" stroke="#cfdcde" stroke-width="1.5"></circle>
+<circle cx="82" cy="137" r="5" fill="#607179"></circle>
+<circle cx="152" cy="47" r="5" fill="#607179"></circle>
+<line x1="152" y1="12" x2="152" y2="47" stroke="#607179" stroke-width="3"></line>
+<path d="M47,137 A35,35 0 0,0 117,137" fill="none" stroke="#08655f" stroke-width="3"></path>
+<path d="M117,47 A35,35 0 0,1 187,47" fill="none" stroke="#08655f" stroke-width="3"></path>
+<line x1="187" y1="47" x2="187" y2="121" stroke="#08655f" stroke-width="3"></line>
+<line x1="82" y1="137" x2="82" y2="187" stroke="#607179" stroke-width="2"></line>
+<rect x="43" y="187" width="78" height="43" stroke="#a04429" fill="#f7eadc" stroke-width="1.5"></rect>
+<text x="82" y="215" text-anchor="middle" font-size="19" fill="#152e36">M</text>
+<rect x="165" y="121" width="44" height="36" stroke="#a04429" fill="#f7eadc" stroke-width="1.5"></rect>
+<text x="187" y="145" text-anchor="middle" font-size="19" fill="#152e36">m</text>
+<line x1="133" y1="184" x2="133" y2="231" stroke="#a04429" stroke-width="2.3" marker-end="url(#ar)"></line>
+<text x="154" y="213" text-anchor="middle" font-size="19" fill="#a04429">a</text>
+<line x1="220" y1="158" x2="220" y2="69" stroke="#a04429" stroke-width="2.3" marker-end="url(#ar)"></line>
+<text x="247" y="120" text-anchor="middle" font-size="19" fill="#a04429">2a</text>
+<line x1="290" y1="8" x2="290" y2="240" stroke="#cfdcde" stroke-width="1.2"></line>
+<rect x="324" y="103" width="76" height="42" stroke="#a04429" fill="#f7eadc" stroke-width="1.5"></rect>
+<text x="362" y="130" text-anchor="middle" font-size="19" fill="#152e36">M</text>
+<line x1="335" y1="102" x2="335" y2="42" stroke="#08655f" stroke-width="2.6" marker-end="url(#at)"></line>
+<text x="335" y="31" text-anchor="middle" font-size="19" fill="#08655f">T</text>
+<line x1="389" y1="102" x2="389" y2="42" stroke="#08655f" stroke-width="2.6" marker-end="url(#at)"></line>
+<text x="389" y="31" text-anchor="middle" font-size="19" fill="#08655f">T</text>
+<line x1="362" y1="146" x2="362" y2="234" stroke="#a04429" stroke-width="2.6" marker-end="url(#ar)"></line>
+<text x="375" y="216" text-anchor="start" font-size="19" fill="#a04429">Mg</text>
+<rect x="459" y="103" width="44" height="36" stroke="#a04429" fill="#f7eadc" stroke-width="1.5"></rect>
+<text x="481" y="127" text-anchor="middle" font-size="19" fill="#152e36">m</text>
+<line x1="481" y1="102" x2="481" y2="42" stroke="#08655f" stroke-width="2.6" marker-end="url(#at)"></line>
+<text x="481" y="31" text-anchor="middle" font-size="19" fill="#08655f">T</text>
+<line x1="481" y1="140" x2="481" y2="173" stroke="#a04429" stroke-width="2.6" marker-end="url(#ar)"></line>
+<text x="481" y="197" text-anchor="middle" font-size="19" fill="#a04429">mg</text>
+</svg>

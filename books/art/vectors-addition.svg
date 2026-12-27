@@ -1,0 +1,25 @@
+<svg viewBox="0 0 560 230" xmlns="http://www.w3.org/2000/svg" font-family="Arial, sans-serif" font-size="19" fill="#152e36">
+<defs><marker id="at" markerWidth="7" markerHeight="7" refX="7" refY="3.5" orient="auto"><path d="M0,0L7,3.5L0,7L1.8,3.5Z" fill="#08655f"/></marker><marker id="ar" markerWidth="7" markerHeight="7" refX="7" refY="3.5" orient="auto"><path d="M0,0L7,3.5L0,7L1.8,3.5Z" fill="#a04429"/></marker><marker id="am" markerWidth="7" markerHeight="7" refX="7" refY="3.5" orient="auto"><path d="M0,0L7,3.5L0,7L1.8,3.5Z" fill="#607179"/></marker><marker id="ai" markerWidth="7" markerHeight="7" refX="7" refY="3.5" orient="auto"><path d="M0,0L7,3.5L0,7L1.8,3.5Z" fill="#152e36"/></marker></defs>
+<path d="M47,167L227,203L299,59L119,23Z" fill="#e1f1ef" stroke="#cfdcde" stroke-width="1"></path>
+<line x1="47" y1="167" x2="227" y2="203" stroke="#08655f" stroke-width="3" marker-end="url(#at)"></line>
+<line x1="227" y1="203" x2="299" y2="59" stroke="#a04429" stroke-width="3" marker-end="url(#ar)"></line>
+<line x1="119" y1="23" x2="299" y2="59" stroke="#08655f" stroke-width="2.5" marker-end="url(#at)" stroke-dasharray="6 5"></line>
+<line x1="47" y1="167" x2="119" y2="23" stroke="#a04429" stroke-width="2.5" marker-end="url(#ar)" stroke-dasharray="6 5"></line>
+<line x1="47" y1="167" x2="299" y2="59" stroke="#152e36" stroke-width="3" marker-end="url(#ai)"></line>
+<text x="138" y="211" text-anchor="middle" font-size="19" fill="#08655f">u</text>
+<text x="68" y="91" text-anchor="middle" font-size="19" fill="#a04429">v</text>
+<text x="214" y="27" text-anchor="middle" font-size="19" fill="#08655f">u</text>
+<text x="282" y="141" text-anchor="middle" font-size="19" fill="#a04429">v</text>
+<text x="165" y="95" text-anchor="middle" font-size="19" fill="#152e36">u + v</text>
+<circle cx="47" cy="167" r="4" fill="#152e36"></circle>
+<circle cx="299" cy="59" r="4" fill="#152e36"></circle>
+<text x="20" y="183" text-anchor="middle" font-size="19" fill="#152e36">A</text>
+<text x="319" y="57" text-anchor="middle" font-size="19" fill="#152e36">C</text>
+<text x="247" y="215" text-anchor="middle" font-size="19" fill="#152e36">B</text>
+<line x1="434" y1="59" x2="524" y2="59" stroke="#08655f" stroke-width="3" marker-end="url(#at)"></line>
+<line x1="524" y1="59" x2="480" y2="155" stroke="#a04429" stroke-width="3" marker-end="url(#ar)"></line>
+<line x1="434" y1="59" x2="480" y2="155" stroke="#152e36" stroke-width="3" marker-end="url(#ai)"></line>
+<text x="470" y="43" text-anchor="middle" font-size="19" fill="#08655f">u</text>
+<text x="524" y="114" text-anchor="middle" font-size="19" fill="#a04429">v</text>
+<text x="425" y="121" text-anchor="middle" font-size="19" fill="#152e36">u + v</text>
+</svg>

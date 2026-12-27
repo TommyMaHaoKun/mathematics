@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="482" height="264" viewBox="0 0 482 264">
+<path d="M 37,216 L 372.976,216 L 372.976,22.024 Z" stroke="#192D36" stroke-width="2.2" fill="#EDF5F3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 179,216 L 372.976,22.024" stroke="#00645F" stroke-width="2.3" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 372.976,202 L 358.976,202 L 358.976,216" stroke="#00645F" stroke-width="1.9" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 72,216 A 35 35 0 0 0 67.311,198.5" stroke="#A24423" stroke-width="2.2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="100.751" y="204.783" fill="#A24423" font-family="Libertinus Serif" font-size="17" text-anchor="middle">30°</text>
+<path d="M 211,216 A 32 32 0 0 0 201.627,193.373" stroke="#00645F" stroke-width="2.2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="229.813" y="200.817" fill="#00645F" font-family="Libertinus Serif" font-size="17" text-anchor="middle">45°</text>
+<circle cx="37" cy="216" r="3.8" stroke="none" stroke-width="1.5" fill="#192D36" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="24.564" y="230.598" fill="#192D36" font-family="Libertinus Serif" font-size="18" text-anchor="middle" font-style="italic">A</text>
+<circle cx="179" cy="216" r="3.8" stroke="none" stroke-width="1.5" fill="#192D36" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="178.738" y="237.208" fill="#192D36" font-family="Libertinus Serif" font-size="18" text-anchor="middle" font-style="italic">B</text>
+<circle cx="372.976" cy="216" r="3.8" stroke="none" stroke-width="1.5" fill="#192D36" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="384.796" y="231.445" fill="#192D36" font-family="Libertinus Serif" font-size="18" text-anchor="middle" font-style="italic">C</text>
+<circle cx="372.976" cy="22.024" r="3.8" stroke="none" stroke-width="1.5" fill="#192D36" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="383.395" y="17.444" fill="#192D36" font-family="Libertinus Serif" font-size="18" text-anchor="middle" font-style="italic">T</text>
+<text x="108" y="238.21" fill="#192D36" font-family="Libertinus Serif" font-size="18" text-anchor="middle">20 m</text>
+<text x="275.988" y="239.21" fill="#192D36" font-family="Libertinus Serif" font-size="18" text-anchor="middle" font-style="italic">x</text>
+<text x="390.976" y="125.222" fill="#192D36" font-family="Libertinus Serif" font-size="18" text-anchor="middle" font-style="italic">h</text>
+</svg>

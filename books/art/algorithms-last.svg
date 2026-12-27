@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 523 264" fill="none" stroke-linejoin="round" stroke-linecap="round" font-family="sans-serif">
+<line x1="90" y1="88" x2="90" y2="177" stroke="#aac6c5" stroke-width="1.9"/>
+<polygon points="90,177 86.09458202493674,170.01804393883398 93.90541797506326,170.01804393883398" fill="#aac6c5" stroke="#aac6c5" stroke-width="1"/>
+<line x1="111" y1="62" x2="323" y2="62" stroke="#aac6c5" stroke-width="1.9"/>
+<polygon points="323,62 316.018043938834,65.90541797506326 316.018043938834,58.09458202493674" fill="#aac6c5" stroke="#aac6c5" stroke-width="1"/>
+<line x1="349" y1="89" x2="349" y2="176" stroke="#0b6763" stroke-width="2.8"/>
+<polygon points="349,176 344.11822753117093,167.2725549235425 353.88177246882907,167.2725549235425" fill="#0b6763" stroke="#0b6763" stroke-width="1"/>
+<line x1="117" y1="202" x2="322" y2="202" stroke="#0b6763" stroke-width="2.8"/>
+<polygon points="322,202 313.2725549235425,206.88177246882907 313.2725549235425,197.11822753117093" fill="#0b6763" stroke="#0b6763" stroke-width="1"/>
+<line x1="112.872" y1="74.363" x2="326.128" y2="189.637" stroke="#a94527" stroke-width="2.8"/>
+<polygon points="326.1276306470207,189.63655710649766 316.12867439955846,189.7810353447786 320.7714063332077,181.19198126752747" fill="#a94527" stroke="#a94527" stroke-width="1"/>
+<text x="366" y="116" text-anchor="start" font-size="18" font-weight="700" fill="#0b6763">Delete</text>
+<text x="366" y="143" text-anchor="start" font-size="19" font-weight="700" fill="#0b6763">+ 1</text>
+<text x="216" y="231" text-anchor="middle" font-size="18" font-weight="700" fill="#0b6763">Insert  + 1</text>
+<text x="239" y="103" text-anchor="middle" font-size="18" font-weight="700" fill="#a94527">Match A</text>
+<text x="264" y="126" text-anchor="middle" font-size="18" font-weight="700" fill="#a94527">+ 0</text>
+<circle cx="90" cy="62" r="22" fill="#ffffff" stroke="#0b6763" stroke-width="2.4"/>
+<text x="90" y="69.14" text-anchor="middle" font-size="21" font-weight="700" fill="#18363b">1</text>
+<circle cx="349" cy="62" r="22" fill="#ffffff" stroke="#0b6763" stroke-width="2.4"/>
+<text x="349" y="69.14" text-anchor="middle" font-size="21" font-weight="700" fill="#18363b">2</text>
+<circle cx="90" cy="202" r="22" fill="#ffffff" stroke="#0b6763" stroke-width="2.4"/>
+<text x="90" y="209.14" text-anchor="middle" font-size="21" font-weight="700" fill="#18363b">1</text>
+<circle cx="349" cy="202" r="22" fill="#fcecdf" stroke="#a94527" stroke-width="2.4"/>
+<text x="349" y="209.14" text-anchor="middle" font-size="21" font-weight="700" fill="#a94527">1</text>
+<text x="90" y="24" text-anchor="middle" font-size="18" font-weight="700" fill="#47676d">C to CH</text>
+<text x="349" y="24" text-anchor="middle" font-size="18" font-weight="700" fill="#47676d">C to CHA</text>
+<text x="90" y="253" text-anchor="middle" font-size="18" font-weight="700" fill="#47676d">CA to CH</text>
+<text x="349" y="253" text-anchor="middle" font-size="18" font-weight="700" fill="#47676d">CA to CHA</text>
+</svg>

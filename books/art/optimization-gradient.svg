@@ -1,0 +1,15 @@
+<svg viewBox="0 0 560 268" xmlns="http://www.w3.org/2000/svg" font-family="Arial, sans-serif" font-size="19" fill="#152e36">
+<defs><marker id="at" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto"><path d="M0,0L7,3.5L0,7L1.8,3.5Z" fill="#08655f"/></marker><marker id="ar" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto"><path d="M0,0L7,3.5L0,7L1.8,3.5Z" fill="#a04429"/></marker><marker id="am" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto"><path d="M0,0L7,3.5L0,7L1.8,3.5Z" fill="#607179"/></marker><marker id="ai" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto"><path d="M0,0L7,3.5L0,7L1.8,3.5Z" fill="#152e36"/></marker></defs>
+<ellipse cx="242" cy="151" rx="44" ry="22" fill="none" stroke="#08655f" stroke-width="1.8"></ellipse>
+<ellipse cx="242" cy="151" rx="88" ry="44" fill="none" stroke="#08655f" stroke-width="1.8"></ellipse>
+<ellipse cx="242" cy="151" rx="132" ry="66" fill="none" stroke="#08655f" stroke-width="1.8"></ellipse>
+<ellipse cx="242" cy="151" rx="176" ry="88" fill="none" stroke="#08655f" stroke-width="1.8"></ellipse>
+<line x1="205.3381" y1="39.33095" x2="465.3381" y2="169.33095" stroke="#607179" stroke-width="1.8" stroke-dasharray="6 4"></line>
+<line x1="335.3381" y1="104.33095" x2="369.3381" y2="36.33095" stroke="#a04429" stroke-width="3.6" marker-end="url(#ar)"></line>
+<circle cx="335.3381" cy="104.33095" r="4" fill="#152e36"></circle>
+<circle cx="242" cy="151" r="4" fill="#08655f"></circle>
+<text x="244" y="261" text-anchor="middle" font-size="19" fill="#08655f">Minimum</text>
+<text x="389" y="32" text-anchor="start" font-size="19" fill="#a04429">Gradient</text>
+<text x="470" y="194" text-anchor="middle" font-size="19" fill="#152e36">Tangent</text>
+<text x="342" y="134" text-anchor="middle" font-size="19" fill="#152e36">P</text>
+</svg>

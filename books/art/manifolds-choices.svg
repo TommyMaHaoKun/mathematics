@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 245" font-family="Arial, sans-serif" font-size="20" stroke-linecap="round" stroke-linejoin="round">
+<g transform="translate(107 110)" >
+<ellipse cx="0" cy="0" rx="87" ry="87" stroke="#bed0d2" stroke-width="2.1" fill="none" stroke-dasharray="6 6"/>
+<ellipse cx="117" cy="0" rx="87" ry="87" stroke="#bed0d2" stroke-width="2.1" fill="none" stroke-dasharray="6 6"/>
+<path d="M0 0 L117 0" stroke="#526873" stroke-width="1.7" fill="none" />
+<path d="M58.5 -64.4 L58.5 64.4" stroke="#526873" stroke-width="1.6" fill="none" stroke-dasharray="6 6"/>
+<path d="M0 0 L58.5 -64.4 L117 0" stroke="#076b68" stroke-width="4" fill="none" />
+<path d="M0 0 L58.5 64.4 L117 0" stroke="#38538a" stroke-width="4" fill="none" />
+<ellipse cx="0" cy="0" rx="6" ry="6" stroke="#ffffff" stroke-width="1.5" fill="#193640" />
+<ellipse cx="117" cy="0" rx="6" ry="6" stroke="#ffffff" stroke-width="1.5" fill="#193640" />
+<ellipse cx="58.5" cy="-64.4" rx="6" ry="6" stroke="#ffffff" stroke-width="1.5" fill="#076b68" />
+<ellipse cx="58.5" cy="64.4" rx="6" ry="6" stroke="#ffffff" stroke-width="1.5" fill="#38538a" />
+<ellipse cx="58.5" cy="0" rx="4" ry="4" stroke="#ffffff" stroke-width="1.5" fill="#193640" />
+<text x="-15" y="22" text-anchor="middle" fill="#193640" font-size="19" >O</text>
+<text x="132" y="24" text-anchor="middle" fill="#193640" font-size="20" >q</text>
+<text x="58.5" y="-76.4" text-anchor="middle" fill="#076b68" font-size="20" >p+</text>
+<text x="58.5" y="90.4" text-anchor="middle" fill="#38538a" font-size="20" >p−</text>
+<text x="54" y="122" text-anchor="middle" fill="#193640" font-size="20" >two possible elbows</text>
+</g>
+<g transform="translate(460 110)" >
+<ellipse cx="0" cy="0" rx="94" ry="94" stroke="#076b68" stroke-width="2.6" fill="#d9efeb" />
+<ellipse cx="0" cy="0" rx="2" ry="2" stroke="#ab4727" stroke-width="3.7" fill="#ffffff" />
+<path d="M0 0 L94 0" stroke="#526873" stroke-width="1.6" fill="none" />
+<text x="49" y="23" text-anchor="middle" fill="#193640" font-size="19" >2</text>
+<ellipse cx="94" cy="0" rx="6" ry="6" stroke="#ffffff" stroke-width="1.5" fill="#ab4727" />
+<ellipse cx="0" cy="0" rx="5" ry="5" stroke="#ffffff" stroke-width="1.5" fill="#ab4727" />
+<text x="16" y="-21" text-anchor="middle" fill="#ab4727" font-size="18" >folded</text>
+<text x="53" y="-46" text-anchor="middle" fill="#526873" font-size="20" ></text>
+<text x="0" y="122" text-anchor="middle" fill="#193640" font-size="20" >reachable tips</text>
+</g>
+</svg>

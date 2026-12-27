@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 597 324" fill="none" stroke-linejoin="round" stroke-linecap="round" font-family="sans-serif">
+<g transform="translate(0 0)"><polygon points="49,211 241,211 241,83 49,147" fill="#f3f7f6" stroke="#18363b" stroke-width="2.5"/>
+<circle cx="145" cy="147" r="115.378" fill="none" stroke="#a94527" stroke-width="2.7"/>
+<line x1="49" y1="211" x2="241" y2="83" stroke="#18363b" stroke-width="3"/>
+<circle cx="145" cy="147" r="4.5" fill="#a94527" stroke="#a94527" stroke-width="1.8"/>
+<text x="145" y="130" text-anchor="middle" font-size="19" font-weight="700" fill="#a94527">O</text>
+<circle cx="49" cy="211" r="5.7" fill="#0b6763" stroke="#0b6763" stroke-width="1.8"/>
+<text x="41" y="235" text-anchor="middle" font-size="19" font-weight="700" fill="#0b6763">A</text>
+<circle cx="241" cy="211" r="5.7" fill="#0b6763" stroke="#0b6763" stroke-width="1.8"/>
+<text x="253" y="236" text-anchor="middle" font-size="19" font-weight="700" fill="#0b6763">B</text>
+<circle cx="241" cy="83" r="5.7" fill="#0b6763" stroke="#0b6763" stroke-width="1.8"/>
+<text x="259" y="77" text-anchor="middle" font-size="19" font-weight="700" fill="#0b6763">C</text>
+<circle cx="49" cy="147" r="5.7" fill="#0b6763" stroke="#0b6763" stroke-width="1.8"/>
+<text x="14" y="141" text-anchor="middle" font-size="19" font-weight="700" fill="#0b6763">D</text>
+<text x="144" y="312" text-anchor="middle" font-size="19" font-weight="700" fill="#47676d">Diagonal AC</text></g>
+<g transform="translate(291 0)"><polygon points="49,211 241,211 241,83 49,147" fill="#f3f7f6" stroke="#18363b" stroke-width="2.5"/>
+<circle cx="145" cy="179" r="101.193" fill="none" stroke="#0b6763" stroke-width="2.5"/>
+<circle cx="155.667" cy="147" r="106.667" fill="none" stroke="#a94527" stroke-width="2.5" stroke-dasharray="5 4"/>
+<line x1="241" y1="211" x2="49" y2="147" stroke="#18363b" stroke-width="3"/>
+<line x1="145" y1="179" x2="155.667" y2="147" stroke="#47676d" stroke-width="2.5" stroke-dasharray="5 4"/>
+<circle cx="145" cy="179" r="4.5" fill="#0b6763" stroke="#0b6763" stroke-width="1.8"/>
+<text x="141" y="204" text-anchor="middle" font-size="19" font-weight="700" fill="#0b6763">U</text>
+<circle cx="155.667" cy="147" r="4.5" fill="#a94527" stroke="#a94527" stroke-width="1.8"/>
+<text x="167.667" y="141" text-anchor="middle" font-size="19" font-weight="700" fill="#a94527">V</text>
+<circle cx="49" cy="211" r="5.7" fill="#0b6763" stroke="#0b6763" stroke-width="1.8"/>
+<text x="41" y="235" text-anchor="middle" font-size="19" font-weight="700" fill="#0b6763">A</text>
+<circle cx="241" cy="211" r="5.7" fill="#0b6763" stroke="#0b6763" stroke-width="1.8"/>
+<text x="253" y="236" text-anchor="middle" font-size="19" font-weight="700" fill="#0b6763">B</text>
+<circle cx="241" cy="83" r="5.7" fill="#0b6763" stroke="#0b6763" stroke-width="1.8"/>
+<text x="259" y="77" text-anchor="middle" font-size="19" font-weight="700" fill="#0b6763">C</text>
+<circle cx="49" cy="147" r="5.7" fill="#0b6763" stroke="#0b6763" stroke-width="1.8"/>
+<text x="14" y="141" text-anchor="middle" font-size="19" font-weight="700" fill="#0b6763">D</text>
+<text x="144" y="312" text-anchor="middle" font-size="19" font-weight="700" fill="#47676d">Diagonal BD</text></g>
+<line x1="294" y1="13" x2="294" y2="291" stroke="#aac6c5" stroke-width="1.5"/>
+</svg>

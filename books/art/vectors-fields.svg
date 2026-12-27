@@ -1,0 +1,107 @@
+<svg width="560" height="259" viewBox="0 0 560 259" xmlns="http://www.w3.org/2000/svg" font-family="Arial, sans-serif" font-size="19" fill="#152e36">
+<defs><marker id="at" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto"><path d="M0,0L7,3.5L0,7L1.8,3.5Z" fill="#08655f"/></marker><marker id="ar" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto"><path d="M0,0L7,3.5L0,7L1.8,3.5Z" fill="#a04429"/></marker><marker id="am" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto"><path d="M0,0L7,3.5L0,7L1.8,3.5Z" fill="#607179"/></marker><marker id="ai" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto"><path d="M0,0L7,3.5L0,7L1.8,3.5Z" fill="#152e36"/></marker></defs>
+<line x1="14" y1="118" x2="257" y2="118" stroke="#cfdcde" stroke-width="1.5"></line>
+<line x1="135" y1="6" x2="135" y2="232" stroke="#cfdcde" stroke-width="1.5"></line>
+<circle cx="59" cy="194" r="2.5" fill="#152e36"></circle>
+<line x1="59" y1="194" x2="31" y2="222" stroke="#08655f" stroke-width="1.9" marker-end="url(#at)"></line>
+<circle cx="59" cy="156" r="2.5" fill="#152e36"></circle>
+<line x1="59" y1="156" x2="31" y2="170" stroke="#08655f" stroke-width="1.9" marker-end="url(#at)"></line>
+<circle cx="59" cy="118" r="2.5" fill="#152e36"></circle>
+<line x1="59" y1="118" x2="31" y2="118" stroke="#08655f" stroke-width="1.9" marker-end="url(#at)"></line>
+<circle cx="59" cy="80" r="2.5" fill="#152e36"></circle>
+<line x1="59" y1="80" x2="31" y2="66" stroke="#08655f" stroke-width="1.9" marker-end="url(#at)"></line>
+<circle cx="59" cy="42" r="2.5" fill="#152e36"></circle>
+<line x1="59" y1="42" x2="31" y2="14" stroke="#08655f" stroke-width="1.9" marker-end="url(#at)"></line>
+<circle cx="97" cy="194" r="2.5" fill="#152e36"></circle>
+<line x1="97" y1="194" x2="83" y2="222" stroke="#08655f" stroke-width="1.9" marker-end="url(#at)"></line>
+<circle cx="97" cy="156" r="2.5" fill="#152e36"></circle>
+<line x1="97" y1="156" x2="83" y2="170" stroke="#08655f" stroke-width="1.9" marker-end="url(#at)"></line>
+<circle cx="97" cy="118" r="2.5" fill="#152e36"></circle>
+<line x1="97" y1="118" x2="83" y2="118" stroke="#08655f" stroke-width="1.9" marker-end="url(#at)"></line>
+<circle cx="97" cy="80" r="2.5" fill="#152e36"></circle>
+<line x1="97" y1="80" x2="83" y2="66" stroke="#08655f" stroke-width="1.9" marker-end="url(#at)"></line>
+<circle cx="97" cy="42" r="2.5" fill="#152e36"></circle>
+<line x1="97" y1="42" x2="83" y2="14" stroke="#08655f" stroke-width="1.9" marker-end="url(#at)"></line>
+<circle cx="135" cy="194" r="2.5" fill="#152e36"></circle>
+<line x1="135" y1="194" x2="135" y2="222" stroke="#08655f" stroke-width="1.9" marker-end="url(#at)"></line>
+<circle cx="135" cy="156" r="2.5" fill="#152e36"></circle>
+<line x1="135" y1="156" x2="135" y2="170" stroke="#08655f" stroke-width="1.9" marker-end="url(#at)"></line>
+<circle cx="135" cy="118" r="2.5" fill="#152e36"></circle>
+<circle cx="135" cy="80" r="2.5" fill="#152e36"></circle>
+<line x1="135" y1="80" x2="135" y2="66" stroke="#08655f" stroke-width="1.9" marker-end="url(#at)"></line>
+<circle cx="135" cy="42" r="2.5" fill="#152e36"></circle>
+<line x1="135" y1="42" x2="135" y2="14" stroke="#08655f" stroke-width="1.9" marker-end="url(#at)"></line>
+<circle cx="173" cy="194" r="2.5" fill="#152e36"></circle>
+<line x1="173" y1="194" x2="187" y2="222" stroke="#08655f" stroke-width="1.9" marker-end="url(#at)"></line>
+<circle cx="173" cy="156" r="2.5" fill="#152e36"></circle>
+<line x1="173" y1="156" x2="187" y2="170" stroke="#08655f" stroke-width="1.9" marker-end="url(#at)"></line>
+<circle cx="173" cy="118" r="2.5" fill="#152e36"></circle>
+<line x1="173" y1="118" x2="187" y2="118" stroke="#08655f" stroke-width="1.9" marker-end="url(#at)"></line>
+<circle cx="173" cy="80" r="2.5" fill="#152e36"></circle>
+<line x1="173" y1="80" x2="187" y2="66" stroke="#08655f" stroke-width="1.9" marker-end="url(#at)"></line>
+<circle cx="173" cy="42" r="2.5" fill="#152e36"></circle>
+<line x1="173" y1="42" x2="187" y2="14" stroke="#08655f" stroke-width="1.9" marker-end="url(#at)"></line>
+<circle cx="211" cy="194" r="2.5" fill="#152e36"></circle>
+<line x1="211" y1="194" x2="239" y2="222" stroke="#08655f" stroke-width="1.9" marker-end="url(#at)"></line>
+<circle cx="211" cy="156" r="2.5" fill="#152e36"></circle>
+<line x1="211" y1="156" x2="239" y2="170" stroke="#08655f" stroke-width="1.9" marker-end="url(#at)"></line>
+<circle cx="211" cy="118" r="2.5" fill="#152e36"></circle>
+<line x1="211" y1="118" x2="239" y2="118" stroke="#08655f" stroke-width="1.9" marker-end="url(#at)"></line>
+<circle cx="211" cy="80" r="2.5" fill="#152e36"></circle>
+<line x1="211" y1="80" x2="239" y2="66" stroke="#08655f" stroke-width="1.9" marker-end="url(#at)"></line>
+<circle cx="211" cy="42" r="2.5" fill="#152e36"></circle>
+<line x1="211" y1="42" x2="239" y2="14" stroke="#08655f" stroke-width="1.9" marker-end="url(#at)"></line>
+<text x="135" y="248" text-anchor="middle" font-size="19" fill="#08655f">Spreading</text>
+<line x1="298" y1="118" x2="541" y2="118" stroke="#cfdcde" stroke-width="1.5"></line>
+<line x1="419" y1="6" x2="419" y2="232" stroke="#cfdcde" stroke-width="1.5"></line>
+<circle cx="343" cy="194" r="2.5" fill="#152e36"></circle>
+<line x1="343" y1="194" x2="371" y2="222" stroke="#a04429" stroke-width="1.9" marker-end="url(#ar)"></line>
+<circle cx="343" cy="156" r="2.5" fill="#152e36"></circle>
+<line x1="343" y1="156" x2="357" y2="184" stroke="#a04429" stroke-width="1.9" marker-end="url(#ar)"></line>
+<circle cx="343" cy="118" r="2.5" fill="#152e36"></circle>
+<line x1="343" y1="118" x2="343" y2="146" stroke="#a04429" stroke-width="1.9" marker-end="url(#ar)"></line>
+<circle cx="343" cy="80" r="2.5" fill="#152e36"></circle>
+<line x1="343" y1="80" x2="329" y2="108" stroke="#a04429" stroke-width="1.9" marker-end="url(#ar)"></line>
+<circle cx="343" cy="42" r="2.5" fill="#152e36"></circle>
+<line x1="343" y1="42" x2="315" y2="70" stroke="#a04429" stroke-width="1.9" marker-end="url(#ar)"></line>
+<circle cx="381" cy="194" r="2.5" fill="#152e36"></circle>
+<line x1="381" y1="194" x2="409" y2="208" stroke="#a04429" stroke-width="1.9" marker-end="url(#ar)"></line>
+<circle cx="381" cy="156" r="2.5" fill="#152e36"></circle>
+<line x1="381" y1="156" x2="395" y2="170" stroke="#a04429" stroke-width="1.9" marker-end="url(#ar)"></line>
+<circle cx="381" cy="118" r="2.5" fill="#152e36"></circle>
+<line x1="381" y1="118" x2="381" y2="132" stroke="#a04429" stroke-width="1.9" marker-end="url(#ar)"></line>
+<circle cx="381" cy="80" r="2.5" fill="#152e36"></circle>
+<line x1="381" y1="80" x2="367" y2="94" stroke="#a04429" stroke-width="1.9" marker-end="url(#ar)"></line>
+<circle cx="381" cy="42" r="2.5" fill="#152e36"></circle>
+<line x1="381" y1="42" x2="353" y2="56" stroke="#a04429" stroke-width="1.9" marker-end="url(#ar)"></line>
+<circle cx="419" cy="194" r="2.5" fill="#152e36"></circle>
+<line x1="419" y1="194" x2="447" y2="194" stroke="#a04429" stroke-width="1.9" marker-end="url(#ar)"></line>
+<circle cx="419" cy="156" r="2.5" fill="#152e36"></circle>
+<line x1="419" y1="156" x2="433" y2="156" stroke="#a04429" stroke-width="1.9" marker-end="url(#ar)"></line>
+<circle cx="419" cy="118" r="2.5" fill="#152e36"></circle>
+<circle cx="419" cy="80" r="2.5" fill="#152e36"></circle>
+<line x1="419" y1="80" x2="405" y2="80" stroke="#a04429" stroke-width="1.9" marker-end="url(#ar)"></line>
+<circle cx="419" cy="42" r="2.5" fill="#152e36"></circle>
+<line x1="419" y1="42" x2="391" y2="42" stroke="#a04429" stroke-width="1.9" marker-end="url(#ar)"></line>
+<circle cx="457" cy="194" r="2.5" fill="#152e36"></circle>
+<line x1="457" y1="194" x2="485" y2="180" stroke="#a04429" stroke-width="1.9" marker-end="url(#ar)"></line>
+<circle cx="457" cy="156" r="2.5" fill="#152e36"></circle>
+<line x1="457" y1="156" x2="471" y2="142" stroke="#a04429" stroke-width="1.9" marker-end="url(#ar)"></line>
+<circle cx="457" cy="118" r="2.5" fill="#152e36"></circle>
+<line x1="457" y1="118" x2="457" y2="104" stroke="#a04429" stroke-width="1.9" marker-end="url(#ar)"></line>
+<circle cx="457" cy="80" r="2.5" fill="#152e36"></circle>
+<line x1="457" y1="80" x2="443" y2="66" stroke="#a04429" stroke-width="1.9" marker-end="url(#ar)"></line>
+<circle cx="457" cy="42" r="2.5" fill="#152e36"></circle>
+<line x1="457" y1="42" x2="429" y2="28" stroke="#a04429" stroke-width="1.9" marker-end="url(#ar)"></line>
+<circle cx="495" cy="194" r="2.5" fill="#152e36"></circle>
+<line x1="495" y1="194" x2="523" y2="166" stroke="#a04429" stroke-width="1.9" marker-end="url(#ar)"></line>
+<circle cx="495" cy="156" r="2.5" fill="#152e36"></circle>
+<line x1="495" y1="156" x2="509" y2="128" stroke="#a04429" stroke-width="1.9" marker-end="url(#ar)"></line>
+<circle cx="495" cy="118" r="2.5" fill="#152e36"></circle>
+<line x1="495" y1="118" x2="495" y2="90" stroke="#a04429" stroke-width="1.9" marker-end="url(#ar)"></line>
+<circle cx="495" cy="80" r="2.5" fill="#152e36"></circle>
+<line x1="495" y1="80" x2="481" y2="52" stroke="#a04429" stroke-width="1.9" marker-end="url(#ar)"></line>
+<circle cx="495" cy="42" r="2.5" fill="#152e36"></circle>
+<line x1="495" y1="42" x2="467" y2="14" stroke="#a04429" stroke-width="1.9" marker-end="url(#ar)"></line>
+<text x="419" y="248" text-anchor="middle" font-size="19" fill="#a04429">Turning</text>
+</svg>

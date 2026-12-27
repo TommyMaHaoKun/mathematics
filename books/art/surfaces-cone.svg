@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 211" font-family="Arial, sans-serif" font-size="20" stroke-linecap="round" stroke-linejoin="round">
+<g transform="translate(139 104)" >
+<path d="M0 0 L62 -62 A87.68 87.68 0 1 0 62 62 Z" stroke="#076b68" stroke-width="2.4" fill="#d9efeb" />
+<path d="M0 0 L62 -62" stroke="#ab4727" stroke-width="3.5" fill="none" /><path d="M37 -37 L23.56 -32.05 L29.83 -29.83 L32.05 -23.56 Z" stroke="#ab4727" stroke-width="1" fill="#ab4727" />
+<path d="M0 0 L62 62" stroke="#ab4727" stroke-width="3.5" fill="none" /><path d="M37 37 L32.05 23.56 L29.83 29.83 L23.56 32.05 Z" stroke="#ab4727" stroke-width="1" fill="#ab4727" />
+<path d="M22 -22 A31.11 31.11 0 1 0 22 22" stroke="#526873" stroke-width="2.2" fill="none" stroke-dasharray="6 6"/>
+<ellipse cx="0" cy="0" rx="6" ry="6" stroke="#ffffff" stroke-width="1.5" fill="#193640" />
+<text x="-57" y="8" text-anchor="middle" fill="#193640" font-size="18" >270°</text>
+<text x="56" y="7" text-anchor="middle" fill="#526873" font-size="18" >90°</text>
+</g>
+<path d="M236 105 L308.2 105" stroke="#526873" stroke-width="2.5" fill="none" /><path d="M316 105 L303 99 L305.86 105 L303 111 Z" stroke="#526873" stroke-width="1" fill="#526873" />
+<text x="276" y="89" text-anchor="middle" fill="#526873" font-size="19" >join</text>
+<g transform="translate(463 32)" >
+<path d="M0 0 L109.94 86.03 L112.74 88.48 L114.95 90.98 L116.57 93.52 L117.58 96.09 L117.99 98.67 L117.79 101.26 L116.98 103.84 L115.56 106.39 L113.54 108.91 L110.94 111.37 L107.76 113.77 L104.03 116.1 L99.75 118.34 L94.96 120.47 L89.68 122.5 L83.94 124.41 L77.76 126.18 L71.18 127.82 L64.23 129.3 L56.95 130.63 L49.37 131.8 L41.54 132.8 L33.49 133.62 L25.27 134.27 L16.92 134.73 L8.48 135.01 L0 135.1 L-8.48 135.01 L-16.92 134.73 L-25.27 134.27 L-33.49 133.62 L-41.54 132.8 L-49.37 131.8 L-56.95 130.63 L-64.23 129.3 L-71.18 127.82 L-77.76 126.18 L-83.94 124.41 L-89.68 122.5 L-94.96 120.47 L-99.75 118.34 L-104.03 116.1 L-107.76 113.77 L-110.94 111.37 L-113.54 108.91 L-115.56 106.39 L-116.98 103.84 L-117.79 101.26 L-117.99 98.67 L-117.58 96.09 L-116.57 93.52 L-114.95 90.98 L-112.74 88.48 L-109.94 86.03 Z" stroke="#076b68" stroke-width="2.6" fill="#d9efeb" />
+<path d="M-109.94 86.03 L-106.42 83.56 L-102.31 81.17 L-97.62 78.88 L-92.38 76.71 L-86.63 74.66 L-80.38 72.75 L-73.69 70.99 L-66.58 69.39 L-59.1 67.95 L-51.29 66.69 L-43.19 65.61 L-34.85 64.71 L-26.31 64.01 L-17.62 63.51 L-8.83 63.21 L0 63.11 L8.83 63.21 L17.62 63.51 L26.31 64.01 L34.85 64.71 L43.19 65.61 L51.29 66.69 L59.1 67.95 L66.58 69.39 L73.69 70.99 L80.38 72.75 L86.63 74.66 L92.38 76.71 L97.62 78.88 L102.31 81.17 L106.42 83.56 L109.94 86.03" stroke="#bed0d2" stroke-width="2.3" fill="none" stroke-dasharray="6 6"/>
+<ellipse cx="0" cy="35.68" rx="42.48" ry="12.96" stroke="#526873" stroke-width="2" fill="none" stroke-dasharray="6 6"/>
+<path d="M0 0 L0 135.1" stroke="#ab4727" stroke-width="3.5" fill="none" />
+<path d="M0 97 L7 83 L0 86.08 L-7 83 Z" stroke="#ab4727" stroke-width="1" fill="#ab4727" />
+<ellipse cx="0" cy="0" rx="6" ry="6" stroke="#ffffff" stroke-width="1.5" fill="#193640" />
+<text x="21" y="4" text-anchor="start" fill="#193640" font-size="19" >tip</text>
+</g>
+</svg>

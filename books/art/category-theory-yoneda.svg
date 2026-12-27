@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="564" height="212" viewBox="0 0 564 212" font-family="Arial, sans-serif" text-anchor="middle" stroke-linecap="round" stroke-linejoin="round">
+<text x="74" y="46" text-anchor="middle" fill="#192D36" font-size="22" font-family="Times New Roman, serif" font-style="italic">C(A,A)</text>
+<text x="217" y="46" text-anchor="middle" fill="#192D36" font-size="22" font-family="Times New Roman, serif" font-style="italic">P(A)</text>
+<text x="74" y="178" text-anchor="middle" fill="#192D36" font-size="22" font-family="Times New Roman, serif" font-style="italic">C(X,A)</text>
+<text x="217" y="178" text-anchor="middle" fill="#192D36" font-size="22" font-family="Times New Roman, serif" font-style="italic">P(X)</text>
+<path d="M122 40 L 176.1 40" fill="none" stroke="#00645F" stroke-width="2"/>
+<path d="M169 44.14 L178 40 L169 35.86 Z" fill="#00645F" stroke="#00645F" stroke-width="1"/>
+<path d="M122 172 L 176.1 172" fill="none" stroke="#00645F" stroke-width="2"/>
+<path d="M169 176.14 L178 172 L169 167.86 Z" fill="#00645F" stroke="#00645F" stroke-width="1"/>
+<path d="M74 57 L 74 153.1" fill="none" stroke="#A24423" stroke-width="2"/>
+<path d="M69.86 146 L74 155 L78.14 146 Z" fill="#A24423" stroke="#A24423" stroke-width="1"/>
+<path d="M217 57 L 217 153.1" fill="none" stroke="#A24423" stroke-width="2"/>
+<path d="M212.86 146 L217 155 L221.14 146 Z" fill="#A24423" stroke="#A24423" stroke-width="1"/>
+<text x="145.5" y="32" text-anchor="middle" fill="#00645F" font-size="21" font-family="Times New Roman, serif" font-style="italic">α<tspan dy="4.83" font-size="15.33">A</tspan><tspan dy="-4.83" font-size="1"> </tspan></text>
+<text x="145.5" y="164" text-anchor="middle" fill="#00645F" font-size="21" font-family="Times New Roman, serif" font-style="italic">α<tspan dy="4.83" font-size="15.33">X</tspan><tspan dy="-4.83" font-size="1"> </tspan></text>
+<text x="64" y="112" text-anchor="end" fill="#A24423" font-size="21" font-family="Times New Roman, serif" font-style="italic">h<tspan dy="4.83" font-size="15.33">A</tspan><tspan dy="-4.83" font-size="1"> </tspan>(f)</text>
+<text x="227" y="112" text-anchor="start" fill="#A24423" font-size="21" font-family="Times New Roman, serif" font-style="italic">P f</text>
+<path d="M281 12 L281 200" fill="none" stroke="#B9CFCC" stroke-width="1.35"/>
+<text x="351" y="46" text-anchor="middle" fill="#192D36" font-size="23" font-family="Times New Roman, serif" font-style="italic">1<tspan dy="5.29" font-size="16.79">A</tspan><tspan dy="-5.29" font-size="1"> </tspan></text>
+<text x="485" y="46" text-anchor="middle" fill="#192D36" font-size="23" font-family="Times New Roman, serif" font-style="italic">p</text>
+<text x="351" y="178" text-anchor="middle" fill="#192D36" font-size="23" font-family="Times New Roman, serif" font-style="italic">f</text>
+<text x="485" y="178" text-anchor="middle" fill="#192D36" font-size="23" font-family="Times New Roman, serif" font-style="italic">P(f)(p)</text>
+<path d="M377 40 L 456.1 40" fill="none" stroke="#00645F" stroke-width="2"/>
+<path d="M449 44.14 L458 40 L449 35.86 Z" fill="#00645F" stroke="#00645F" stroke-width="1"/>
+<path d="M377 172 L 434.1 172" fill="none" stroke="#00645F" stroke-width="2"/>
+<path d="M427 176.14 L436 172 L427 167.86 Z" fill="#00645F" stroke="#00645F" stroke-width="1"/>
+<path d="M351 64 L 351 147.1" fill="none" stroke="#A24423" stroke-width="2"/>
+<path d="M346.86 140 L351 149 L355.14 140 Z" fill="#A24423" stroke="#A24423" stroke-width="1"/>
+<path d="M485 64 L 485 147.1" fill="none" stroke="#A24423" stroke-width="2"/>
+<path d="M480.86 140 L485 149 L489.14 140 Z" fill="#A24423" stroke="#A24423" stroke-width="1"/>
+<text x="417" y="30" text-anchor="middle" fill="#00645F" font-size="21" font-family="Times New Roman, serif" font-style="italic">α<tspan dy="4.83" font-size="15.33">A</tspan><tspan dy="-4.83" font-size="1"> </tspan></text>
+<text x="408" y="161" text-anchor="middle" fill="#00645F" font-size="21" font-family="Times New Roman, serif" font-style="italic">α<tspan dy="4.83" font-size="15.33">X</tspan><tspan dy="-4.83" font-size="1"> </tspan></text>
+<text x="417" y="104" text-anchor="middle" fill="#A24423" font-size="16">restrict</text>
+</svg>

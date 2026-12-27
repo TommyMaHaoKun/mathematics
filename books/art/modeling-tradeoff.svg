@@ -1,0 +1,39 @@
+<svg viewBox="0 0 540 218" xmlns="http://www.w3.org/2000/svg" font-family="Arial, sans-serif" font-size="19" fill="#152e36">
+<defs><marker id="at" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto"><path d="M0,0L7,3.5L0,7L1.8,3.5Z" fill="#08655f"/></marker><marker id="ar" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto"><path d="M0,0L7,3.5L0,7L1.8,3.5Z" fill="#a04429"/></marker><marker id="am" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto"><path d="M0,0L7,3.5L0,7L1.8,3.5Z" fill="#607179"/></marker><marker id="ai" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto"><path d="M0,0L7,3.5L0,7L1.8,3.5Z" fill="#152e36"/></marker></defs>
+<line x1="54" y1="179" x2="54" y2="13" stroke="#607179" stroke-width="2" marker-end="url(#am)"></line>
+<line x1="54" y1="179" x2="505" y2="179" stroke="#607179" stroke-width="2" marker-end="url(#am)"></line>
+<text x="114" y="24" text-anchor="middle" font-size="19" fill="#152e36">Peak line</text>
+<text x="483" y="200" text-anchor="middle" font-size="19" fill="#152e36">Desk shifts</text>
+<text x="119" y="203" text-anchor="middle" font-size="19" fill="#152e36">7</text>
+<line x1="119" y1="179" x2="119" y2="42" stroke="#cfdcde" stroke-width="1.2"></line>
+<text x="213" y="203" text-anchor="middle" font-size="19" fill="#152e36">8</text>
+<line x1="213" y1="179" x2="213" y2="42" stroke="#cfdcde" stroke-width="1.2"></line>
+<text x="307" y="203" text-anchor="middle" font-size="19" fill="#152e36">9</text>
+<line x1="307" y1="179" x2="307" y2="42" stroke="#cfdcde" stroke-width="1.2"></line>
+<text x="401" y="203" text-anchor="middle" font-size="19" fill="#152e36">10</text>
+<line x1="401" y1="179" x2="401" y2="42" stroke="#cfdcde" stroke-width="1.2"></line>
+<text x="40" y="185" text-anchor="end" font-size="17" fill="#607179">0</text>
+<line x1="54" y1="179" x2="462" y2="179" stroke="#cfdcde" stroke-width="1"></line>
+<text x="40" y="163" text-anchor="end" font-size="17" fill="#607179">5</text>
+<line x1="54" y1="157" x2="462" y2="157" stroke="#cfdcde" stroke-width="1"></line>
+<text x="40" y="141" text-anchor="end" font-size="17" fill="#607179">10</text>
+<line x1="54" y1="135" x2="462" y2="135" stroke="#cfdcde" stroke-width="1"></line>
+<text x="40" y="119" text-anchor="end" font-size="17" fill="#607179">15</text>
+<line x1="54" y1="113" x2="462" y2="113" stroke="#cfdcde" stroke-width="1"></line>
+<text x="40" y="97" text-anchor="end" font-size="17" fill="#607179">20</text>
+<line x1="54" y1="91" x2="462" y2="91" stroke="#cfdcde" stroke-width="1"></line>
+<text x="40" y="75" text-anchor="end" font-size="17" fill="#607179">25</text>
+<line x1="54" y1="69" x2="462" y2="69" stroke="#cfdcde" stroke-width="1"></line>
+<text x="40" y="53" text-anchor="end" font-size="17" fill="#607179">30</text>
+<line x1="54" y1="47" x2="462" y2="47" stroke="#cfdcde" stroke-width="1"></line>
+<circle cx="119" cy="47" r="6" fill="#08655f"></circle>
+<text x="136" y="40" text-anchor="middle" font-size="19" fill="#08655f">A</text>
+<circle cx="213" cy="99.8" r="6" fill="#08655f"></circle>
+<text x="230" y="92.8" text-anchor="middle" font-size="19" fill="#08655f">B</text>
+<circle cx="307" cy="126.2" r="6" fill="#08655f"></circle>
+<text x="324" y="119.2" text-anchor="middle" font-size="19" fill="#08655f">C</text>
+<circle cx="307" cy="82.2" r="6" fill="#a04429"></circle>
+<text x="324" y="75.2" text-anchor="middle" font-size="19" fill="#a04429">D</text>
+<circle cx="401" cy="143.8" r="6" fill="#08655f"></circle>
+<text x="418" y="136.8" text-anchor="middle" font-size="19" fill="#08655f">E</text>
+</svg>

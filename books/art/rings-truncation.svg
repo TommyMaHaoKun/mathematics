@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="510" height="260" viewBox="0 0 510 260">
+<g stroke-linejoin="round" stroke-linecap="round" font-family="Arial, sans-serif" font-size="21" fill="#16343e">
+<text x="266" y="24" font-size="21" fill="#00675f" text-anchor="middle" >1 / (1 − x − x²)</text>
+<text x="21" y="72" font-size="19" fill="#627980" text-anchor="start" >mod x²</text>
+<rect x="122" y="47" width="58" height="36" rx="3" fill="#e1f3ef" stroke="#00675f" stroke-width="1.4"/>
+<text x="151" y="72" font-size="19" fill="#00675f" text-anchor="middle" >1</text>
+<rect x="187" y="47" width="58" height="36" rx="3" fill="#fae9df" stroke="#b04a27" stroke-width="1.4"/>
+<text x="216" y="72" font-size="19" fill="#b04a27" text-anchor="middle" >x</text>
+<text x="21" y="125" font-size="19" fill="#627980" text-anchor="start" >mod x³</text>
+<rect x="122" y="100" width="58" height="36" rx="3" fill="#e1f3ef" stroke="#00675f" stroke-width="1.4"/>
+<text x="151" y="125" font-size="19" fill="#00675f" text-anchor="middle" >1</text>
+<rect x="187" y="100" width="58" height="36" rx="3" fill="#e1f3ef" stroke="#00675f" stroke-width="1.4"/>
+<text x="216" y="125" font-size="19" fill="#00675f" text-anchor="middle" >x</text>
+<rect x="252" y="100" width="58" height="36" rx="3" fill="#fae9df" stroke="#b04a27" stroke-width="1.4"/>
+<text x="281" y="125" font-size="19" fill="#b04a27" text-anchor="middle" >2x²</text>
+<line x1="478" y1="110" x2="478" y2="77" stroke="#627980" stroke-width="1.8" />
+<path d="M480.98,83.33 478,77 475.02,83.33" fill="none" stroke="#627980" stroke-width="1.8" />
+<text x="21" y="178" font-size="19" fill="#627980" text-anchor="start" >mod x⁴</text>
+<rect x="122" y="153" width="58" height="36" rx="3" fill="#e1f3ef" stroke="#00675f" stroke-width="1.4"/>
+<text x="151" y="178" font-size="19" fill="#00675f" text-anchor="middle" >1</text>
+<rect x="187" y="153" width="58" height="36" rx="3" fill="#e1f3ef" stroke="#00675f" stroke-width="1.4"/>
+<text x="216" y="178" font-size="19" fill="#00675f" text-anchor="middle" >x</text>
+<rect x="252" y="153" width="58" height="36" rx="3" fill="#e1f3ef" stroke="#00675f" stroke-width="1.4"/>
+<text x="281" y="178" font-size="19" fill="#00675f" text-anchor="middle" >2x²</text>
+<rect x="317" y="153" width="58" height="36" rx="3" fill="#fae9df" stroke="#b04a27" stroke-width="1.4"/>
+<text x="346" y="178" font-size="19" fill="#b04a27" text-anchor="middle" >3x³</text>
+<line x1="478" y1="163" x2="478" y2="130" stroke="#627980" stroke-width="1.8" />
+<path d="M480.98,136.33 478,130 475.02,136.33" fill="none" stroke="#627980" stroke-width="1.8" />
+<text x="21" y="231" font-size="19" fill="#627980" text-anchor="start" >mod x⁵</text>
+<rect x="122" y="206" width="58" height="36" rx="3" fill="#e1f3ef" stroke="#00675f" stroke-width="1.4"/>
+<text x="151" y="231" font-size="19" fill="#00675f" text-anchor="middle" >1</text>
+<rect x="187" y="206" width="58" height="36" rx="3" fill="#e1f3ef" stroke="#00675f" stroke-width="1.4"/>
+<text x="216" y="231" font-size="19" fill="#00675f" text-anchor="middle" >x</text>
+<rect x="252" y="206" width="58" height="36" rx="3" fill="#e1f3ef" stroke="#00675f" stroke-width="1.4"/>
+<text x="281" y="231" font-size="19" fill="#00675f" text-anchor="middle" >2x²</text>
+<rect x="317" y="206" width="58" height="36" rx="3" fill="#e1f3ef" stroke="#00675f" stroke-width="1.4"/>
+<text x="346" y="231" font-size="19" fill="#00675f" text-anchor="middle" >3x³</text>
+<rect x="382" y="206" width="58" height="36" rx="3" fill="#fae9df" stroke="#b04a27" stroke-width="1.4"/>
+<text x="411" y="231" font-size="19" fill="#b04a27" text-anchor="middle" >5x⁴</text>
+<line x1="478" y1="216" x2="478" y2="183" stroke="#627980" stroke-width="1.8" />
+<path d="M480.98,189.33 478,183 475.02,189.33" fill="none" stroke="#627980" stroke-width="1.8" />
+
+</g>
+</svg>

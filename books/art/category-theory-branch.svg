@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="560" height="179" viewBox="0 0 560 179" font-family="Arial, sans-serif" text-anchor="middle" stroke-linecap="round" stroke-linejoin="round">
+<circle cx="54" cy="88" r="18" fill="#FFFFFF" stroke="#192D36" stroke-width="2"/>
+<text x="54" y="94.4" text-anchor="middle" fill="#192D36" font-size="20" font-family="Times New Roman, serif" font-style="italic">x<tspan dy="4.6" font-size="14.6">0</tspan><tspan dy="-4.6" font-size="1"> </tspan></text>
+<circle cx="266" cy="88" r="18" fill="#FFFFFF" stroke="#192D36" stroke-width="2"/>
+<text x="266" y="94.4" text-anchor="middle" fill="#192D36" font-size="20" font-family="Times New Roman, serif" font-style="italic">x<tspan dy="4.6" font-size="14.6">1</tspan><tspan dy="-4.6" font-size="1"> </tspan></text>
+<circle cx="502" cy="35" r="18" fill="#FFFFFF" stroke="#192D36" stroke-width="2"/>
+<text x="502" y="41.4" text-anchor="middle" fill="#192D36" font-size="20" font-family="Times New Roman, serif" font-style="italic">y</text>
+<circle cx="502" cy="141" r="18" fill="#FFFFFF" stroke="#192D36" stroke-width="2"/>
+<text x="502" y="147.4" text-anchor="middle" fill="#192D36" font-size="20" font-family="Times New Roman, serif" font-style="italic">z</text>
+<path d="M79 88 L 239.1 88" fill="none" stroke="#295D8F" stroke-width="2"/>
+<path d="M232 92.14 L241 88 L232 83.86 Z" fill="#295D8F" stroke="#295D8F" stroke-width="1"/>
+<path d="M290 81 L 475.14 40.41" fill="none" stroke="#00645F" stroke-width="2"/>
+<path d="M469.1 45.97 L477 40 L467.32 37.88 Z" fill="#00645F" stroke="#00645F" stroke-width="1"/>
+<path d="M290 95 L 475.14 135.59" fill="none" stroke="#A24423" stroke-width="2"/>
+<path d="M467.32 138.12 L477 136 L469.1 130.03 Z" fill="#A24423" stroke="#A24423" stroke-width="1"/>
+<text x="159" y="74" text-anchor="middle" fill="#295D8F" font-size="17">shared</text>
+<text x="391" y="42" text-anchor="middle" fill="#00645F" font-size="17">ending 1</text>
+<text x="391" y="147" text-anchor="middle" fill="#A24423" font-size="17">ending 2</text>
+<text x="55" y="138" text-anchor="middle" fill="#192D36" font-size="20" font-family="Times New Roman, serif">00</text>
+<text x="266" y="138" text-anchor="middle" fill="#192D36" font-size="21" font-family="Times New Roman, serif" font-style="italic">h</text>
+<text x="543" y="41" text-anchor="middle" fill="#486069" font-size="17">11</text>
+<text x="543" y="147" text-anchor="middle" fill="#486069" font-size="17">11</text>
+</svg>

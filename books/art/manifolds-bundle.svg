@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 245" font-family="Arial, sans-serif" font-size="20" stroke-linecap="round" stroke-linejoin="round">
+<g transform="translate(134 113)" >
+<ellipse cx="0" cy="0" rx="79" ry="79" stroke="#076b68" stroke-width="3.3" fill="#d9efeb" />
+<path d="M79 43 L79 -43" stroke="#526873" stroke-width="1.6" fill="none" stroke-dasharray="3 4"/>
+<path d="M79 0 L79 -26" stroke="#ab4727" stroke-width="2.7" fill="none" /><path d="M79 -32 L74 -22 L79 -24.2 L84 -22 Z" stroke="#ab4727" stroke-width="1" fill="#ab4727" />
+<ellipse cx="79" cy="0" rx="4.5" ry="4.5" stroke="#ffffff" stroke-width="1.5" fill="#ab4727" />
+<path d="M89.19 -11.65 L38.64 -81.22" stroke="#526873" stroke-width="1.6" fill="none" stroke-dasharray="3 4"/>
+<path d="M63.91 -46.44 L48.63 -67.47" stroke="#38538a" stroke-width="2.7" fill="none" /><path d="M45.1 -72.32 L46.94 -61.29 L49.69 -66.01 L55.03 -67.17 Z" stroke="#38538a" stroke-width="1" fill="#38538a" />
+<ellipse cx="63.91" cy="-46.44" rx="4.5" ry="4.5" stroke="#ffffff" stroke-width="1.5" fill="#076b68" />
+<path d="M65.31 -61.85 L-16.48 -88.42" stroke="#526873" stroke-width="1.6" fill="none" stroke-dasharray="3 4"/>
+<path d="M24.41 -75.13 L-0.32 -83.17" stroke="#38538a" stroke-width="2.7" fill="none" /><path d="M-6.02 -85.02 L1.94 -77.18 L1.4 -82.61 L5.03 -86.69 Z" stroke="#38538a" stroke-width="1" fill="#38538a" />
+<ellipse cx="24.41" cy="-75.13" rx="4.5" ry="4.5" stroke="#ffffff" stroke-width="1.5" fill="#076b68" />
+<path d="M16.48 -88.42 L-65.31 -61.85" stroke="#526873" stroke-width="1.6" fill="none" stroke-dasharray="3 4"/>
+<path d="M-24.41 -75.13 L-49.14 -67.1" stroke="#38538a" stroke-width="2.7" fill="none" /><path d="M-54.85 -65.24 L-43.79 -63.58 L-47.43 -67.66 L-46.88 -73.09 Z" stroke="#38538a" stroke-width="1" fill="#38538a" />
+<ellipse cx="-24.41" cy="-75.13" rx="4.5" ry="4.5" stroke="#ffffff" stroke-width="1.5" fill="#076b68" />
+<path d="M-38.64 -81.22 L-89.19 -11.65" stroke="#526873" stroke-width="1.6" fill="none" stroke-dasharray="3 4"/>
+<path d="M-63.91 -46.44 L-79.19 -25.4" stroke="#38538a" stroke-width="2.7" fill="none" /><path d="M-82.72 -20.55 L-72.8 -25.7 L-78.14 -26.86 L-80.89 -31.58 Z" stroke="#38538a" stroke-width="1" fill="#38538a" />
+<ellipse cx="-63.91" cy="-46.44" rx="4.5" ry="4.5" stroke="#ffffff" stroke-width="1.5" fill="#076b68" />
+<path d="M-79 -43 L-79 43" stroke="#526873" stroke-width="1.6" fill="none" stroke-dasharray="3 4"/>
+<path d="M-79 0 L-79 26" stroke="#38538a" stroke-width="2.7" fill="none" /><path d="M-79 32 L-74 22 L-79 24.2 L-84 22 Z" stroke="#38538a" stroke-width="1" fill="#38538a" />
+<ellipse cx="-79" cy="0" rx="4.5" ry="4.5" stroke="#ffffff" stroke-width="1.5" fill="#076b68" />
+<path d="M-89.19 11.65 L-38.64 81.22" stroke="#526873" stroke-width="1.6" fill="none" stroke-dasharray="3 4"/>
+<path d="M-63.91 46.44 L-48.63 67.47" stroke="#38538a" stroke-width="2.7" fill="none" /><path d="M-45.1 72.32 L-46.94 61.29 L-49.69 66.01 L-55.03 67.17 Z" stroke="#38538a" stroke-width="1" fill="#38538a" />
+<ellipse cx="-63.91" cy="46.44" rx="4.5" ry="4.5" stroke="#ffffff" stroke-width="1.5" fill="#076b68" />
+<path d="M-65.31 61.85 L16.48 88.42" stroke="#526873" stroke-width="1.6" fill="none" stroke-dasharray="3 4"/>
+<path d="M-24.41 75.13 L0.32 83.17" stroke="#38538a" stroke-width="2.7" fill="none" /><path d="M6.02 85.02 L-1.94 77.18 L-1.4 82.61 L-5.03 86.69 Z" stroke="#38538a" stroke-width="1" fill="#38538a" />
+<ellipse cx="-24.41" cy="75.13" rx="4.5" ry="4.5" stroke="#ffffff" stroke-width="1.5" fill="#076b68" />
+<path d="M-16.48 88.42 L65.31 61.85" stroke="#526873" stroke-width="1.6" fill="none" stroke-dasharray="3 4"/>
+<path d="M24.41 75.13 L49.14 67.1" stroke="#38538a" stroke-width="2.7" fill="none" /><path d="M54.85 65.24 L43.79 63.58 L47.43 67.66 L46.88 73.09 Z" stroke="#38538a" stroke-width="1" fill="#38538a" />
+<ellipse cx="24.41" cy="75.13" rx="4.5" ry="4.5" stroke="#ffffff" stroke-width="1.5" fill="#076b68" />
+<path d="M38.64 81.22 L89.19 11.65" stroke="#526873" stroke-width="1.6" fill="none" stroke-dasharray="3 4"/>
+<path d="M63.91 46.44 L79.19 25.4" stroke="#38538a" stroke-width="2.7" fill="none" /><path d="M82.72 20.55 L72.8 25.7 L78.14 26.86 L80.89 31.58 Z" stroke="#38538a" stroke-width="1" fill="#38538a" />
+<ellipse cx="63.91" cy="46.44" rx="4.5" ry="4.5" stroke="#ffffff" stroke-width="1.5" fill="#076b68" />
+<text x="0" y="125" text-anchor="middle" fill="#193640" font-size="18" >one tangent vector at each point</text>
+</g>
+<g transform="translate(446 111)" >
+<ellipse cx="0" cy="-70" rx="97" ry="24" stroke="#076b68" stroke-width="2.4" fill="#d9efeb" />
+<path d="M-97 -70 L-97 70" stroke="#076b68" stroke-width="2.4" fill="none" />
+<path d="M97 -70 L97 70" stroke="#076b68" stroke-width="2.4" fill="none" />
+<path d="M-64 -51.97 L-64 88.03" stroke="#bed0d2" stroke-width="1.7" fill="none" />
+<path d="M-32 -47.34 L-32 92.66" stroke="#bed0d2" stroke-width="1.7" fill="none" />
+<path d="M0 -46 L0 94" stroke="#bed0d2" stroke-width="1.7" fill="none" />
+<path d="M32 -47.34 L32 92.66" stroke="#bed0d2" stroke-width="1.7" fill="none" />
+<path d="M64 -51.97 L64 88.03" stroke="#bed0d2" stroke-width="1.7" fill="none" />
+<path d="M-97 -28 a97 24 0 0 0 194 0" stroke="#38538a" stroke-width="3.7" fill="none" /><path d="M-97 -28 a97 24 0 0 1 194 0" stroke="#38538a" stroke-width="1.6" fill="none" stroke-dasharray="6 6"/>
+<path d="M-97 20 a97 24 0 0 0 194 0" stroke="#076b68" stroke-width="2.2" fill="none" /><path d="M-97 20 a97 24 0 0 1 194 0" stroke="#526873" stroke-width="1.6" fill="none" stroke-dasharray="6 6"/>
+<path d="M-97 70 a97 24 0 0 0 194 0" stroke="#076b68" stroke-width="2.2" fill="none" /><path d="M-97 70 a97 24 0 0 1 194 0" stroke="#526873" stroke-width="1.6" fill="none" stroke-dasharray="6 6"/>
+<path d="M64 -51.98 L64 88" stroke="#ab4727" stroke-width="2.7" fill="none" />
+<ellipse cx="64" cy="-10" rx="6" ry="6" stroke="#ffffff" stroke-width="1.5" fill="#ab4727" />
+<text x="118" y="-21" text-anchor="middle" fill="#38538a" font-size="18" >1</text>
+<text x="118" y="26" text-anchor="middle" fill="#193640" font-size="18" >0</text>
+<text x="0" y="127" text-anchor="middle" fill="#193640" font-size="18" >point and scalar speed</text>
+</g>
+</svg>

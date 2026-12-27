@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="522" height="211" viewBox="0 0 522 211">
+<path d="M 10,171 L 509,171" stroke="#192D36" stroke-width="2.1" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 48,171 L 48,24" stroke="#00645F" stroke-width="3.6" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 48,171 L 244,171" stroke="#00645F" stroke-width="4.5" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 30.36,10.77 L 240.832,168.624" stroke="#486069" stroke-width="1.95" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 244,171 L 234.424,168.768 L 239.176,162.432 Z" stroke="none" stroke-width="0" fill="#486069" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 135.58,82.81 L 136.68,90.51 L 128.98,91.61" stroke="#486069" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 228,159 A 20 20 0 0 0 224,171" stroke="#335790" stroke-width="2.2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 48,159 L 60,159 L 60,171" stroke="#00645F" stroke-width="1.9" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 361,171 L 361,122" stroke="#A24423" stroke-width="3.6" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 361,171 L 426.333,171" stroke="#A24423" stroke-width="4.5" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 355.12,117.59 L 423.165,168.624" stroke="#486069" stroke-width="1.95" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 426.333,171 L 416.757,168.768 L 421.509,162.432 Z" stroke="none" stroke-width="0" fill="#486069" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 392.393,138.67 L 393.493,146.37 L 385.793,147.47" stroke="#486069" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 410.333,159 A 20 20 0 0 0 406.333,171" stroke="#335790" stroke-width="2.2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 361,159 L 373,159 L 373,171" stroke="#A24423" stroke-width="1.9" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="146" y="198.21" fill="#00645F" font-family="Libertinus Serif" font-size="18" text-anchor="middle">12 m</text>
+<text x="394" y="198.21" fill="#A24423" font-family="Libertinus Serif" font-size="18" text-anchor="middle">4 m</text>
+<text x="28" y="100.555" fill="#00645F" font-family="Libertinus Serif" font-size="19" text-anchor="middle" font-style="italic">H</text>
+<text x="333" y="148.865" fill="#A24423" font-family="Libertinus Serif" font-size="17" text-anchor="middle">3 m</text>
+</svg>

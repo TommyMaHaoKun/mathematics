@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="496" height="183" viewBox="0 0 496 183">
+<path d="M 19,141 L 143,141 L 19,48 Z" stroke="#192D36" stroke-width="2.1" fill="#EDF5F3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 30,141 L 30,130 L 19,130" stroke="#00645F" stroke-width="1.9" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="81" y="163.865" fill="#192D36" font-family="Libertinus Serif" font-size="17" text-anchor="middle">4</text>
+<text x="7" y="100.365" fill="#192D36" font-family="Libertinus Serif" font-size="17" text-anchor="middle">3</text>
+<text x="90" y="88.71" fill="#A24423" font-family="Libertinus Serif" font-size="18" text-anchor="middle">5</text>
+<path d="M 171,141 L 295,141 L 171,89.333 Z" stroke="#192D36" stroke-width="2.1" fill="#FCEDE4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 182,141 L 182,130 L 171,130" stroke="#00645F" stroke-width="1.9" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="233" y="163.865" fill="#192D36" font-family="Libertinus Serif" font-size="17" text-anchor="middle">12</text>
+<text x="159" y="121.032" fill="#192D36" font-family="Libertinus Serif" font-size="17" text-anchor="middle">5</text>
+<text x="238.769" y="107.531" fill="#A24423" font-family="Libertinus Serif" font-size="18" text-anchor="middle">13</text>
+<path d="M 332,141 L 456,141 L 332,74.867 Z" stroke="#192D36" stroke-width="2.1" fill="#EAF0FB" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 343,141 L 343,130 L 332,130" stroke="#00645F" stroke-width="1.9" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="394" y="163.865" fill="#192D36" font-family="Libertinus Serif" font-size="17" text-anchor="middle">15</text>
+<text x="320" y="113.798" fill="#192D36" font-family="Libertinus Serif" font-size="17" text-anchor="middle">8</text>
+<text x="401.059" y="100.908" fill="#A24423" font-family="Libertinus Serif" font-size="18" text-anchor="middle">17</text>
+</svg>

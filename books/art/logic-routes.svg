@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 207 152" stroke-linecap="round" stroke-linejoin="round">
+<title>A one-way circuit from A to B to C and back to A.</title>
+<path d="M45 105L83.7913 50.3396" stroke="#00645F" fill="none" stroke-width="2.7"/>
+<path d="M89 43L77.9449 49.8692L86.1652 55.703Z" stroke="#00645F" fill="#00645F" stroke-width="1"/>
+<path d="M118 43L156.791 97.6604" stroke="#00645F" fill="none" stroke-width="2.7"/>
+<path d="M162 105L159.165 92.297L150.945 98.1308Z" stroke="#00645F" fill="#00645F" stroke-width="1"/>
+<path d="M151 124L64 124" stroke="#00645F" fill="none" stroke-width="2.7"/>
+<path d="M55 124L67 129.04L67 118.96Z" stroke="#00645F" fill="#00645F" stroke-width="1"/>
+<circle cx="32" cy="124" r="20" fill="#DBF0EC" stroke="#00645F" stroke-width="2"/>
+<text x="32" y="131.32" fill="#00645F" font-family="Libertinus Serif" font-size="24" text-anchor="middle">A</text>
+<circle cx="103.5" cy="24" r="20" fill="#DBF0EC" stroke="#00645F" stroke-width="2"/>
+<text x="103.5" y="31.32" fill="#00645F" font-family="Libertinus Serif" font-size="24" text-anchor="middle">B</text>
+<circle cx="175" cy="124" r="20" fill="#DBF0EC" stroke="#00645F" stroke-width="2"/>
+<text x="175" y="131.32" fill="#00645F" font-family="Libertinus Serif" font-size="24" text-anchor="middle">C</text>
+</svg>

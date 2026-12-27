@@ -1,0 +1,19 @@
+<svg viewBox="0 0 555 225" xmlns="http://www.w3.org/2000/svg" font-family="Arial, sans-serif" font-size="19" fill="#152e36">
+<defs><marker id="at" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto"><path d="M0,0L7,3.5L0,7L1.8,3.5Z" fill="#08655f"/></marker><marker id="ar" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto"><path d="M0,0L7,3.5L0,7L1.8,3.5Z" fill="#a04429"/></marker><marker id="am" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto"><path d="M0,0L7,3.5L0,7L1.8,3.5Z" fill="#607179"/></marker><marker id="ai" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto"><path d="M0,0L7,3.5L0,7L1.8,3.5Z" fill="#152e36"/></marker></defs>
+<line x1="59" y1="186" x2="514" y2="186" stroke="#607179" stroke-width="1.6" marker-end="url(#am)"></line>
+<line x1="59" y1="186" x2="59" y2="15" stroke="#607179" stroke-width="1.6" marker-end="url(#am)"></line>
+<text x="59" y="212" text-anchor="middle" font-size="19" fill="#152e36">0</text>
+<text x="202" y="212" text-anchor="middle" font-size="19" fill="#152e36">1</text>
+<text x="345" y="212" text-anchor="middle" font-size="19" fill="#152e36">2</text>
+<text x="488" y="212" text-anchor="middle" font-size="19" fill="#152e36">3</text>
+<text x="42" y="165" text-anchor="middle" font-size="19" fill="#152e36">1</text>
+<text x="42" y="113" text-anchor="middle" font-size="19" fill="#152e36">3</text>
+<text x="42" y="61" text-anchor="middle" font-size="19" fill="#152e36">5</text>
+<path d="M59,160L62.58,158.28L66.15,156.58L69.72,154.9L73.3,153.24L76.88,151.6L80.45,149.99L84.03,148.4L87.6,146.83L91.18,145.28L94.75,143.75L98.33,142.24L101.9,140.76L105.48,139.3L109.05,137.86L112.63,136.44L116.2,135.04L119.78,133.66L123.35,132.31L126.93,130.98L130.5,129.67L134.07,128.38L137.65,127.11L141.23,125.86L144.8,124.64L148.38,123.44L151.95,122.26L155.53,121.1L159.1,119.96L162.68,118.84L166.25,117.75L169.83,116.68L173.4,115.63L176.98,114.6L180.55,113.59L184.13,112.6L187.7,111.64L191.28,110.7L194.85,109.78L198.43,108.88L202,108L205.58,107.14L209.15,106.31L212.73,105.5L216.3,104.71L219.88,103.94L223.45,103.19L227.03,102.46L230.6,101.76L234.18,101.08L237.75,100.42L241.33,99.78L244.9,99.16L248.48,98.56L252.05,97.99L255.63,97.44L259.2,96.91L262.77,96.4L266.35,95.91L269.93,95.44L273.5,95L277.08,94.58L280.65,94.18L284.23,93.8L287.8,93.44L291.38,93.1L294.95,92.79L298.52,92.5L302.1,92.23L305.68,91.98L309.25,91.75L312.83,91.54L316.4,91.36L319.97,91.2L323.55,91.06L327.13,90.94L330.7,90.84L334.28,90.76L337.85,90.71L341.43,90.68L345,90.67L348.58,90.68L352.15,90.71L355.73,90.76L359.3,90.84L362.88,90.94L366.45,91.06L370.03,91.2L373.6,91.36L377.18,91.54L380.75,91.75L384.33,91.98L387.9,92.23L391.48,92.5L395.05,92.79L398.63,93.1L402.2,93.44L405.78,93.8L409.35,94.18L412.93,94.58L416.5,95L420.08,95.44L423.65,95.91L427.23,96.4L430.8,96.91L434.38,97.44L437.95,97.99L441.53,98.56L445.1,99.16L448.68,99.78L452.25,100.42L455.83,101.08L459.4,101.76L462.98,102.46L466.55,103.19L470.13,103.94L473.7,104.71L477.28,105.5L480.85,106.31L484.43,107.14L488,108" fill="none" stroke="#08655f" stroke-width="2.6"></path>
+<path d="M59,160L202,108L488,108" fill="none" stroke="#a04429" stroke-width="2.1"></path>
+<circle cx="59" cy="160" r="4" fill="#152e36"></circle>
+<circle cx="202" cy="108" r="4" fill="#152e36"></circle>
+<circle cx="488" cy="108" r="4" fill="#152e36"></circle>
+<text x="333" y="56" text-anchor="middle" font-size="19" fill="#08655f">Quadratic</text>
+<text x="354" y="141" text-anchor="middle" font-size="19" fill="#a04429">Piecewise linear</text>
+</svg>

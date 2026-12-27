@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 580 218" font-family="Arial, sans-serif" stroke-linejoin="round" stroke-linecap="round">
+<circle cx="120" cy="106" r="95" fill="#dcefeb" stroke="#172f38" stroke-width="2"/>
+<path d="M120,106 L25,106 A95,95 0 0 0 120,201 Z" stroke="none" stroke-width="0" fill="#f8e5d7"/>
+<path d="M120,106 L120,201 A95,95 0 0 0 215,106 Z" stroke="none" stroke-width="0" fill="#f1f5f5"/>
+<circle cx="120" cy="106" r="95" fill="none" stroke="#172f38" stroke-width="2"/>
+<line x1="25" y1="106" x2="215" y2="106" stroke="#172f38" stroke-width="2"/>
+<line x1="120" y1="11" x2="120" y2="201" stroke="#172f38" stroke-width="2"/>
+<text x="81" y="72" font-size="18" fill="#07645f" text-anchor="middle" font-weight="bold">Moon</text>
+<text x="159" y="72" font-size="18" fill="#07645f" text-anchor="middle" font-weight="bold">Moon</text>
+<text x="81" y="152" font-size="18" fill="#a04429" text-anchor="middle" font-weight="bold">Star</text>
+<text x="159" y="152" font-size="18" fill="#172f38" text-anchor="middle" font-weight="bold">Bell</text>
+<line x1="120" y1="106" x2="186" y2="90" stroke="#172f38" stroke-width="4"/>
+<path d="M198,87L181,84L184,98L198,87" stroke="#172f38" stroke-width="1" fill="#172f38"/>
+<circle cx="120" cy="106" r="6" fill="#ffffff" stroke="#172f38" stroke-width="3"/>
+<text x="281" y="27" font-size="19" fill="#4d636c" text-anchor="start">Equal pieces</text>
+<rect x="281" y="46" width="67" height="54" fill="#dcefeb" stroke="#07645f" stroke-width="1.5" rx="0"/>
+<text x="314.5" y="80" font-size="21" fill="#07645f" text-anchor="middle">M</text>
+<text x="314.5" y="129" font-size="19" fill="#172f38" text-anchor="middle">1/4</text>
+<rect x="350" y="46" width="67" height="54" fill="#dcefeb" stroke="#07645f" stroke-width="1.5" rx="0"/>
+<text x="383.5" y="80" font-size="21" fill="#07645f" text-anchor="middle">M</text>
+<text x="383.5" y="129" font-size="19" fill="#172f38" text-anchor="middle">1/4</text>
+<rect x="419" y="46" width="67" height="54" fill="#f8e5d7" stroke="#a04429" stroke-width="1.5" rx="0"/>
+<text x="452.5" y="80" font-size="21" fill="#a04429" text-anchor="middle">S</text>
+<text x="452.5" y="129" font-size="19" fill="#172f38" text-anchor="middle">1/4</text>
+<rect x="488" y="46" width="67" height="54" fill="#f1f5f5" stroke="#4d636c" stroke-width="1.5" rx="0"/>
+<text x="521.5" y="80" font-size="21" fill="#172f38" text-anchor="middle">B</text>
+<text x="521.5" y="129" font-size="19" fill="#172f38" text-anchor="middle">1/4</text>
+<path d="M282,145L282,154L417,154L417,145" stroke="#07645f" stroke-width="2" fill="none"/>
+<text x="349" y="183" font-size="19" fill="#07645f" text-anchor="middle" font-weight="bold">Moon   1/2</text>
+</svg>

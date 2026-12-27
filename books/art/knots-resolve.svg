@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 309" font-family="Arial, sans-serif" font-size="20" stroke-linecap="round" stroke-linejoin="round">
+<text x="98" y="25" text-anchor="middle" fill="#193640" font-size="20" >crossing</text>
+<text x="300" y="25" text-anchor="middle" fill="#193640" font-size="20" >A choice</text>
+<text x="501" y="25" text-anchor="middle" fill="#193640" font-size="20" >B choice</text>
+<path d="M28 41 L572 41" stroke="#bed0d2" stroke-width="1.6" fill="none" />
+<path d="M28 174 L572 174" stroke="#bed0d2" stroke-width="1.4" fill="none" stroke-dasharray="6 6"/>
+<g transform="translate(0 109)" >
+<g transform="translate(98 0)" >
+<path d="M46 -46 L-46 46" stroke="#076b68" stroke-width="5.1" fill="none" />
+<path d="M-46 -46 L46 46" stroke="#ffffff" stroke-width="15.1" fill="none" />
+<path d="M-46 -46 L46 46" stroke="#076b68" stroke-width="5.1" fill="none" />
+<path d="M17.68 17.68 L18.8 16.48 L19.83 15.22 L20.79 13.89 L21.65 12.5 L22.42 11.06 L23.1 9.57 L23.67 8.04 L24.15 6.47 L24.52 4.88 L24.79 3.26 L24.95 1.64 L25 0 L24.95 -1.64 L24.79 -3.26 L24.52 -4.88 L24.15 -6.47 L23.67 -8.04 L23.1 -9.57 L22.42 -11.06 L21.65 -12.5 L20.79 -13.89 L19.83 -15.22 L18.8 -16.48 L17.68 -17.68" stroke="#ab4727" stroke-width="2.6" fill="none" /><path d="M17.68 -17.68 L21.92 -6.36 L23.74 -11.61 L28.99 -13.44 Z" stroke="#ab4727" stroke-width="1" fill="#ab4727" />
+</g>
+<g transform="translate(300 0)" >
+<path d="M-46 -46 L-46 46" stroke="#076b68" stroke-width="5.1" fill="none" />
+<path d="M46 -46 L46 46" stroke="#076b68" stroke-width="5.1" fill="none" />
+</g>
+<g transform="translate(501 0)" >
+<path d="M-46 -46 C-46 4.6 46 4.6 46 -46" stroke="#076b68" stroke-width="5.1" fill="none" />
+<path d="M-46 46 C-46 -4.6 46 -4.6 46 46" stroke="#076b68" stroke-width="5.1" fill="none" />
+</g>
+</g>
+<g transform="translate(0 237)" >
+<g transform="translate(98 0)" >
+<path d="M-46 -46 L46 46" stroke="#076b68" stroke-width="5.1" fill="none" />
+<path d="M46 -46 L-46 46" stroke="#ffffff" stroke-width="15.1" fill="none" />
+<path d="M46 -46 L-46 46" stroke="#076b68" stroke-width="5.1" fill="none" />
+<path d="M-17.68 17.68 L-16.48 18.8 L-15.22 19.83 L-13.89 20.79 L-12.5 21.65 L-11.06 22.42 L-9.57 23.1 L-8.04 23.67 L-6.47 24.15 L-4.88 24.52 L-3.26 24.79 L-1.64 24.95 L0 25 L1.64 24.95 L3.26 24.79 L4.88 24.52 L6.47 24.15 L8.04 23.67 L9.57 23.1 L11.06 22.42 L12.5 21.65 L13.89 20.79 L15.22 19.83 L16.48 18.8 L17.68 17.68" stroke="#ab4727" stroke-width="2.6" fill="none" /><path d="M17.68 17.68 L6.36 21.92 L11.61 23.74 L13.44 28.99 Z" stroke="#ab4727" stroke-width="1" fill="#ab4727" />
+</g>
+<g transform="translate(300 0)" >
+<path d="M-46 -46 C-46 4.6 46 4.6 46 -46" stroke="#076b68" stroke-width="5.1" fill="none" />
+<path d="M-46 46 C-46 -4.6 46 -4.6 46 46" stroke="#076b68" stroke-width="5.1" fill="none" />
+</g>
+<g transform="translate(501 0)" >
+<path d="M-46 -46 L-46 46" stroke="#076b68" stroke-width="5.1" fill="none" />
+<path d="M46 -46 L46 46" stroke="#076b68" stroke-width="5.1" fill="none" />
+</g>
+</g>
+</svg>

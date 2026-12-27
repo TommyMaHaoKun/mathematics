@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 182" stroke-linecap="round" stroke-linejoin="round">
+<title>A and B, A and C, and B and C feed two successive OR gates to make a majority switch.</title>
+<text x="15" y="24" fill="#1A3540" font-family="Libertinus Serif" font-size="20" text-anchor="middle">A</text>
+<path d="M31 18L68 18" stroke="#1A3540" fill="none" stroke-width="2"/>
+<path d="M74 18L65 14.22L65 21.78Z" stroke="#1A3540" fill="#1A3540" stroke-width="1"/>
+<text x="15" y="46" fill="#1A3540" font-family="Libertinus Serif" font-size="20" text-anchor="middle">B</text>
+<path d="M31 40L68 40" stroke="#1A3540" fill="none" stroke-width="2"/>
+<path d="M74 40L65 36.22L65 43.78Z" stroke="#1A3540" fill="#1A3540" stroke-width="1"/>
+<rect x="77" y="8" width="84" height="42" rx="6" stroke="#00645F" fill="#DBF0EC" stroke-width="2"/>
+<text x="119" y="36" fill="#00645F" font-family="Libertinus Serif" font-size="21" text-anchor="middle">AND</text>
+<text x="15" y="86" fill="#1A3540" font-family="Libertinus Serif" font-size="20" text-anchor="middle">A</text>
+<path d="M31 80L68 80" stroke="#1A3540" fill="none" stroke-width="2"/>
+<path d="M74 80L65 76.22L65 83.78Z" stroke="#1A3540" fill="#1A3540" stroke-width="1"/>
+<text x="15" y="108" fill="#1A3540" font-family="Libertinus Serif" font-size="20" text-anchor="middle">C</text>
+<path d="M31 102L68 102" stroke="#1A3540" fill="none" stroke-width="2"/>
+<path d="M74 102L65 98.22L65 105.78Z" stroke="#1A3540" fill="#1A3540" stroke-width="1"/>
+<rect x="77" y="70" width="84" height="42" rx="6" stroke="#00645F" fill="#DBF0EC" stroke-width="2"/>
+<text x="119" y="98" fill="#00645F" font-family="Libertinus Serif" font-size="21" text-anchor="middle">AND</text>
+<text x="15" y="148" fill="#1A3540" font-family="Libertinus Serif" font-size="20" text-anchor="middle">B</text>
+<path d="M31 142L68 142" stroke="#1A3540" fill="none" stroke-width="2"/>
+<path d="M74 142L65 138.22L65 145.78Z" stroke="#1A3540" fill="#1A3540" stroke-width="1"/>
+<text x="15" y="170" fill="#1A3540" font-family="Libertinus Serif" font-size="20" text-anchor="middle">C</text>
+<path d="M31 164L68 164" stroke="#1A3540" fill="none" stroke-width="2"/>
+<path d="M74 164L65 160.22L65 167.78Z" stroke="#1A3540" fill="#1A3540" stroke-width="1"/>
+<rect x="77" y="132" width="84" height="42" rx="6" stroke="#00645F" fill="#DBF0EC" stroke-width="2"/>
+<text x="119" y="160" fill="#00645F" font-family="Libertinus Serif" font-size="21" text-anchor="middle">AND</text>
+<path d="M161 29H209V49" stroke="#1A3540" fill="none" stroke-width="2"/>
+<path d="M209 49L248 49" stroke="#1A3540" fill="none" stroke-width="2"/>
+<path d="M255 49L245 44.8L245 53.2Z" stroke="#1A3540" fill="#1A3540" stroke-width="1"/>
+<path d="M161 91H209V71" stroke="#1A3540" fill="none" stroke-width="2"/>
+<path d="M209 71L248 71" stroke="#1A3540" fill="none" stroke-width="2"/>
+<path d="M255 71L245 66.8L245 75.2Z" stroke="#1A3540" fill="#1A3540" stroke-width="1"/>
+<rect x="256" y="39" width="72" height="42" rx="7" stroke="#3269A3" fill="#FFFFFF" stroke-width="2"/>
+<text x="292" y="67" fill="#3269A3" font-family="Libertinus Serif" font-size="21" text-anchor="middle">OR</text>
+<path d="M328 60H363V95" stroke="#1A3540" fill="none" stroke-width="2"/>
+<path d="M363 95L398 95" stroke="#1A3540" fill="none" stroke-width="2"/>
+<path d="M405 95L395 90.8L395 99.2Z" stroke="#1A3540" fill="#1A3540" stroke-width="1"/>
+<path d="M161 153H363V117" stroke="#1A3540" fill="none" stroke-width="2"/>
+<path d="M363 117L398 117" stroke="#1A3540" fill="none" stroke-width="2"/>
+<path d="M405 117L395 112.8L395 121.2Z" stroke="#1A3540" fill="#1A3540" stroke-width="1"/>
+<rect x="406" y="85" width="72" height="42" rx="7" stroke="#3269A3" fill="#FFFFFF" stroke-width="2"/>
+<text x="442" y="113" fill="#3269A3" font-family="Libertinus Serif" font-size="21" text-anchor="middle">OR</text>
+<path d="M478 106L510 106" stroke="#A6401D" fill="none" stroke-width="2"/>
+<path d="M517 106L507 101.8L507 110.2Z" stroke="#A6401D" fill="#A6401D" stroke-width="1"/>
+<text x="558" y="113" fill="#A6401D" font-family="Libertinus Serif" font-size="23" text-anchor="middle">Light</text>
+</svg>

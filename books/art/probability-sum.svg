@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 578 286" font-family="Arial, sans-serif" stroke-linejoin="round" stroke-linecap="round">
+<text x="194" y="23" font-size="19" fill="#4d636c" text-anchor="middle">Second spin</text>
+<text x="5" y="70" font-size="18" fill="#4d636c" text-anchor="start">First</text>
+<text x="109" y="58" font-size="19" fill="#07645f" text-anchor="middle" font-weight="bold">1</text>
+<text x="48" y="99" font-size="19" fill="#07645f" text-anchor="middle" font-weight="bold">1</text>
+<rect x="84" y="71" width="50" height="46" fill="#f8e5d7" stroke="none" stroke-width="1" rx="4"/>
+<text x="109" y="102" font-size="21" fill="#a04429" text-anchor="middle">2</text>
+<rect x="84" y="120" width="50" height="46" fill="#f1f5f5" stroke="none" stroke-width="1" rx="4"/>
+<text x="109" y="151" font-size="21" fill="#172f38" text-anchor="middle">3</text>
+<rect x="84" y="169" width="50" height="46" fill="#f1f5f5" stroke="none" stroke-width="1" rx="4"/>
+<text x="109" y="200" font-size="21" fill="#172f38" text-anchor="middle">4</text>
+<rect x="84" y="218" width="50" height="46" fill="#07645f" stroke="none" stroke-width="1" rx="4"/>
+<text x="109" y="249" font-size="21" fill="#ffffff" text-anchor="middle">5</text>
+<text x="162" y="58" font-size="19" fill="#07645f" text-anchor="middle" font-weight="bold">2</text>
+<text x="48" y="148" font-size="19" fill="#07645f" text-anchor="middle" font-weight="bold">2</text>
+<rect x="137" y="71" width="50" height="46" fill="#f1f5f5" stroke="none" stroke-width="1" rx="4"/>
+<text x="162" y="102" font-size="21" fill="#172f38" text-anchor="middle">3</text>
+<rect x="137" y="120" width="50" height="46" fill="#f1f5f5" stroke="none" stroke-width="1" rx="4"/>
+<text x="162" y="151" font-size="21" fill="#172f38" text-anchor="middle">4</text>
+<rect x="137" y="169" width="50" height="46" fill="#07645f" stroke="none" stroke-width="1" rx="4"/>
+<text x="162" y="200" font-size="21" fill="#ffffff" text-anchor="middle">5</text>
+<rect x="137" y="218" width="50" height="46" fill="#f1f5f5" stroke="none" stroke-width="1" rx="4"/>
+<text x="162" y="249" font-size="21" fill="#172f38" text-anchor="middle">6</text>
+<text x="215" y="58" font-size="19" fill="#07645f" text-anchor="middle" font-weight="bold">3</text>
+<text x="48" y="197" font-size="19" fill="#07645f" text-anchor="middle" font-weight="bold">3</text>
+<rect x="190" y="71" width="50" height="46" fill="#f1f5f5" stroke="none" stroke-width="1" rx="4"/>
+<text x="215" y="102" font-size="21" fill="#172f38" text-anchor="middle">4</text>
+<rect x="190" y="120" width="50" height="46" fill="#07645f" stroke="none" stroke-width="1" rx="4"/>
+<text x="215" y="151" font-size="21" fill="#ffffff" text-anchor="middle">5</text>
+<rect x="190" y="169" width="50" height="46" fill="#f1f5f5" stroke="none" stroke-width="1" rx="4"/>
+<text x="215" y="200" font-size="21" fill="#172f38" text-anchor="middle">6</text>
+<rect x="190" y="218" width="50" height="46" fill="#f1f5f5" stroke="none" stroke-width="1" rx="4"/>
+<text x="215" y="249" font-size="21" fill="#172f38" text-anchor="middle">7</text>
+<text x="268" y="58" font-size="19" fill="#07645f" text-anchor="middle" font-weight="bold">4</text>
+<text x="48" y="246" font-size="19" fill="#07645f" text-anchor="middle" font-weight="bold">4</text>
+<rect x="243" y="71" width="50" height="46" fill="#07645f" stroke="none" stroke-width="1" rx="4"/>
+<text x="268" y="102" font-size="21" fill="#ffffff" text-anchor="middle">5</text>
+<rect x="243" y="120" width="50" height="46" fill="#f1f5f5" stroke="none" stroke-width="1" rx="4"/>
+<text x="268" y="151" font-size="21" fill="#172f38" text-anchor="middle">6</text>
+<rect x="243" y="169" width="50" height="46" fill="#f1f5f5" stroke="none" stroke-width="1" rx="4"/>
+<text x="268" y="200" font-size="21" fill="#172f38" text-anchor="middle">7</text>
+<rect x="243" y="218" width="50" height="46" fill="#f1f5f5" stroke="none" stroke-width="1" rx="4"/>
+<text x="268" y="249" font-size="21" fill="#172f38" text-anchor="middle">8</text>
+<text x="415" y="55" font-size="19" fill="#4d636c" text-anchor="middle">Ways to make 5</text>
+<text x="415" y="99" font-size="20" fill="#07645f" text-anchor="middle">(1, 4)</text>
+<text x="415" y="148" font-size="20" fill="#07645f" text-anchor="middle">(2, 3)</text>
+<text x="415" y="197" font-size="20" fill="#07645f" text-anchor="middle">(3, 2)</text>
+<text x="415" y="246" font-size="20" fill="#07645f" text-anchor="middle">(4, 1)</text>
+<text x="192" y="281" font-size="19" fill="#4d636c" text-anchor="middle">Totals</text>
+</svg>

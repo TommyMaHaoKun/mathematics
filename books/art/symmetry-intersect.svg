@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 365 341" fill="none" stroke-linejoin="round" stroke-linecap="round" font-family="sans-serif">
+<line x1="75" y1="279" x2="75" y2="63" stroke="#aac6c5" stroke-width="1.5"/>
+
+<line x1="129" y1="279" x2="129" y2="63" stroke="#aac6c5" stroke-width="1.5"/>
+
+<line x1="183" y1="279" x2="183" y2="63" stroke="#aac6c5" stroke-width="1.5"/>
+
+<line x1="237" y1="279" x2="237" y2="63" stroke="#aac6c5" stroke-width="1.5"/>
+
+<line x1="291" y1="279" x2="291" y2="63" stroke="#aac6c5" stroke-width="1.5"/>
+
+<line x1="75" y1="279" x2="291" y2="279" stroke="#aac6c5" stroke-width="1.5"/>
+
+<line x1="75" y1="225" x2="291" y2="225" stroke="#aac6c5" stroke-width="1.5"/>
+
+<line x1="75" y1="171" x2="291" y2="171" stroke="#aac6c5" stroke-width="1.5"/>
+
+<line x1="75" y1="117" x2="291" y2="117" stroke="#aac6c5" stroke-width="1.5"/>
+
+<line x1="75" y1="63" x2="291" y2="63" stroke="#aac6c5" stroke-width="1.5"/>
+
+<line x1="50.7" y1="171" x2="320.7" y2="171" stroke="#0b6763" stroke-width="3"/>
+<line x1="56.1" y1="297.9" x2="309.9" y2="44.1" stroke="#0b6763" stroke-width="3"/>
+<text x="313" y="154" text-anchor="middle" font-size="18" font-weight="700" fill="#0b6763">First</text>
+<text x="302" y="33" text-anchor="middle" font-size="18" font-weight="700" fill="#0b6763">Second</text>
+<text x="165" y="161" text-anchor="middle" font-size="17" font-weight="700" fill="#18363b">O</text>
+<line x1="291" y1="117" x2="291" y2="217.44" stroke="#a94527" stroke-width="2.7" stroke-dasharray="5 4"/>
+<polygon points="291,217.44 285.1418730374051,206.967065908251 296.8581269625949,206.967065908251" fill="#a94527" stroke="#a94527" stroke-width="1"/>
+<line x1="291" y1="225" x2="134.4" y2="68.4" stroke="#a94527" stroke-width="2.7" stroke-dasharray="5 4"/>
+<polygon points="134.4,68.4 145.9478040154981,71.66316141489291 137.6631614148929,79.94780401549811" fill="#a94527" stroke="#a94527" stroke-width="1"/>
+<circle cx="291" cy="117" r="6.5" fill="#18363b" stroke="none" stroke-width="2"/>
+<text x="294" y="100" text-anchor="middle" font-size="18" font-weight="700" fill="#18363b">(2, 1)</text>
+<circle cx="291" cy="225" r="6.5" fill="#a94527" stroke="none" stroke-width="2"/>
+<text x="292" y="253" text-anchor="middle" font-size="18" font-weight="700" fill="#18363b">(2, −1)</text>
+<circle cx="129" cy="63" r="6.5" fill="#a94527" stroke="none" stroke-width="2"/>
+<text x="125" y="45" text-anchor="middle" font-size="18" font-weight="700" fill="#18363b">(−1, 2)</text>
+</svg>

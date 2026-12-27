@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 233" stroke-linecap="round" stroke-linejoin="round">
+<title>Three points on the unit circle. One lies on the positive real axis, omega at 120 degrees and omega squared at 240 degrees.</title>
+<path d="M169 114L419.42 114" stroke="#476270" fill="none" stroke-width="1.6"/>
+<path d="M424.42 114L416.42 110.64L416.42 117.36Z" stroke="#476270" fill="#476270" stroke-width="1"/>
+<path d="M298 219.78L298 12.36" stroke="#476270" fill="none" stroke-width="1.6"/>
+<path d="M298 7.36L294.64 15.36L301.36 15.36Z" stroke="#476270" fill="#476270" stroke-width="1"/>
+<circle cx="298" cy="114" r="86" fill="none" stroke="#A7C7C5" stroke-width="2.4"/>
+<circle cx="384" cy="114" r="6" fill="#A6401D" stroke="#FFFFFF" stroke-width="1.5"/>
+<circle cx="255" cy="39.5218" r="6" fill="#A6401D" stroke="#FFFFFF" stroke-width="1.5"/>
+<circle cx="255" cy="188.478" r="6" fill="#A6401D" stroke="#FFFFFF" stroke-width="1.5"/>
+<text x="395" y="103" fill="#1A3540" font-family="Libertinus Serif" font-size="24" text-anchor="middle">1</text>
+<text x="236" y="42" fill="#1A3540" font-family="Libertinus Serif" font-size="25" text-anchor="end" font-style="italic">ω</text>
+<text x="236" y="196" fill="#1A3540" font-family="Libertinus Serif" font-size="25" text-anchor="end" font-style="italic">ω²</text>
+<text x="283" y="138" fill="#476270" font-family="Libertinus Serif" font-size="20" text-anchor="middle">0</text>
+<text x="437" y="120" fill="#476270" font-family="Libertinus Serif" font-size="21" text-anchor="start">Re</text>
+<text x="314" y="19" fill="#476270" font-family="Libertinus Serif" font-size="21" text-anchor="start">Im</text>
+</svg>

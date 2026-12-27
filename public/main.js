@@ -45,6 +45,7 @@ const label=(k,type='read',cl='')=>link(route(type,k),esc(entry(k)),cl)
 const flow=(a,mode='read')=>a.map(k=>label(k,mode)).join('')
 let searchList=[]
 async function boot(){
+ loadBookDetails()
  const dataset=await load('atlas')
  groups=dataset.groups;items=dataset.items
  data=new Map(items.map(i=>[i.id,i]))
@@ -84,6 +85,39 @@ function header(){
  $('.recent').classList.toggle('current',view==='recent')
  const theme=view==='network'?'#101d24':view==='read'?'#f7f8fb':'#f8f6f0'
  $('meta[name=theme-color]').content=theme
+}
+const downIcon='<svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M4 16v4h16v-4"/></svg>'
+let textbooks={}
+async function loadBookDetails(){
+ try{
+  const response=await fetch('/textbooks/index.json')
+  if(!response.ok)return
+  const entries=Object.entries(await response.json())
+  textbooks=Object.fromEntries(entries.filter(([,b])=>
+   Array.isArray(b?.ages)&&b.ages.length===2&&b.ages.every(Number.isInteger)&&
+   Number.isInteger(b.pages)&&Number.isInteger(b.lessons)))
+ }catch{return}
+ for(const a of all('.volume-link')){
+  const id=a.download.slice(0,-4),b=textbooks[id]
+  if(!b)continue
+  a.title=bookTitle(id,b)
+  a.setAttribute('aria-label',a.title)
+  if(a.matches('.details,.named'))$('span',a).insertAdjacentHTML('beforeend',bookSize(b))
+ }
+}
+const ageBand=b=>'Ages '+b.ages.join('–')
+const bookFacts=b=>[ageBand(b),b.lessons+' lessons',b.pages+' pages'].join(' · ')
+const bookSize=b=>'<small>'+ageBand(b)+' · '+b.pages+' pages</small>'
+const bookTitle=(id,b)=>'Download '+entry(id)+' textbook (PDF)'+(b?', '+bookFacts(b):'')
+function downloadBook(k,style='inline'){
+ const id=family(k),b=textbooks[id]
+ if(!subjects.has(id))return ''
+ const name=entry(id)
+ const short=id===k&&style!=='named'
+ const text=(short?'Textbook':esc(name)+' textbook')+' PDF'
+ const info=b&&(style==='details'||style==='named')?bookSize(b):''
+ const title=bookTitle(id,b)
+ return '<a class="volume-link '+style+'" href="/textbooks/'+id+'.pdf" download="'+id+'.pdf" aria-label="'+esc(title)+'" title="'+esc(title)+'">'+downIcon+'<span>'+text+info+'</span></a>'
 }
 function footer(){
  return '<footer>'+link('/index','All topics')+link('/research','Research fields')+link('/credits','Sources')+'</footer>'
@@ -157,7 +191,7 @@ window.addEventListener('popstate',e=>{
 document.addEventListener('click',ev=>{
  if(ev.defaultPrevented||ev.button!==0||ev.ctrlKey||ev.metaKey||ev.shiftKey||ev.altKey)return
  const a=ev.target.closest('a')
- if(a&&a.origin===location.origin&&!a.target&&!a.hash){
+ if(a&&a.origin===location.origin&&!a.target&&!a.hash&&!a.hasAttribute('download')){
   ev.preventDefault()
   const subject=a.classList.contains('subject')
   go(a.pathname+a.search,a.classList.contains('twig')&&view==='tree')
@@ -170,7 +204,7 @@ document.addEventListener('click',ev=>{
 })
 function cards(k){
  const x=get(k),title=esc(x.name)
- return '<article class="feature">'+link('/read/'+k,glyph(k)+'<h1>'+title+'</h1>','hero-link')+'<p class="summary" data-desc="'+k+'">'+esc(x.desc||'')+'</p><div class="feature-links">'+link('/read/'+k,'Read article '+arrow(),'read-link')+'</div></article>'
+ return '<article class="feature">'+link('/read/'+k,glyph(k)+'<h1>'+title+'</h1>','hero-link')+'<p class="summary" data-desc="'+k+'">'+esc(x.desc||'')+'</p><div class="feature-links">'+link('/read/'+k,'Read article '+arrow(),'read-link')+downloadBook(k)+'</div></article>'
 }
 async function describe(x){
  if(x.desc)return
@@ -244,7 +278,7 @@ function directory(x,mode,keys=get(family(x.id)).children){
  const title=network?'Connections':x.parent?label(x.parent,mode):'Topics'
  const filter=keys.length>12?'<input class="filter" type="search" aria-label="Filter topics" placeholder="Filter topics" autocomplete="off">':''
  const links=keys.map(k=>k===x.id?'<span class="topic-link" aria-current="page">'+esc(x.name)+'</span>':label(k,mode,'topic-link')).join('')
- return '<aside class="directory"><h2>'+title+'</h2>'+filter+'<div class="topic-list">'+links+'</div><p class="nomatch" hidden>No matching topics.</p></aside>'
+ return '<aside class="directory">'+(mode==='read'?downloadBook(x.id,'details'):'')+'<h2>'+title+'</h2>'+filter+'<div class="topic-list">'+links+'</div><p class="nomatch" hidden>No matching topics.</p></aside>'
 }
 function connectDirectory(){
  const dir=$('.directory'),list=$('.topic-list',dir),filter=$('.filter',dir)
@@ -264,7 +298,18 @@ function connectDirectory(){
  }
  const current=$('[aria-current]',list)
  if(history.state?.listTop!=null)list.scrollTop=history.state.listTop
- else if(current)list.scrollTop=current.offsetTop-list.clientHeight/3
+ else if(current){
+  const alignRow=()=>{
+   if(!current.isConnected||current.hidden)return
+   const top=current.offsetTop-list.clientHeight/3
+   let first=current
+   while(first.previousElementSibling?.offsetTop>=top)first=first.previousElementSibling
+   list.scrollTop=first.offsetTop
+  }
+  alignRow()
+  const initial=list.scrollTop
+  document.fonts.ready.then(()=>{if(list.scrollTop===initial&&!filter?.value)alignRow()})
+ }
 }
 function pathColumn(words,keys,side){
  const more=keys.length>8?link('/topics/'+focusId+'?show='+side,'View all '+arrow(),'more-step'):''
@@ -307,7 +352,7 @@ function showNetwork(x){
  const up=x.parent?label(x.parent,'network','parent'):link('/tree/'+x.id,esc(groups[where(x.id)][0]),'parent')
  const list=model.neighbors[model.index.get(x.id)].map(i=>items[i].id).filter(k=>k!==x.parent)
  const ordered=uniq([...x.children,...x.pre,...x.after,...x.rel,...list]).filter(k=>k!==x.parent&&k!==x.id)
- $('.inspector').innerHTML='<div class="selection'+(x.name.length>29?' long-title':'')+'">'+up+'<h1>'+esc(x.name)+'</h1>'+link('/read/'+x.id,'Read article '+arrow(),'read-link')+'</div>'+(ordered.length?directory(x,'network',ordered):'')
+ $('.inspector').innerHTML='<div class="selection'+(x.name.length>29?' long-title':'')+'">'+up+'<h1>'+esc(x.name)+'</h1><div class="selection-links">'+link('/read/'+x.id,'Read article '+arrow(),'read-link')+downloadBook(x.id)+'</div></div>'+(ordered.length?directory(x,'network',ordered):'')
  if(ordered.length)connectDirectory()
  graph.select(x.id,first,history.state?.camera)
 }
@@ -533,7 +578,8 @@ function showRecord(x){
  const authors=x.system&&x.system!==sourceName(x)?'<p class="systems">'+esc(x.system)+'</p>':''
  const paperList=x.papers?.length?'<section class="sources"><h2>Manuscripts</h2>'+x.papers.map(([title,url,formal])=>out(url,title+(formal?' · Lean':''))).join('')+'</section>':''
  const related=uniq([x.link,x.topic]).filter(k=>get(k))
- const reading=related.length?sectionList('Related reading',related):''
+ const books=uniq(related.map(family)).map(id=>downloadBook(id,'named')).join('')
+ const reading=related.length?sectionList('Related reading',related)+books:''
  const extra=x.pc&&x.kind!=='Reading list'?out(x.pc,'Post-Cutoff · record and sources'):''
  const refs='<div class="sources"><h2>References</h2>'+x.refs.map(([name,url])=>out(url,name)).join('')+extra+'</div>'
  const credit=x.pc?'<div class="credit">'+out('https://postcutoff.com/','Post-Cutoff')+out('https://creativecommons.org/licenses/by/4.0/','Adapted record · CC BY 4.0')+'</div>':''
@@ -576,6 +622,9 @@ async function research(code,token){
   const nearby=items.filter(x=>x.code===code.slice(0,2)&&x.type==='branch').map(a=>a.id)
   if(ranked.length)connections=sectionList('Related reading',ranked)
   else if(nearby.length)connections=sectionList('In this field',nearby)
+  const courses=uniq(ranked.map(family)).filter(id=>nearby.includes(id))
+  const matching=courses.length?courses:nearby.length===1?nearby:[]
+  connections+=matching.slice(0,2).map(id=>downloadBook(id,'named')).join('')
   connections+='<div class="sources">'+out('https://zbmath.org/?q='+encodeURIComponent('cc:'+code.replace(/-XX|xx/g,'*')),'Find publications in zbMATH')+'</div>'
  }
  shell(headline(name,up,code?'<span>'+esc(code)+'</span>':link('/index','All topics '+arrow(),'backlink'))+'<div class="list">'+terms.map(fieldlink).join('')+'</div>'+connections+foot,'paper research')

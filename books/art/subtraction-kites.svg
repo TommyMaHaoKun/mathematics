@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 318">
+  <defs>
+    <g id="kite" stroke="#173948" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M0 80Q19 95 7 105Q-13 125 15 129" fill="none"/>
+      <path d="M9 97l-11 -7v13l11 -5l10 6l1 -12Z" fill="#ffcc61"/>
+      <path d="M7 123l-10 -8l-3 11l13 -2l8 7l4 -12Z" fill="#df7d51"/>
+      <path d="M0 0L37 30L0 86L-37 30Z" fill="#fff0d8"/>
+      <path d="M0 0L37 30H0L0 86L-37 30H0Z" fill="currentColor"/>
+      <path d="M0 0V86M-37 30H37" fill="none"/>
+    </g>
+    <g id="peg">
+      <path d="M0 9v-9" stroke="#30474a" stroke-width="3"/>
+      <circle r="6" fill="#98784a" stroke="#634422" stroke-width="3"/>
+    </g>
+  </defs>
+  <rect x="3" y="3" width="754" height="312" rx="18" fill="#e4eee8"/>
+  <path d="M9 164H747" stroke="#b6d1c1" stroke-width="4" stroke-dasharray="6 9"/>
+  <path d="M476 11V306" stroke="white" stroke-width="7"/>
+  <use href="#kite" transform="translate(86 26) rotate(-10) scale(1.02)" color="#b84c25"/>
+  <use href="#kite" transform="translate(228 21) rotate(5) scale(1.03)" color="#15797d"/>
+  <use href="#kite" transform="translate(373 26) rotate(-13) scale(.98)" color="#9673a5"/>
+  <use href="#kite" transform="translate(147 178) rotate(8)" color="#427ea4"/>
+  <use href="#kite" transform="translate(300 181) rotate(-7)" color="#d59b23"/>
+  <use href="#peg" transform="translate(86 17)"/>
+  <use href="#peg" transform="translate(228 12)"/>
+  <use href="#peg" transform="translate(373 17)"/>
+  <use href="#peg" transform="translate(147 169)"/>
+  <use href="#peg" transform="translate(300 172)"/>
+  <use href="#kite" transform="translate(555 26) rotate(5)" color="#ba422c"/>
+  <use href="#kite" transform="translate(680 26) rotate(-8)" color="#ba422c"/>
+  <use href="#kite" transform="translate(620 182) rotate(5)" color="#ba422c"/>
+  <use href="#peg" transform="translate(555 17)"/>
+  <use href="#peg" transform="translate(680 17)"/>
+  <use href="#peg" transform="translate(620 173)"/>
+</svg>

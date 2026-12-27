@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 194" font-family="Arial, sans-serif" font-size="20" stroke-linecap="round" stroke-linejoin="round">
+<g transform="translate(37 26)" >
+<rect x="0" y="0" width="305" height="118" rx="0" stroke="#bed0d2" stroke-width="1.5" fill="#f1f7f4" />
+<path d="M0 59 L305 59" stroke="#526873" stroke-width="2" fill="none" stroke-dasharray="6 6"/>
+<path d="M0 118 L305 118" stroke="#076b68" stroke-width="3.5" fill="none" />
+<path d="M305 118 L305 0" stroke="#ab4727" stroke-width="3.5" fill="none" />
+<path d="M305 52 L298 67 L305 63.7 L312 67 Z" stroke="#ab4727" stroke-width="1" fill="#ab4727" />
+<path d="M305 0 L0 0" stroke="#076b68" stroke-width="3.5" fill="none" />
+<path d="M0 0 L0 118" stroke="#ab4727" stroke-width="3.5" fill="none" />
+<path d="M0 66 L7 51 L0 54.3 L-7 51 Z" stroke="#ab4727" stroke-width="1" fill="#ab4727" />
+<path d="M44 59 L44 23.4" stroke="#38538a" stroke-width="3.6" fill="none" /><path d="M44 15 L38 29 L44 25.92 L50 29 Z" stroke="#38538a" stroke-width="1" fill="#38538a" /><ellipse cx="44" cy="59" rx="5" ry="5" stroke="#ffffff" stroke-width="1.5" fill="#38538a" />
+<path d="M152 59 L152 23.4" stroke="#38538a" stroke-width="3.6" fill="none" /><path d="M152 15 L146 29 L152 25.92 L158 29 Z" stroke="#38538a" stroke-width="1" fill="#38538a" /><ellipse cx="152" cy="59" rx="5" ry="5" stroke="#ffffff" stroke-width="1.5" fill="#38538a" />
+<path d="M261 59 L261 23.4" stroke="#38538a" stroke-width="3.6" fill="none" /><path d="M261 15 L255 29 L261 25.92 L267 29 Z" stroke="#38538a" stroke-width="1" fill="#38538a" /><ellipse cx="261" cy="59" rx="5" ry="5" stroke="#ffffff" stroke-width="1.5" fill="#38538a" />
+<path d="M66 59 L113.2 59" stroke="#526873" stroke-width="2.4" fill="none" /><path d="M121 59 L108 53 L110.86 59 L108 65 Z" stroke="#526873" stroke-width="1" fill="#526873" />
+<path d="M175 59 L222.2 59" stroke="#526873" stroke-width="2.4" fill="none" /><path d="M230 59 L217 53 L219.86 59 L217 65 Z" stroke="#526873" stroke-width="1" fill="#526873" />
+<text x="153" y="152" text-anchor="middle" fill="#193640" font-size="20" >carry an arrow</text>
+</g>
+<path d="M369 85 L425.2 85" stroke="#526873" stroke-width="2.4" fill="none" /><path d="M433 85 L420 79 L422.86 85 L420 91 Z" stroke="#526873" stroke-width="1" fill="#526873" />
+<text x="402" y="63" text-anchor="middle" fill="#526873" font-size="18" >join</text>
+<g transform="translate(523 85)" >
+<rect x="-52" y="-59" width="104" height="118" rx="0" stroke="#076b68" stroke-width="2" fill="#d9efeb" />
+<path d="M-52 0 L52 0" stroke="#526873" stroke-width="2" fill="none" stroke-dasharray="6 6"/>
+<path d="M0 -59 L0 59" stroke="#ab4727" stroke-width="2.5" fill="none" />
+<path d="M-11 0 L-11 35.2" stroke="#38538a" stroke-width="3.5" fill="none" /><path d="M-11 43 L-5 30 L-11 32.86 L-17 30 Z" stroke="#38538a" stroke-width="1" fill="#38538a" />
+<path d="M11 0 L11 -35.2" stroke="#38538a" stroke-width="3.5" fill="none" /><path d="M11 -43 L5 -30 L11 -32.86 L17 -30 Z" stroke="#38538a" stroke-width="1" fill="#38538a" />
+<ellipse cx="-11" cy="0" rx="5" ry="5" stroke="#ffffff" stroke-width="1.5" fill="#38538a" />
+<ellipse cx="11" cy="0" rx="5" ry="5" stroke="#ffffff" stroke-width="1.5" fill="#38538a" />
+<text x="0" y="92" text-anchor="middle" fill="#193640" font-size="20" >at the seam</text>
+</g>
+</svg>

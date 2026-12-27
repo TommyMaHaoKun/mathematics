@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 244" font-family="Arial, sans-serif" font-size="20" stroke-linecap="round" stroke-linejoin="round">
+<path d="M44 199 L558.8 199" stroke="#526873" stroke-width="1.8" fill="none" /><path d="M566 199 L554 194 L556.64 199 L554 204 Z" stroke="#526873" stroke-width="1" fill="#526873" />
+<path d="M65 218 L65 18.2" stroke="#526873" stroke-width="1.8" fill="none" /><path d="M65 11 L60 23 L65 20.36 L70 23 Z" stroke="#526873" stroke-width="1" fill="#526873" />
+<path d="M65 115 L546 115" stroke="#ab4727" stroke-width="2" fill="none" stroke-dasharray="6 6"/>
+<text x="41" y="121" text-anchor="middle" fill="#ab4727" font-size="20" >c</text>
+<path d="M85 168 C136 154 155 178 214 142 S262 64 324 78 S400 98 449 51 S507 39 535 28" stroke="#076b68" stroke-width="4" fill="none" />
+<ellipse cx="85" cy="168" rx="6" ry="6" stroke="#ffffff" stroke-width="1.5" fill="#076b68" />
+<ellipse cx="535" cy="28" rx="6" ry="6" stroke="#ffffff" stroke-width="1.5" fill="#076b68" />
+<text x="99" y="150" text-anchor="middle" fill="#076b68" font-size="19" >f(a)</text>
+<text x="545" y="30" text-anchor="start" fill="#076b68" font-size="19" >f(b)</text>
+<path d="M85 177 L85 204" stroke="#bed0d2" stroke-width="2" fill="none" stroke-dasharray="3 4"/>
+<path d="M535 37 L535 204" stroke="#bed0d2" stroke-width="2" fill="none" stroke-dasharray="3 4"/>
+<text x="85" y="228" text-anchor="middle" fill="#193640" font-size="20" >a</text>
+<text x="535" y="228" text-anchor="middle" fill="#193640" font-size="20" >b</text>
+<path d="M248 115 L248 204" stroke="#ab4727" stroke-width="1.7" fill="none" stroke-dasharray="3 4"/>
+<ellipse cx="248" cy="115" rx="6.2" ry="6.2" stroke="#ffffff" stroke-width="1.5" fill="#ab4727" />
+<text x="248" y="228" text-anchor="middle" fill="#ab4727" font-size="20" >t</text>
+<text x="418" y="68" text-anchor="middle" fill="#526873" font-size="20" ></text>
+</svg>

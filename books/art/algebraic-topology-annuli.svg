@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 266" font-family="Arial, sans-serif" font-size="20" stroke-linecap="round" stroke-linejoin="round">
+<g transform="translate(69 34)" >
+<rect x="0" y="0" width="180" height="165" rx="0" stroke="#bed0d2" stroke-width="1.5" fill="#f1f7f4" />
+<rect x="0" y="0" width="180" height="82.5" rx="0" stroke="none" stroke-width="0" fill="#fae6d7" /><rect x="0" y="82.5" width="180" height="82.5" rx="0" stroke="none" stroke-width="0" fill="#d9efeb" /><path d="M0 82.5 L180 82.5" stroke="#38538a" stroke-width="4" fill="none" /><path d="M106 82.5 L93 76.5 L95.86 82.5 L93 88.5 Z" stroke="#38538a" stroke-width="1" fill="#38538a" /><text x="39" y="139" text-anchor="middle" fill="#076b68" font-size="20" >A</text><text x="39" y="46" text-anchor="middle" fill="#ab4727" font-size="20" >B</text>
+<path d="M0 165 L180 165" stroke="#38538a" stroke-width="3.5" fill="none" />
+<path d="M97 165 L82 158 L85.3 165 L82 172 Z" stroke="#38538a" stroke-width="1" fill="#38538a" />
+<path d="M180 165 L180 0" stroke="#526873" stroke-width="3.5" fill="none" />
+<path d="M180 0 L0 0" stroke="#38538a" stroke-width="3.5" fill="none" />
+<path d="M97 0 L82 -7 L85.3 0 L82 7 Z" stroke="#38538a" stroke-width="1" fill="#38538a" />
+<path d="M0 0 L0 165" stroke="#526873" stroke-width="3.5" fill="none" /><path d="M0 51 L-6 63 L0 60.36 L6 63 Z" stroke="#526873" stroke-width="1" fill="#526873" /><path d="M180 51 L174 63 L180 60.36 L186 63 Z" stroke="#526873" stroke-width="1" fill="#526873" /><path d="M0 128 L-6 140 L0 137.36 L6 140 Z" stroke="#526873" stroke-width="1" fill="#526873" /><path d="M180 128 L174 140 L180 137.36 L186 140 Z" stroke="#526873" stroke-width="1" fill="#526873" /><path d="M135 165 L135 0" stroke="#193640" stroke-width="3.1" fill="none" /><path d="M135 62.7 L129.15 75.7 L135 72.84 L140.85 75.7 Z" stroke="#193640" stroke-width="1" fill="#193640" />
+<text x="90" y="213" text-anchor="middle" fill="#526873" font-size="20" >torus</text>
+</g>
+<path d="M278 115 L325.2 115" stroke="#526873" stroke-width="2.3" fill="none" /><path d="M333 115 L320 109 L322.86 115 L320 121 Z" stroke="#526873" stroke-width="1" fill="#526873" />
+<g transform="translate(370 34)" >
+<g transform="translate(0 0)" >
+<rect x="0" y="0" width="180" height="57" rx="0" stroke="#526873" stroke-width="1.8" fill="#fae6d7" />
+<path d="M0 0 L180 0" stroke="#38538a" stroke-width="4" fill="none" />
+<path d="M0 57 L180 57" stroke="#38538a" stroke-width="4" fill="none" />
+<path d="M105 0 L93 -6 L95.64 0 L93 6 Z" stroke="#38538a" stroke-width="1" fill="#38538a" />
+<path d="M105 57 L93 51 L95.64 57 L93 63 Z" stroke="#38538a" stroke-width="1" fill="#38538a" />
+<path d="M0 23 L-6 35 L0 32.36 L6 35 Z" stroke="#526873" stroke-width="1" fill="#526873" />
+<path d="M180 23 L174 35 L180 32.36 L186 35 Z" stroke="#526873" stroke-width="1" fill="#526873" />
+<text x="94" y="37" text-anchor="middle" fill="#ab4727" font-size="20" >B</text>
+<path d="M135 57 L135 0" stroke="#193640" stroke-width="3.1" fill="none" /><path d="M135 21.66 L129.6 33.66 L135 31.02 L140.4 33.66 Z" stroke="#193640" stroke-width="1" fill="#193640" />
+</g>
+<g transform="translate(0 108)" >
+<rect x="0" y="0" width="180" height="57" rx="0" stroke="#526873" stroke-width="1.8" fill="#d9efeb" />
+<path d="M0 0 L180 0" stroke="#38538a" stroke-width="4" fill="none" />
+<path d="M0 57 L180 57" stroke="#38538a" stroke-width="4" fill="none" />
+<path d="M105 0 L93 -6 L95.64 0 L93 6 Z" stroke="#38538a" stroke-width="1" fill="#38538a" />
+<path d="M105 57 L93 51 L95.64 57 L93 63 Z" stroke="#38538a" stroke-width="1" fill="#38538a" />
+<path d="M0 23 L-6 35 L0 32.36 L6 35 Z" stroke="#526873" stroke-width="1" fill="#526873" />
+<path d="M180 23 L174 35 L180 32.36 L186 35 Z" stroke="#526873" stroke-width="1" fill="#526873" />
+<text x="94" y="37" text-anchor="middle" fill="#076b68" font-size="20" >A</text>
+<path d="M135 57 L135 0" stroke="#193640" stroke-width="3.1" fill="none" /><path d="M135 21.66 L129.6 33.66 L135 31.02 L140.4 33.66 Z" stroke="#193640" stroke-width="1" fill="#193640" />
+</g>
+<text x="90" y="213" text-anchor="middle" fill="#526873" font-size="20" >two annuli</text>
+</g>
+</svg>

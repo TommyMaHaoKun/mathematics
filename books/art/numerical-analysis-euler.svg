@@ -1,0 +1,21 @@
+<svg viewBox="0 0 550 237" xmlns="http://www.w3.org/2000/svg" font-family="Arial, sans-serif" font-size="19" fill="#152e36">
+<defs><marker id="at" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto"><path d="M0,0L7,3.5L0,7L1.8,3.5Z" fill="#08655f"/></marker><marker id="ar" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto"><path d="M0,0L7,3.5L0,7L1.8,3.5Z" fill="#a04429"/></marker><marker id="am" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto"><path d="M0,0L7,3.5L0,7L1.8,3.5Z" fill="#607179"/></marker><marker id="ai" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto"><path d="M0,0L7,3.5L0,7L1.8,3.5Z" fill="#152e36"/></marker></defs>
+<line x1="58" y1="208" x2="518" y2="208" stroke="#607179" stroke-width="1.7" marker-end="url(#am)"></line>
+<line x1="58" y1="208" x2="58" y2="13" stroke="#607179" stroke-width="1.7" marker-end="url(#am)"></line>
+<text x="58" y="229" text-anchor="middle" font-size="19" fill="#152e36">0</text>
+<text x="156" y="229" text-anchor="middle" font-size="19" fill="#152e36">¼</text>
+<text x="254" y="229" text-anchor="middle" font-size="19" fill="#152e36">½</text>
+<text x="352" y="229" text-anchor="middle" font-size="19" fill="#152e36">¾</text>
+<text x="450" y="229" text-anchor="middle" font-size="19" fill="#152e36">1</text>
+<text x="39" y="148" text-anchor="middle" font-size="19" fill="#152e36">1</text>
+<text x="39" y="82" text-anchor="middle" font-size="19" fill="#152e36">2</text>
+<path d="M58,142L61.92,141.34L65.84,140.67L69.76,139.99L73.68,139.31L77.6,138.62L81.52,137.92L85.44,137.21L89.36,136.5L93.28,135.78L97.2,135.06L101.12,134.33L105.04,133.59L108.96,132.84L112.88,132.08L116.8,131.32L120.72,130.55L124.64,129.77L128.56,128.98L132.48,128.19L136.4,127.39L140.32,126.58L144.24,125.76L148.16,124.93L152.08,124.1L156,123.25L159.92,122.4L163.84,121.54L167.76,120.67L171.68,119.8L175.6,118.91L179.52,118.01L183.44,117.11L187.36,116.2L191.28,115.27L195.2,114.34L199.12,113.4L203.04,112.45L206.96,111.49L210.88,110.52L214.8,109.54L218.72,108.55L222.64,107.55L226.56,106.54L230.48,105.52L234.4,104.49L238.32,103.45L242.24,102.4L246.16,101.34L250.08,100.27L254,99.18L257.92,98.09L261.84,96.99L265.76,95.87L269.68,94.74L273.6,93.61L277.52,92.46L281.44,91.29L285.36,90.12L289.28,88.94L293.2,87.74L297.12,86.53L301.04,85.31L304.96,84.08L308.88,82.83L312.8,81.57L316.72,80.3L320.64,79.02L324.56,77.72L328.48,76.41L332.4,75.09L336.32,73.76L340.24,72.41L344.16,71.04L348.08,69.67L352,68.28L355.92,66.87L359.84,65.46L363.76,64.02L367.68,62.58L371.6,61.11L375.52,59.64L379.44,58.15L383.36,56.64L387.28,55.12L391.2,53.58L395.12,52.03L399.04,50.46L402.96,48.88L406.88,47.28L410.8,45.67L414.72,44.03L418.64,42.39L422.56,40.72L426.48,39.04L430.4,37.34L434.32,35.63L438.24,33.9L442.16,32.15L446.08,30.38L450,28.59" fill="none" stroke="#08655f" stroke-width="2.7"></path>
+<path d="M58,142L156,125.5L254,104.88L352,79.09L450,46.87" fill="none" stroke="#a04429" stroke-width="2.5"></path>
+<circle cx="58" cy="142" r="4" fill="#a04429"></circle>
+<circle cx="156" cy="125.5" r="4" fill="#a04429"></circle>
+<circle cx="254" cy="104.88" r="4" fill="#a04429"></circle>
+<circle cx="352" cy="79.09" r="4" fill="#a04429"></circle>
+<circle cx="450" cy="46.87" r="4" fill="#a04429"></circle>
+<text x="417" y="118" text-anchor="middle" font-size="19" fill="#a04429">Euler</text>
+<text x="338" y="41" text-anchor="middle" font-size="19" fill="#08655f">Exact</text>
+</svg>

@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="556" height="211" viewBox="0 0 556 211" font-family="Arial, sans-serif" text-anchor="middle" stroke-linecap="round" stroke-linejoin="round">
+<text x="124" y="20" text-anchor="middle" fill="#192D36" font-size="17">subsets of X</text>
+<text x="431" y="20" text-anchor="middle" fill="#192D36" font-size="17">subsets of Y</text>
+<rect x="74" y="38" width="86" height="42" rx="6" fill="#EDF5F3" stroke="none" stroke-width="1.5"/>
+<text x="104" y="66" text-anchor="middle" fill="#00645F" font-size="21" font-family="Times New Roman, serif" font-style="italic">f</text>
+<text x="116" y="58" text-anchor="middle" fill="#00645F" font-size="16" font-family="Times New Roman, serif">*</text>
+<text x="130" y="66" text-anchor="middle" fill="#00645F" font-size="21" font-family="Times New Roman, serif" font-style="italic">T</text>
+<rect x="74" y="148" width="86" height="42" rx="6" fill="#EDF5F3" stroke="none" stroke-width="1.5"/>
+<text x="117" y="176" text-anchor="middle" fill="#00645F" font-size="21" font-family="Times New Roman, serif" font-style="italic">S</text>
+<rect x="388" y="38" width="86" height="42" rx="6" fill="#FBEEE6" stroke="none" stroke-width="1.5"/>
+<text x="431" y="66" text-anchor="middle" fill="#A24423" font-size="21" font-family="Times New Roman, serif" font-style="italic">T</text>
+<rect x="388" y="148" width="86" height="42" rx="6" fill="#FBEEE6" stroke="none" stroke-width="1.5"/>
+<text x="418" y="176" text-anchor="middle" fill="#A24423" font-size="21" font-family="Times New Roman, serif" font-style="italic">f</text>
+<text x="428" y="179" text-anchor="middle" fill="#A24423" font-size="15" font-family="Times New Roman, serif">!</text>
+<text x="444" y="176" text-anchor="middle" fill="#A24423" font-size="21" font-family="Times New Roman, serif" font-style="italic">S</text>
+<path d="M367 59 L 182.9 59" fill="none" stroke="#00645F" stroke-width="2"/>
+<path d="M190 54.86 L181 59 L190 63.14 Z" fill="#00645F" stroke="#00645F" stroke-width="1"/>
+<path d="M180 169 L 365.1 169" fill="none" stroke="#A24423" stroke-width="2"/>
+<path d="M358 173.14 L367 169 L358 164.86 Z" fill="#A24423" stroke="#A24423" stroke-width="1"/>
+<path d="M117 137 L 117 92.9" fill="none" stroke="#486069" stroke-width="2"/>
+<path d="M121.14 100 L117 91 L112.86 100 Z" fill="#486069" stroke="#486069" stroke-width="1"/>
+<path d="M431 137 L 431 92.9" fill="none" stroke="#486069" stroke-width="2"/>
+<path d="M435.14 100 L431 91 L426.86 100 Z" fill="#486069" stroke="#486069" stroke-width="1"/>
+<text x="274" y="47" text-anchor="middle" fill="#00645F" font-size="16">inverse image</text>
+<text x="274" y="198" text-anchor="middle" fill="#A24423" font-size="16">direct image</text>
+<text x="174" y="119" text-anchor="middle" fill="#486069" font-size="16">subset</text>
+<text x="488" y="119" text-anchor="middle" fill="#486069" font-size="16">subset</text>
+</svg>

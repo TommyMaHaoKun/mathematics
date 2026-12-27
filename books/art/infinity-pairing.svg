@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 615 190" stroke-linecap="round" stroke-linejoin="round">
+<title>On a chain starting at A, keep f arrows. On a chain starting at B, use the g arrows backward.</title>
+<circle cx="147" cy="38" r="20" fill="#DBF0EC" stroke="#00645F" stroke-width="2"/>
+<text x="147" y="44.405" fill="#00645F" font-family="Libertinus Serif" font-size="21" text-anchor="middle">A</text>
+<path d="M169 38L193 38" stroke="#00645F" fill="none" stroke-width="3"/>
+<path d="M199 38L190 34.22L190 41.78Z" stroke="#00645F" fill="#00645F" stroke-width="1"/>
+<text x="185" y="23" fill="#00645F" font-family="Libertinus Serif" font-size="22" text-anchor="middle" font-style="italic">f</text>
+<circle cx="223" cy="38" r="20" fill="#FFFFFF" stroke="#476270" stroke-width="2"/>
+<text x="223" y="44.405" fill="#476270" font-family="Libertinus Serif" font-size="21" text-anchor="middle">B</text>
+<path d="M245 38L269 38" stroke="#A7C7C5" fill="none" stroke-width="1.6"/>
+<path d="M275 38L266 34.22L266 41.78Z" stroke="#A7C7C5" fill="#A7C7C5" stroke-width="1"/>
+<text x="261" y="23" fill="#476270" font-family="Libertinus Serif" font-size="22" text-anchor="middle" font-style="italic">g</text>
+<circle cx="299" cy="38" r="20" fill="#DBF0EC" stroke="#00645F" stroke-width="2"/>
+<text x="299" y="44.405" fill="#00645F" font-family="Libertinus Serif" font-size="21" text-anchor="middle">A</text>
+<path d="M321 38L345 38" stroke="#00645F" fill="none" stroke-width="3"/>
+<path d="M351 38L342 34.22L342 41.78Z" stroke="#00645F" fill="#00645F" stroke-width="1"/>
+<text x="337" y="23" fill="#00645F" font-family="Libertinus Serif" font-size="22" text-anchor="middle" font-style="italic">f</text>
+<circle cx="375" cy="38" r="20" fill="#FFFFFF" stroke="#476270" stroke-width="2"/>
+<text x="375" y="44.405" fill="#476270" font-family="Libertinus Serif" font-size="21" text-anchor="middle">B</text>
+<path d="M397 38L421 38" stroke="#A7C7C5" fill="none" stroke-width="1.6"/>
+<path d="M427 38L418 34.22L418 41.78Z" stroke="#A7C7C5" fill="#A7C7C5" stroke-width="1"/>
+<text x="413" y="23" fill="#476270" font-family="Libertinus Serif" font-size="22" text-anchor="middle" font-style="italic">g</text>
+<circle cx="451" cy="38" r="20" fill="#DBF0EC" stroke="#00645F" stroke-width="2"/>
+<text x="451" y="44.405" fill="#00645F" font-family="Libertinus Serif" font-size="21" text-anchor="middle">A</text>
+<path d="M473 38L497 38" stroke="#00645F" fill="none" stroke-width="3"/>
+<path d="M503 38L494 34.22L494 41.78Z" stroke="#00645F" fill="#00645F" stroke-width="1"/>
+<text x="489" y="23" fill="#00645F" font-family="Libertinus Serif" font-size="22" text-anchor="middle" font-style="italic">f</text>
+<circle cx="527" cy="38" r="20" fill="#FFFFFF" stroke="#476270" stroke-width="2"/>
+<text x="527" y="44.405" fill="#476270" font-family="Libertinus Serif" font-size="21" text-anchor="middle">B</text>
+<path d="M549 38L573 38" stroke="#A7C7C5" fill="none" stroke-width="1.6"/>
+<path d="M579 38L570 34.22L570 41.78Z" stroke="#A7C7C5" fill="#A7C7C5" stroke-width="1"/>
+<text x="565" y="23" fill="#476270" font-family="Libertinus Serif" font-size="22" text-anchor="middle" font-style="italic">g</text>
+<text x="595" y="45" fill="#1A3540" font-family="Libertinus Serif" font-size="20" text-anchor="middle">…</text>
+<circle cx="147" cy="145" r="20" fill="#FFFFFF" stroke="#476270" stroke-width="2"/>
+<text x="147" y="151.405" fill="#476270" font-family="Libertinus Serif" font-size="21" text-anchor="middle">B</text>
+<path d="M169 145L193 145" stroke="#A6401D" fill="none" stroke-width="3"/>
+<path d="M199 145L190 141.22L190 148.78Z" stroke="#A6401D" fill="#A6401D" stroke-width="1"/>
+<text x="185" y="130" fill="#A6401D" font-family="Libertinus Serif" font-size="22" text-anchor="middle" font-style="italic">g</text>
+<circle cx="223" cy="145" r="20" fill="#FDF0DA" stroke="#A6401D" stroke-width="2"/>
+<text x="223" y="151.405" fill="#A6401D" font-family="Libertinus Serif" font-size="21" text-anchor="middle">A</text>
+<path d="M245 145L269 145" stroke="#A7C7C5" fill="none" stroke-width="1.6"/>
+<path d="M275 145L266 141.22L266 148.78Z" stroke="#A7C7C5" fill="#A7C7C5" stroke-width="1"/>
+<text x="261" y="130" fill="#476270" font-family="Libertinus Serif" font-size="22" text-anchor="middle" font-style="italic">f</text>
+<circle cx="299" cy="145" r="20" fill="#FFFFFF" stroke="#476270" stroke-width="2"/>
+<text x="299" y="151.405" fill="#476270" font-family="Libertinus Serif" font-size="21" text-anchor="middle">B</text>
+<path d="M321 145L345 145" stroke="#A6401D" fill="none" stroke-width="3"/>
+<path d="M351 145L342 141.22L342 148.78Z" stroke="#A6401D" fill="#A6401D" stroke-width="1"/>
+<text x="337" y="130" fill="#A6401D" font-family="Libertinus Serif" font-size="22" text-anchor="middle" font-style="italic">g</text>
+<circle cx="375" cy="145" r="20" fill="#FDF0DA" stroke="#A6401D" stroke-width="2"/>
+<text x="375" y="151.405" fill="#A6401D" font-family="Libertinus Serif" font-size="21" text-anchor="middle">A</text>
+<path d="M397 145L421 145" stroke="#A7C7C5" fill="none" stroke-width="1.6"/>
+<path d="M427 145L418 141.22L418 148.78Z" stroke="#A7C7C5" fill="#A7C7C5" stroke-width="1"/>
+<text x="413" y="130" fill="#476270" font-family="Libertinus Serif" font-size="22" text-anchor="middle" font-style="italic">f</text>
+<circle cx="451" cy="145" r="20" fill="#FFFFFF" stroke="#476270" stroke-width="2"/>
+<text x="451" y="151.405" fill="#476270" font-family="Libertinus Serif" font-size="21" text-anchor="middle">B</text>
+<path d="M473 145L497 145" stroke="#A6401D" fill="none" stroke-width="3"/>
+<path d="M503 145L494 141.22L494 148.78Z" stroke="#A6401D" fill="#A6401D" stroke-width="1"/>
+<text x="489" y="130" fill="#A6401D" font-family="Libertinus Serif" font-size="22" text-anchor="middle" font-style="italic">g</text>
+<circle cx="527" cy="145" r="20" fill="#FDF0DA" stroke="#A6401D" stroke-width="2"/>
+<text x="527" y="151.405" fill="#A6401D" font-family="Libertinus Serif" font-size="21" text-anchor="middle">A</text>
+<path d="M549 145L573 145" stroke="#A7C7C5" fill="none" stroke-width="1.6"/>
+<path d="M579 145L570 141.22L570 148.78Z" stroke="#A7C7C5" fill="#A7C7C5" stroke-width="1"/>
+<text x="565" y="130" fill="#476270" font-family="Libertinus Serif" font-size="22" text-anchor="middle" font-style="italic">f</text>
+<text x="595" y="152" fill="#1A3540" font-family="Libertinus Serif" font-size="20" text-anchor="middle">…</text>
+<text x="55" y="44" fill="#00645F" font-family="Libertinus Serif" font-size="23" text-anchor="middle">Use f</text>
+<text x="55" y="138" fill="#A6401D" font-family="Libertinus Serif" font-size="21" text-anchor="middle">Reverse</text>
+<text x="55" y="163" fill="#A6401D" font-family="Libertinus Serif" font-size="23" text-anchor="middle" font-style="italic">g</text>
+</svg>

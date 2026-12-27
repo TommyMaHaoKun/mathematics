@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="531" height="261" viewBox="0 0 531 261">
+<g stroke-linejoin="round" stroke-linecap="round" font-family="Arial, sans-serif" font-size="21" fill="#16343e">
+<text x="30" y="31" font-size="19" fill="#16343e" text-anchor="start" >factor</text>
+<text x="52" y="79" font-size="24" fill="#16343e" text-anchor="middle" >C₈</text>
+<rect x="120" y="48" width="117" height="46" rx="6" fill="#e1f3ef" stroke="#00675f" stroke-width="1.5"/>
+<text x="177" y="79" font-size="21" fill="#00675f" text-anchor="middle" >× 2</text>
+<rect x="244" y="48" width="117" height="46" rx="6" fill="#fae9df" stroke="#b04a27" stroke-width="1.5"/>
+<text x="301" y="79" font-size="21" fill="#b04a27" text-anchor="middle" >× 2</text>
+<rect x="368" y="48" width="117" height="46" rx="6" fill="#e5f1fa" stroke="#205b84" stroke-width="1.5"/>
+<text x="425" y="79" font-size="21" fill="#205b84" text-anchor="middle" >× 2</text>
+<text x="52" y="133" font-size="24" fill="#16343e" text-anchor="middle" >C₄</text>
+<rect x="120" y="102" width="117" height="46" rx="6" fill="#e1f3ef" stroke="#00675f" stroke-width="1.5"/>
+<text x="177" y="133" font-size="21" fill="#00675f" text-anchor="middle" >× 2</text>
+<rect x="244" y="102" width="117" height="46" rx="6" fill="#fae9df" stroke="#b04a27" stroke-width="1.5"/>
+<text x="301" y="133" font-size="21" fill="#b04a27" text-anchor="middle" >× 2</text>
+<text x="52" y="187" font-size="24" fill="#16343e" text-anchor="middle" >C₂</text>
+<rect x="120" y="156" width="117" height="46" rx="6" fill="#e1f3ef" stroke="#00675f" stroke-width="1.5"/>
+<text x="177" y="187" font-size="21" fill="#00675f" text-anchor="middle" >× 2</text>
+<text x="177" y="31" font-size="20" fill="#16343e" text-anchor="middle" >k = 1</text>
+<text x="177" y="243" font-size="20" fill="#00675f" text-anchor="middle" >2³ = 8</text>
+<text x="301" y="31" font-size="20" fill="#16343e" text-anchor="middle" >k = 2</text>
+<text x="301" y="243" font-size="20" fill="#b04a27" text-anchor="middle" >2² = 4</text>
+<text x="425" y="31" font-size="20" fill="#16343e" text-anchor="middle" >k = 3</text>
+<text x="425" y="243" font-size="20" fill="#205b84" text-anchor="middle" >2¹ = 2</text>
+<text x="53" y="243" font-size="19" fill="#627980" text-anchor="middle" >gain</text>
+<line x1="15" y1="213" x2="509" y2="213" stroke="#c4d4d6" stroke-width="1.4" />
+
+</g>
+</svg>

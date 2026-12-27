@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="566" height="395" viewBox="0 0 566 395">
+<g stroke-linejoin="round" stroke-linecap="round" font-family="Arial, sans-serif" font-size="21" fill="#16343e">
+<line x1="283" y1="198" x2="403" y2="198" stroke="#627980" stroke-width="2.2" />
+<line x1="403" y1="198" x2="518" y2="130" stroke="#627980" stroke-width="1.8" />
+<rect x="490.5" y="112.5" width="55" height="35" rx="5" fill="#e1f3ef" stroke="#00675f" stroke-width="1.6"/>
+<text x="518" y="137" font-size="20" fill="#00675f" text-anchor="middle" >aa</text>
+<line x1="403" y1="198" x2="518" y2="198" stroke="#627980" stroke-width="1.8" />
+<rect x="490.5" y="180.5" width="55" height="35" rx="5" fill="#e1f3ef" stroke="#00675f" stroke-width="1.6"/>
+<text x="518" y="205" font-size="20" fill="#00675f" text-anchor="middle" >ab</text>
+<line x1="403" y1="198" x2="518" y2="266" stroke="#627980" stroke-width="1.8" />
+<rect x="490.5" y="248.5" width="55" height="35" rx="5" fill="#fae9df" stroke="#b04a27" stroke-width="1.6"/>
+<text x="518" y="273" font-size="20" fill="#b04a27" text-anchor="middle" >aB</text>
+<rect x="380" y="177" width="46" height="42" rx="5" fill="#e1f3ef" stroke="#00675f" stroke-width="1.6"/>
+<text x="403" y="205" font-size="20" fill="#00675f" text-anchor="middle" >a</text>
+<line x1="283" y1="198" x2="283" y2="288" stroke="#627980" stroke-width="2.2" />
+<line x1="283" y1="288" x2="203" y2="365" stroke="#627980" stroke-width="1.8" />
+<rect x="175.5" y="347.5" width="55" height="35" rx="5" fill="#e1f3ef" stroke="#00675f" stroke-width="1.6"/>
+<text x="203" y="372" font-size="20" fill="#00675f" text-anchor="middle" >ba</text>
+<line x1="283" y1="288" x2="283" y2="365" stroke="#627980" stroke-width="1.8" />
+<rect x="255.5" y="347.5" width="55" height="35" rx="5" fill="#e1f3ef" stroke="#00675f" stroke-width="1.6"/>
+<text x="283" y="372" font-size="20" fill="#00675f" text-anchor="middle" >bb</text>
+<line x1="283" y1="288" x2="363" y2="365" stroke="#627980" stroke-width="1.8" />
+<rect x="335.5" y="347.5" width="55" height="35" rx="5" fill="#fae9df" stroke="#b04a27" stroke-width="1.6"/>
+<text x="363" y="372" font-size="20" fill="#b04a27" text-anchor="middle" >bA</text>
+<rect x="260" y="267" width="46" height="42" rx="5" fill="#e1f3ef" stroke="#00675f" stroke-width="1.6"/>
+<text x="283" y="295" font-size="20" fill="#00675f" text-anchor="middle" >b</text>
+<line x1="283" y1="198" x2="163" y2="198" stroke="#627980" stroke-width="2.2" />
+<line x1="163" y1="198" x2="48" y2="130" stroke="#627980" stroke-width="1.8" />
+<rect x="20.5" y="112.5" width="55" height="35" rx="5" fill="#e1f3ef" stroke="#00675f" stroke-width="1.6"/>
+<text x="48" y="137" font-size="20" fill="#00675f" text-anchor="middle" >Ab</text>
+<line x1="163" y1="198" x2="48" y2="198" stroke="#627980" stroke-width="1.8" />
+<rect x="20.5" y="180.5" width="55" height="35" rx="5" fill="#fae9df" stroke="#b04a27" stroke-width="1.6"/>
+<text x="48" y="205" font-size="20" fill="#b04a27" text-anchor="middle" >AA</text>
+<line x1="163" y1="198" x2="48" y2="266" stroke="#627980" stroke-width="1.8" />
+<rect x="20.5" y="248.5" width="55" height="35" rx="5" fill="#fae9df" stroke="#b04a27" stroke-width="1.6"/>
+<text x="48" y="273" font-size="20" fill="#b04a27" text-anchor="middle" >AB</text>
+<rect x="140" y="177" width="46" height="42" rx="5" fill="#fae9df" stroke="#b04a27" stroke-width="1.6"/>
+<text x="163" y="205" font-size="20" fill="#b04a27" text-anchor="middle" >A</text>
+<line x1="283" y1="198" x2="283" y2="108" stroke="#627980" stroke-width="2.2" />
+<line x1="283" y1="108" x2="203" y2="31" stroke="#627980" stroke-width="1.8" />
+<rect x="175.5" y="13.5" width="55" height="35" rx="5" fill="#e1f3ef" stroke="#00675f" stroke-width="1.6"/>
+<text x="203" y="38" font-size="20" fill="#00675f" text-anchor="middle" >Ba</text>
+<line x1="283" y1="108" x2="283" y2="31" stroke="#627980" stroke-width="1.8" />
+<rect x="255.5" y="13.5" width="55" height="35" rx="5" fill="#fae9df" stroke="#b04a27" stroke-width="1.6"/>
+<text x="283" y="38" font-size="20" fill="#b04a27" text-anchor="middle" >BA</text>
+<line x1="283" y1="108" x2="363" y2="31" stroke="#627980" stroke-width="1.8" />
+<rect x="335.5" y="13.5" width="55" height="35" rx="5" fill="#fae9df" stroke="#b04a27" stroke-width="1.6"/>
+<text x="363" y="38" font-size="20" fill="#b04a27" text-anchor="middle" >BB</text>
+<rect x="260" y="87" width="46" height="42" rx="5" fill="#fae9df" stroke="#b04a27" stroke-width="1.6"/>
+<text x="283" y="115" font-size="20" fill="#b04a27" text-anchor="middle" >B</text>
+<rect x="255" y="175" width="56" height="46" rx="5" fill="#ffffff" stroke="#16343e" stroke-width="1.6"/>
+<text x="283" y="205" font-size="20" fill="#16343e" text-anchor="middle" >e</text>
+
+</g>
+</svg>

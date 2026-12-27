@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="562" height="184" viewBox="0 0 562 184" font-family="Arial, sans-serif" text-anchor="middle" stroke-linecap="round" stroke-linejoin="round">
+<path d="M281 12 L281 172" fill="none" stroke="#B9CFCC" stroke-width="1.35"/>
+<circle cx="59" cy="52" r="17" fill="#FFFFFF" stroke="#192D36" stroke-width="2"/>
+<text x="59" y="58.72" text-anchor="middle" fill="#192D36" font-size="21" font-family="Times New Roman, serif" font-style="italic">f</text>
+<circle cx="221" cy="52" r="17" fill="#FFFFFF" stroke="#192D36" stroke-width="2"/>
+<text x="221" y="58.72" text-anchor="middle" fill="#192D36" font-size="21" font-family="Times New Roman, serif" font-style="italic">g</text>
+<path d="M82 52 L 196.1 52" fill="none" stroke="#00645F" stroke-width="2"/>
+<path d="M189 56.14 L198 52 L189 47.86 Z" fill="#00645F" stroke="#00645F" stroke-width="1"/>
+<text x="140" y="39" text-anchor="middle" fill="#00645F" font-size="21" font-family="Times New Roman, serif" font-style="italic">u</text>
+<circle cx="59" cy="135" r="17" fill="#FFFFFF" stroke="#192D36" stroke-width="2"/>
+<text x="59" y="141.72" text-anchor="middle" fill="#192D36" font-size="21" font-family="Times New Roman, serif" font-style="italic">a</text>
+<circle cx="221" cy="135" r="17" fill="#FFFFFF" stroke="#192D36" stroke-width="2"/>
+<text x="221" y="141.72" text-anchor="middle" fill="#192D36" font-size="21" font-family="Times New Roman, serif" font-style="italic">b</text>
+<path d="M82 135 L 196.1 135" fill="none" stroke="#A24423" stroke-width="2"/>
+<path d="M189 139.14 L198 135 L189 130.86 Z" fill="#A24423" stroke="#A24423" stroke-width="1"/>
+<text x="140" y="122" text-anchor="middle" fill="#A24423" font-size="21" font-family="Times New Roman, serif" font-style="italic">e</text>
+<text x="345" y="102" text-anchor="middle" fill="#192D36" font-size="23" font-family="Times New Roman, serif" font-style="italic">f(a)</text>
+<text x="495" y="102" text-anchor="middle" fill="#192D36" font-size="23" font-family="Times New Roman, serif" font-style="italic">g(b)</text>
+<path d="M377 94 L 461.1 94" fill="none" stroke="#295D8F" stroke-width="2"/>
+<path d="M454 98.14 L463 94 L454 89.86 Z" fill="#295D8F" stroke="#295D8F" stroke-width="1"/>
+<text x="420" y="81" text-anchor="middle" fill="#295D8F" font-size="21" font-family="Times New Roman, serif" font-style="italic">u(e)</text>
+<text x="139" y="177" text-anchor="middle" fill="#486069" font-size="17">paired edges</text>
+<text x="416" y="177" text-anchor="middle" fill="#486069" font-size="17">their value in H</text>
+</svg>

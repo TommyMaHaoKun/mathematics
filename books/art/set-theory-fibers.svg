@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 515 192" stroke-linecap="round" stroke-linejoin="round">
+<title>Two arrows reach Sun. Bo reaches Moon, and Cloud receives none.</title>
+<text x="84" y="24" fill="#1A3540" font-family="Libertinus Serif" font-size="22" text-anchor="middle">Children</text>
+<text x="423" y="24" fill="#1A3540" font-family="Libertinus Serif" font-size="22" text-anchor="middle">Kites</text>
+<rect x="21" y="41" width="126" height="37" rx="14" stroke="#00645F" fill="#DBF0EC" stroke-width="2"/>
+<text x="84" y="65" fill="#1A3540" font-family="Libertinus Serif" font-size="22" text-anchor="middle">Ada</text>
+<rect x="360" y="41" width="126" height="37" rx="14" stroke="#A6401D" fill="#FDF0DA" stroke-width="2"/>
+<text x="423" y="65" fill="#1A3540" font-family="Libertinus Serif" font-size="22" text-anchor="middle">Sun</text>
+<rect x="21" y="96" width="126" height="37" rx="14" stroke="#476270" fill="#FFFFFF" stroke-width="2"/>
+<text x="84" y="120" fill="#1A3540" font-family="Libertinus Serif" font-size="22" text-anchor="middle">Bo</text>
+<rect x="360" y="96" width="126" height="37" rx="14" stroke="#476270" fill="#FFFFFF" stroke-width="2"/>
+<text x="423" y="120" fill="#1A3540" font-family="Libertinus Serif" font-size="22" text-anchor="middle">Moon</text>
+<rect x="21" y="151" width="126" height="37" rx="14" stroke="#00645F" fill="#DBF0EC" stroke-width="2"/>
+<text x="84" y="175" fill="#1A3540" font-family="Libertinus Serif" font-size="22" text-anchor="middle">Cam</text>
+<rect x="360" y="151" width="126" height="37" rx="14" stroke="#476270" fill="#FFFFFF" stroke-width="2"/>
+<text x="423" y="175" fill="#1A3540" font-family="Libertinus Serif" font-size="22" text-anchor="middle">Cloud</text>
+<path d="M150 59L349 59" stroke="#00645F" fill="none" stroke-width="2.5"/>
+<path d="M356 59L346 54.8L346 63.2Z" stroke="#00645F" fill="#00645F" stroke-width="1"/>
+<path d="M150 114L349 114" stroke="#476270" fill="none" stroke-width="1.8"/>
+<path d="M356 114L346 109.8L346 118.2Z" stroke="#476270" fill="#476270" stroke-width="1"/>
+<path d="M153 169C245 169 238 71 326 71" stroke="#00645F" fill="none" stroke-width="3"/>
+<path d="M326 71L349 71" stroke="#00645F" fill="none" stroke-width="3"/>
+<path d="M356 71L346 66.8L346 75.2Z" stroke="#00645F" fill="#00645F" stroke-width="1"/>
+<circle cx="246.1" cy="114" r="7" fill="#FFFFFF" stroke="none" stroke-width="1.5"/>
+<path d="M237.1 114h18" stroke="#476270" fill="none" stroke-width="1.8"/>
+</svg>

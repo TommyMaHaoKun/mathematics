@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="565" height="206" viewBox="0 0 565 206" font-family="Arial, sans-serif" text-anchor="middle" stroke-linecap="round" stroke-linejoin="round">
+<rect x="6.5" y="27" width="245" height="34" rx="6" fill="#EDF5F3" stroke="none" stroke-width="1.5"/>
+<text x="129" y="50.08" text-anchor="middle" fill="#192D36" font-size="19" font-family="Times New Roman, serif">[ [ [a], [b,c] ], [ [d] ] ]</text>
+<rect x="340.5" y="27" width="181" height="34" rx="6" fill="#EDF5F3" stroke="none" stroke-width="1.5"/>
+<text x="431" y="50.08" text-anchor="middle" fill="#192D36" font-size="19" font-family="Times New Roman, serif">[ [a,b,c], [d] ]</text>
+<rect x="33.5" y="152" width="191" height="34" rx="6" fill="#EDF5F3" stroke="none" stroke-width="1.5"/>
+<text x="129" y="175.08" text-anchor="middle" fill="#192D36" font-size="19" font-family="Times New Roman, serif">[ [a], [b,c], [d] ]</text>
+<rect x="360" y="152" width="142" height="34" rx="6" fill="#EDF5F3" stroke="none" stroke-width="1.5"/>
+<text x="431" y="175.08" text-anchor="middle" fill="#00645F" font-size="19" font-family="Times New Roman, serif">[a,b,c,d]</text>
+<path d="M268 44 L 323.1 44" fill="none" stroke="#00645F" stroke-width="2"/>
+<path d="M316 48.14 L325 44 L316 39.86 Z" fill="#00645F" stroke="#00645F" stroke-width="1"/>
+<text x="297" y="31" text-anchor="middle" fill="#00645F" font-size="19" font-family="Times New Roman, serif" font-style="italic">T μ</text>
+<path d="M241 169 L 342.1 169" fill="none" stroke="#00645F" stroke-width="2"/>
+<path d="M335 173.14 L344 169 L335 164.86 Z" fill="#00645F" stroke="#00645F" stroke-width="1"/>
+<text x="294" y="157" text-anchor="middle" fill="#00645F" font-size="20" font-family="Times New Roman, serif" font-style="italic">μ</text>
+<path d="M129 72 L 129 139.1" fill="none" stroke="#A24423" stroke-width="2"/>
+<path d="M124.86 132 L129 141 L133.14 132 Z" fill="#A24423" stroke="#A24423" stroke-width="1"/>
+<text x="159" y="111" text-anchor="middle" fill="#A24423" font-size="20" font-family="Times New Roman, serif" font-style="italic">μ<tspan dy="4.6" font-size="14.6">TX</tspan><tspan dy="-4.6" font-size="1"> </tspan></text>
+<path d="M431 72 L 431 139.1" fill="none" stroke="#A24423" stroke-width="2"/>
+<path d="M426.86 132 L431 141 L435.14 132 Z" fill="#A24423" stroke="#A24423" stroke-width="1"/>
+<text x="451" y="111" text-anchor="middle" fill="#A24423" font-size="20" font-family="Times New Roman, serif" font-style="italic">μ</text>
+</svg>

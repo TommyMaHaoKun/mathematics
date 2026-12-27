@@ -1,0 +1,33 @@
+<svg viewBox="0 0 559 241" xmlns="http://www.w3.org/2000/svg" font-family="Arial, sans-serif" font-size="19" fill="#152e36">
+<defs><marker id="at" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto"><path d="M0,0L7,3.5L0,7L1.8,3.5Z" fill="#08655f"/></marker><marker id="ar" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto"><path d="M0,0L7,3.5L0,7L1.8,3.5Z" fill="#a04429"/></marker><marker id="am" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto"><path d="M0,0L7,3.5L0,7L1.8,3.5Z" fill="#607179"/></marker><marker id="ai" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto"><path d="M0,0L7,3.5L0,7L1.8,3.5Z" fill="#152e36"/></marker></defs>
+<line x1="62" y1="197" x2="526" y2="197" stroke="#607179" stroke-width="1.7"></line>
+<text x="122" y="223" text-anchor="middle" font-size="19" fill="#152e36">1</text>
+<rect x="88" y="168" width="31" height="29" stroke="#08655f" fill="#08655f" stroke-width="1"></rect>
+<rect x="125" y="168" width="31" height="29" stroke="#a04429" fill="#f7eadc" stroke-width="1.8"></rect>
+<text x="236" y="223" text-anchor="middle" font-size="19" fill="#152e36">2</text>
+<rect x="202" y="139" width="31" height="58" stroke="#08655f" fill="#08655f" stroke-width="1"></rect>
+<rect x="239" y="139" width="31" height="58" stroke="#a04429" fill="#f7eadc" stroke-width="1.8"></rect>
+<text x="350" y="223" text-anchor="middle" font-size="19" fill="#152e36">3</text>
+<rect x="316" y="52" width="31" height="145" stroke="#08655f" fill="#08655f" stroke-width="1"></rect>
+<rect x="353" y="81" width="31" height="116" stroke="#a04429" fill="#f7eadc" stroke-width="1.8"></rect>
+<text x="464" y="223" text-anchor="middle" font-size="19" fill="#152e36">4</text>
+<rect x="430" y="81" width="31" height="116" stroke="#08655f" fill="#08655f" stroke-width="1"></rect>
+<rect x="467" y="52" width="31" height="145" stroke="#a04429" fill="#f7eadc" stroke-width="1.8"></rect>
+<text x="48" y="202" text-anchor="end" font-size="17" fill="#607179">0</text>
+<line x1="55" y1="197" x2="63" y2="197" stroke="#607179" stroke-width="1"></line>
+<text x="48" y="173" text-anchor="end" font-size="17" fill="#607179">20</text>
+<line x1="55" y1="168" x2="63" y2="168" stroke="#607179" stroke-width="1"></line>
+<text x="48" y="144" text-anchor="end" font-size="17" fill="#607179">40</text>
+<line x1="55" y1="139" x2="63" y2="139" stroke="#607179" stroke-width="1"></line>
+<text x="48" y="115" text-anchor="end" font-size="17" fill="#607179">60</text>
+<line x1="55" y1="110" x2="63" y2="110" stroke="#607179" stroke-width="1"></line>
+<text x="48" y="86" text-anchor="end" font-size="17" fill="#607179">80</text>
+<line x1="55" y1="81" x2="63" y2="81" stroke="#607179" stroke-width="1"></line>
+<text x="48" y="57" text-anchor="end" font-size="17" fill="#607179">100</text>
+<line x1="55" y1="52" x2="63" y2="52" stroke="#607179" stroke-width="1"></line>
+<rect x="95" y="14" width="17" height="17" stroke="#08655f" fill="#08655f" stroke-width="1.5"></rect>
+<text x="121" y="29" text-anchor="start" font-size="19" fill="#08655f">Usual</text>
+<rect x="213" y="14" width="17" height="17" stroke="#a04429" fill="#f7eadc" stroke-width="1.5"></rect>
+<text x="239" y="29" text-anchor="start" font-size="19" fill="#a04429">Late</text>
+<text x="503" y="224" text-anchor="middle" font-size="19" fill="#152e36">Block</text>
+</svg>

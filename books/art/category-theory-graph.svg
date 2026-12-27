@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="570" height="212" viewBox="0 0 570 212" font-family="Arial, sans-serif" text-anchor="middle" stroke-linecap="round" stroke-linejoin="round">
+<circle cx="60" cy="110" r="16" fill="#FFFFFF" stroke="#192D36" stroke-width="2"/>
+<text x="60" y="116.4" text-anchor="middle" fill="#192D36" font-size="20" font-family="Times New Roman, serif" font-style="italic">a</text>
+<circle cx="214" cy="110" r="16" fill="#FFFFFF" stroke="#192D36" stroke-width="2"/>
+<text x="214" y="116.4" text-anchor="middle" fill="#192D36" font-size="20" font-family="Times New Roman, serif" font-style="italic">b</text>
+<path d="M77 98 Q137 36 195.68 96.63" fill="none" stroke="#00645F" stroke-width="2"/>
+<path d="M187.77 94.41 L197 98 L193.72 88.65 Z" fill="#00645F" stroke="#00645F" stroke-width="1"/>
+<path d="M77 122 Q137 184 195.68 123.37" fill="none" stroke="#A24423" stroke-width="2"/>
+<path d="M193.72 131.35 L197 122 L187.77 125.59 Z" fill="#A24423" stroke="#A24423" stroke-width="1"/>
+<text x="137" y="54" text-anchor="middle" fill="#00645F" font-size="21" font-family="Times New Roman, serif" font-style="italic">u</text>
+<text x="137" y="176" text-anchor="middle" fill="#A24423" font-size="21" font-family="Times New Roman, serif" font-style="italic">v</text>
+<path d="M205.3 92.85 C157.45 43.55 270.55 43.55 222.7 92.85" fill="none" stroke="#295D8F" stroke-width="2"/>
+<path d="M225.63 84.55 L222.7 92.85 L230.91 89.67 Z" fill="#295D8F" stroke="#295D8F" stroke-width="1"/>
+<text x="251" y="54" text-anchor="middle" fill="#295D8F" font-size="21" font-family="Times New Roman, serif" font-style="italic">w</text>
+<path d="M286 12 L286 200" fill="none" stroke="#B9CFCC" stroke-width="1.35"/>
+<text x="355" y="27" text-anchor="middle" fill="#486069" font-size="16">edge</text>
+<text x="435" y="27" text-anchor="middle" fill="#486069" font-size="16">source</text>
+<text x="516" y="27" text-anchor="middle" fill="#486069" font-size="16">target</text>
+<rect x="324" y="41" width="224" height="36" rx="6" fill="#EDF5F3" stroke="none" stroke-width="1.5"/>
+<text x="355" y="65" text-anchor="middle" fill="#00645F" font-size="20" font-family="Times New Roman, serif" font-style="italic">u</text>
+<text x="435" y="65" text-anchor="middle" fill="#192D36" font-size="20" font-family="Times New Roman, serif" font-style="italic">a</text>
+<text x="516" y="65" text-anchor="middle" fill="#192D36" font-size="20" font-family="Times New Roman, serif" font-style="italic">b</text>
+<rect x="324" y="93" width="224" height="36" rx="6" fill="#FBEEE6" stroke="none" stroke-width="1.5"/>
+<text x="355" y="117" text-anchor="middle" fill="#A24423" font-size="20" font-family="Times New Roman, serif" font-style="italic">v</text>
+<text x="435" y="117" text-anchor="middle" fill="#192D36" font-size="20" font-family="Times New Roman, serif" font-style="italic">a</text>
+<text x="516" y="117" text-anchor="middle" fill="#192D36" font-size="20" font-family="Times New Roman, serif" font-style="italic">b</text>
+<rect x="324" y="145" width="224" height="36" rx="6" fill="#E8F1FB" stroke="none" stroke-width="1.5"/>
+<text x="355" y="169" text-anchor="middle" fill="#295D8F" font-size="20" font-family="Times New Roman, serif" font-style="italic">w</text>
+<text x="435" y="169" text-anchor="middle" fill="#192D36" font-size="20" font-family="Times New Roman, serif" font-style="italic">b</text>
+<text x="516" y="169" text-anchor="middle" fill="#192D36" font-size="20" font-family="Times New Roman, serif" font-style="italic">b</text>
+</svg>

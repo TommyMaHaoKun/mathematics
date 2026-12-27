@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="590" height="226" viewBox="0 0 590 226" font-family="Arial, sans-serif" stroke-linejoin="round" stroke-linecap="round">
+<text x="100" y="155.52" font-size="17" fill="#4d636c" text-anchor="end">Late</text>
+<text x="100" y="114.45" font-size="17" fill="#4d636c" text-anchor="end">On time</text>
+<text x="100" y="73.38" font-size="17" fill="#4d636c" text-anchor="end">Early</text>
+<line x1="110" y1="51" x2="110" y2="166" stroke="#4d636c" stroke-width="1.6"/>
+<line x1="110" y1="166" x2="564" y2="166" stroke="#4d636c" stroke-width="1.6"/>
+<line x1="110" y1="166" x2="110" y2="171" stroke="#4d636c" stroke-width="1.7"/>
+<text x="110" y="191" font-size="17" fill="#4d636c" text-anchor="middle">0</text>
+<line x1="178.79" y1="166" x2="178.79" y2="171" stroke="#4d636c" stroke-width="1.7"/>
+<text x="178.79" y="191" font-size="17" fill="#4d636c" text-anchor="middle">5</text>
+<line x1="247.58" y1="166" x2="247.58" y2="171" stroke="#4d636c" stroke-width="1.7"/>
+<text x="247.58" y="191" font-size="17" fill="#4d636c" text-anchor="middle">10</text>
+<line x1="316.36" y1="166" x2="316.36" y2="171" stroke="#4d636c" stroke-width="1.7"/>
+<text x="316.36" y="191" font-size="17" fill="#4d636c" text-anchor="middle">15</text>
+<line x1="385.15" y1="166" x2="385.15" y2="171" stroke="#4d636c" stroke-width="1.7"/>
+<text x="385.15" y="191" font-size="17" fill="#4d636c" text-anchor="middle">20</text>
+<line x1="453.94" y1="166" x2="453.94" y2="171" stroke="#4d636c" stroke-width="1.7"/>
+<text x="453.94" y="191" font-size="17" fill="#4d636c" text-anchor="middle">25</text>
+<line x1="522.73" y1="166" x2="522.73" y2="171" stroke="#4d636c" stroke-width="1.7"/>
+<text x="522.73" y="191" font-size="17" fill="#4d636c" text-anchor="middle">30</text>
+<text x="337" y="218" font-size="18" fill="#4d636c" text-anchor="middle">Number of players</text>
+<line x1="110" y1="149.57" x2="564" y2="149.57" stroke="#bdcfce" stroke-width="1.5"/>
+<line x1="247.58" y1="144.57" x2="350.76" y2="144.57" stroke="#07645f" stroke-width="3"/>
+<line x1="453.94" y1="154.57" x2="350.76" y2="154.57" stroke="#a04429" stroke-width="3"/>
+<line x1="350.76" y1="136.57" x2="350.76" y2="162.57" stroke="#172f38" stroke-width="2.1" stroke-dasharray="6 5"/>
+<circle cx="247.58" cy="144.57" r="5.5" fill="#07645f" stroke="none" stroke-width="1.5"/>
+<rect x="448.44" y="149.07" width="11" height="11" fill="#a04429" stroke="none" stroke-width="1.5" rx="0"/>
+<line x1="110" y1="108.5" x2="564" y2="108.5" stroke="#bdcfce" stroke-width="1.5"/>
+<line x1="385.15" y1="103.5" x2="385.15" y2="103.5" stroke="#07645f" stroke-width="3"/>
+<line x1="385.15" y1="113.5" x2="385.15" y2="113.5" stroke="#a04429" stroke-width="3"/>
+<line x1="385.15" y1="95.5" x2="385.15" y2="121.5" stroke="#172f38" stroke-width="2.1" stroke-dasharray="6 5"/>
+<circle cx="385.15" cy="103.5" r="5.5" fill="#07645f" stroke="none" stroke-width="1.5"/>
+<rect x="379.65" y="108" width="11" height="11" fill="#a04429" stroke="none" stroke-width="1.5" rx="0"/>
+<line x1="110" y1="67.43" x2="564" y2="67.43" stroke="#bdcfce" stroke-width="1.5"/>
+<line x1="522.73" y1="62.43" x2="419.55" y2="62.43" stroke="#07645f" stroke-width="3"/>
+<line x1="316.36" y1="72.43" x2="419.55" y2="72.43" stroke="#a04429" stroke-width="3"/>
+<line x1="419.55" y1="54.43" x2="419.55" y2="80.43" stroke="#172f38" stroke-width="2.1" stroke-dasharray="6 5"/>
+<circle cx="522.73" cy="62.43" r="5.5" fill="#07645f" stroke="none" stroke-width="1.5"/>
+<rect x="310.86" y="66.93" width="11" height="11" fill="#a04429" stroke="none" stroke-width="1.5" rx="0"/>
+<circle cx="108" cy="19" r="5.5" fill="#07645f" stroke="none" stroke-width="1.5"/>
+<text x="122" y="25" font-size="18" fill="#07645f" text-anchor="start">Usual</text>
+<rect x="208" y="13.5" width="11" height="11" fill="#a04429" stroke="none" stroke-width="1.5" rx="0"/>
+<text x="230" y="25" font-size="18" fill="#a04429" text-anchor="start">New</text>
+<line x1="311" y1="19" x2="345" y2="19" stroke="#172f38" stroke-width="2" stroke-dasharray="6 5"/>
+<text x="357" y="25" font-size="18" fill="#172f38" text-anchor="start">Expected in each row</text>
+</svg>

@@ -1,0 +1,17 @@
+<svg viewBox="0 0 555 186" xmlns="http://www.w3.org/2000/svg" font-family="Arial, sans-serif" font-size="19" fill="#152e36">
+<defs><marker id="at" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto"><path d="M0,0L7,3.5L0,7L1.8,3.5Z" fill="#08655f"/></marker><marker id="ar" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto"><path d="M0,0L7,3.5L0,7L1.8,3.5Z" fill="#a04429"/></marker><marker id="am" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto"><path d="M0,0L7,3.5L0,7L1.8,3.5Z" fill="#607179"/></marker><marker id="ai" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto"><path d="M0,0L7,3.5L0,7L1.8,3.5Z" fill="#152e36"/></marker></defs>
+<line x1="56" y1="46" x2="478" y2="46" stroke="#607179" stroke-width="1.9"></line>
+<line x1="134" y1="46" x2="416" y2="46" stroke="#08655f" stroke-width="5"></line>
+<circle cx="134" cy="46" r="6.5" fill="#08655f" stroke="#08655f" stroke-width="2"></circle>
+<circle cx="416" cy="46" r="6.5" fill="#08655f" stroke="#08655f" stroke-width="2"></circle>
+<text x="134" y="76" text-anchor="middle" font-size="19" fill="#152e36">2</text>
+<text x="416" y="76" text-anchor="middle" font-size="19" fill="#152e36">8</text>
+<text x="276" y="33" text-anchor="middle" font-size="19" fill="#08655f">Both endpoints allowed</text>
+<line x1="56" y1="132" x2="478" y2="132" stroke="#607179" stroke-width="1.9"></line>
+<line x1="134" y1="132" x2="416" y2="132" stroke="#08655f" stroke-width="5"></line>
+<circle cx="134" cy="132" r="6.5" fill="#ffffff" stroke="#08655f" stroke-width="2"></circle>
+<circle cx="416" cy="132" r="6.5" fill="#08655f" stroke="#08655f" stroke-width="2"></circle>
+<text x="134" y="162" text-anchor="middle" font-size="19" fill="#152e36">2</text>
+<text x="416" y="162" text-anchor="middle" font-size="19" fill="#152e36">8</text>
+<text x="276" y="119" text-anchor="middle" font-size="19" fill="#a04429">Left endpoint excluded</text>
+</svg>

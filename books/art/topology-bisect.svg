@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 230" font-family="Arial, sans-serif" font-size="20" stroke-linecap="round" stroke-linejoin="round">
+<path d="M74 22 L554 22" stroke="#bed0d2" stroke-width="1.4" fill="none" />
+<text x="32" y="29" text-anchor="middle" fill="#193640" font-size="20" >I₀</text>
+<path d="M74 22 L554 22" stroke="#076b68" stroke-width="5" fill="none" />
+<ellipse cx="74" cy="22" rx="5" ry="5" stroke="#ffffff" stroke-width="1.5" fill="#076b68" />
+<ellipse cx="554" cy="22" rx="5" ry="5" stroke="#ffffff" stroke-width="1.5" fill="#076b68" />
+<path d="M314 14 L314 30" stroke="#526873" stroke-width="2" fill="none" />
+<path d="M74 61 L554 61" stroke="#bed0d2" stroke-width="1.4" fill="none" />
+<text x="32" y="68" text-anchor="middle" fill="#193640" font-size="20" >I₁</text>
+<path d="M314 61 L554 61" stroke="#076b68" stroke-width="5" fill="none" />
+<ellipse cx="314" cy="61" rx="5" ry="5" stroke="#ffffff" stroke-width="1.5" fill="#076b68" />
+<ellipse cx="554" cy="61" rx="5" ry="5" stroke="#ffffff" stroke-width="1.5" fill="#076b68" />
+<path d="M434 53 L434 69" stroke="#526873" stroke-width="2" fill="none" />
+<path d="M74 100 L554 100" stroke="#bed0d2" stroke-width="1.4" fill="none" />
+<text x="32" y="107" text-anchor="middle" fill="#193640" font-size="20" >I₂</text>
+<path d="M314 100 L434 100" stroke="#076b68" stroke-width="5" fill="none" />
+<ellipse cx="314" cy="100" rx="5" ry="5" stroke="#ffffff" stroke-width="1.5" fill="#076b68" />
+<ellipse cx="434" cy="100" rx="5" ry="5" stroke="#ffffff" stroke-width="1.5" fill="#076b68" />
+<path d="M374 92 L374 108" stroke="#526873" stroke-width="2" fill="none" />
+<path d="M74 139 L554 139" stroke="#bed0d2" stroke-width="1.4" fill="none" />
+<text x="32" y="146" text-anchor="middle" fill="#193640" font-size="20" >I₃</text>
+<path d="M374 139 L434 139" stroke="#076b68" stroke-width="5" fill="none" />
+<ellipse cx="374" cy="139" rx="5" ry="5" stroke="#ffffff" stroke-width="1.5" fill="#076b68" />
+<ellipse cx="434" cy="139" rx="5" ry="5" stroke="#ffffff" stroke-width="1.5" fill="#076b68" />
+<path d="M404 131 L404 147" stroke="#526873" stroke-width="2" fill="none" />
+<path d="M74 178 L554 178" stroke="#bed0d2" stroke-width="1.4" fill="none" />
+<text x="32" y="185" text-anchor="middle" fill="#193640" font-size="20" >I₄</text>
+<path d="M374 178 L404 178" stroke="#076b68" stroke-width="5" fill="none" />
+<ellipse cx="374" cy="178" rx="5" ry="5" stroke="#ffffff" stroke-width="1.5" fill="#076b68" />
+<ellipse cx="404" cy="178" rx="5" ry="5" stroke="#ffffff" stroke-width="1.5" fill="#076b68" />
+
+<path d="M394 6 L394 195" stroke="#ab4727" stroke-width="2" fill="none" stroke-dasharray="6 6"/>
+<text x="394" y="218" text-anchor="middle" fill="#ab4727" font-size="21" >p</text>
+<text x="74" y="218" text-anchor="middle" fill="#193640" font-size="20" >0</text>
+<text x="554" y="218" text-anchor="middle" fill="#193640" font-size="20" >1</text>
+</svg>

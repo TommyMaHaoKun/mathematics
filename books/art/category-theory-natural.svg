@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="566" height="180" viewBox="0 0 566 180" font-family="Arial, sans-serif" text-anchor="middle" stroke-linecap="round" stroke-linejoin="round">
+<text x="54" y="48" text-anchor="middle" fill="#192D36" font-size="22" font-family="Times New Roman, serif" font-style="italic">F X</text>
+<text x="208" y="48" text-anchor="middle" fill="#192D36" font-size="22" font-family="Times New Roman, serif" font-style="italic">F Y</text>
+<text x="54" y="154" text-anchor="middle" fill="#192D36" font-size="22" font-family="Times New Roman, serif" font-style="italic">G X</text>
+<text x="208" y="154" text-anchor="middle" fill="#192D36" font-size="22" font-family="Times New Roman, serif" font-style="italic">G Y</text>
+<path d="M83 42 L 177.1 42" fill="none" stroke="#00645F" stroke-width="2"/>
+<path d="M170 46.14 L179 42 L170 37.86 Z" fill="#00645F" stroke="#00645F" stroke-width="1"/>
+<path d="M83 148 L 177.1 148" fill="none" stroke="#00645F" stroke-width="2"/>
+<path d="M170 152.14 L179 148 L170 143.86 Z" fill="#00645F" stroke="#00645F" stroke-width="1"/>
+<path d="M54 59 L 54 129.1" fill="none" stroke="#A24423" stroke-width="2"/>
+<path d="M49.86 122 L54 131 L58.14 122 Z" fill="#A24423" stroke="#A24423" stroke-width="1"/>
+<path d="M208 59 L 208 129.1" fill="none" stroke="#A24423" stroke-width="2"/>
+<path d="M203.86 122 L208 131 L212.14 122 Z" fill="#A24423" stroke="#A24423" stroke-width="1"/>
+<text x="131" y="34" text-anchor="middle" fill="#00645F" font-size="20" font-family="Times New Roman, serif" font-style="italic">F f</text>
+<text x="131" y="140" text-anchor="middle" fill="#00645F" font-size="20" font-family="Times New Roman, serif" font-style="italic">G f</text>
+<text x="44" y="101" text-anchor="end" fill="#A24423" font-size="20" font-family="Times New Roman, serif" font-style="italic">α<tspan dy="4.6" font-size="14.6">X</tspan></text>
+<text x="218" y="101" text-anchor="start" fill="#A24423" font-size="20" font-family="Times New Roman, serif" font-style="italic">α<tspan dy="4.6" font-size="14.6">Y</tspan></text>
+<text x="359" y="48" text-anchor="middle" fill="#192D36" font-size="22" font-family="Times New Roman, serif" font-style="italic">X</text>
+<text x="509" y="48" text-anchor="middle" fill="#192D36" font-size="22" font-family="Times New Roman, serif" font-style="italic">Y</text>
+<text x="359" y="154" text-anchor="middle" fill="#192D36" font-size="22" font-family="Times New Roman, serif" font-style="italic">X × X</text>
+<text x="509" y="154" text-anchor="middle" fill="#192D36" font-size="22" font-family="Times New Roman, serif" font-style="italic">Y × Y</text>
+<path d="M399 42 L 467.1 42" fill="none" stroke="#00645F" stroke-width="2"/>
+<path d="M460 46.14 L469 42 L460 37.86 Z" fill="#00645F" stroke="#00645F" stroke-width="1"/>
+<path d="M399 148 L 467.1 148" fill="none" stroke="#00645F" stroke-width="2"/>
+<path d="M460 152.14 L469 148 L460 143.86 Z" fill="#00645F" stroke="#00645F" stroke-width="1"/>
+<path d="M359 59 L 359 129.1" fill="none" stroke="#A24423" stroke-width="2"/>
+<path d="M354.86 122 L359 131 L363.14 122 Z" fill="#A24423" stroke="#A24423" stroke-width="1"/>
+<path d="M509 59 L 509 129.1" fill="none" stroke="#A24423" stroke-width="2"/>
+<path d="M504.86 122 L509 131 L513.14 122 Z" fill="#A24423" stroke="#A24423" stroke-width="1"/>
+<text x="434" y="34" text-anchor="middle" fill="#00645F" font-size="20" font-family="Times New Roman, serif" font-style="italic">f</text>
+<text x="434" y="140" text-anchor="middle" fill="#00645F" font-size="20" font-family="Times New Roman, serif" font-style="italic">f × f</text>
+<text x="349" y="101" text-anchor="end" fill="#A24423" font-size="20" font-family="Times New Roman, serif" font-style="italic">Δ<tspan dy="4.6" font-size="14.6">X</tspan></text>
+<text x="519" y="101" text-anchor="start" fill="#A24423" font-size="20" font-family="Times New Roman, serif" font-style="italic">Δ<tspan dy="4.6" font-size="14.6">Y</tspan></text>
+<path d="M283 12 L283 168" fill="none" stroke="#B9CFCC" stroke-width="1.35"/>
+</svg>

@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 245" font-family="Arial, sans-serif" font-size="20" stroke-linecap="round" stroke-linejoin="round">
+<g transform="translate(125 34)" >
+<rect x="0" y="0" width="371" height="166" rx="0" stroke="#bed0d2" stroke-width="2" fill="#d9efeb" />
+<path d="M0 0 L371 0" stroke="#076b68" stroke-width="4" fill="none" /><text x="-26" y="6" text-anchor="end" fill="#193640" font-size="18" >0.5</text>
+<path d="M0 83 L371 83" stroke="#ab4727" stroke-width="2.4" fill="none" stroke-dasharray="6 6"/><text x="-26" y="89" text-anchor="end" fill="#193640" font-size="18" >0.25</text>
+<path d="M0 166 L371 166" stroke="#076b68" stroke-width="4" fill="none" /><text x="-26" y="172" text-anchor="end" fill="#193640" font-size="18" >0</text>
+<path d="M0 0 L0 166" stroke="#38538a" stroke-width="3.5" fill="none" />
+<path d="M0 91 L7 77 L0 80.08 L-7 77 Z" stroke="#38538a" stroke-width="1" fill="#38538a" />
+<path d="M371 0 L371 166" stroke="#38538a" stroke-width="3.5" fill="none" />
+<path d="M371 75 L364 89 L371 85.92 L378 89 Z" stroke="#38538a" stroke-width="1" fill="#38538a" />
+<text x="184" y="-12" text-anchor="middle" fill="#076b68" font-size="19" >coincident beads</text>
+<text x="185" y="73" text-anchor="middle" fill="#ab4727" font-size="19" >opposite beads</text>
+<text x="185" y="192" text-anchor="middle" fill="#076b68" font-size="19" >coincident beads</text>
+<ellipse cx="0" cy="132.8" rx="7" ry="7" stroke="#ffffff" stroke-width="1.5" fill="#38538a" />
+<ellipse cx="371" cy="33.2" rx="7" ry="7" stroke="#ffffff" stroke-width="1.5" fill="#38538a" />
+<text x="12" y="131" text-anchor="start" fill="#38538a" font-size="19" >(0, 0.1)</text>
+<text x="358" y="38" text-anchor="end" fill="#38538a" font-size="19" >(0.5, 0.4)</text>
+<text x="-68" y="85" text-anchor="middle" fill="#193640" font-size="22" >r</text>
+<text x="0" y="196" text-anchor="middle" fill="#193640" font-size="18" >0</text>
+<text x="371" y="196" text-anchor="middle" fill="#193640" font-size="18" >0.5</text>
+<text x="423" y="196" text-anchor="middle" fill="#193640" font-size="22" >m</text>
+</g>
+</svg>

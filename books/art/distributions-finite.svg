@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 588 272" font-family="Arial, sans-serif" stroke-linejoin="round" stroke-linecap="round">
+<text x="48" y="211.95" font-size="17" fill="#4d636c" text-anchor="end">0</text>
+<line x1="58" y1="177.8" x2="559" y2="177.8" stroke="#bdcfce" stroke-width="1.2"/>
+<text x="48" y="183.75" font-size="17" fill="#4d636c" text-anchor="end">0.1</text>
+<line x1="58" y1="149.6" x2="559" y2="149.6" stroke="#bdcfce" stroke-width="1.2"/>
+<text x="48" y="155.55" font-size="17" fill="#4d636c" text-anchor="end">0.2</text>
+<line x1="58" y1="121.4" x2="559" y2="121.4" stroke="#bdcfce" stroke-width="1.2"/>
+<text x="48" y="127.35" font-size="17" fill="#4d636c" text-anchor="end">0.3</text>
+<line x1="58" y1="93.2" x2="559" y2="93.2" stroke="#bdcfce" stroke-width="1.2"/>
+<text x="48" y="99.15" font-size="17" fill="#4d636c" text-anchor="end">0.4</text>
+<line x1="58" y1="65" x2="559" y2="65" stroke="#bdcfce" stroke-width="1.2"/>
+<text x="48" y="70.95" font-size="17" fill="#4d636c" text-anchor="end">0.5</text>
+<line x1="58" y1="65" x2="58" y2="206" stroke="#4d636c" stroke-width="1.6"/>
+<line x1="58" y1="206" x2="559" y2="206" stroke="#4d636c" stroke-width="1.6"/>
+<line x1="108.1" y1="206" x2="108.1" y2="211" stroke="#4d636c" stroke-width="1.7"/>
+<text x="108.1" y="231" font-size="17" fill="#4d636c" text-anchor="middle">0</text>
+<line x1="208.3" y1="206" x2="208.3" y2="211" stroke="#4d636c" stroke-width="1.7"/>
+<text x="208.3" y="231" font-size="17" fill="#4d636c" text-anchor="middle">1</text>
+<line x1="308.5" y1="206" x2="308.5" y2="211" stroke="#4d636c" stroke-width="1.7"/>
+<text x="308.5" y="231" font-size="17" fill="#4d636c" text-anchor="middle">2</text>
+<line x1="408.7" y1="206" x2="408.7" y2="211" stroke="#4d636c" stroke-width="1.7"/>
+<text x="408.7" y="231" font-size="17" fill="#4d636c" text-anchor="middle">3</text>
+<line x1="508.9" y1="206" x2="508.9" y2="211" stroke="#4d636c" stroke-width="1.7"/>
+<text x="508.9" y="231" font-size="17" fill="#4d636c" text-anchor="middle">4</text>
+<text x="308.5" y="258" font-size="18" fill="#4d636c" text-anchor="middle">Marked passes among four draws</text>
+<rect x="63" y="12" width="15" height="15" fill="#07645f" stroke="none" stroke-width="1.5" rx="0"/>
+<text x="88" y="26" font-size="18" fill="#07645f" text-anchor="start">Without replacement</text>
+<rect x="332" y="12" width="15" height="15" fill="#f8e5d7" stroke="#a04429" stroke-width="2" rx="0"/>
+<text x="357" y="26" font-size="18" fill="#a04429" text-anchor="start">With replacement</text>
+<rect x="76.1" y="159" width="30" height="47" fill="#07645f" stroke="none" stroke-width="1.5" rx="0"/>
+<rect x="110.1" y="138.29" width="30" height="67.71" fill="#f8e5d7" stroke="#a04429" stroke-width="1.5" rx="0"/>
+<rect x="176.3" y="65" width="30" height="141" fill="#07645f" stroke="none" stroke-width="1.5" rx="0"/>
+<rect x="210.3" y="89.93" width="30" height="116.07" fill="#f8e5d7" stroke="#a04429" stroke-width="1.5" rx="0"/>
+<rect x="276.5" y="121.4" width="30" height="84.6" fill="#07645f" stroke="none" stroke-width="1.5" rx="0"/>
+<rect x="310.5" y="131.38" width="30" height="74.62" fill="#f8e5d7" stroke="#a04429" stroke-width="1.5" rx="0"/>
+<rect x="376.7" y="196.6" width="30" height="9.4" fill="#07645f" stroke="none" stroke-width="1.5" rx="0"/>
+<rect x="410.7" y="184.68" width="30" height="21.32" fill="#f8e5d7" stroke="#a04429" stroke-width="1.5" rx="0"/>
+<rect x="510.9" y="203.72" width="30" height="2.28" fill="#f8e5d7" stroke="#a04429" stroke-width="1.5" rx="0"/>
+</svg>

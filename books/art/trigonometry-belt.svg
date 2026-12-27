@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="483" height="242" viewBox="0 0 483 242">
+<circle cx="237" cy="141" r="87" stroke="#00645F" stroke-width="2.3" fill="#EDF5F3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 237,54 L 237,228" stroke="#486069" stroke-width="1.8" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="5 4"/>
+<path d="M 150,141 L 324,141" stroke="#486069" stroke-width="1.6" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 237,54 L 407.6,54" stroke="#A24423" stroke-width="2.6" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 412,54 L 402,58.4 L 402,49.6 Z" stroke="none" stroke-width="0" fill="#A24423" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 183,141 A 54 54 0 0 1 237,87" stroke="#A24423" stroke-width="2.1" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 239.826,87.074 L 229.986,91.82 L 229.679,83.026 Z" stroke="none" stroke-width="0" fill="#A24423" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="237" cy="141" r="3.8" stroke="none" stroke-width="1.5" fill="#192D36" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="237" cy="54" r="3.8" stroke="none" stroke-width="1.5" fill="#192D36" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="237" y="42.21" fill="#192D36" font-family="Libertinus Serif" font-size="18" text-anchor="middle" font-style="italic">P</text>
+<text x="335" y="34.21" fill="#A24423" font-family="Libertinus Serif" font-size="18" text-anchor="middle">1.2 m/s</text>
+<text x="190" y="163.865" fill="#00645F" font-family="Libertinus Serif" font-size="17" text-anchor="middle">0.3 m</text>
+</svg>

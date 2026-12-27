@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 216">
+  <defs>
+    <g id="bow" fill="currentColor" stroke="#213c4c" stroke-linejoin="round" stroke-width="3">
+      <path d="M0 0L-18 -26Q-4 -21 21 -27L4 0L21 27Q-3 20 -20 26Z"/>
+      <path d="M-10 -16L0 -6L10 -16M-10 16L0 6L10 16" stroke="#fff7e8" fill="none"/>
+      <circle cx="0" cy="0" r="7" fill="#ffe5ac"/>
+    </g>
+    <g id="pair">
+      <path d="M0 32V78" stroke="#627983" stroke-width="3" stroke-dasharray="8 6"/>
+      <use href="#bow" color="#17908a"/>
+      <use href="#bow" color="#d86639" transform="translate(0 110) rotate(-5)"/>
+    </g>
+    <path id="end" d="M0 0H49Q58 0 58 -10Q58 -22 46 -20Q33 -17 38 -8Q40 0 50 0" fill="none" stroke="#284955" stroke-width="3.5"/>
+  </defs>
+  <path d="M22 50H674M22 160H396" stroke="#284955" stroke-width="4"/>
+  <path d="M24 28V182" stroke="#a5bfbe" stroke-width="6"/>
+  <use href="#pair" x="63" y="50"/>
+  <use href="#pair" x="151" y="50"/>
+  <use href="#pair" x="239" y="50"/>
+  <use href="#pair" x="327" y="50"/>
+  <use href="#pair" x="415" y="50"/>
+  <use href="#bow" color="#17908a" transform="translate(503 50) rotate(5)"/>
+  <use href="#bow" color="#17908a" transform="translate(591 50) rotate(-4)"/>
+  <use href="#bow" color="#17908a" transform="translate(679 50) rotate(5)"/>
+  <use href="#end" x="415" y="160"/>
+  <use href="#end" x="679" y="50"/>
+  <path d="M477 105l0 15H705V105" fill="none" stroke="#a14420" stroke-width="4"/>
+</svg>

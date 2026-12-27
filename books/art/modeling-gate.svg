@@ -1,0 +1,15 @@
+<svg viewBox="0 0 575 186" xmlns="http://www.w3.org/2000/svg" font-family="Arial, sans-serif" font-size="19" fill="#152e36">
+<defs><marker id="at" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto"><path d="M0,0L7,3.5L0,7L1.8,3.5Z" fill="#08655f"/></marker><marker id="ar" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto"><path d="M0,0L7,3.5L0,7L1.8,3.5Z" fill="#a04429"/></marker><marker id="am" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto"><path d="M0,0L7,3.5L0,7L1.8,3.5Z" fill="#607179"/></marker><marker id="ai" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto"><path d="M0,0L7,3.5L0,7L1.8,3.5Z" fill="#152e36"/></marker></defs>
+<rect x="5" y="19" width="143" height="46" stroke="#08655f" fill="#e1f1ef" stroke-width="1.5"></rect>
+<text x="76.5" y="49" text-anchor="middle" font-size="19" fill="#152e36">Arrivals</text>
+<rect x="213" y="19" width="151" height="46" stroke="#08655f" fill="#e1f1ef" stroke-width="1.5"></rect>
+<text x="288.5" y="49" text-anchor="middle" font-size="19" fill="#152e36">Waiting</text>
+<rect x="427" y="19" width="143" height="46" stroke="#08655f" fill="#e1f1ef" stroke-width="1.5"></rect>
+<text x="498.5" y="49" text-anchor="middle" font-size="19" fill="#152e36">Admitted</text>
+<rect x="175" y="120" width="224" height="46" stroke="#08655f" fill="#e1f1ef" stroke-width="1.5"></rect>
+<text x="287" y="150" text-anchor="middle" font-size="19" fill="#152e36">Open entry desks</text>
+<line x1="149" y1="42" x2="207" y2="42" stroke="#08655f" stroke-width="3" marker-end="url(#at)"></line>
+<line x1="368" y1="42" x2="422" y2="42" stroke="#08655f" stroke-width="3" marker-end="url(#at)"></line>
+<line x1="372" y1="120" x2="394" y2="48" stroke="#a04429" stroke-width="2.4" marker-end="url(#ar)"></line>
+<text x="437" y="105" text-anchor="middle" font-size="19" fill="#a04429">Capacity</text>
+</svg>

@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="475" height="251" viewBox="0 0 475 251">
+<path d="M 60.92,132 L 425.28,132" stroke="#192D36" stroke-width="1.6" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 428.8,132 L 420.8,135.52 L 420.8,128.48 Z" stroke="none" stroke-width="0" fill="#192D36" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 235,234 L 235,32.16" stroke="#192D36" stroke-width="1.6" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 235,28.64 L 238.52,36.64 L 231.48,36.64 Z" stroke="none" stroke-width="0" fill="#192D36" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="247" y="34.505" fill="#192D36" font-family="Libertinus Serif" font-size="17" text-anchor="middle" font-style="italic">y</text>
+<ellipse cx="235" cy="132" rx="136" ry="68" stroke="#00645F" stroke-width="2.7" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="371" cy="132" r="3.7" stroke="#FFFFFF" stroke-width="1.5" fill="#00645F" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="360.648" cy="105.978" r="3.7" stroke="#FFFFFF" stroke-width="1.5" fill="#00645F" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="331.167" cy="83.917" r="3.7" stroke="#FFFFFF" stroke-width="1.5" fill="#00645F" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="287.045" cy="69.176" r="3.7" stroke="#FFFFFF" stroke-width="1.5" fill="#00645F" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="235" cy="64" r="3.7" stroke="#FFFFFF" stroke-width="1.5" fill="#00645F" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="182.955" cy="69.176" r="3.7" stroke="#FFFFFF" stroke-width="1.5" fill="#00645F" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="138.833" cy="83.917" r="3.7" stroke="#FFFFFF" stroke-width="1.5" fill="#00645F" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="109.352" cy="105.978" r="3.7" stroke="#FFFFFF" stroke-width="1.5" fill="#00645F" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="99" cy="132" r="3.7" stroke="#FFFFFF" stroke-width="1.5" fill="#00645F" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="109.352" cy="158.022" r="3.7" stroke="#FFFFFF" stroke-width="1.5" fill="#00645F" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="138.833" cy="180.083" r="3.7" stroke="#FFFFFF" stroke-width="1.5" fill="#00645F" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="182.955" cy="194.824" r="3.7" stroke="#FFFFFF" stroke-width="1.5" fill="#00645F" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="235" cy="200" r="3.7" stroke="#FFFFFF" stroke-width="1.5" fill="#00645F" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="287.045" cy="194.824" r="3.7" stroke="#FFFFFF" stroke-width="1.5" fill="#00645F" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="331.167" cy="180.083" r="3.7" stroke="#FFFFFF" stroke-width="1.5" fill="#00645F" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="360.648" cy="158.022" r="3.7" stroke="#FFFFFF" stroke-width="1.5" fill="#00645F" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 371,132 L 371,68.84" stroke="#A24423" stroke-width="2.7" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 371,64 L 375.84,75 L 366.16,75 Z" stroke="none" stroke-width="0" fill="#A24423" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 235,64 L 103.84,64" stroke="#A24423" stroke-width="2.7" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 99,64 L 110,59.16 L 110,68.84 Z" stroke="none" stroke-width="0" fill="#A24423" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="371" cy="132" r="4.6" stroke="#FFFFFF" stroke-width="1.5" fill="#A24423" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="235" cy="64" r="4.6" stroke="#FFFFFF" stroke-width="1.5" fill="#A24423" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="383.92" y="90.945" fill="#A24423" font-family="Libertinus Serif" font-size="17" text-anchor="start">(0, 2)</text>
+<text x="167" y="48.105" fill="#A24423" font-family="Libertinus Serif" font-size="17" text-anchor="middle">(−4, 0)</text>
+<text x="394.8" y="154.185" fill="#192D36" font-family="Libertinus Serif" font-size="17" text-anchor="middle">t = 0</text>
+<text x="266.96" y="51.505" fill="#192D36" font-family="Libertinus Serif" font-size="17" text-anchor="middle">t = π/2</text>
+</svg>

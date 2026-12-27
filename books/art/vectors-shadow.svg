@@ -1,0 +1,17 @@
+<svg viewBox="0 0 560 216" xmlns="http://www.w3.org/2000/svg" font-family="Arial, sans-serif" font-size="19" fill="#152e36">
+<defs><marker id="at" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto"><path d="M0,0L7,3.5L0,7L1.8,3.5Z" fill="#08655f"/></marker><marker id="ar" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto"><path d="M0,0L7,3.5L0,7L1.8,3.5Z" fill="#a04429"/></marker><marker id="am" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto"><path d="M0,0L7,3.5L0,7L1.8,3.5Z" fill="#607179"/></marker><marker id="ai" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto"><path d="M0,0L7,3.5L0,7L1.8,3.5Z" fill="#152e36"/></marker></defs>
+<line x1="42" y1="168" x2="511" y2="168" stroke="#cfdcde" stroke-width="2.5"></line>
+<line x1="112" y1="168" x2="355" y2="40" stroke="#08655f" stroke-width="3" marker-end="url(#at)"></line>
+<line x1="112" y1="168" x2="355" y2="168" stroke="#a04429" stroke-width="3" marker-end="url(#ar)"></line>
+<line x1="355" y1="168" x2="355" y2="40" stroke="#a04429" stroke-width="3" marker-end="url(#ar)"></line>
+<path d="M338 168v-17h17" fill="none" stroke="#152e36" stroke-width="1.8"></path>
+<line x1="393" y1="168" x2="479" y2="168" stroke="#08655f" stroke-width="3" marker-end="url(#at)"></line>
+<text x="440" y="195" text-anchor="middle" font-size="19" fill="#08655f">d</text>
+<text x="221" y="87" text-anchor="middle" font-size="19" fill="#08655f">u</text>
+<text x="239" y="198" text-anchor="middle" font-size="19" fill="#a04429">p</text>
+<text x="382" y="108" text-anchor="middle" font-size="19" fill="#a04429">e</text>
+<text x="94" y="190" text-anchor="middle" font-size="19" fill="#152e36">O</text>
+<text x="356" y="24" text-anchor="middle" font-size="19" fill="#152e36">P</text>
+<text x="353" y="193" text-anchor="middle" font-size="19" fill="#152e36">H</text>
+<circle cx="112" cy="168" r="4" fill="#152e36"></circle>
+</svg>

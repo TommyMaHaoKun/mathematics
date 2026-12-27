@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 246" font-family="Arial, sans-serif" font-size="20" stroke-linecap="round" stroke-linejoin="round">
+<rect x="68" y="22" width="485" height="181" rx="0" stroke="#bed0d2" stroke-width="2.4" fill="none" />
+<rect x="255" y="22" width="98" height="181" rx="0" stroke="none" stroke-width="0" fill="#d9efeb" />
+<rect x="110" y="130" width="300" height="89" rx="0" stroke="#076b68" stroke-width="2.5" fill="none" stroke-dasharray="6 6"/>
+<rect x="213" y="71" width="238" height="90" rx="0" stroke="#38538a" stroke-width="2.5" fill="none" stroke-dasharray="6 6"/>
+<rect x="255" y="41" width="163" height="54" rx="0" stroke="#ab4727" stroke-width="2.5" fill="none" stroke-dasharray="6 6"/>
+<rect x="160" y="6" width="193" height="55" rx="0" stroke="#076b68" stroke-width="2.5" fill="none" stroke-dasharray="6 6"/>
+<path d="M304 22 L304 203" stroke="#193640" stroke-width="3" fill="none" />
+<path d="M255 22 L255 203" stroke="#076b68" stroke-width="1.6" fill="none" />
+<path d="M353 22 L353 203" stroke="#076b68" stroke-width="1.6" fill="none" />
+<text x="306" y="238" text-anchor="middle" fill="#193640" font-size="20" >x</text>
+<text x="535" y="234" text-anchor="middle" fill="#193640" font-size="20" >X</text>
+<text x="36" y="107" text-anchor="middle" fill="#193640" font-size="20" >Y</text>
+<ellipse cx="304" cy="185" rx="5" ry="5" stroke="#ffffff" stroke-width="1.5" fill="#193640" />
+<ellipse cx="304" cy="114" rx="5" ry="5" stroke="#ffffff" stroke-width="1.5" fill="#193640" />
+<ellipse cx="304" cy="69" rx="5" ry="5" stroke="#ffffff" stroke-width="1.5" fill="#193640" />
+<ellipse cx="304" cy="34" rx="5" ry="5" stroke="#ffffff" stroke-width="1.5" fill="#193640" />
+<path d="M491 113 L364 113" stroke="#076b68" stroke-width="1.8" fill="none" /><path d="M358 113 L368 118 L365.8 113 L368 108 Z" stroke="#076b68" stroke-width="1" fill="#076b68" />
+<text x="496" y="118" text-anchor="start" fill="#076b68" font-size="18" >tube</text>
+</svg>

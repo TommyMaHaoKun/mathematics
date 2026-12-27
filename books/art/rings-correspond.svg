@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="545" height="322" viewBox="0 0 545 322">
+<g stroke-linejoin="round" stroke-linecap="round" font-family="Arial, sans-serif" font-size="21" fill="#16343e">
+<text x="108" y="26" font-size="20" fill="#16343e" text-anchor="middle" >ideals in ℤ</text>
+<text x="414" y="26" font-size="20" fill="#16343e" text-anchor="middle" >ideals modulo 12</text>
+<rect x="55" y="47.5" width="106" height="41" rx="5" fill="#e1f3ef" stroke="#00675f" stroke-width="1.6"/>
+<text x="108" y="75" font-size="20" fill="#00675f" text-anchor="middle" >(1)</text>
+<rect x="322.5" y="47.5" width="183" height="41" rx="5" fill="#fae9df" stroke="#b04a27" stroke-width="1.6"/>
+<text x="414" y="75" font-size="20" fill="#b04a27" text-anchor="middle" >all residues</text>
+<line x1="178" y1="68" x2="300" y2="68" stroke="#627980" stroke-width="2" />
+<path d="M290.95,72.26 300,68 290.95,63.74" fill="none" stroke="#627980" stroke-width="2" />
+<text x="239" y="58" font-size="17" fill="#627980" text-anchor="middle" >reduce</text>
+<rect x="55" y="117.5" width="106" height="41" rx="5" fill="#e1f3ef" stroke="#00675f" stroke-width="1.6"/>
+<text x="108" y="145" font-size="20" fill="#00675f" text-anchor="middle" >(3)</text>
+<rect x="322.5" y="117.5" width="183" height="41" rx="5" fill="#fae9df" stroke="#b04a27" stroke-width="1.6"/>
+<text x="414" y="145" font-size="20" fill="#b04a27" text-anchor="middle" >{0, 3, 6, 9}</text>
+<line x1="178" y1="138" x2="300" y2="138" stroke="#627980" stroke-width="2" />
+<path d="M290.95,142.26 300,138 290.95,133.74" fill="none" stroke="#627980" stroke-width="2" />
+<text x="239" y="128" font-size="17" fill="#627980" text-anchor="middle" >reduce</text>
+<line x1="108" y1="115" x2="108" y2="91" stroke="#00675f" stroke-width="1.7" />
+<path d="M111.41,98.24 108,91 104.59,98.24" fill="none" stroke="#00675f" stroke-width="1.7" />
+<line x1="414" y1="115" x2="414" y2="91" stroke="#b04a27" stroke-width="1.7" />
+<path d="M417.41,98.24 414,91 410.59,98.24" fill="none" stroke="#b04a27" stroke-width="1.7" />
+<rect x="55" y="187.5" width="106" height="41" rx="5" fill="#e1f3ef" stroke="#00675f" stroke-width="1.6"/>
+<text x="108" y="215" font-size="20" fill="#00675f" text-anchor="middle" >(6)</text>
+<rect x="322.5" y="187.5" width="183" height="41" rx="5" fill="#fae9df" stroke="#b04a27" stroke-width="1.6"/>
+<text x="414" y="215" font-size="20" fill="#b04a27" text-anchor="middle" >{0, 6}</text>
+<line x1="178" y1="208" x2="300" y2="208" stroke="#627980" stroke-width="2" />
+<path d="M290.95,212.26 300,208 290.95,203.74" fill="none" stroke="#627980" stroke-width="2" />
+<text x="239" y="198" font-size="17" fill="#627980" text-anchor="middle" >reduce</text>
+<line x1="108" y1="185" x2="108" y2="161" stroke="#00675f" stroke-width="1.7" />
+<path d="M111.41,168.24 108,161 104.59,168.24" fill="none" stroke="#00675f" stroke-width="1.7" />
+<line x1="414" y1="185" x2="414" y2="161" stroke="#b04a27" stroke-width="1.7" />
+<path d="M417.41,168.24 414,161 410.59,168.24" fill="none" stroke="#b04a27" stroke-width="1.7" />
+<rect x="55" y="257.5" width="106" height="41" rx="5" fill="#e1f3ef" stroke="#00675f" stroke-width="1.6"/>
+<text x="108" y="285" font-size="20" fill="#00675f" text-anchor="middle" >(12)</text>
+<rect x="322.5" y="257.5" width="183" height="41" rx="5" fill="#fae9df" stroke="#b04a27" stroke-width="1.6"/>
+<text x="414" y="285" font-size="20" fill="#b04a27" text-anchor="middle" >{0}</text>
+<line x1="178" y1="278" x2="300" y2="278" stroke="#627980" stroke-width="2" />
+<path d="M290.95,282.26 300,278 290.95,273.74" fill="none" stroke="#627980" stroke-width="2" />
+<text x="239" y="268" font-size="17" fill="#627980" text-anchor="middle" >reduce</text>
+<line x1="108" y1="255" x2="108" y2="231" stroke="#00675f" stroke-width="1.7" />
+<path d="M111.41,238.24 108,231 104.59,238.24" fill="none" stroke="#00675f" stroke-width="1.7" />
+<line x1="414" y1="255" x2="414" y2="231" stroke="#b04a27" stroke-width="1.7" />
+<path d="M417.41,238.24 414,231 410.59,238.24" fill="none" stroke="#b04a27" stroke-width="1.7" />
+
+</g>
+</svg>

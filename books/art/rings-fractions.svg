@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="568" height="303" viewBox="0 0 568 303">
+<g stroke-linejoin="round" stroke-linecap="round" font-family="Arial, sans-serif" font-size="21" fill="#16343e">
+<rect x="8" y="9" width="553" height="286" rx="7" fill="#ffffff" stroke="#627980" stroke-width="1.4"/>
+<circle cx="213" cy="154" r="126" fill="none" stroke="#00675f" stroke-width="2.3"/>
+<circle cx="352" cy="154" r="126" fill="none" stroke="#b04a27" stroke-width="2.3"/>
+<text x="35" y="47" font-size="25" fill="#16343e" text-anchor="middle" >ℚ</text>
+<text x="178" y="108" font-size="23" fill="#00675f" text-anchor="middle" >ℤ[1/2]</text>
+<text x="388" y="108" font-size="23" fill="#b04a27" text-anchor="middle" >ℤ₍₂₎</text>
+<text x="169" y="177" font-size="23" fill="#00675f" text-anchor="middle" >1/8</text>
+<text x="398" y="177" font-size="23" fill="#b04a27" text-anchor="middle" >1/9</text>
+<text x="282" y="145" font-size="23" fill="#16343e" text-anchor="middle" >ℤ</text>
+<text x="282" y="181" font-size="21" fill="#16343e" text-anchor="middle" >3</text>
+<text x="507" y="257" font-size="23" fill="#627980" text-anchor="middle" >1/6</text>
+
+</g>
+</svg>

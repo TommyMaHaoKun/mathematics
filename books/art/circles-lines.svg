@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="469" height="252" viewBox="0 0 469 252">
+<circle cx="120" cy="118" r="86" stroke="#00645F" stroke-width="2.4" fill="#EDF5F3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 215,18 L 215,219" stroke="#A24423" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="215" cy="118" r="2.8" stroke="none" stroke-width="1.5" fill="#A24423" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 206,18 L 206,219" stroke="#192D36" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="206" cy="118" r="2.8" stroke="none" stroke-width="1.5" fill="#192D36" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 164,18 L 164,219" stroke="#335790" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="164" cy="118" r="2.8" stroke="none" stroke-width="1.5" fill="#335790" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 120,118 L 215,118" stroke="#192D36" stroke-width="1.7" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 195,118 L 195,107 L 206,107" stroke="#00645F" stroke-width="1.9" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="120" cy="118" r="3.8" stroke="none" stroke-width="1.5" fill="#192D36" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="112.5" y="137.2" fill="#192D36" font-family="Libertinus Serif" font-size="18" text-anchor="middle" font-style="italic">O</text>
+<circle cx="164" cy="44.108" r="3.8" stroke="none" stroke-width="1.5" fill="#192D36" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="164" cy="191.892" r="3.8" stroke="none" stroke-width="1.5" fill="#192D36" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 268,55 L 302,55" stroke="#A24423" stroke-width="2.5" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="314" y="61.555" fill="#A24423" font-family="Libertinus Serif" font-size="19" text-anchor="start">outside</text>
+<path d="M 268,112 L 302,112" stroke="#192D36" stroke-width="2.5" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="314" y="118.555" fill="#192D36" font-family="Libertinus Serif" font-size="19" text-anchor="start">tangent</text>
+<path d="M 268,170 L 302,170" stroke="#335790" stroke-width="2.5" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="314" y="176.555" fill="#335790" font-family="Libertinus Serif" font-size="19" text-anchor="start">secant</text>
+</svg>

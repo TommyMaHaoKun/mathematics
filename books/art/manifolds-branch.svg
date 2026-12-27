@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 190" font-family="Arial, sans-serif" font-size="20" stroke-linecap="round" stroke-linejoin="round">
+<g transform="translate(93 75)" >
+<path d="M-62 0 L-9 0" stroke="#076b68" stroke-width="5" fill="none" />
+<path d="M9 0 L62 0" stroke="#38538a" stroke-width="5" fill="none" />
+<ellipse cx="0" cy="0" rx="8" ry="8" stroke="#ab4727" stroke-width="2.3" fill="#ffffff" />
+<text x="0" y="95" text-anchor="middle" fill="#193640" font-size="20" >line</text>
+</g>
+<g transform="translate(296 75)" >
+<path d="M8.49 8.49 L55.86 55.86" stroke="#38538a" stroke-width="5" fill="none" />
+<path d="M-8.49 8.49 L-55.86 55.86" stroke="#076b68" stroke-width="5" fill="none" />
+<path d="M-8.49 -8.49 L-55.86 -55.86" stroke="#38538a" stroke-width="5" fill="none" />
+<path d="M8.49 -8.49 L55.86 -55.86" stroke="#076b68" stroke-width="5" fill="none" />
+<ellipse cx="0" cy="0" rx="8" ry="8" stroke="#ab4727" stroke-width="2.3" fill="#ffffff" />
+<text x="0" y="95" text-anchor="middle" fill="#193640" font-size="20" >crossing</text>
+</g>
+<g transform="translate(502 75)" >
+<ellipse cx="0" cy="0" rx="65" ry="65" stroke="#076b68" stroke-width="2.3" fill="#d9efeb" />
+<ellipse cx="0" cy="0" rx="8" ry="8" stroke="#ab4727" stroke-width="2.3" fill="#ffffff" />
+<path d="M-39 0 Q0 -54 39 0" stroke="#38538a" stroke-width="2.5" fill="none" />
+<ellipse cx="-39" cy="0" rx="4.8" ry="4.8" stroke="#ffffff" stroke-width="1.5" fill="#38538a" />
+<ellipse cx="39" cy="0" rx="4.8" ry="4.8" stroke="#ffffff" stroke-width="1.5" fill="#38538a" />
+<text x="0" y="95" text-anchor="middle" fill="#193640" font-size="20" >disk</text>
+</g>
+</svg>

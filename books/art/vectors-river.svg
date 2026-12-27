@@ -1,0 +1,20 @@
+<svg viewBox="0 0 560 259" xmlns="http://www.w3.org/2000/svg" font-family="Arial, sans-serif" font-size="19" fill="#152e36">
+<defs><marker id="at" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto"><path d="M0,0L7,3.5L0,7L1.8,3.5Z" fill="#08655f"/></marker><marker id="ar" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto"><path d="M0,0L7,3.5L0,7L1.8,3.5Z" fill="#a04429"/></marker><marker id="am" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto"><path d="M0,0L7,3.5L0,7L1.8,3.5Z" fill="#607179"/></marker><marker id="ai" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto"><path d="M0,0L7,3.5L0,7L1.8,3.5Z" fill="#152e36"/></marker></defs>
+<rect x="20" y="42" width="520" height="169" stroke="#cfdcde" fill="#e1f1ef" stroke-width="1.5"></rect>
+<line x1="20" y1="126.5" x2="540" y2="126.5" stroke="#607179" stroke-width="1.5" stroke-dasharray="5 5"></line>
+<line x1="243" y1="211" x2="179.63" y2="126.5" stroke="#08655f" stroke-width="3" marker-end="url(#at)"></line>
+<line x1="179.63" y1="126.5" x2="306.38" y2="126.5" stroke="#a04429" stroke-width="3" marker-end="url(#ar)"></line>
+<line x1="243" y1="211" x2="306.38" y2="126.5" stroke="#152e36" stroke-width="3" marker-end="url(#ai)"></line>
+<line x1="306.38" y1="126.5" x2="243" y2="42" stroke="#08655f" stroke-width="3" marker-end="url(#at)"></line>
+<line x1="243" y1="42" x2="243" y2="211" stroke="#607179" stroke-width="1.5" stroke-dasharray="5 4"></line>
+<circle cx="243" cy="211" r="4" fill="#152e36"></circle>
+<circle cx="243" cy="42" r="4" fill="#152e36"></circle>
+<circle cx="306.38" cy="126.5" r="4" fill="#152e36"></circle>
+<text x="243" y="24" text-anchor="middle" font-size="19" fill="#152e36">Landing</text>
+<text x="242" y="240" text-anchor="middle" font-size="19" fill="#152e36">Start</text>
+<text x="108" y="176" text-anchor="middle" font-size="19" fill="#08655f">Boat</text>
+<text x="242" y="119" text-anchor="middle" font-size="19" fill="#a04429">Current</text>
+<text x="345" y="176" text-anchor="middle" font-size="19" fill="#152e36">Ground track</text>
+<text x="430" y="88" text-anchor="middle" font-size="19" fill="#08655f">Still water</text>
+<text x="339" y="119" text-anchor="middle" font-size="19" fill="#152e36">M</text>
+</svg>

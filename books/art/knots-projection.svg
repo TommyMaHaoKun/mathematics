@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 214" font-family="Arial, sans-serif" font-size="20" stroke-linecap="round" stroke-linejoin="round">
+<g transform="translate(146 96)" >
+<path d="M-103 -12 L8 53 L108 1 L-5 -66 Z" stroke="#bed0d2" stroke-width="2" fill="#d9efeb" />
+<path d="M-103 -12 L108 1" stroke="#526873" stroke-width="1.5" fill="none" stroke-dasharray="6 6"/>
+<path d="M-5 -66 L8 53" stroke="#526873" stroke-width="1.5" fill="none" stroke-dasharray="6 6"/>
+<path d="M-50 -62 Q-2 -20 4 5 Q12 45 74 57" stroke="#38538a" stroke-width="5.6" fill="none" />
+<path d="M-106 -31 Q-37 -67 9 -48 T111 -51" stroke="#ab4727" stroke-width="5.6" fill="none" />
+<path d="M0 -51 L0 -5" stroke="#526873" stroke-width="1.5" fill="none" stroke-dasharray="6 6"/>
+<ellipse cx="0" cy="-51" rx="5.3" ry="5.3" stroke="#ffffff" stroke-width="1.5" fill="#ab4727" />
+<ellipse cx="0" cy="-5" rx="5.3" ry="5.3" stroke="#ffffff" stroke-width="1.5" fill="#38538a" />
+<text x="82" y="-67" text-anchor="middle" fill="#ab4727" font-size="18" >higher</text>
+<text x="41" y="24" text-anchor="middle" fill="#38538a" font-size="18" >lower</text>
+<text x="0" y="109" text-anchor="middle" fill="#193640" font-size="20" >side view</text>
+</g>
+<path d="M284 90 L335.2 90" stroke="#526873" stroke-width="2.5" fill="none" /><path d="M343 90 L330 84 L332.86 90 L330 96 Z" stroke="#526873" stroke-width="1" fill="#526873" />
+<g transform="translate(465 96)" >
+<path d="M-68 -68 L68 68" stroke="#38538a" stroke-width="6" fill="none" />
+<path d="M68 -68 L-68 68" stroke="#ffffff" stroke-width="16" fill="none" />
+<path d="M68 -68 L-68 68" stroke="#ab4727" stroke-width="6" fill="none" />
+<text x="0" y="109" text-anchor="middle" fill="#193640" font-size="20" >diagram</text>
+</g>
+</svg>

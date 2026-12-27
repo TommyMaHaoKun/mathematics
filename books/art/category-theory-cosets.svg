@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="538" height="235" viewBox="0 -6 538 235" font-family="Arial, sans-serif" text-anchor="middle" stroke-linecap="round" stroke-linejoin="round">
+<path d="M37 177 L271 177" fill="none" stroke="#00645F" stroke-width="2"/>
+<path d="M283 177 L 399.1 177" fill="none" stroke="#486069" stroke-width="2" stroke-dasharray="6 5"/>
+<path d="M394 180.22 L401 177 L394 173.78 Z" fill="#486069" stroke="#486069" stroke-width="1"/>
+<circle cx="416" cy="177" r="5" fill="#00645F" stroke="none" stroke-width="1.5"/>
+<path d="M37 139 L271 139" fill="none" stroke="#00645F" stroke-width="2"/>
+<path d="M283 139 L 399.1 139" fill="none" stroke="#486069" stroke-width="2" stroke-dasharray="6 5"/>
+<path d="M394 142.22 L401 139 L394 135.78 Z" fill="#486069" stroke="#486069" stroke-width="1"/>
+<circle cx="416" cy="139" r="5" fill="#00645F" stroke="none" stroke-width="1.5"/>
+<path d="M37 101 L271 101" fill="none" stroke="#A24423" stroke-width="2"/>
+<path d="M283 101 L 399.1 101" fill="none" stroke="#486069" stroke-width="2" stroke-dasharray="6 5"/>
+<path d="M394 104.22 L401 101 L394 97.78 Z" fill="#486069" stroke="#486069" stroke-width="1"/>
+<circle cx="416" cy="101" r="5" fill="#A24423" stroke="none" stroke-width="1.5"/>
+<path d="M37 63 L271 63" fill="none" stroke="#00645F" stroke-width="2"/>
+<path d="M283 63 L 399.1 63" fill="none" stroke="#486069" stroke-width="2" stroke-dasharray="6 5"/>
+<path d="M394 66.22 L401 63 L394 59.78 Z" fill="#486069" stroke="#486069" stroke-width="1"/>
+<circle cx="416" cy="63" r="5" fill="#00645F" stroke="none" stroke-width="1.5"/>
+<path d="M37 25 L271 25" fill="none" stroke="#00645F" stroke-width="2"/>
+<path d="M283 25 L 399.1 25" fill="none" stroke="#486069" stroke-width="2" stroke-dasharray="6 5"/>
+<path d="M394 28.22 L401 25 L394 21.78 Z" fill="#486069" stroke="#486069" stroke-width="1"/>
+<circle cx="416" cy="25" r="5" fill="#00645F" stroke="none" stroke-width="1.5"/>
+<path d="M152 199 L 152 6.9" fill="none" stroke="#192D36" stroke-width="1.6"/>
+<path d="M155.68 13 L152 5 L148.32 13 Z" fill="#192D36" stroke="#192D36" stroke-width="1"/>
+<path d="M16 101 L 279.1 101" fill="none" stroke="#192D36" stroke-width="1.4"/>
+<path d="M273 104.68 L281 101 L273 97.32 Z" fill="#192D36" stroke="#192D36" stroke-width="1"/>
+<path d="M416 195 L 416 6.9" fill="none" stroke="#192D36" stroke-width="1.5"/>
+<path d="M419.68 13 L416 5 L412.32 13 Z" fill="#192D36" stroke="#192D36" stroke-width="1"/>
+<text x="167" y="17" text-anchor="middle" fill="#192D36" font-size="23" font-family="Times New Roman, serif" font-style="italic">y</text>
+<text x="270" y="92" text-anchor="middle" fill="#192D36" font-size="23" font-family="Times New Roman, serif" font-style="italic">x</text>
+<text x="444" y="183" text-anchor="middle" fill="#486069" font-size="18">-2</text>
+<circle cx="416" cy="177" r="4.5" fill="#00645F" stroke="none" stroke-width="1.5"/>
+<text x="444" y="145" text-anchor="middle" fill="#486069" font-size="18">-1</text>
+<circle cx="416" cy="139" r="4.5" fill="#00645F" stroke="none" stroke-width="1.5"/>
+<text x="444" y="107" text-anchor="middle" fill="#486069" font-size="18">0</text>
+<circle cx="416" cy="101" r="4.5" fill="#A24423" stroke="none" stroke-width="1.5"/>
+<text x="444" y="69" text-anchor="middle" fill="#486069" font-size="18">1</text>
+<circle cx="416" cy="63" r="4.5" fill="#00645F" stroke="none" stroke-width="1.5"/>
+<text x="444" y="31" text-anchor="middle" fill="#486069" font-size="18">2</text>
+<circle cx="416" cy="25" r="4.5" fill="#00645F" stroke="none" stroke-width="1.5"/>
+<circle cx="76" cy="63" r="5" fill="#00645F" stroke="none" stroke-width="1.5"/>
+<circle cx="228" cy="63" r="5" fill="#00645F" stroke="none" stroke-width="1.5"/>
+<text x="152" y="215" text-anchor="middle" fill="#192D36" font-size="17">vectors in the plane</text>
+<text x="416" y="215" text-anchor="middle" fill="#192D36" font-size="17">one scalar</text>
+</svg>

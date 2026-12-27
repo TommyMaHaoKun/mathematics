@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 205" font-family="Arial, sans-serif" font-size="20" stroke-linecap="round" stroke-linejoin="round">
+<g transform="translate(105 82)" >
+<rect x="-74" y="-58" width="58" height="116" rx="4" stroke="#076b68" stroke-width="3" fill="#d9efeb" />
+<rect x="16" y="-58" width="58" height="116" rx="4" stroke="#076b68" stroke-width="3" fill="#d9efeb" />
+<ellipse cx="-16" cy="-21" rx="4.8" ry="4.8" stroke="#ffffff" stroke-width="1.5" fill="#193640" />
+<ellipse cx="-16" cy="21" rx="4.8" ry="4.8" stroke="#ffffff" stroke-width="1.5" fill="#193640" />
+<ellipse cx="16" cy="-21" rx="4.8" ry="4.8" stroke="#ffffff" stroke-width="1.5" fill="#193640" />
+<ellipse cx="16" cy="21" rx="4.8" ry="4.8" stroke="#ffffff" stroke-width="1.5" fill="#193640" />
+<text x="0" y="108" text-anchor="middle" fill="#193640" font-size="20" >mark ends</text>
+</g>
+<path d="M194 82 L225.2 82" stroke="#526873" stroke-width="2.5" fill="none" /><path d="M233 82 L220 76 L222.86 82 L220 88 Z" stroke="#526873" stroke-width="1" fill="#526873" />
+<g transform="translate(340 82)" >
+<rect x="-74" y="-58" width="58" height="116" rx="4" stroke="#076b68" stroke-width="3" fill="#d9efeb" />
+<rect x="16" y="-58" width="58" height="116" rx="4" stroke="#076b68" stroke-width="3" fill="#d9efeb" />
+<rect x="-16" y="-21" width="32" height="42" rx="0" stroke="#ab4727" stroke-width="1" fill="#fae6d7" />
+<path d="M-16 -21 L16 -21" stroke="#ab4727" stroke-width="3.5" fill="none" />
+<path d="M-16 21 L16 21" stroke="#ab4727" stroke-width="3.5" fill="none" />
+<path d="M-16 -21 L-16 21" stroke="#076b68" stroke-width="3" fill="none" />
+<path d="M16 -21 L16 21" stroke="#076b68" stroke-width="3" fill="none" />
+<ellipse cx="-16" cy="-21" rx="4.8" ry="4.8" stroke="#ffffff" stroke-width="1.5" fill="#193640" />
+<ellipse cx="-16" cy="21" rx="4.8" ry="4.8" stroke="#ffffff" stroke-width="1.5" fill="#193640" />
+<ellipse cx="16" cy="-21" rx="4.8" ry="4.8" stroke="#ffffff" stroke-width="1.5" fill="#193640" />
+<ellipse cx="16" cy="21" rx="4.8" ry="4.8" stroke="#ffffff" stroke-width="1.5" fill="#193640" />
+<text x="0" y="108" text-anchor="middle" fill="#193640" font-size="20" >add band</text>
+</g>
+<g transform="translate(478 82)" >
+<text x="0" y="-32" text-anchor="start" fill="#193640" font-size="18" >+ 0 vertices</text>
+<text x="0" y="6" text-anchor="start" fill="#193640" font-size="18" >+ 2 edges</text>
+<text x="0" y="44" text-anchor="start" fill="#193640" font-size="18" >+ 1 face</text>
+</g>
+</svg>

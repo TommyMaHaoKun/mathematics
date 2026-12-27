@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="591" height="233" viewBox="0 0 591 233">
+<g stroke-linejoin="round" stroke-linecap="round" font-family="Arial, sans-serif" font-size="21" fill="#16343e">
+<circle cx="96" cy="98" r="68" fill="none" stroke="#c4d4d6" stroke-width="2.2"/>
+<line x1="96" y1="30" x2="154.88972745734182" y2="63.99999999999999" stroke="#b04a27" stroke-width="3" />
+<circle cx="96" cy="30" r="13" fill="#fae9df" stroke="#b04a27" stroke-width="1.8"/>
+<text x="96" y="36" font-size="17" fill="#b04a27" text-anchor="middle" >0</text>
+<circle cx="154.88972745734182" cy="63.99999999999999" r="13" fill="#fae9df" stroke="#b04a27" stroke-width="1.8"/>
+<text x="154.88972745734182" y="70" font-size="17" fill="#b04a27" text-anchor="middle" >1</text>
+<circle cx="154.88972745734185" cy="132" r="13" fill="#ffffff" stroke="#00675f" stroke-width="1.8"/>
+<text x="154.88972745734185" y="138" font-size="17" fill="#00675f" text-anchor="middle" >2</text>
+<circle cx="96.00000000000001" cy="166" r="13" fill="#ffffff" stroke="#00675f" stroke-width="1.8"/>
+<text x="96.00000000000001" y="172" font-size="17" fill="#00675f" text-anchor="middle" >3</text>
+<circle cx="37.110272542658194" cy="132.00000000000003" r="13" fill="#ffffff" stroke="#00675f" stroke-width="1.8"/>
+<text x="37.110272542658194" y="138.00000000000003" font-size="17" fill="#00675f" text-anchor="middle" >4</text>
+<circle cx="37.11027254265817" cy="63.99999999999999" r="13" fill="#ffffff" stroke="#00675f" stroke-width="1.8"/>
+<text x="37.11027254265817" y="70" font-size="17" fill="#00675f" text-anchor="middle" >5</text>
+<text x="96" y="215" font-size="20" fill="#16343e" text-anchor="middle" >6 pairs</text>
+<circle cx="296" cy="98" r="68" fill="none" stroke="#c4d4d6" stroke-width="2.2"/>
+<line x1="296" y1="30" x2="354.88972745734185" y2="132" stroke="#b04a27" stroke-width="3" />
+<circle cx="296" cy="30" r="13" fill="#fae9df" stroke="#b04a27" stroke-width="1.8"/>
+<text x="296" y="36" font-size="17" fill="#b04a27" text-anchor="middle" >0</text>
+<circle cx="354.88972745734185" cy="63.99999999999999" r="13" fill="#ffffff" stroke="#00675f" stroke-width="1.8"/>
+<text x="354.88972745734185" y="70" font-size="17" fill="#00675f" text-anchor="middle" >1</text>
+<circle cx="354.88972745734185" cy="132" r="13" fill="#fae9df" stroke="#b04a27" stroke-width="1.8"/>
+<text x="354.88972745734185" y="138" font-size="17" fill="#b04a27" text-anchor="middle" >2</text>
+<circle cx="296" cy="166" r="13" fill="#ffffff" stroke="#00675f" stroke-width="1.8"/>
+<text x="296" y="172" font-size="17" fill="#00675f" text-anchor="middle" >3</text>
+<circle cx="237.1102725426582" cy="132.00000000000003" r="13" fill="#ffffff" stroke="#00675f" stroke-width="1.8"/>
+<text x="237.1102725426582" y="138.00000000000003" font-size="17" fill="#00675f" text-anchor="middle" >4</text>
+<circle cx="237.11027254265818" cy="63.99999999999999" r="13" fill="#ffffff" stroke="#00675f" stroke-width="1.8"/>
+<text x="237.11027254265818" y="70" font-size="17" fill="#00675f" text-anchor="middle" >5</text>
+<text x="296" y="215" font-size="20" fill="#16343e" text-anchor="middle" >6 pairs</text>
+<circle cx="496" cy="98" r="68" fill="none" stroke="#c4d4d6" stroke-width="2.2"/>
+<line x1="496" y1="30" x2="496" y2="166" stroke="#b04a27" stroke-width="3" />
+<circle cx="496" cy="30" r="13" fill="#fae9df" stroke="#b04a27" stroke-width="1.8"/>
+<text x="496" y="36" font-size="17" fill="#b04a27" text-anchor="middle" >0</text>
+<circle cx="554.8897274573418" cy="63.99999999999999" r="13" fill="#ffffff" stroke="#00675f" stroke-width="1.8"/>
+<text x="554.8897274573418" y="70" font-size="17" fill="#00675f" text-anchor="middle" >1</text>
+<circle cx="554.8897274573418" cy="132" r="13" fill="#ffffff" stroke="#00675f" stroke-width="1.8"/>
+<text x="554.8897274573418" y="138" font-size="17" fill="#00675f" text-anchor="middle" >2</text>
+<circle cx="496" cy="166" r="13" fill="#fae9df" stroke="#b04a27" stroke-width="1.8"/>
+<text x="496" y="172" font-size="17" fill="#b04a27" text-anchor="middle" >3</text>
+<circle cx="437.1102725426582" cy="132.00000000000003" r="13" fill="#ffffff" stroke="#00675f" stroke-width="1.8"/>
+<text x="437.1102725426582" y="138.00000000000003" font-size="17" fill="#00675f" text-anchor="middle" >4</text>
+<circle cx="437.11027254265815" cy="63.99999999999999" r="13" fill="#ffffff" stroke="#00675f" stroke-width="1.8"/>
+<text x="437.11027254265815" y="70" font-size="17" fill="#00675f" text-anchor="middle" >5</text>
+<text x="496" y="215" font-size="20" fill="#16343e" text-anchor="middle" >3 pairs</text>
+
+</g>
+</svg>

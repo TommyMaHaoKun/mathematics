@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="545" height="225" viewBox="0 0 545 225">
+<g stroke-linejoin="round" stroke-linecap="round" font-family="Arial, sans-serif" font-size="21" fill="#16343e">
+<rect x="96" y="123" width="329" height="52" rx="5" fill="#e1f3ef" stroke="#00675f" stroke-width="1.7"/>
+<rect x="438" y="123" width="82" height="52" rx="5" fill="#fae9df" stroke="#b04a27" stroke-width="1.7"/>
+<line x1="90" y1="111" x2="525" y2="111" stroke="#16343e" stroke-width="2.5" />
+<line x1="82" y1="19" x2="82" y2="178" stroke="#16343e" stroke-width="2.5" />
+<text x="43" y="43" font-size="24" fill="#b04a27" text-anchor="middle" >2</text>
+<text x="260" y="205" font-size="20" fill="#00675f" text-anchor="middle" >quotient</text>
+<text x="479" y="205" font-size="20" fill="#b04a27" text-anchor="middle" >remainder</text>
+<text x="133" y="43" font-size="24" fill="#16343e" text-anchor="middle" >2</text>
+<text x="133" y="157" font-size="24" fill="#00675f" text-anchor="middle" >2</text>
+<line x1="151" y1="141" x2="225" y2="87" stroke="#b04a27" stroke-width="2.2" />
+<path d="M219.72,96.65 225,87 214.2,89.08" fill="none" stroke="#b04a27" stroke-width="2.2" />
+<text x="248" y="92" font-size="23" fill="#b04a27" text-anchor="middle" >4</text>
+<text x="248" y="43" font-size="24" fill="#16343e" text-anchor="middle" >−3</text>
+<text x="248" y="157" font-size="24" fill="#00675f" text-anchor="middle" >1</text>
+<line x1="266" y1="141" x2="340" y2="87" stroke="#b04a27" stroke-width="2.2" />
+<path d="M334.72,96.65 340,87 329.2,89.08" fill="none" stroke="#b04a27" stroke-width="2.2" />
+<text x="363" y="92" font-size="23" fill="#b04a27" text-anchor="middle" >2</text>
+<text x="363" y="43" font-size="24" fill="#16343e" text-anchor="middle" >−5</text>
+<text x="363" y="157" font-size="24" fill="#00675f" text-anchor="middle" >−3</text>
+<line x1="381" y1="141" x2="455" y2="87" stroke="#b04a27" stroke-width="2.2" />
+<path d="M449.72,96.65 455,87 444.2,89.08" fill="none" stroke="#b04a27" stroke-width="2.2" />
+<text x="478" y="92" font-size="23" fill="#b04a27" text-anchor="middle" >−6</text>
+<text x="478" y="43" font-size="24" fill="#16343e" text-anchor="middle" >9</text>
+<text x="478" y="157" font-size="24" fill="#b04a27" text-anchor="middle" >3</text>
+
+</g>
+</svg>

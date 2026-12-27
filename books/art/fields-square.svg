@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="527" height="265" viewBox="0 0 527 265">
+<g stroke-linejoin="round" stroke-linecap="round" font-family="Arial, sans-serif" font-size="21" fill="#16343e">
+<circle cx="128" cy="117" r="80" fill="none" stroke="#c4d4d6" stroke-width="1.5"/>
+<line x1="191.02943725152286" y1="100.02943725152286" x2="144.97056274847714" y2="53.970562748477136" stroke="#00675f" stroke-width="2.2" />
+<path d="M154.38,57.36 144.97,53.97 148.36,63.38" fill="none" stroke="#00675f" stroke-width="2.2" />
+<line x1="144.97056274847714" y1="180.02943725152286" x2="191.02943725152286" y2="133.97056274847714" stroke="#00675f" stroke-width="2.2" />
+<path d="M187.64,143.38 191.03,133.97 181.62,137.36" fill="none" stroke="#00675f" stroke-width="2.2" />
+<line x1="64.97056274847714" y1="133.97056274847716" x2="111.02943725152286" y2="180.02943725152286" stroke="#00675f" stroke-width="2.2" />
+<path d="M101.62,176.64 111.03,180.03 107.64,170.62" fill="none" stroke="#00675f" stroke-width="2.2" />
+<line x1="111.02943725152285" y1="53.97056274847714" x2="64.97056274847714" y2="100.02943725152286" stroke="#00675f" stroke-width="2.2" />
+<path d="M68.36,90.62 64.97,100.03 74.38,96.64" fill="none" stroke="#00675f" stroke-width="2.2" />
+<circle cx="208" cy="117" r="20" fill="#ffffff" stroke="#00675f" stroke-width="2"/>
+<text x="208" y="123.12" font-size="18" fill="#00675f" text-anchor="middle" >a</text>
+<circle cx="128" cy="197" r="20" fill="#ffffff" stroke="#00675f" stroke-width="2"/>
+<text x="128" y="203.12" font-size="18" fill="#00675f" text-anchor="middle" >−ia</text>
+<circle cx="48" cy="117.00000000000001" r="20" fill="#ffffff" stroke="#00675f" stroke-width="2"/>
+<text x="48" y="123.12000000000002" font-size="18" fill="#00675f" text-anchor="middle" >−a</text>
+<circle cx="127.99999999999999" cy="37" r="20" fill="#ffffff" stroke="#00675f" stroke-width="2"/>
+<text x="127.99999999999999" y="43.12" font-size="18" fill="#00675f" text-anchor="middle" >ia</text>
+<text x="128" y="126" font-size="23" fill="#00675f" text-anchor="middle" >r</text>
+<text x="128" y="250" font-size="20" fill="#00675f" text-anchor="middle" >root rotation</text>
+<line x1="262" y1="17" x2="262" y2="251" stroke="#c4d4d6" stroke-width="1.7" stroke-dasharray="7 6"/>
+<circle cx="391" cy="117" r="80" fill="none" stroke="#c4d4d6" stroke-width="1.5"/>
+<circle cx="471" cy="117" r="20" fill="#ffffff" stroke="#b04a27" stroke-width="2"/>
+<text x="471" y="123.12" font-size="18" fill="#b04a27" text-anchor="middle" >a</text>
+<circle cx="391" cy="197" r="20" fill="#ffffff" stroke="#b04a27" stroke-width="2"/>
+<text x="391" y="203.12" font-size="18" fill="#b04a27" text-anchor="middle" >−ia</text>
+<circle cx="311" cy="117.00000000000001" r="20" fill="#ffffff" stroke="#b04a27" stroke-width="2"/>
+<text x="311" y="123.12000000000002" font-size="18" fill="#b04a27" text-anchor="middle" >−a</text>
+<circle cx="391" cy="37" r="20" fill="#ffffff" stroke="#b04a27" stroke-width="2"/>
+<text x="391" y="43.12" font-size="18" fill="#b04a27" text-anchor="middle" >ia</text>
+<line x1="337" y1="117" x2="448" y2="117" stroke="#b04a27" stroke-width="1.8" stroke-dasharray="7 6"/>
+<line x1="385" y1="63" x2="385" y2="172" stroke="#b04a27" stroke-width="2.3" />
+<path d="M380.74,162.95 385,172 389.26,162.95" fill="none" stroke="#b04a27" stroke-width="2.3" />
+<line x1="397" y1="172" x2="397" y2="63" stroke="#b04a27" stroke-width="2.3" />
+<path d="M401.26,72.05 397,63 392.74,72.05" fill="none" stroke="#b04a27" stroke-width="2.3" />
+<text x="420" y="104" font-size="21" fill="#b04a27" text-anchor="middle" >s</text>
+<text x="391" y="250" font-size="20" fill="#b04a27" text-anchor="middle" >complex conjugation</text>
+
+</g>
+</svg>

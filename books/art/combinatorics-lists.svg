@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 291" fill="none" stroke-linejoin="round" stroke-linecap="round" font-family="sans-serif">
+<rect x="6" y="6" width="508" height="279" rx="14" fill="#ffffff" stroke="#aac6c5" stroke-width="2"/>
+<circle cx="210" cy="109" r="90" fill="#e5f3f0" stroke="none" stroke-width="2"/>
+<circle cx="308" cy="109" r="90" fill="#e5f3f0" stroke="none" stroke-width="2"/>
+<circle cx="259" cy="184" r="90" fill="#e5f3f0" stroke="none" stroke-width="2"/>
+<circle cx="210" cy="109" r="90" fill="none" stroke="#0b6763" stroke-width="3"/>
+<circle cx="308" cy="109" r="90" fill="none" stroke="#a94527" stroke-width="3"/>
+<circle cx="259" cy="184" r="90" fill="none" stroke="#47676d" stroke-width="3"/>
+<text x="70" y="53" text-anchor="middle" font-size="21" font-weight="700" fill="#0b6763">Music</text>
+<text x="441" y="53" text-anchor="middle" font-size="21" font-weight="700" fill="#a94527">Dance</text>
+<text x="423" y="240" text-anchor="middle" font-size="21" font-weight="700" fill="#47676d">Lighting</text>
+<text x="78" y="222" text-anchor="middle" font-size="22" font-weight="700" fill="#18363b">5</text>
+<text x="170" y="102" text-anchor="middle" font-size="23" font-weight="700" fill="#18363b">6</text>
+<text x="347" y="102" text-anchor="middle" font-size="23" font-weight="700" fill="#18363b">5</text>
+<text x="259" y="238" text-anchor="middle" font-size="23" font-weight="700" fill="#18363b">4</text>
+<text x="259" y="78" text-anchor="middle" font-size="23" font-weight="700" fill="#18363b">3</text>
+<text x="205" y="169" text-anchor="middle" font-size="23" font-weight="700" fill="#18363b">2</text>
+<text x="313" y="169" text-anchor="middle" font-size="23" font-weight="700" fill="#18363b">1</text>
+<text x="259" y="136" text-anchor="middle" font-size="23" font-weight="700" fill="#18363b">4</text>
+</svg>

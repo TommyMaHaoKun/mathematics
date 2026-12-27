@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 288">
+  <defs>
+    <g id="wheel">
+      <circle r="42" fill="#203a48"/>
+      <circle r="28" fill="#b6c8d1" stroke="#48626a" stroke-width="5"/>
+      <circle r="13" fill="#526674" stroke="#fff2d4" stroke-width="4"/>
+    </g>
+    <g id="window">
+      <rect x="0" y="0" width="67" height="73" rx="5" fill="#bbdedd" stroke="#204b56" stroke-width="4"/>
+      <path d="M4 58L46 4H62L12 68H4Z" fill="#e0f3ee"/>
+    </g>
+    <g id="tree">
+      <path d="M0 0V-132" stroke="#66452f" stroke-width="12"/>
+      <path d="M0 -33Q-50 -23 -48 -64Q-49 -85 -30 -87Q-52 -127 -13 -134Q-2 -175 20 -147Q57 -123 39 -100Q69 -66 36 -44Z" fill="#77a87b" stroke="#437761" stroke-width="4"/>
+    </g>
+  </defs>
+  <rect x="0" y="0" width="760" height="281" rx="24" fill="#e3f3ee"/>
+  <circle cx="637" cy="48" r="36" fill="#ffe0a3"/>
+  <path d="M0 209Q152 172 224 201Q392 142 521 182Q662 136 760 206V276H0Z" fill="#b5d7ac"/>
+  <use href="#tree" x="68" y="218"/>
+  <use href="#tree" x="684" y="205"/>
+  <path d="M0 249H760" stroke="#506b66" stroke-width="17"/>
+  <path d="M0 248H760" stroke="#f1e7d8" stroke-width="4" stroke-dasharray="44 26"/>
+  <g stroke="#6f482a" stroke-width="5" stroke-linejoin="round">
+    <path d="M102 211V66Q102 38 137 38H531Q579 38 596 78L613 141L668 149Q690 154 690 185V218H102Z" fill="#edad47"/>
+    <path d="M103 169H615M103 185H615" stroke="#b46132" stroke-width="7"/>
+    <path d="M105 154H611" stroke="#1c4853" stroke-width="5"/>
+    <path d="M552 73Q576 73 583 99L596 139H552Z" fill="#b4dbd9" stroke="#1c4c51" stroke-width="4"/>
+    <rect x="89" y="201" width="51" height="22" rx="5" fill="#436065" stroke="#203d45"/>
+    <rect x="657" y="201" width="41" height="22" rx="5" fill="#436065" stroke="#203d45"/>
+    <rect x="669" y="166" width="21" height="17" rx="4" fill="#fff5c6" stroke-width="3"/>
+    <path d="M136 53H506" stroke-linecap="round" stroke="#a9662d" stroke-width="6"/>
+  </g>
+  <use href="#window" x="127" y="66"/>
+  <use href="#window" x="209" y="66"/>
+  <use href="#window" x="291" y="66"/>
+  <use href="#window" x="373" y="66"/>
+  <use href="#window" x="455" y="66"/>
+  <use href="#wheel" x="213" y="211"/>
+  <use href="#wheel" x="568" y="211"/>
+</svg>

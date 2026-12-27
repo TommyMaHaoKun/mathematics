@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 170" stroke-linecap="round" stroke-linejoin="round">
+<title>Three rectangles with side sums ten drawn to the same scale.</title>
+<rect x="16.5" y="98" width="207" height="23" rx="0" stroke="#00645F" fill="#DBF0EC" stroke-width="2.5"/>
+<path d="M39.5 98L39.5 121" stroke="#A7C7C5" fill="none" stroke-width="1.4"/>
+<path d="M62.5 98L62.5 121" stroke="#A7C7C5" fill="none" stroke-width="1.4"/>
+<path d="M85.5 98L85.5 121" stroke="#A7C7C5" fill="none" stroke-width="1.4"/>
+<path d="M108.5 98L108.5 121" stroke="#A7C7C5" fill="none" stroke-width="1.4"/>
+<path d="M131.5 98L131.5 121" stroke="#A7C7C5" fill="none" stroke-width="1.4"/>
+<path d="M154.5 98L154.5 121" stroke="#A7C7C5" fill="none" stroke-width="1.4"/>
+<path d="M177.5 98L177.5 121" stroke="#A7C7C5" fill="none" stroke-width="1.4"/>
+<path d="M200.5 98L200.5 121" stroke="#A7C7C5" fill="none" stroke-width="1.4"/>
+<text x="120" y="155" fill="#00645F" font-family="Libertinus Serif" font-size="24" text-anchor="middle">9 × 1 = 9</text>
+<rect x="259.5" y="52" width="161" height="69" rx="0" stroke="#00645F" fill="#DBF0EC" stroke-width="2.5"/>
+<path d="M282.5 52L282.5 121" stroke="#A7C7C5" fill="none" stroke-width="1.4"/>
+<path d="M305.5 52L305.5 121" stroke="#A7C7C5" fill="none" stroke-width="1.4"/>
+<path d="M328.5 52L328.5 121" stroke="#A7C7C5" fill="none" stroke-width="1.4"/>
+<path d="M351.5 52L351.5 121" stroke="#A7C7C5" fill="none" stroke-width="1.4"/>
+<path d="M374.5 52L374.5 121" stroke="#A7C7C5" fill="none" stroke-width="1.4"/>
+<path d="M397.5 52L397.5 121" stroke="#A7C7C5" fill="none" stroke-width="1.4"/>
+<path d="M259.5 75L420.5 75" stroke="#A7C7C5" fill="none" stroke-width="1.4"/>
+<path d="M259.5 98L420.5 98" stroke="#A7C7C5" fill="none" stroke-width="1.4"/>
+<text x="340" y="155" fill="#00645F" font-family="Libertinus Serif" font-size="24" text-anchor="middle">7 × 3 = 21</text>
+<rect x="458.5" y="6" width="115" height="115" rx="0" stroke="#00645F" fill="#DBF0EC" stroke-width="2.5"/>
+<path d="M481.5 6L481.5 121" stroke="#A7C7C5" fill="none" stroke-width="1.4"/>
+<path d="M504.5 6L504.5 121" stroke="#A7C7C5" fill="none" stroke-width="1.4"/>
+<path d="M527.5 6L527.5 121" stroke="#A7C7C5" fill="none" stroke-width="1.4"/>
+<path d="M550.5 6L550.5 121" stroke="#A7C7C5" fill="none" stroke-width="1.4"/>
+<path d="M458.5 29L573.5 29" stroke="#A7C7C5" fill="none" stroke-width="1.4"/>
+<path d="M458.5 52L573.5 52" stroke="#A7C7C5" fill="none" stroke-width="1.4"/>
+<path d="M458.5 75L573.5 75" stroke="#A7C7C5" fill="none" stroke-width="1.4"/>
+<path d="M458.5 98L573.5 98" stroke="#A7C7C5" fill="none" stroke-width="1.4"/>
+<text x="516" y="155" fill="#00645F" font-family="Libertinus Serif" font-size="24" text-anchor="middle">5 × 5 = 25</text>
+</svg>

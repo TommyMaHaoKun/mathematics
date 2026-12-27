@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 591 197" fill="none" stroke-linejoin="round" stroke-linecap="round" font-family="sans-serif">
+<line x1="47" y1="153" x2="47" y2="44" stroke="#0b6763" stroke-width="3.2"/>
+<line x1="47" y1="153" x2="205" y2="44" stroke="#0b6763" stroke-width="3.2"/>
+<line x1="205" y1="153" x2="205" y2="44" stroke="#0b6763" stroke-width="3.2"/>
+<circle cx="47" cy="153" r="19" fill="#ffffff" stroke="#0b6763" stroke-width="2.4"/>
+<text x="47" y="160.14" text-anchor="middle" font-size="21" font-weight="700" fill="#18363b">a</text>
+<circle cx="205" cy="153" r="19" fill="#ffffff" stroke="#0b6763" stroke-width="2.4"/>
+<text x="205" y="160.14" text-anchor="middle" font-size="21" font-weight="700" fill="#18363b">b</text>
+<circle cx="205" cy="44" r="19" fill="#ffffff" stroke="#0b6763" stroke-width="2.4"/>
+<text x="205" y="51.14" text-anchor="middle" font-size="21" font-weight="700" fill="#18363b">c</text>
+<circle cx="47" cy="44" r="19" fill="#ffffff" stroke="#0b6763" stroke-width="2.4"/>
+<text x="47" y="51.14" text-anchor="middle" font-size="21" font-weight="700" fill="#18363b">d</text>
+<line x1="247" y1="99" x2="291" y2="99" stroke="#0b6763" stroke-width="3"/>
+<polygon points="291,99 280.52706590825096,104.8581269625949 280.52706590825096,93.1418730374051" fill="#0b6763" stroke="#0b6763" stroke-width="1"/>
+<line x1="351" y1="153" x2="351" y2="44" stroke="#0b6763" stroke-width="3.2"/>
+<line x1="351" y1="153" x2="509" y2="44" stroke="#0b6763" stroke-width="3.2"/>
+<line x1="509" y1="153" x2="509" y2="44" stroke="#0b6763" stroke-width="3.2"/>
+<rect x="297" y="133" width="108" height="40" rx="12" fill="#e5f3f0" stroke="#0b6763" stroke-width="2.4"/>
+<text x="351" y="160" text-anchor="middle" font-size="19" font-weight="700" fill="#18363b">{a}</text>
+<rect x="455" y="133" width="108" height="40" rx="12" fill="#e5f3f0" stroke="#0b6763" stroke-width="2.4"/>
+<text x="509" y="160" text-anchor="middle" font-size="19" font-weight="700" fill="#18363b">{b}</text>
+<rect x="455" y="24" width="108" height="40" rx="12" fill="#e5f3f0" stroke="#0b6763" stroke-width="2.4"/>
+<text x="509" y="51" text-anchor="middle" font-size="19" font-weight="700" fill="#18363b">{a, b, c}</text>
+<rect x="297" y="24" width="108" height="40" rx="12" fill="#e5f3f0" stroke="#0b6763" stroke-width="2.4"/>
+<text x="351" y="51" text-anchor="middle" font-size="19" font-weight="700" fill="#18363b">{a, d}</text>
+</svg>

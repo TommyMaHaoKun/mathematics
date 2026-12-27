@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 313">
+  <defs>
+    <g id="kite" stroke="#1e3e47" stroke-width="3" stroke-linejoin="round">
+      <path d="M0 87Q-13 101 -3 111Q9 132 -13 138" fill="none"/>
+      <path d="M-5 103l-12 -6v14l11 -7l11 6l1 -13Z" fill="#ffd284"/>
+      <path d="M0 0L37 30L0 86L-37 30Z" fill="#fff7e1"/>
+      <path d="M0 0L37 30H0L0 86L-37 30H0Z" fill="currentColor"/>
+    </g>
+  </defs>
+  <rect x="0" y="0" width="760" height="309" rx="17" fill="#e0f1ee"/>
+  <circle cx="81" cy="70" r="47" fill="#ffe1a4"/>
+  <path d="M237 45q19 -34 48 -21q33 -41 74 15q14 -7 20 6ZM47 109q9 -24 28 -19q24 -39 66 -3q18 -6 27 22Z" fill="white"/>
+  <path d="M0 262Q164 189 313 254Q491 296 662 219L760 185V310H0Z" fill="#abc8a1"/>
+  <path d="M93 180H275V302H93Z" fill="#83b2a1" stroke="#15454a" stroke-width="5"/>
+  <path d="M82 169H94V299H82ZM276 169H288V299H276ZM390 172H402V299H390Z" fill="#cb8b4a" stroke="#6f4130" stroke-width="3"/>
+  <path d="M302 112H118L55 180H365Z" fill="#ffefcd" stroke="#763f25" stroke-width="4"/>
+  <path d="M178 112L135 180H187L210 112ZM256 112L286 180H341L284 112Z" fill="#bb5537"/>
+  <path d="M302 112H400L459 180H365Z" fill="#b64c2f" stroke="#71331f" stroke-width="4"/>
+  <path d="M400 112L458 180H452V207H365V180Z" fill="#a7472b" stroke="#6b341d" stroke-width="3"/>
+  <rect x="54" y="180" width="311" height="28" fill="#fff1c9" stroke="#80341b" stroke-width="4"/>
+  <path d="M54 194h311" stroke-dasharray="44 46" stroke="#bd4e33" stroke-width="28"/>
+  <path d="M54 180h311M54 208h311" stroke="#743d23" stroke-width="3"/>
+  <use href="#kite" transform="translate(133 214) scale(.6)" color="#ad4c2a"/>
+  <use href="#kite" transform="translate(187 213) rotate(10) scale(.58)" color="#245e98"/>
+  <use href="#kite" transform="translate(242 216) rotate(-10) scale(.58)" color="#af8228"/>
+  <path d="M34 267H98V308H29ZM494 259H583V301H494Z" fill="#e0aa5b" stroke="#714627" stroke-width="3"/>
+  <path d="M388 289Q437 267 596 57M509 294Q627 192 694 114" stroke="#30575f" stroke-width="2" fill="none"/>
+  <use href="#kite" transform="translate(632 10) rotate(33) scale(1.22)" color="#31749c"/>
+  <use href="#kite" transform="translate(713 77) rotate(20) scale(.95)" color="#c75a31"/>
+  <path d="M344 261Q386 211 430 259V310H331Z" fill="#7d9265"/>
+</svg>

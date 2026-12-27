@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="554" height="187" viewBox="0 0 554 187" font-family="Arial, sans-serif" text-anchor="middle" stroke-linecap="round" stroke-linejoin="round">
+<text x="91" y="26" text-anchor="middle" fill="#192D36" font-size="20" font-family="Times New Roman, serif">S</text>
+<circle cx="34" cy="105" r="17" fill="#EDF5F3" stroke="#00645F" stroke-width="2"/>
+<text x="34" y="111" text-anchor="middle" fill="#00645F" font-size="20" font-family="Times New Roman, serif" font-style="italic">a</text>
+<circle cx="147" cy="105" r="17" fill="#EDF5F3" stroke="#00645F" stroke-width="2"/>
+<text x="147" y="111" text-anchor="middle" fill="#00645F" font-size="20" font-family="Times New Roman, serif" font-style="italic">b</text>
+<path d="M52 96 Q90.5 32 128.02 94.37" fill="none" stroke="#00645F" stroke-width="2"/>
+<path d="M121.72 91.04 L129 96 L128.03 87.25 Z" fill="#00645F" stroke="#00645F" stroke-width="1"/>
+<path d="M52 115 Q90.5 179 128.02 116.63" fill="none" stroke="#486069" stroke-width="2" stroke-dasharray="6 5"/>
+<path d="M128.03 123.75 L129 115 L121.72 119.96 Z" fill="#486069" stroke="#486069" stroke-width="1"/>
+<text x="90" y="55" text-anchor="middle" fill="#00645F" font-size="18" font-family="Times New Roman, serif" font-style="italic">u</text>
+<text x="90" y="174" text-anchor="middle" fill="#486069" font-size="18" font-family="Times New Roman, serif" font-style="italic">v</text>
+<path d="M185 5 L185 180" fill="none" stroke="#B9CFCC" stroke-width="1.5"/>
+<text x="277" y="26" text-anchor="middle" fill="#192D36" font-size="20" font-family="Times New Roman, serif">¬ S</text>
+<circle cx="220" cy="105" r="17" fill="#FFFFFF" stroke="#486069" stroke-width="2"/>
+<text x="220" y="111" text-anchor="middle" fill="#486069" font-size="20" font-family="Times New Roman, serif" font-style="italic">a</text>
+<circle cx="333" cy="105" r="17" fill="#FFFFFF" stroke="#486069" stroke-width="2"/>
+<text x="333" y="111" text-anchor="middle" fill="#486069" font-size="20" font-family="Times New Roman, serif" font-style="italic">b</text>
+<path d="M238 96 Q276.5 32 314.02 94.37" fill="none" stroke="#486069" stroke-width="2" stroke-dasharray="6 5"/>
+<path d="M307.72 91.04 L315 96 L314.03 87.25 Z" fill="#486069" stroke="#486069" stroke-width="1"/>
+<path d="M238 115 Q276.5 179 314.02 116.63" fill="none" stroke="#486069" stroke-width="2" stroke-dasharray="6 5"/>
+<path d="M314.03 123.75 L315 115 L307.72 119.96 Z" fill="#486069" stroke="#486069" stroke-width="1"/>
+<text x="276" y="55" text-anchor="middle" fill="#486069" font-size="18" font-family="Times New Roman, serif" font-style="italic">u</text>
+<text x="276" y="174" text-anchor="middle" fill="#486069" font-size="18" font-family="Times New Roman, serif" font-style="italic">v</text>
+<path d="M371 5 L371 180" fill="none" stroke="#B9CFCC" stroke-width="1.5"/>
+<text x="463" y="26" text-anchor="middle" fill="#192D36" font-size="20" font-family="Times New Roman, serif">¬ ¬ S</text>
+<circle cx="406" cy="105" r="17" fill="#EDF5F3" stroke="#00645F" stroke-width="2"/>
+<text x="406" y="111" text-anchor="middle" fill="#00645F" font-size="20" font-family="Times New Roman, serif" font-style="italic">a</text>
+<circle cx="519" cy="105" r="17" fill="#EDF5F3" stroke="#00645F" stroke-width="2"/>
+<text x="519" y="111" text-anchor="middle" fill="#00645F" font-size="20" font-family="Times New Roman, serif" font-style="italic">b</text>
+<path d="M424 96 Q462.5 32 500.02 94.37" fill="none" stroke="#00645F" stroke-width="2"/>
+<path d="M493.72 91.04 L501 96 L500.03 87.25 Z" fill="#00645F" stroke="#00645F" stroke-width="1"/>
+<path d="M424 115 Q462.5 179 500.02 116.63" fill="none" stroke="#00645F" stroke-width="2"/>
+<path d="M500.03 123.75 L501 115 L493.72 119.96 Z" fill="#00645F" stroke="#00645F" stroke-width="1"/>
+<text x="462" y="55" text-anchor="middle" fill="#00645F" font-size="18" font-family="Times New Roman, serif" font-style="italic">u</text>
+<text x="462" y="174" text-anchor="middle" fill="#00645F" font-size="18" font-family="Times New Roman, serif" font-style="italic">v</text>
+</svg>

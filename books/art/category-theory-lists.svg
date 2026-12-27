@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="552" height="229" viewBox="0 0 552 229" font-family="Arial, sans-serif" text-anchor="middle" stroke-linecap="round" stroke-linejoin="round">
+<text x="276" y="20" text-anchor="middle" fill="#486069" font-size="17">a list of three lists</text>
+<rect x="43" y="30" width="466" height="73" rx="12" fill="none" stroke="#B9CFCC" stroke-width="1.7"/>
+<rect x="60" y="44" width="140" height="46" rx="8" fill="#EDF5F3" stroke="none" stroke-width="1.5"/>
+<text x="130" y="73" text-anchor="middle" fill="#00645F" font-size="21" font-family="Times New Roman, serif" font-style="italic">a   b</text>
+<rect x="221" y="44" width="80" height="46" rx="8" fill="#EDF5F3" stroke="none" stroke-width="1.5"/>
+<text x="261" y="73" text-anchor="middle" fill="#00645F" font-size="17">empty</text>
+<rect x="322" y="44" width="169" height="46" rx="8" fill="#EDF5F3" stroke="none" stroke-width="1.5"/>
+<text x="406.5" y="73" text-anchor="middle" fill="#00645F" font-size="21" font-family="Times New Roman, serif" font-style="italic">c   a   a</text>
+<path d="M276 114 L 276 155.1" fill="none" stroke="#A24423" stroke-width="2"/>
+<path d="M271.86 148 L276 157 L280.14 148 Z" fill="#A24423" stroke="#A24423" stroke-width="1"/>
+<text x="353" y="141" text-anchor="middle" fill="#A24423" font-size="17">flatten</text>
+<rect x="43" y="169" width="466" height="53" rx="11" fill="#EDF5F3" stroke="#00645F" stroke-width="1.5"/>
+<text x="99" y="202" text-anchor="middle" fill="#00645F" font-size="23" font-family="Times New Roman, serif" font-style="italic">a</text>
+<text x="188" y="202" text-anchor="middle" fill="#00645F" font-size="23" font-family="Times New Roman, serif" font-style="italic">b</text>
+<text x="277" y="202" text-anchor="middle" fill="#00645F" font-size="23" font-family="Times New Roman, serif" font-style="italic">c</text>
+<text x="366" y="202" text-anchor="middle" fill="#00645F" font-size="23" font-family="Times New Roman, serif" font-style="italic">a</text>
+<text x="455" y="202" text-anchor="middle" fill="#00645F" font-size="23" font-family="Times New Roman, serif" font-style="italic">a</text>
+</svg>

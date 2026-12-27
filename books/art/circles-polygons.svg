@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="495" height="222" viewBox="0 0 495 222">
+<path d="M 46.05,37 L 9.099,101 L 46.05,165 L 119.95,165 L 156.901,101 L 119.95,37 Z" stroke="#A24423" stroke-width="1.8" fill="#FCEDE4" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="83" cy="101" r="64" stroke="#192D36" stroke-width="2" fill="#FFFFFF" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 83,37 L 27.574,69 L 27.574,133 L 83,165 L 138.426,133 L 138.426,69 Z" stroke="#00645F" stroke-width="1.8" fill="#EDF5F3" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="83" cy="101" r="3.8" stroke="none" stroke-width="1.5" fill="#192D36" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="83" y="202.21" fill="#192D36" font-family="Libertinus Serif" font-size="18" text-anchor="middle">6 sides</text>
+<path d="M 229.851,37 L 200.149,54.149 L 183,83.851 L 183,118.149 L 200.149,147.851 L 229.851,165 L 264.149,165 L 293.851,147.851 L 311,118.149 L 311,83.851 L 293.851,54.149 L 264.149,37 Z" stroke="#A24423" stroke-width="1.8" fill="#FCEDE4" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="247" cy="101" r="64" stroke="#192D36" stroke-width="2" fill="#FFFFFF" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 247,37 L 215,45.574 L 191.574,69 L 183,101 L 191.574,133 L 215,156.426 L 247,165 L 279,156.426 L 302.426,133 L 311,101 L 302.426,69 L 279,45.574 Z" stroke="#00645F" stroke-width="1.8" fill="#EDF5F3" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="247" cy="101" r="3.8" stroke="none" stroke-width="1.5" fill="#192D36" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="247" y="202.21" fill="#192D36" font-family="Libertinus Serif" font-size="18" text-anchor="middle">12 sides</text>
+<path d="M 402.574,37 L 386.297,41.361 L 371.703,49.787 L 359.787,61.703 L 351.361,76.297 L 347,92.574 L 347,109.426 L 351.361,125.703 L 359.787,140.297 L 371.703,152.213 L 386.297,160.639 L 402.574,165 L 419.426,165 L 435.703,160.639 L 450.297,152.213 L 462.213,140.297 L 470.639,125.703 L 475,109.426 L 475,92.574 L 470.639,76.297 L 462.213,61.703 L 450.297,49.787 L 435.703,41.361 L 419.426,37 Z" stroke="#A24423" stroke-width="1.8" fill="#FCEDE4" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="411" cy="101" r="64" stroke="#192D36" stroke-width="2" fill="#FFFFFF" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 411,37 L 394.436,39.181 L 379,45.574 L 365.745,55.745 L 355.574,69 L 349.181,84.436 L 347,101 L 349.181,117.564 L 355.574,133 L 365.745,146.255 L 379,156.426 L 394.436,162.819 L 411,165 L 427.564,162.819 L 443,156.426 L 456.255,146.255 L 466.426,133 L 472.819,117.564 L 475,101 L 472.819,84.436 L 466.426,69 L 456.255,55.745 L 443,45.574 L 427.564,39.181 Z" stroke="#00645F" stroke-width="1.8" fill="#EDF5F3" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="411" cy="101" r="3.8" stroke="none" stroke-width="1.5" fill="#192D36" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="411" y="202.21" fill="#192D36" font-family="Libertinus Serif" font-size="18" text-anchor="middle">24 sides</text>
+</svg>

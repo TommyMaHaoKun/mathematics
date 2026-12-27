@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 248" font-family="Arial, sans-serif" font-size="20" stroke-linecap="round" stroke-linejoin="round">
+<defs><radialGradient id="sphere" cx=".28" cy=".22" r=".83"><stop stop-color="#eef7f4"/><stop offset="1" stop-color="#97c9c5"/></radialGradient></defs>
+<g transform="translate(146 135)" >
+<ellipse cx="0" cy="0" rx="86" ry="86" stroke="#076b68" stroke-width="2.6" fill="url(#sphere)" />
+<path d="M-86 0 A86 26 0 0 1 86 0" stroke="#526873" stroke-width="1.5" fill="none" stroke-dasharray="6 6"/>
+<path d="M-86 0 A86 26 0 0 0 86 0" stroke="#526873" stroke-width="1.7" fill="none" />
+<path d="M-108 -54 L42 -54 L108 -110 L-42 -110 Z" stroke="#38538a" stroke-width="2.5" fill="#e4ebf8" fill-opacity=".78"/>
+<path d="M0 0 L0 -82" stroke="#526873" stroke-width="2" fill="none" stroke-dasharray="6 6"/>
+<ellipse cx="0" cy="0" rx="4" ry="4" stroke="#ffffff" stroke-width="1.5" fill="#193640" />
+<path d="M0 -82 L0 -121.2" stroke="#ab4727" stroke-width="3.3" fill="none" /><path d="M0 -129 L-6 -116 L0 -118.86 L6 -116 Z" stroke="#ab4727" stroke-width="1" fill="#ab4727" />
+<path d="M0 -82 L58.2 -82" stroke="#38538a" stroke-width="3.2" fill="none" /><path d="M66 -82 L53 -88 L55.86 -82 L53 -76 Z" stroke="#38538a" stroke-width="1" fill="#38538a" />
+<path d="M0 -82 L-31.02 -66.49" stroke="#38538a" stroke-width="3.2" fill="none" /><path d="M-38 -63 L-23.69 -63.45 L-28.93 -67.53 L-29.06 -74.18 Z" stroke="#38538a" stroke-width="1" fill="#38538a" />
+<ellipse cx="0" cy="-82" rx="5" ry="5" stroke="#ffffff" stroke-width="1.5" fill="#193640" />
+<text x="12" y="-95" text-anchor="middle" fill="#193640" font-size="18" >p</text>
+<text x="22" y="-117" text-anchor="middle" fill="#ab4727" font-size="18" >n</text>
+</g>
+<g transform="translate(448 134)" >
+<path d="M-105 0 L104.2 0" stroke="#bed0d2" stroke-width="1.8" fill="none" /><path d="M112 0 L99 -6 L101.86 0 L99 6 Z" stroke="#bed0d2" stroke-width="1" fill="#bed0d2" />
+<path d="M0 84 L0 -103.2" stroke="#bed0d2" stroke-width="1.8" fill="none" /><path d="M0 -111 L-6 -98 L0 -100.86 L6 -98 Z" stroke="#bed0d2" stroke-width="1" fill="#bed0d2" />
+<ellipse cx="0" cy="0" rx="74" ry="74" stroke="#076b68" stroke-width="2.7" fill="#d9efeb" />
+<path d="M0 0 L44.4 -59.2" stroke="#ab4727" stroke-width="2.5" fill="none" />
+<path d="M0 0 L68.52 -91.36" stroke="#ab4727" stroke-width="2.8" fill="none" /><path d="M73.2 -97.6 L60.6 -90.8 L67.12 -89.49 L70.2 -83.6 Z" stroke="#ab4727" stroke-width="1" fill="#ab4727" />
+<path d="M-35.6 -119.2 L124.4 0.8" stroke="#526873" stroke-width="1.4" fill="none" stroke-dasharray="6 6"/>
+<path d="M44.4 -59.2 L-11.76 -101.32" stroke="#38538a" stroke-width="3.3" fill="none" /><path d="M-18 -106 L-11.2 -93.4 L-9.89 -99.92 L-4 -103 Z" stroke="#38538a" stroke-width="1" fill="#38538a" />
+<ellipse cx="44.4" cy="-59.2" rx="5.5" ry="5.5" stroke="#ffffff" stroke-width="1.5" fill="#193640" />
+<text x="64" y="-65" text-anchor="middle" fill="#193640" font-size="18" >p</text>
+<text x="84" y="-93" text-anchor="middle" fill="#ab4727" font-size="19" >n</text>
+<text x="-36" y="-101" text-anchor="middle" fill="#38538a" font-size="19" >w</text>
+</g>
+<text x="145" y="242" text-anchor="middle" fill="#193640" font-size="19" >tangent plane</text>
+<text x="446" y="242" text-anchor="middle" fill="#193640" font-size="19" >cross section</text>
+</svg>

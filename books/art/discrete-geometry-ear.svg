@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 391 304" fill="none" stroke-linejoin="round" stroke-linecap="round" font-family="sans-serif">
+<polygon points="50,271 332,271 332,177 144,177 144,36 50,36" fill="#f3f7f6" stroke="#aac6c5" stroke-width="2"/>
+<line x1="50" y1="271" x2="332" y2="271" stroke="#0b6763" stroke-width="3"/>
+<line x1="50" y1="271" x2="50" y2="36" stroke="#0b6763" stroke-width="3"/>
+<line x1="332" y1="271" x2="50" y2="36" stroke="#47676d" stroke-width="2.6" stroke-dasharray="6 6"/>
+<line x1="50" y1="98.667" x2="256.8" y2="271" stroke="#a94527" stroke-width="2.1" stroke-dasharray="6 4"/>
+<line x1="50" y1="271" x2="144" y2="177" stroke="#a94527" stroke-width="4"/>
+<circle cx="50" cy="271" r="5.7" fill="#0b6763" stroke="#0b6763" stroke-width="1.8"/>
+<text x="35" y="287" text-anchor="middle" font-size="19" font-weight="700" fill="#0b6763">A</text>
+<circle cx="332" cy="271" r="5.7" fill="#0b6763" stroke="#0b6763" stroke-width="1.8"/>
+<text x="346" y="289" text-anchor="middle" font-size="19" font-weight="700" fill="#0b6763">B</text>
+<circle cx="332" cy="177" r="5.7" fill="#0b6763" stroke="#0b6763" stroke-width="1.8"/>
+<text x="349" y="175" text-anchor="middle" font-size="19" font-weight="700" fill="#0b6763">C</text>
+<circle cx="144" cy="177" r="5.7" fill="#a94527" stroke="#a94527" stroke-width="1.8"/>
+<text x="162" y="174" text-anchor="middle" font-size="19" font-weight="700" fill="#a94527">D</text>
+<circle cx="144" cy="36" r="5.7" fill="#0b6763" stroke="#0b6763" stroke-width="1.8"/>
+<text x="156" y="28" text-anchor="middle" font-size="19" font-weight="700" fill="#0b6763">E</text>
+<circle cx="50" cy="36" r="5.7" fill="#0b6763" stroke="#0b6763" stroke-width="1.8"/>
+<text x="37" y="29" text-anchor="middle" font-size="19" font-weight="700" fill="#0b6763">F</text>
+</svg>

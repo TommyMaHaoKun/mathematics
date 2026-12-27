@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="548" height="474" viewBox="0 0 548 474">
+<g stroke-linejoin="round" stroke-linecap="round" font-family="Arial, sans-serif" font-size="21" fill="#16343e">
+<line x1="225.5632183908046" y1="51" x2="137.4367816091954" y2="92" stroke="#627980" stroke-width="1.9" />
+<line x1="275" y1="51" x2="275" y2="92" stroke="#627980" stroke-width="1.9" />
+<line x1="324.17241379310343" y1="51" x2="411.82758620689657" y2="92" stroke="#627980" stroke-width="1.9" />
+<line x1="138.6" y1="138" x2="224.4" y2="177" stroke="#627980" stroke-width="1.9" />
+<line x1="275" y1="138" x2="275" y2="177" stroke="#627980" stroke-width="1.9" />
+<line x1="410.67058823529413" y1="138" x2="325.32941176470587" y2="177" stroke="#627980" stroke-width="1.9" />
+<rect x="196.5" y="8" width="157" height="40" rx="5" fill="#e1f3ef" stroke="#00675f" stroke-width="1.6"/>
+<text x="275" y="35" font-size="20" fill="#00675f" text-anchor="middle" >ℚ(√2, √3)</text>
+<rect x="26.5" y="95" width="123" height="40" rx="5" fill="#e1f3ef" stroke="#00675f" stroke-width="1.6"/>
+<text x="88" y="122" font-size="20" fill="#00675f" text-anchor="middle" >ℚ(√2)</text>
+<rect x="213.5" y="95" width="123" height="40" rx="5" fill="#e1f3ef" stroke="#00675f" stroke-width="1.6"/>
+<text x="275" y="122" font-size="20" fill="#00675f" text-anchor="middle" >ℚ(√3)</text>
+<rect x="399.5" y="95" width="123" height="40" rx="5" fill="#e1f3ef" stroke="#00675f" stroke-width="1.6"/>
+<text x="461" y="122" font-size="20" fill="#00675f" text-anchor="middle" >ℚ(√6)</text>
+<rect x="223" y="180" width="104" height="40" rx="5" fill="#e1f3ef" stroke="#00675f" stroke-width="1.6"/>
+<text x="275" y="207" font-size="20" fill="#00675f" text-anchor="middle" >ℚ</text>
+<line x1="26" y1="236" x2="528" y2="236" stroke="#c4d4d6" stroke-width="1.5" stroke-dasharray="7 6"/>
+<line x1="221.90123456790124" y1="298" x2="141.09876543209876" y2="333" stroke="#627980" stroke-width="1.9" />
+<line x1="275" y1="298" x2="275" y2="333" stroke="#627980" stroke-width="1.9" />
+<line x1="327.8148148148148" y1="298" x2="408.1851851851852" y2="333" stroke="#627980" stroke-width="1.9" />
+<line x1="140.4512195121951" y1="379" x2="222.5487804878049" y2="415" stroke="#627980" stroke-width="1.9" />
+<line x1="275" y1="379" x2="275" y2="415" stroke="#627980" stroke-width="1.9" />
+<line x1="408.8292682926829" y1="379" x2="327.1707317073171" y2="415" stroke="#627980" stroke-width="1.9" />
+<rect x="210.5" y="255" width="129" height="40" rx="5" fill="#fae9df" stroke="#b04a27" stroke-width="1.6"/>
+<text x="275" y="282" font-size="20" fill="#b04a27" text-anchor="middle" >identity</text>
+<rect x="17.5" y="336" width="141" height="40" rx="5" fill="#fae9df" stroke="#b04a27" stroke-width="1.6"/>
+<text x="88" y="363" font-size="20" fill="#b04a27" text-anchor="middle" >flip √3</text>
+<rect x="204.5" y="336" width="141" height="40" rx="5" fill="#fae9df" stroke="#b04a27" stroke-width="1.6"/>
+<text x="275" y="363" font-size="20" fill="#b04a27" text-anchor="middle" >flip √2</text>
+<rect x="390.5" y="336" width="141" height="40" rx="5" fill="#fae9df" stroke="#b04a27" stroke-width="1.6"/>
+<text x="461" y="363" font-size="20" fill="#b04a27" text-anchor="middle" >flip both</text>
+<rect x="181" y="418" width="188" height="40" rx="5" fill="#fae9df" stroke="#b04a27" stroke-width="1.6"/>
+<text x="275" y="445" font-size="20" fill="#b04a27" text-anchor="middle" >all four maps</text>
+
+</g>
+</svg>

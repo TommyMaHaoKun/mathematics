@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="509" height="211" viewBox="0 0 509 211">
+<path d="M 26.5,67 L 131.5,67 L 131.5,172 L 26.5,172 Z" stroke="#00645F" stroke-width="2" fill="#EDF5F3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 61.5,67 L 61.5,172" stroke="#00645F" stroke-width="1.25" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 26.5,102 L 131.5,102" stroke="#00645F" stroke-width="1.25" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 96.5,67 L 96.5,172" stroke="#00645F" stroke-width="1.25" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 26.5,137 L 131.5,137" stroke="#00645F" stroke-width="1.25" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="79" y="198.21" fill="#192D36" font-family="Libertinus Serif" font-size="18" text-anchor="middle">3</text>
+<path d="M 186.903,45.806 L 313.097,45.806 L 313.097,172 L 186.903,172 Z" stroke="#A24423" stroke-width="2" fill="#FCEDE4" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="250" y="115.803" fill="#A24423" font-family="Libertinus Serif" font-size="20" text-anchor="middle">area 13</text>
+<text x="250" y="198.21" fill="#A24423" font-family="Libertinus Serif" font-size="18" text-anchor="middle">√13</text>
+<path d="M 356,32 L 496,32 L 496,172 L 356,172 Z" stroke="#00645F" stroke-width="2" fill="#EDF5F3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 391,32 L 391,172" stroke="#00645F" stroke-width="1.25" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 356,67 L 496,67" stroke="#00645F" stroke-width="1.25" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 426,32 L 426,172" stroke="#00645F" stroke-width="1.25" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 356,102 L 496,102" stroke="#00645F" stroke-width="1.25" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 461,32 L 461,172" stroke="#00645F" stroke-width="1.25" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 356,137 L 496,137" stroke="#00645F" stroke-width="1.25" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="426" y="198.21" fill="#192D36" font-family="Libertinus Serif" font-size="18" text-anchor="middle">4</text>
+</svg>

@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 602 225" fill="none" stroke-linejoin="round" stroke-linecap="round" font-family="sans-serif">
+<line x1="301" y1="27" x2="429" y2="112" stroke="#0b6763" stroke-width="3.2"/>
+<line x1="429" y1="112" x2="301" y2="197" stroke="#0b6763" stroke-width="3.2"/>
+<line x1="301" y1="197" x2="173" y2="112" stroke="#0b6763" stroke-width="3.2"/>
+<line x1="173" y1="112" x2="301" y2="27" stroke="#0b6763" stroke-width="3.2"/>
+<line x1="429" y1="112" x2="561" y2="27" stroke="#a94527" stroke-width="4.85"/>
+<line x1="561" y1="27" x2="561" y2="197" stroke="#a94527" stroke-width="4.85"/>
+<line x1="561" y1="197" x2="429" y2="112" stroke="#a94527" stroke-width="4.85"/>
+<line x1="173" y1="112" x2="41" y2="197" stroke="#a94527" stroke-width="4.85"/>
+<line x1="41" y1="197" x2="41" y2="27" stroke="#a94527" stroke-width="4.85"/>
+<line x1="41" y1="27" x2="173" y2="112" stroke="#a94527" stroke-width="4.85"/>
+<circle cx="301" cy="27" r="20" fill="#ffffff" stroke="#0b6763" stroke-width="2.4"/>
+<text x="301" y="34.14" text-anchor="middle" font-size="21" font-weight="700" fill="#18363b">A</text>
+<circle cx="429" cy="112" r="20" fill="#fcecdf" stroke="#a94527" stroke-width="2.4"/>
+<text x="429" y="119.14" text-anchor="middle" font-size="21" font-weight="700" fill="#a94527">B</text>
+<circle cx="301" cy="197" r="20" fill="#ffffff" stroke="#0b6763" stroke-width="2.4"/>
+<text x="301" y="204.14" text-anchor="middle" font-size="21" font-weight="700" fill="#18363b">C</text>
+<circle cx="173" cy="112" r="20" fill="#fcecdf" stroke="#a94527" stroke-width="2.4"/>
+<text x="173" y="119.14" text-anchor="middle" font-size="21" font-weight="700" fill="#a94527">D</text>
+<circle cx="561" cy="27" r="20" fill="#ffffff" stroke="#0b6763" stroke-width="2.4"/>
+<text x="561" y="34.14" text-anchor="middle" font-size="21" font-weight="700" fill="#18363b">E</text>
+<circle cx="561" cy="197" r="20" fill="#ffffff" stroke="#0b6763" stroke-width="2.4"/>
+<text x="561" y="204.14" text-anchor="middle" font-size="21" font-weight="700" fill="#18363b">F</text>
+<circle cx="41" cy="197" r="20" fill="#ffffff" stroke="#0b6763" stroke-width="2.4"/>
+<text x="41" y="204.14" text-anchor="middle" font-size="21" font-weight="700" fill="#18363b">G</text>
+<circle cx="41" cy="27" r="20" fill="#ffffff" stroke="#0b6763" stroke-width="2.4"/>
+<text x="41" y="34.14" text-anchor="middle" font-size="21" font-weight="700" fill="#18363b">H</text>
+</svg>

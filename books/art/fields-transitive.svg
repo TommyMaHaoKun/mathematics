@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="514" height="248" viewBox="0 0 514 248">
+<g stroke-linejoin="round" stroke-linecap="round" font-family="Arial, sans-serif" font-size="21" fill="#16343e">
+<line x1="105" y1="143" x2="105" y2="187" stroke="#00675f" stroke-width="1.9" />
+<text x="139" y="172" font-size="18" fill="#00675f" text-anchor="middle" >finite</text>
+<line x1="105" y1="53" x2="105" y2="97" stroke="#00675f" stroke-width="1.9" />
+<text x="139" y="82" font-size="18" fill="#00675f" text-anchor="middle" >finite</text>
+<rect x="57.5" y="190" width="95" height="40" rx="5" fill="#e1f3ef" stroke="#00675f" stroke-width="1.6"/>
+<text x="105" y="217" font-size="20" fill="#00675f" text-anchor="middle" >F</text>
+<rect x="20" y="100" width="170" height="40" rx="5" fill="#e1f3ef" stroke="#00675f" stroke-width="1.6"/>
+<text x="105" y="127" font-size="20" fill="#00675f" text-anchor="middle" >F(c₀, …, cₛ)</text>
+<rect x="51.5" y="10" width="107" height="40" rx="5" fill="#e1f3ef" stroke="#00675f" stroke-width="1.6"/>
+<text x="105" y="37" font-size="20" fill="#00675f" text-anchor="middle" >K₀(α)</text>
+<text x="359" y="39" font-size="20" fill="#16343e" text-anchor="middle" >α solves a polynomial</text>
+<text x="359" y="120" font-size="20" fill="#16343e" text-anchor="middle" >coefficients c₀, …, cₛ</text>
+<text x="359" y="211" font-size="20" fill="#16343e" text-anchor="middle" >each cᵢ algebraic over F</text>
+<line x1="359" y1="54" x2="359" y2="93" stroke="#b04a27" stroke-width="2" />
+<path d="M355.59,85.76 359,93 362.41,85.76" fill="none" stroke="#b04a27" stroke-width="2" />
+<line x1="359" y1="141" x2="359" y2="181" stroke="#b04a27" stroke-width="2" />
+<path d="M355.59,173.76 359,181 362.41,173.76" fill="none" stroke="#b04a27" stroke-width="2" />
+
+</g>
+</svg>

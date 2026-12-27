@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 179" font-family="Arial, sans-serif" font-size="20" stroke-linecap="round" stroke-linejoin="round">
+<g transform="translate(162 82)" >
+<ellipse cx="-65" cy="0" rx="65" ry="65" stroke="#076b68" stroke-width="4" fill="none" />
+<ellipse cx="65" cy="0" rx="65" ry="65" stroke="#ab4727" stroke-width="4" fill="none" />
+<path d="M-65 -65 L-50 -59 L-53.3 -65 L-50 -71 Z" stroke="#076b68" stroke-width="1" fill="#076b68" />
+<path d="M65 -65 L80 -59 L76.7 -65 L80 -71 Z" stroke="#ab4727" stroke-width="1" fill="#ab4727" />
+<ellipse cx="0" cy="0" rx="6" ry="6" stroke="#ffffff" stroke-width="1.5" fill="#193640" />
+<text x="-65" y="7" text-anchor="middle" fill="#076b68" font-size="21" >a</text>
+<text x="65" y="7" text-anchor="middle" fill="#ab4727" font-size="21" >b</text>
+<text x="0" y="90" text-anchor="middle" fill="#526873" font-size="18" >one shared vertex</text>
+</g>
+<g transform="translate(379 82)" >
+<path d="M-10 0 L167 0" stroke="#076b68" stroke-width="4" fill="none" />
+<path d="M79 -65 L79 65" stroke="#ab4727" stroke-width="4" fill="none" />
+<path d="M29 0 L17 -5 L19.64 0 L17 5 Z" stroke="#076b68" stroke-width="1" fill="#076b68" />
+<path d="M130 0 L118 -5 L120.64 0 L118 5 Z" stroke="#076b68" stroke-width="1" fill="#076b68" />
+<path d="M79 -38 L74 -26 L79 -28.64 L84 -26 Z" stroke="#ab4727" stroke-width="1" fill="#ab4727" />
+<path d="M79 37 L74 49 L79 46.36 L84 49 Z" stroke="#ab4727" stroke-width="1" fill="#ab4727" />
+<ellipse cx="79" cy="0" rx="6" ry="6" stroke="#ffffff" stroke-width="1.5" fill="#193640" />
+<text x="78" y="90" text-anchor="middle" fill="#526873" font-size="18" >a small neighborhood</text>
+</g>
+</svg>

@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 590 255" font-family="Arial, sans-serif" stroke-linejoin="round" stroke-linecap="round">
+<text x="53" y="29" font-size="18" fill="#4d636c" text-anchor="start">Minutes</text>
+<line x1="53" y1="174.63" x2="555" y2="174.63" stroke="#bdcfce" stroke-width="1.2"/>
+<text x="43" y="180.58" font-size="17" fill="#4d636c" text-anchor="end">8</text>
+<line x1="53" y1="137.88" x2="555" y2="137.88" stroke="#bdcfce" stroke-width="1.2"/>
+<text x="43" y="143.82" font-size="17" fill="#4d636c" text-anchor="end">12</text>
+<line x1="53" y1="101.13" x2="555" y2="101.13" stroke="#bdcfce" stroke-width="1.2"/>
+<text x="43" y="107.08" font-size="17" fill="#4d636c" text-anchor="end">16</text>
+<line x1="53" y1="64.38" x2="555" y2="64.38" stroke="#bdcfce" stroke-width="1.2"/>
+<text x="43" y="70.33" font-size="17" fill="#4d636c" text-anchor="end">20</text>
+<line x1="53" y1="46" x2="53" y2="193" stroke="#4d636c" stroke-width="1.6"/>
+<line x1="53" y1="193" x2="555" y2="193" stroke="#4d636c" stroke-width="1.6"/>
+<line x1="94.83" y1="193" x2="94.83" y2="198" stroke="#4d636c" stroke-width="1.7"/>
+<text x="94.83" y="218" font-size="17" fill="#4d636c" text-anchor="middle">1</text>
+<line x1="178.5" y1="193" x2="178.5" y2="198" stroke="#4d636c" stroke-width="1.7"/>
+<text x="178.5" y="218" font-size="17" fill="#4d636c" text-anchor="middle">2</text>
+<line x1="262.17" y1="193" x2="262.17" y2="198" stroke="#4d636c" stroke-width="1.7"/>
+<text x="262.17" y="218" font-size="17" fill="#4d636c" text-anchor="middle">3</text>
+<line x1="345.83" y1="193" x2="345.83" y2="198" stroke="#4d636c" stroke-width="1.7"/>
+<text x="345.83" y="218" font-size="17" fill="#4d636c" text-anchor="middle">4</text>
+<line x1="429.5" y1="193" x2="429.5" y2="198" stroke="#4d636c" stroke-width="1.7"/>
+<text x="429.5" y="218" font-size="17" fill="#4d636c" text-anchor="middle">5</text>
+<line x1="513.17" y1="193" x2="513.17" y2="198" stroke="#4d636c" stroke-width="1.7"/>
+<text x="513.17" y="218" font-size="17" fill="#4d636c" text-anchor="middle">6</text>
+<text x="304" y="245" font-size="18" fill="#4d636c" text-anchor="middle">Banners in the order</text>
+<circle cx="94.83" cy="174.63" r="6.5" fill="#07645f" stroke="#ffffff" stroke-width="1.2"/>
+<circle cx="178.5" cy="174.63" r="6.5" fill="#07645f" stroke="#ffffff" stroke-width="1.2"/>
+<circle cx="262.17" cy="156.25" r="6.5" fill="#07645f" stroke="#ffffff" stroke-width="1.2"/>
+<circle cx="345.83" cy="119.5" r="6.5" fill="#07645f" stroke="#ffffff" stroke-width="1.2"/>
+<rect x="256.97" y="114.3" width="10.4" height="10.4" fill="#a04429" stroke="#ffffff" stroke-width="1" rx="0"/>
+<rect x="340.63" y="77.55" width="10.4" height="10.4" fill="#a04429" stroke="#ffffff" stroke-width="1" rx="0"/>
+<rect x="424.3" y="59.18" width="10.4" height="10.4" fill="#a04429" stroke="#ffffff" stroke-width="1" rx="0"/>
+<rect x="507.97" y="59.18" width="10.4" height="10.4" fill="#a04429" stroke="#ffffff" stroke-width="1" rx="0"/>
+<circle cx="216" cy="22" r="6.5" fill="#07645f" stroke="none" stroke-width="1.5"/>
+<text x="230" y="28" font-size="17.5" fill="#07645f" text-anchor="start">Indoor</text>
+<rect x="367.8" y="16.8" width="10.4" height="10.4" fill="#a04429" stroke="#ffffff" stroke-width="1" rx="0"/>
+<text x="388" y="28" font-size="17.5" fill="#a04429" text-anchor="start">Outdoor</text>
+</svg>

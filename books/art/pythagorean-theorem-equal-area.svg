@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="470" height="178" viewBox="0 0 470 178">
+<path d="M 24,49 L 231,49 L 231,141 L 24,141 Z" stroke="#00645F" stroke-width="2.2" fill="#EDF5F3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 303,26 L 441,26 L 441,164 L 303,164 Z" stroke="#A24423" stroke-width="2.2" fill="#FCEDE4" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="128" y="39.21" fill="#00645F" font-family="Libertinus Serif" font-size="18" text-anchor="middle">9</text>
+<text x="11" y="101.21" fill="#00645F" font-family="Libertinus Serif" font-size="18" text-anchor="middle">4</text>
+<text x="127" y="102.245" fill="#00645F" font-family="Libertinus Serif" font-size="21" text-anchor="middle">36</text>
+<text x="371" y="102.245" fill="#A24423" font-family="Libertinus Serif" font-size="21" text-anchor="middle">36</text>
+<text x="371" y="18.21" fill="#A24423" font-family="Libertinus Serif" font-size="18" text-anchor="middle">6</text>
+<text x="454" y="101.21" fill="#A24423" font-family="Libertinus Serif" font-size="18" text-anchor="middle">6</text>
+<path d="M 244,95 L 282.48,95" stroke="#486069" stroke-width="1.7" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 286,95 L 278,98.52 L 278,91.48 Z" stroke="none" stroke-width="0" fill="#486069" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

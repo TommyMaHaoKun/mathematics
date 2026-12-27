@@ -1,0 +1,112 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 570 301" fill="none" stroke-linejoin="round" stroke-linecap="round" font-family="sans-serif">
+<text x="175" y="21" text-anchor="middle" font-size="18" font-weight="700" fill="#47676d">Working tray</text>
+<text x="437" y="21" text-anchor="middle" font-size="18" font-weight="700" fill="#47676d">Held</text>
+<text x="534" y="21" text-anchor="middle" font-size="18" font-weight="700" fill="#47676d">j</text>
+<rect x="11" y="38" width="64" height="40" rx="5" fill="#e5f3f0" stroke="#0b6763" stroke-width="2"/>
+<text x="43" y="65.35" text-anchor="middle" font-size="21" font-weight="700" fill="#18363b">1D</text>
+
+
+<rect x="81" y="38" width="64" height="40" rx="5" fill="#e5f3f0" stroke="#0b6763" stroke-width="2"/>
+<text x="113" y="65.35" text-anchor="middle" font-size="21" font-weight="700" fill="#18363b">2B</text>
+
+
+<rect x="151" y="38" width="64" height="40" rx="5" fill="#e5f3f0" stroke="#0b6763" stroke-width="2"/>
+<text x="183" y="65.35" text-anchor="middle" font-size="21" font-weight="700" fill="#18363b">4A</text>
+
+
+<rect x="221" y="38" width="64" height="40" rx="5" fill="#e5f3f0" stroke="#0b6763" stroke-width="2"/>
+<text x="253" y="65.35" text-anchor="middle" font-size="21" font-weight="700" fill="#18363b">4C</text>
+
+
+<rect x="291" y="38" width="64" height="40" rx="5" fill="#ffffff" stroke="#a94527" stroke-width="2"/>
+<text x="323" y="65.35" text-anchor="middle" font-size="21" font-weight="700" fill="#a94527"/>
+
+
+<rect x="403" y="38" width="64" height="40" rx="5" fill="#fcecdf" stroke="#a94527" stroke-width="2"/>
+<text x="435" y="65.35" text-anchor="middle" font-size="21" font-weight="700" fill="#a94527">3E</text>
+
+
+<text x="534" y="65" text-anchor="middle" font-size="19" font-weight="700" fill="#18363b">4</text>
+<line x1="253" y1="82" x2="323" y2="101" stroke="#0b6763" stroke-width="2.7"/>
+<polygon points="323,101 314.26867051981293,103.18263270121582 316.5704806072353,94.70227974755443" fill="#0b6763" stroke="#0b6763" stroke-width="1"/>
+<rect x="11" y="106" width="64" height="40" rx="5" fill="#e5f3f0" stroke="#0b6763" stroke-width="2"/>
+<text x="43" y="133.35" text-anchor="middle" font-size="21" font-weight="700" fill="#18363b">1D</text>
+
+
+<rect x="81" y="106" width="64" height="40" rx="5" fill="#e5f3f0" stroke="#0b6763" stroke-width="2"/>
+<text x="113" y="133.35" text-anchor="middle" font-size="21" font-weight="700" fill="#18363b">2B</text>
+
+
+<rect x="151" y="106" width="64" height="40" rx="5" fill="#e5f3f0" stroke="#0b6763" stroke-width="2"/>
+<text x="183" y="133.35" text-anchor="middle" font-size="21" font-weight="700" fill="#18363b">4A</text>
+
+
+<rect x="221" y="106" width="64" height="40" rx="5" fill="#ffffff" stroke="#a94527" stroke-width="2"/>
+<text x="253" y="133.35" text-anchor="middle" font-size="21" font-weight="700" fill="#a94527"/>
+
+
+<rect x="291" y="106" width="64" height="40" rx="5" fill="#e5f3f0" stroke="#0b6763" stroke-width="2"/>
+<text x="323" y="133.35" text-anchor="middle" font-size="21" font-weight="700" fill="#18363b">4C</text>
+
+
+<rect x="403" y="106" width="64" height="40" rx="5" fill="#fcecdf" stroke="#a94527" stroke-width="2"/>
+<text x="435" y="133.35" text-anchor="middle" font-size="21" font-weight="700" fill="#a94527">3E</text>
+
+
+<text x="534" y="133" text-anchor="middle" font-size="19" font-weight="700" fill="#18363b">3</text>
+<line x1="183" y1="150" x2="253" y2="169" stroke="#0b6763" stroke-width="2.7"/>
+<polygon points="253,169 244.26867051981296,171.18263270121582 246.57048060723534,162.70227974755443" fill="#0b6763" stroke="#0b6763" stroke-width="1"/>
+<rect x="11" y="174" width="64" height="40" rx="5" fill="#e5f3f0" stroke="#0b6763" stroke-width="2"/>
+<text x="43" y="201.35" text-anchor="middle" font-size="21" font-weight="700" fill="#18363b">1D</text>
+
+
+<rect x="81" y="174" width="64" height="40" rx="5" fill="#e5f3f0" stroke="#0b6763" stroke-width="2"/>
+<text x="113" y="201.35" text-anchor="middle" font-size="21" font-weight="700" fill="#18363b">2B</text>
+
+
+<rect x="151" y="174" width="64" height="40" rx="5" fill="#ffffff" stroke="#a94527" stroke-width="2"/>
+<text x="183" y="201.35" text-anchor="middle" font-size="21" font-weight="700" fill="#a94527"/>
+
+
+<rect x="221" y="174" width="64" height="40" rx="5" fill="#e5f3f0" stroke="#0b6763" stroke-width="2"/>
+<text x="253" y="201.35" text-anchor="middle" font-size="21" font-weight="700" fill="#18363b">4A</text>
+
+
+<rect x="291" y="174" width="64" height="40" rx="5" fill="#e5f3f0" stroke="#0b6763" stroke-width="2"/>
+<text x="323" y="201.35" text-anchor="middle" font-size="21" font-weight="700" fill="#18363b">4C</text>
+
+
+<rect x="403" y="174" width="64" height="40" rx="5" fill="#fcecdf" stroke="#a94527" stroke-width="2"/>
+<text x="435" y="201.35" text-anchor="middle" font-size="21" font-weight="700" fill="#a94527">3E</text>
+
+
+<text x="534" y="201" text-anchor="middle" font-size="19" font-weight="700" fill="#18363b">2</text>
+<line x1="435" y1="218" x2="183" y2="237" stroke="#a94527" stroke-width="2.7"/>
+<polygon points="183,237 191.33571556322943,231.4758850438342 192.06977237343207,241.21179642125878" fill="#a94527" stroke="#a94527" stroke-width="1"/>
+<rect x="11" y="242" width="64" height="40" rx="5" fill="#e5f3f0" stroke="#0b6763" stroke-width="2"/>
+<text x="43" y="269.35" text-anchor="middle" font-size="21" font-weight="700" fill="#18363b">1D</text>
+
+
+<rect x="81" y="242" width="64" height="40" rx="5" fill="#e5f3f0" stroke="#0b6763" stroke-width="2"/>
+<text x="113" y="269.35" text-anchor="middle" font-size="21" font-weight="700" fill="#18363b">2B</text>
+
+
+<rect x="151" y="242" width="64" height="40" rx="5" fill="#fcecdf" stroke="#a94527" stroke-width="2"/>
+<text x="183" y="269.35" text-anchor="middle" font-size="21" font-weight="700" fill="#a94527">3E</text>
+
+
+<rect x="221" y="242" width="64" height="40" rx="5" fill="#e5f3f0" stroke="#0b6763" stroke-width="2"/>
+<text x="253" y="269.35" text-anchor="middle" font-size="21" font-weight="700" fill="#18363b">4A</text>
+
+
+<rect x="291" y="242" width="64" height="40" rx="5" fill="#e5f3f0" stroke="#0b6763" stroke-width="2"/>
+<text x="323" y="269.35" text-anchor="middle" font-size="21" font-weight="700" fill="#18363b">4C</text>
+
+
+<rect x="403" y="242" width="64" height="40" rx="5" fill="#f3f7f6" stroke="#aac6c5" stroke-width="2"/>
+<text x="435" y="269.35" text-anchor="middle" font-size="21" font-weight="400" fill="#47676d"/>
+
+
+<text x="534" y="269" text-anchor="middle" font-size="19" font-weight="700" fill="#18363b">2</text>
+
+</svg>

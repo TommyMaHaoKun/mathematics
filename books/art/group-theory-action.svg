@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="595" height="234" viewBox="0 0 595 234">
+<g stroke-linejoin="round" stroke-linecap="round" font-family="Arial, sans-serif" font-size="21" fill="#16343e">
+<circle cx="150" cy="132" r="74" fill="none" stroke="#c4d4d6" stroke-width="1.5"/>
+<line x1="164.56230589874906" y1="68.58013454126451" x2="205.8158763070923" y2="98.55260787498938" stroke="#00675f" stroke-width="2.2" />
+<path d="M196.97,96.87 205.82,98.55 201.48,90.67" fill="none" stroke="#00675f" stroke-width="2.2" />
+<line x1="214.8158763070923" y1="126.25175970956666" x2="199.0584145683921" y2="174.74824029043333" stroke="#00675f" stroke-width="2.2" />
+<path d="M197.93,165.82 199.06,174.75 205.22,168.19" fill="none" stroke="#00675f" stroke-width="2.2" />
+<line x1="175.49610866964304" y1="191.8672575837461" x2="124.50389133035699" y2="191.86725758374612" stroke="#00675f" stroke-width="2.2" />
+<path d="M132.65,188.03 124.5,191.87 132.65,195.7" fill="none" stroke="#00675f" stroke-width="2.2" />
+<line x1="100.94158543160793" y1="174.74824029043336" x2="85.18412369290769" y2="126.25175970956667" stroke="#00675f" stroke-width="2.2" />
+<path d="M91.35,132.81 85.18,126.25 84.05,135.18" fill="none" stroke="#00675f" stroke-width="2.2" />
+<line x1="94.18412369290768" y1="98.55260787498939" x2="135.43769410125094" y2="68.58013454126451" stroke="#00675f" stroke-width="2.2" />
+<path d="M131.1,76.47 135.44,68.58 126.6,70.27" fill="none" stroke="#00675f" stroke-width="2.2" />
+<circle cx="150" cy="58" r="14" fill="#ffffff" stroke="#00675f" stroke-width="1.9"/>
+<text x="150" y="65" font-size="19" fill="#00675f" text-anchor="middle" >0</text>
+<circle cx="220.37818220584137" cy="109.13274241625389" r="14" fill="#ffffff" stroke="#00675f" stroke-width="1.9"/>
+<text x="220.37818220584137" y="116.13274241625389" font-size="19" fill="#00675f" text-anchor="middle" >1</text>
+<circle cx="193.49610866964304" cy="191.8672575837461" r="14" fill="#ffffff" stroke="#00675f" stroke-width="1.9"/>
+<text x="193.49610866964304" y="198.8672575837461" font-size="19" fill="#00675f" text-anchor="middle" >2</text>
+<circle cx="106.50389133035699" cy="191.86725758374612" r="14" fill="#ffffff" stroke="#00675f" stroke-width="1.9"/>
+<text x="106.50389133035699" y="198.86725758374612" font-size="19" fill="#00675f" text-anchor="middle" >3</text>
+<circle cx="79.62181779415863" cy="109.1327424162539" r="14" fill="#ffffff" stroke="#00675f" stroke-width="1.9"/>
+<text x="79.62181779415863" y="116.1327424162539" font-size="19" fill="#00675f" text-anchor="middle" >4</text>
+<text x="150" y="25" font-size="20" fill="#16343e" text-anchor="middle" >before a flip</text>
+<text x="150" y="137" font-size="22" fill="#00675f" text-anchor="middle" >+ 1</text>
+<circle cx="448" cy="132" r="74" fill="none" stroke="#c4d4d6" stroke-width="1.5"/>
+<line x1="433.43769410125094" y1="68.58013454126451" x2="392.1841236929077" y2="98.55260787498939" stroke="#b04a27" stroke-width="2.2" />
+<path d="M396.52,90.67 392.18,98.55 401.03,96.87" fill="none" stroke="#b04a27" stroke-width="2.2" />
+<line x1="503.81587630709225" y1="98.55260787498938" x2="462.56230589874906" y2="68.58013454126453" stroke="#b04a27" stroke-width="2.2" />
+<path d="M471.4,70.27 462.56,68.58 466.9,76.47" fill="none" stroke="#b04a27" stroke-width="2.2" />
+<line x1="497.0584145683921" y1="174.74824029043333" x2="512.8158763070923" y2="126.25175970956666" stroke="#b04a27" stroke-width="2.2" />
+<path d="M513.95,135.18 512.82,126.25 506.65,132.81" fill="none" stroke="#b04a27" stroke-width="2.2" />
+<line x1="422.50389133035696" y1="191.86725758374612" x2="473.49610866964304" y2="191.8672575837461" stroke="#b04a27" stroke-width="2.2" />
+<path d="M465.35,195.7 473.5,191.87 465.35,188.03" fill="none" stroke="#b04a27" stroke-width="2.2" />
+<line x1="383.1841236929077" y1="126.25175970956667" x2="398.9415854316079" y2="174.74824029043336" stroke="#b04a27" stroke-width="2.2" />
+<path d="M392.78,168.19 398.94,174.75 400.07,165.82" fill="none" stroke="#b04a27" stroke-width="2.2" />
+<circle cx="448" cy="58" r="14" fill="#ffffff" stroke="#b04a27" stroke-width="1.9"/>
+<text x="448" y="65" font-size="19" fill="#b04a27" text-anchor="middle" >0</text>
+<circle cx="518.3781822058413" cy="109.13274241625389" r="14" fill="#ffffff" stroke="#b04a27" stroke-width="1.9"/>
+<text x="518.3781822058413" y="116.13274241625389" font-size="19" fill="#b04a27" text-anchor="middle" >1</text>
+<circle cx="491.49610866964304" cy="191.8672575837461" r="14" fill="#ffffff" stroke="#b04a27" stroke-width="1.9"/>
+<text x="491.49610866964304" y="198.8672575837461" font-size="19" fill="#b04a27" text-anchor="middle" >2</text>
+<circle cx="404.50389133035696" cy="191.86725758374612" r="14" fill="#ffffff" stroke="#b04a27" stroke-width="1.9"/>
+<text x="404.50389133035696" y="198.86725758374612" font-size="19" fill="#b04a27" text-anchor="middle" >3</text>
+<circle cx="377.62181779415863" cy="109.1327424162539" r="14" fill="#ffffff" stroke="#b04a27" stroke-width="1.9"/>
+<text x="377.62181779415863" y="116.1327424162539" font-size="19" fill="#b04a27" text-anchor="middle" >4</text>
+<text x="448" y="25" font-size="20" fill="#16343e" text-anchor="middle" >after a flip</text>
+<text x="448" y="137" font-size="22" fill="#b04a27" text-anchor="middle" >− 1</text>
+<line x1="250" y1="132" x2="346" y2="132" stroke="#627980" stroke-width="2.6" />
+<path d="M336.05,136.69 346,132 336.05,127.31" fill="none" stroke="#627980" stroke-width="2.6" />
+<text x="297" y="114" font-size="22" fill="#627980" text-anchor="middle" >s</text>
+
+</g>
+</svg>

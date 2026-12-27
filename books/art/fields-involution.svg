@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="535" height="214" viewBox="0 0 535 214">
+<g stroke-linejoin="round" stroke-linecap="round" font-family="Arial, sans-serif" font-size="21" fill="#16343e">
+<line x1="183.5" y1="37" x2="356.5" y2="37" stroke="#00675f" stroke-width="2" />
+<path d="M347.45,41.26 356.5,37 347.45,32.74" fill="none" stroke="#00675f" stroke-width="2" />
+<text x="270" y="28" font-size="18" fill="#00675f" text-anchor="middle" >involution</text>
+<line x1="356.5" y1="37" x2="183.5" y2="37" stroke="#00675f" stroke-width="2" />
+<path d="M192.55,32.74 183.5,37 192.55,41.26" fill="none" stroke="#00675f" stroke-width="2" />
+<line x1="157.33812949640287" y1="60" x2="245.23381294964028" y2="150.5" stroke="#b04a27" stroke-width="2" />
+<path d="M235.87,146.98 245.23,150.5 241.99,141.04" fill="none" stroke="#b04a27" stroke-width="2" />
+<text x="143.5" y="127.5" font-size="18" fill="#b04a27" text-anchor="middle" >fixed sum</text>
+<line x1="382.66187050359713" y1="60" x2="294.7661870503597" y2="150.5" stroke="#b04a27" stroke-width="2" />
+<path d="M298.01,141.04 294.77,150.5 304.13,146.98" fill="none" stroke="#b04a27" stroke-width="2" />
+<text x="396.5" y="127.5" font-size="18" fill="#b04a27" text-anchor="middle" >fixed sum</text>
+<rect x="89.5" y="17" width="91" height="40" rx="5" fill="#e1f3ef" stroke="#00675f" stroke-width="1.6"/>
+<text x="135" y="44" font-size="20" fill="#00675f" text-anchor="middle" >t</text>
+<rect x="359.5" y="17" width="91" height="40" rx="5" fill="#e1f3ef" stroke="#00675f" stroke-width="1.6"/>
+<text x="405" y="44" font-size="20" fill="#00675f" text-anchor="middle" >1 / t</text>
+<rect x="189.5" y="153.5" width="161" height="45" rx="5" fill="#fae9df" stroke="#b04a27" stroke-width="1.6"/>
+<text x="270" y="183" font-size="20" fill="#b04a27" text-anchor="middle" >t + 1 / t</text>
+
+</g>
+</svg>

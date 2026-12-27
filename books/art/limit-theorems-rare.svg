@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 586 244" font-family="Arial, sans-serif" stroke-linejoin="round" stroke-linecap="round">
+<text x="53" y="29" font-size="18" fill="#4d636c" text-anchor="start">Probability</text>
+<text x="43" y="190.95" font-size="17" fill="#4d636c" text-anchor="end">0</text>
+<line x1="53" y1="141.56" x2="555" y2="141.56" stroke="#bdcfce" stroke-width="1.2"/>
+<text x="43" y="147.51" font-size="17" fill="#4d636c" text-anchor="end">0.1</text>
+<line x1="53" y1="98.13" x2="555" y2="98.13" stroke="#bdcfce" stroke-width="1.2"/>
+<text x="43" y="104.08" font-size="17" fill="#4d636c" text-anchor="end">0.2</text>
+<line x1="53" y1="54.69" x2="555" y2="54.69" stroke="#bdcfce" stroke-width="1.2"/>
+<text x="43" y="60.64" font-size="17" fill="#4d636c" text-anchor="end">0.3</text>
+<line x1="53" y1="46" x2="53" y2="185" stroke="#4d636c" stroke-width="1.6"/>
+<line x1="53" y1="185" x2="555" y2="185" stroke="#4d636c" stroke-width="1.6"/>
+<line x1="84.38" y1="185" x2="84.38" y2="190" stroke="#4d636c" stroke-width="1.7"/>
+<text x="84.38" y="210" font-size="17" fill="#4d636c" text-anchor="middle">0</text>
+<line x1="147.13" y1="185" x2="147.13" y2="190" stroke="#4d636c" stroke-width="1.7"/>
+<text x="147.13" y="210" font-size="17" fill="#4d636c" text-anchor="middle">1</text>
+<line x1="209.88" y1="185" x2="209.88" y2="190" stroke="#4d636c" stroke-width="1.7"/>
+<text x="209.88" y="210" font-size="17" fill="#4d636c" text-anchor="middle">2</text>
+<line x1="272.63" y1="185" x2="272.63" y2="190" stroke="#4d636c" stroke-width="1.7"/>
+<text x="272.63" y="210" font-size="17" fill="#4d636c" text-anchor="middle">3</text>
+<line x1="335.38" y1="185" x2="335.38" y2="190" stroke="#4d636c" stroke-width="1.7"/>
+<text x="335.38" y="210" font-size="17" fill="#4d636c" text-anchor="middle">4</text>
+<line x1="398.13" y1="185" x2="398.13" y2="190" stroke="#4d636c" stroke-width="1.7"/>
+<text x="398.13" y="210" font-size="17" fill="#4d636c" text-anchor="middle">5</text>
+<line x1="460.88" y1="185" x2="460.88" y2="190" stroke="#4d636c" stroke-width="1.7"/>
+<text x="460.88" y="210" font-size="17" fill="#4d636c" text-anchor="middle">6</text>
+<line x1="523.63" y1="185" x2="523.63" y2="190" stroke="#4d636c" stroke-width="1.7"/>
+<text x="523.63" y="210" font-size="17" fill="#4d636c" text-anchor="middle">7</text>
+<text x="304" y="237" font-size="18" fill="#4d636c" text-anchor="middle">Number of rare events</text>
+<rect x="67.38" y="138.36" width="34" height="46.64" fill="#dcefeb" stroke="#07645f" stroke-width="1.6" rx="0"/>
+<line x1="63.38" y1="126.21" x2="105.38" y2="126.21" stroke="#a04429" stroke-width="3"/>
+<rect x="130.13" y="68.4" width="34" height="116.6" fill="#dcefeb" stroke="#07645f" stroke-width="1.6" rx="0"/>
+<line x1="126.13" y1="67.43" x2="168.13" y2="67.43" stroke="#a04429" stroke-width="3"/>
+<rect x="192.88" y="53.82" width="34" height="131.18" fill="#dcefeb" stroke="#07645f" stroke-width="1.6" rx="0"/>
+<line x1="188.88" y1="67.43" x2="230.88" y2="67.43" stroke="#a04429" stroke-width="3"/>
+<rect x="255.63" y="97.55" width="34" height="87.45" fill="#dcefeb" stroke="#07645f" stroke-width="1.6" rx="0"/>
+<line x1="251.63" y1="106.62" x2="293.63" y2="106.62" stroke="#a04429" stroke-width="3"/>
+<rect x="318.38" y="146.74" width="34" height="38.26" fill="#dcefeb" stroke="#07645f" stroke-width="1.6" rx="0"/>
+<line x1="314.38" y1="145.81" x2="356.38" y2="145.81" stroke="#a04429" stroke-width="3"/>
+<rect x="381.13" y="173.52" width="34" height="11.48" fill="#dcefeb" stroke="#07645f" stroke-width="1.6" rx="0"/>
+<line x1="377.13" y1="169.32" x2="419.13" y2="169.32" stroke="#a04429" stroke-width="3"/>
+<rect x="443.88" y="182.61" width="34" height="2.39" fill="#dcefeb" stroke="#07645f" stroke-width="1.6" rx="0"/>
+<line x1="439.88" y1="179.77" x2="481.88" y2="179.77" stroke="#a04429" stroke-width="3"/>
+<rect x="506.63" y="184.66" width="34" height="0.34" fill="#dcefeb" stroke="#07645f" stroke-width="1.6" rx="0"/>
+<line x1="502.63" y1="183.51" x2="544.63" y2="183.51" stroke="#a04429" stroke-width="3"/>
+<rect x="235" y="16" width="18" height="13" fill="#dcefeb" stroke="#07645f" stroke-width="1.4" rx="0"/>
+<text x="263" y="29" font-size="18" fill="#07645f" text-anchor="start">10 trials</text>
+<line x1="391" y1="22" x2="415" y2="22" stroke="#a04429" stroke-width="3"/>
+<text x="425" y="29" font-size="18" fill="#a04429" text-anchor="start">Poisson</text>
+</svg>

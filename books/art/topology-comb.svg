@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 249" font-family="Arial, sans-serif" font-size="20" stroke-linecap="round" stroke-linejoin="round">
+<path d="M46 204 L556 204" stroke="#076b68" stroke-width="4.5" fill="none" />
+<path d="M556 204 L556 32" stroke="#076b68" stroke-width="3.5" fill="none" />
+<path d="M301 204 L301 32" stroke="#076b68" stroke-width="3.5" fill="none" />
+<path d="M216 204 L216 32" stroke="#076b68" stroke-width="3.5" fill="none" />
+<path d="M173.5 204 L173.5 32" stroke="#076b68" stroke-width="3.5" fill="none" />
+<path d="M148 204 L148 32" stroke="#076b68" stroke-width="3.5" fill="none" />
+<path d="M131 204 L131 32" stroke="#076b68" stroke-width="3.5" fill="none" />
+<path d="M118.86 204 L118.86 32" stroke="#076b68" stroke-width="3.5" fill="none" />
+<path d="M109.75 204 L109.75 32" stroke="#076b68" stroke-width="1.7" fill="none" />
+<path d="M102.67 204 L102.67 32" stroke="#076b68" stroke-width="1.7" fill="none" />
+<path d="M97 204 L97 32" stroke="#076b68" stroke-width="1.7" fill="none" />
+<path d="M92.36 204 L92.36 32" stroke="#076b68" stroke-width="1.7" fill="none" />
+<path d="M88.5 204 L88.5 32" stroke="#076b68" stroke-width="1.7" fill="none" />
+<path d="M85.23 204 L85.23 32" stroke="#076b68" stroke-width="1.7" fill="none" />
+<path d="M82.43 204 L82.43 32" stroke="#076b68" stroke-width="1.7" fill="none" />
+<path d="M80 204 L80 32" stroke="#076b68" stroke-width="1.7" fill="none" />
+<path d="M77.88 204 L77.88 32" stroke="#076b68" stroke-width="1.7" fill="none" />
+<path d="M76 204 L76 32" stroke="#076b68" stroke-width="1.7" fill="none" />
+<path d="M74.33 204 L74.33 32" stroke="#076b68" stroke-width="1.7" fill="none" />
+<path d="M72.84 204 L72.84 32" stroke="#076b68" stroke-width="1.7" fill="none" />
+<path d="M71.5 204 L71.5 32" stroke="#076b68" stroke-width="1.7" fill="none" />
+<path d="M70.29 204 L70.29 32" stroke="#076b68" stroke-width="1.7" fill="none" />
+<path d="M69.18 204 L69.18 32" stroke="#076b68" stroke-width="1.7" fill="none" />
+<path d="M68.17 204 L68.17 32" stroke="#076b68" stroke-width="1.7" fill="none" />
+<path d="M67.25 204 L67.25 32" stroke="#076b68" stroke-width="1.7" fill="none" />
+<path d="M66.4 204 L66.4 32" stroke="#076b68" stroke-width="1.7" fill="none" />
+<path d="M65.62 204 L65.62 32" stroke="#076b68" stroke-width="1.7" fill="none" />
+<path d="M64.89 204 L64.89 32" stroke="#076b68" stroke-width="1.7" fill="none" />
+<path d="M64.21 204 L64.21 32" stroke="#076b68" stroke-width="1.7" fill="none" />
+<path d="M46 204 L46 32" stroke="#ab4727" stroke-width="4.5" fill="none" />
+<ellipse cx="46" cy="118" rx="6.4" ry="6.4" stroke="#ffffff" stroke-width="1.5" fill="#ab4727" />
+<text x="24" y="125" text-anchor="middle" fill="#ab4727" font-size="20" >p</text>
+<rect x="13" y="75" width="143" height="86" rx="0" stroke="#ab4727" stroke-width="2.1" fill="none" stroke-dasharray="6 6"/>
+
+<text x="46" y="233" text-anchor="middle" fill="#ab4727" font-size="19" >0</text>
+<text x="556" y="233" text-anchor="middle" fill="#193640" font-size="19" >1</text>
+<text x="301" y="233" text-anchor="middle" fill="#193640" font-size="19" >½</text>
+<text x="216" y="233" text-anchor="middle" fill="#193640" font-size="19" >⅓</text>
+<text x="173.5" y="233" text-anchor="middle" fill="#193640" font-size="19" >¼</text>
+<text x="148" y="233" text-anchor="middle" fill="#193640" font-size="19" >⅕</text>
+<text x="384" y="190" text-anchor="middle" fill="#193640" font-size="19" >connecting base</text>
+</svg>

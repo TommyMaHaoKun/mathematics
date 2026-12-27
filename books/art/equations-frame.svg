@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="560" height="281" viewBox="0 0 560 281">
+<g stroke-linejoin="round" stroke-linecap="round" font-family="Arial, sans-serif" font-size="21" fill="#16343e">
+<rect x="128" y="45" width="156" height="108" fill="#e1f3ef" stroke="#00675f" stroke-width="4"/>
+<path d="M128 45 V153 M284 45 V153" fill="none" stroke="#b04a27" stroke-width="4"/>
+<rect x="146" y="63" width="120" height="72" fill="#ffffff" stroke="#627980" stroke-width="1.5"/>
+<text x="206" y="30" font-size="21" fill="#00675f" text-anchor="middle" >w</text>
+<text x="106" y="106" font-size="21" fill="#b04a27" text-anchor="middle" >h</text>
+<text x="206" y="182" font-size="21" fill="#00675f" text-anchor="middle" >w</text>
+<text x="306" y="106" font-size="21" fill="#b04a27" text-anchor="middle" >h</text>
+<line x1="407" y1="75" x2="407" y2="201" stroke="#b04a27" stroke-width="2.5" />
+<path d="M402.31,191.05 407,201 411.69,191.05" fill="none" stroke="#b04a27" stroke-width="2.5" />
+<text x="407" y="55" font-size="20" fill="#b04a27" text-anchor="middle" >unfold</text>
+<line x1="16" y1="240" x2="172" y2="240" stroke="#00675f" stroke-width="7" />
+<line x1="172" y1="240" x2="280" y2="240" stroke="#b04a27" stroke-width="7" />
+<line x1="280" y1="240" x2="436" y2="240" stroke="#00675f" stroke-width="7" />
+<line x1="436" y1="240" x2="544" y2="240" stroke="#b04a27" stroke-width="7" />
+<text x="94" y="272" font-size="21" fill="#00675f" text-anchor="middle" >w</text>
+<text x="226" y="272" font-size="21" fill="#b04a27" text-anchor="middle" >h</text>
+<text x="358" y="272" font-size="21" fill="#00675f" text-anchor="middle" >w</text>
+<text x="490" y="272" font-size="21" fill="#b04a27" text-anchor="middle" >h</text>
+
+</g>
+</svg>

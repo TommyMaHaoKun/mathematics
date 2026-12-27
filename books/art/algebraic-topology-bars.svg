@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 229" font-family="Arial, sans-serif" font-size="20" stroke-linecap="round" stroke-linejoin="round">
+<path d="M83 22 L83 189" stroke="#bed0d2" stroke-width="1.6" fill="none" />
+<text x="83" y="216" text-anchor="middle" fill="#193640" font-size="18" >0</text>
+<path d="M198 22 L198 189" stroke="#bed0d2" stroke-width="1.6" fill="none" />
+<text x="198" y="216" text-anchor="middle" fill="#193640" font-size="18" >1</text>
+<path d="M313 22 L313 189" stroke="#bed0d2" stroke-width="1.6" fill="none" />
+<text x="313" y="216" text-anchor="middle" fill="#193640" font-size="18" >2</text>
+<path d="M428 22 L428 189" stroke="#bed0d2" stroke-width="1.6" fill="none" />
+<text x="428" y="216" text-anchor="middle" fill="#193640" font-size="18" >3</text>
+<path d="M543 22 L543 189" stroke="#bed0d2" stroke-width="1.6" fill="none" />
+<text x="543" y="216" text-anchor="middle" fill="#193640" font-size="18" >4</text>
+<text x="32" y="50" text-anchor="middle" fill="#076b68" font-size="20" >A</text>
+<path d="M198 44 L313 44" stroke="#076b68" stroke-width="7" fill="none" />
+<ellipse cx="198" cy="44" rx="7" ry="7" stroke="#076b68" stroke-width="2" fill="#076b68" />
+<ellipse cx="313" cy="44" rx="7.2" ry="7.2" stroke="#076b68" stroke-width="3" fill="#ffffff" />
+<text x="32" y="107" text-anchor="middle" fill="#ab4727" font-size="20" >B</text>
+<path d="M198 101 L428 101" stroke="#ab4727" stroke-width="7" fill="none" />
+<ellipse cx="198" cy="101" rx="7" ry="7" stroke="#ab4727" stroke-width="2" fill="#ab4727" />
+<ellipse cx="428" cy="101" rx="7.2" ry="7.2" stroke="#ab4727" stroke-width="3" fill="#ffffff" />
+<text x="32" y="164" text-anchor="middle" fill="#38538a" font-size="20" >C</text>
+<path d="M313 158 L543 158" stroke="#38538a" stroke-width="7" fill="none" />
+<ellipse cx="313" cy="158" rx="7" ry="7" stroke="#38538a" stroke-width="2" fill="#38538a" />
+<ellipse cx="543" cy="158" rx="7.2" ry="7.2" stroke="#38538a" stroke-width="3" fill="#ffffff" />
+<path d="M83 188 L543 188" stroke="#526873" stroke-width="2.1" fill="none" />
+<text x="575" y="216" text-anchor="middle" fill="#526873" font-size="18" >t</text>
+</svg>

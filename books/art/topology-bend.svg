@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 -6 600 180" font-family="Arial, sans-serif" font-size="20" stroke-linecap="round" stroke-linejoin="round">
+<path d="M30 115 L250 115" stroke="#076b68" stroke-width="5" fill="none" />
+<path d="M347 115 L457 5 L567 115" stroke="#076b68" stroke-width="5" fill="none" />
+<ellipse cx="30" cy="115" rx="6" ry="6" stroke="#ffffff" stroke-width="1.5" fill="#076b68" />
+<ellipse cx="347" cy="115" rx="6" ry="6" stroke="#ffffff" stroke-width="1.5" fill="#076b68" />
+<text x="30" y="147" text-anchor="middle" fill="#076b68" font-size="20" >0</text>
+<text x="347" y="147" text-anchor="middle" fill="#076b68" font-size="20" >0</text>
+
+<ellipse cx="85" cy="115" rx="6" ry="6" stroke="#ffffff" stroke-width="1.5" fill="#ab4727" />
+<ellipse cx="402" cy="60" rx="6" ry="6" stroke="#ffffff" stroke-width="1.5" fill="#ab4727" />
+<text x="85" y="147" text-anchor="middle" fill="#ab4727" font-size="20" >¼</text>
+<text x="402" y="147" text-anchor="middle" fill="#ab4727" font-size="20" >¼</text>
+<path d="M402 68 L402 119" stroke="#bed0d2" stroke-width="2" fill="none" stroke-dasharray="3 4"/>
+<ellipse cx="140" cy="115" rx="6" ry="6" stroke="#ffffff" stroke-width="1.5" fill="#076b68" />
+<ellipse cx="457" cy="5" rx="6" ry="6" stroke="#ffffff" stroke-width="1.5" fill="#076b68" />
+<text x="140" y="147" text-anchor="middle" fill="#076b68" font-size="20" >½</text>
+<text x="457" y="147" text-anchor="middle" fill="#076b68" font-size="20" >½</text>
+<path d="M457 13 L457 119" stroke="#bed0d2" stroke-width="2" fill="none" stroke-dasharray="3 4"/>
+<ellipse cx="195" cy="115" rx="6" ry="6" stroke="#ffffff" stroke-width="1.5" fill="#076b68" />
+<ellipse cx="512" cy="60" rx="6" ry="6" stroke="#ffffff" stroke-width="1.5" fill="#076b68" />
+<text x="195" y="147" text-anchor="middle" fill="#076b68" font-size="20" >¾</text>
+<text x="512" y="147" text-anchor="middle" fill="#076b68" font-size="20" >¾</text>
+<path d="M512 68 L512 119" stroke="#bed0d2" stroke-width="2" fill="none" stroke-dasharray="3 4"/>
+<ellipse cx="250" cy="115" rx="6" ry="6" stroke="#ffffff" stroke-width="1.5" fill="#076b68" />
+<ellipse cx="567" cy="115" rx="6" ry="6" stroke="#ffffff" stroke-width="1.5" fill="#076b68" />
+<text x="250" y="147" text-anchor="middle" fill="#076b68" font-size="20" >1</text>
+<text x="567" y="147" text-anchor="middle" fill="#076b68" font-size="20" >1</text>
+
+<path d="M265 87 L318.2 87" stroke="#526873" stroke-width="2.5" fill="none" /><path d="M326 87 L313 81 L315.86 87 L313 93 Z" stroke="#526873" stroke-width="1" fill="#526873" />
+<text x="294" y="70" text-anchor="middle" fill="#193640" font-size="20" >p</text>
+<text x="81" y="75" text-anchor="middle" fill="#ab4727" font-size="20" >t = ¼</text>
+<text x="366" y="38" text-anchor="middle" fill="#ab4727" font-size="20" >p(¼)</text>
+<path d="M382 42 L396 52" stroke="#ab4727" stroke-width="1.7" fill="none" />
+</svg>

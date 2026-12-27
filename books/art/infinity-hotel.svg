@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 630 200" stroke-linecap="round" stroke-linejoin="round">
+<title>Rooms receive bus passengers in odd places and current guests in even ones.</title>
+<circle cx="123" cy="26" r="19" fill="#DBF0EC" stroke="#00645F" stroke-width="2"/>
+<text x="123" y="32.71" fill="#00645F" font-family="Libertinus Serif" font-size="22" text-anchor="middle">1</text>
+<path d="M123 48L123 138" stroke="#00645F" fill="none" stroke-width="2"/>
+<path d="M123 145L127.2 135L118.8 135Z" stroke="#00645F" fill="#00645F" stroke-width="1"/>
+<rect x="101" y="149" width="44" height="42" rx="4" stroke="#00645F" fill="#FFFFFF" stroke-width="2"/>
+<text x="123" y="177" fill="#00645F" font-family="Libertinus Serif" font-size="23" text-anchor="middle">1</text>
+<circle cx="185" cy="99" r="19" fill="#FDF0DA" stroke="#A6401D" stroke-width="2"/>
+<text x="185" y="105.71" fill="#A6401D" font-family="Libertinus Serif" font-size="22" text-anchor="middle">1</text>
+<path d="M185 121L185 138" stroke="#A6401D" fill="none" stroke-width="2"/>
+<path d="M185 145L189.2 135L180.8 135Z" stroke="#A6401D" fill="#A6401D" stroke-width="1"/>
+<rect x="163" y="149" width="44" height="42" rx="4" stroke="#A6401D" fill="#FFFFFF" stroke-width="2"/>
+<text x="185" y="177" fill="#A6401D" font-family="Libertinus Serif" font-size="23" text-anchor="middle">2</text>
+<circle cx="252" cy="26" r="19" fill="#DBF0EC" stroke="#00645F" stroke-width="2"/>
+<text x="252" y="32.71" fill="#00645F" font-family="Libertinus Serif" font-size="22" text-anchor="middle">2</text>
+<path d="M252 48L252 138" stroke="#00645F" fill="none" stroke-width="2"/>
+<path d="M252 145L256.2 135L247.8 135Z" stroke="#00645F" fill="#00645F" stroke-width="1"/>
+<rect x="230" y="149" width="44" height="42" rx="4" stroke="#00645F" fill="#FFFFFF" stroke-width="2"/>
+<text x="252" y="177" fill="#00645F" font-family="Libertinus Serif" font-size="23" text-anchor="middle">3</text>
+<circle cx="314" cy="99" r="19" fill="#FDF0DA" stroke="#A6401D" stroke-width="2"/>
+<text x="314" y="105.71" fill="#A6401D" font-family="Libertinus Serif" font-size="22" text-anchor="middle">2</text>
+<path d="M314 121L314 138" stroke="#A6401D" fill="none" stroke-width="2"/>
+<path d="M314 145L318.2 135L309.8 135Z" stroke="#A6401D" fill="#A6401D" stroke-width="1"/>
+<rect x="292" y="149" width="44" height="42" rx="4" stroke="#A6401D" fill="#FFFFFF" stroke-width="2"/>
+<text x="314" y="177" fill="#A6401D" font-family="Libertinus Serif" font-size="23" text-anchor="middle">4</text>
+<circle cx="381" cy="26" r="19" fill="#DBF0EC" stroke="#00645F" stroke-width="2"/>
+<text x="381" y="32.71" fill="#00645F" font-family="Libertinus Serif" font-size="22" text-anchor="middle">3</text>
+<path d="M381 48L381 138" stroke="#00645F" fill="none" stroke-width="2"/>
+<path d="M381 145L385.2 135L376.8 135Z" stroke="#00645F" fill="#00645F" stroke-width="1"/>
+<rect x="359" y="149" width="44" height="42" rx="4" stroke="#00645F" fill="#FFFFFF" stroke-width="2"/>
+<text x="381" y="177" fill="#00645F" font-family="Libertinus Serif" font-size="23" text-anchor="middle">5</text>
+<circle cx="443" cy="99" r="19" fill="#FDF0DA" stroke="#A6401D" stroke-width="2"/>
+<text x="443" y="105.71" fill="#A6401D" font-family="Libertinus Serif" font-size="22" text-anchor="middle">3</text>
+<path d="M443 121L443 138" stroke="#A6401D" fill="none" stroke-width="2"/>
+<path d="M443 145L447.2 135L438.8 135Z" stroke="#A6401D" fill="#A6401D" stroke-width="1"/>
+<rect x="421" y="149" width="44" height="42" rx="4" stroke="#A6401D" fill="#FFFFFF" stroke-width="2"/>
+<text x="443" y="177" fill="#A6401D" font-family="Libertinus Serif" font-size="23" text-anchor="middle">6</text>
+<circle cx="510" cy="26" r="19" fill="#DBF0EC" stroke="#00645F" stroke-width="2"/>
+<text x="510" y="32.71" fill="#00645F" font-family="Libertinus Serif" font-size="22" text-anchor="middle">4</text>
+<path d="M510 48L510 138" stroke="#00645F" fill="none" stroke-width="2"/>
+<path d="M510 145L514.2 135L505.8 135Z" stroke="#00645F" fill="#00645F" stroke-width="1"/>
+<rect x="488" y="149" width="44" height="42" rx="4" stroke="#00645F" fill="#FFFFFF" stroke-width="2"/>
+<text x="510" y="177" fill="#00645F" font-family="Libertinus Serif" font-size="23" text-anchor="middle">7</text>
+<circle cx="572" cy="99" r="19" fill="#FDF0DA" stroke="#A6401D" stroke-width="2"/>
+<text x="572" y="105.71" fill="#A6401D" font-family="Libertinus Serif" font-size="22" text-anchor="middle">4</text>
+<path d="M572 121L572 138" stroke="#A6401D" fill="none" stroke-width="2"/>
+<path d="M572 145L576.2 135L567.8 135Z" stroke="#A6401D" fill="#A6401D" stroke-width="1"/>
+<rect x="550" y="149" width="44" height="42" rx="4" stroke="#A6401D" fill="#FFFFFF" stroke-width="2"/>
+<text x="572" y="177" fill="#A6401D" font-family="Libertinus Serif" font-size="23" text-anchor="middle">8</text>
+<text x="50" y="34" fill="#00645F" font-family="Libertinus Serif" font-size="23" text-anchor="middle">Bus</text>
+<text x="50" y="107" fill="#A6401D" font-family="Libertinus Serif" font-size="23" text-anchor="middle">Hotel</text>
+<text x="50" y="177" fill="#1A3540" font-family="Libertinus Serif" font-size="23" text-anchor="middle">Room</text>
+<text x="610" y="30" fill="#1A3540" font-family="Libertinus Serif" font-size="25" text-anchor="middle">…</text>
+<text x="610" y="103" fill="#1A3540" font-family="Libertinus Serif" font-size="25" text-anchor="middle">…</text>
+<text x="610" y="172" fill="#1A3540" font-family="Libertinus Serif" font-size="25" text-anchor="middle">…</text>
+</svg>

@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="552" height="239" viewBox="0 0 552 239">
+<g stroke-linejoin="round" stroke-linecap="round" font-family="Arial, sans-serif" font-size="21" fill="#16343e">
+<path d="M62.64,154.88 157.68,154.88 157.68,59.84 62.64,59.84 62.64,154.88" fill="#b04a27" stroke="#16343e" stroke-width="2.1" />
+<path d="M157.68,154.88 207.36,118.16 207.36,23.12 157.68,59.84 157.68,154.88" fill="#b04a27" stroke="#16343e" stroke-width="2.1" />
+<path d="M157.68,59.84 207.36,23.12 112.32,23.12 62.64,59.84 157.68,59.84" fill="#b04a27" stroke="#16343e" stroke-width="2.1" />
+<path d="M338.64,154.88 433.68,154.88 433.68,59.84 338.64,59.84 338.64,154.88" fill="#b04a27" stroke="#16343e" stroke-width="2.1" />
+<path d="M433.68,154.88 483.36,118.16 483.36,23.12 433.68,59.84 433.68,154.88" fill="#e1f3ef" stroke="#16343e" stroke-width="2.1" />
+<path d="M433.68,59.84 483.36,23.12 388.32,23.12 338.64,59.84 433.68,59.84" fill="#b04a27" stroke="#16343e" stroke-width="2.1" />
+<text x="135" y="194" font-size="20" fill="#16343e" text-anchor="middle" >three meeting faces</text>
+<text x="411" y="194" font-size="20" fill="#16343e" text-anchor="middle" >one opposite pair</text>
+<text x="135" y="223" font-size="19" fill="#627980" text-anchor="middle" >8 labeled choices</text>
+<text x="411" y="223" font-size="19" fill="#627980" text-anchor="middle" >12 labeled choices</text>
+
+</g>
+</svg>

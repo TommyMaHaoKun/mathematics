@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 588 247" font-family="Arial, sans-serif" stroke-linejoin="round" stroke-linecap="round">
+<text x="62" y="24" font-size="18" fill="#4d636c" text-anchor="start">Likelihood relative to the best fit</text>
+<text x="52" y="189.95" font-size="17" fill="#4d636c" text-anchor="end">0</text>
+<line x1="62" y1="150.59" x2="563" y2="150.59" stroke="#bdcfce" stroke-width="1.2"/>
+<text x="52" y="156.54" font-size="17" fill="#4d636c" text-anchor="end">0.25</text>
+<line x1="62" y1="117.18" x2="563" y2="117.18" stroke="#bdcfce" stroke-width="1.2"/>
+<text x="52" y="123.13" font-size="17" fill="#4d636c" text-anchor="end">0.5</text>
+<line x1="62" y1="83.77" x2="563" y2="83.77" stroke="#bdcfce" stroke-width="1.2"/>
+<text x="52" y="89.72" font-size="17" fill="#4d636c" text-anchor="end">0.75</text>
+<line x1="62" y1="50.36" x2="563" y2="50.36" stroke="#bdcfce" stroke-width="1.2"/>
+<text x="52" y="56.31" font-size="17" fill="#4d636c" text-anchor="end">1</text>
+<line x1="62" y1="41" x2="62" y2="184" stroke="#4d636c" stroke-width="1.6"/>
+<line x1="62" y1="184" x2="563" y2="184" stroke="#4d636c" stroke-width="1.6"/>
+<line x1="62" y1="184" x2="62" y2="189" stroke="#4d636c" stroke-width="1.7"/>
+<text x="62" y="209" font-size="17" fill="#4d636c" text-anchor="middle">0</text>
+<line x1="112.1" y1="184" x2="112.1" y2="189" stroke="#4d636c" stroke-width="1.7"/>
+<text x="112.1" y="209" font-size="17" fill="#4d636c" text-anchor="middle">0.1</text>
+<line x1="162.2" y1="184" x2="162.2" y2="189" stroke="#4d636c" stroke-width="1.7"/>
+<text x="162.2" y="209" font-size="17" fill="#4d636c" text-anchor="middle">0.2</text>
+<line x1="212.3" y1="184" x2="212.3" y2="189" stroke="#4d636c" stroke-width="1.7"/>
+<text x="212.3" y="209" font-size="17" fill="#4d636c" text-anchor="middle">0.3</text>
+<line x1="262.4" y1="184" x2="262.4" y2="189" stroke="#4d636c" stroke-width="1.7"/>
+<text x="262.4" y="209" font-size="17" fill="#4d636c" text-anchor="middle">0.4</text>
+<line x1="312.5" y1="184" x2="312.5" y2="189" stroke="#4d636c" stroke-width="1.7"/>
+<text x="312.5" y="209" font-size="17" fill="#4d636c" text-anchor="middle">0.5</text>
+<line x1="362.6" y1="184" x2="362.6" y2="189" stroke="#4d636c" stroke-width="1.7"/>
+<text x="362.6" y="209" font-size="17" fill="#4d636c" text-anchor="middle">0.6</text>
+<line x1="412.7" y1="184" x2="412.7" y2="189" stroke="#4d636c" stroke-width="1.7"/>
+<text x="412.7" y="209" font-size="17" fill="#4d636c" text-anchor="middle">0.7</text>
+<line x1="462.8" y1="184" x2="462.8" y2="189" stroke="#4d636c" stroke-width="1.7"/>
+<text x="462.8" y="209" font-size="17" fill="#4d636c" text-anchor="middle">0.8</text>
+<line x1="512.9" y1="184" x2="512.9" y2="189" stroke="#4d636c" stroke-width="1.7"/>
+<text x="512.9" y="209" font-size="17" fill="#4d636c" text-anchor="middle">0.9</text>
+<line x1="563" y1="184" x2="563" y2="189" stroke="#4d636c" stroke-width="1.7"/>
+<text x="563" y="209" font-size="17" fill="#4d636c" text-anchor="middle">1</text>
+<text x="312.5" y="236" font-size="18" fill="#4d636c" text-anchor="middle">Candidate probability p</text>
+<path d="M62,184L64.78,184L67.57,184L70.35,184L73.13,184L75.92,184L78.7,184L81.48,184L84.27,184L87.05,184L89.83,184L92.62,184L95.4,184L98.18,184L100.97,184L103.75,184L106.53,184L109.32,184L112.1,184L114.88,183.99L117.67,183.99L120.45,183.99L123.23,183.98L126.02,183.98L128.8,183.97L131.58,183.96L134.37,183.95L137.15,183.94L139.93,183.92L142.72,183.9L145.5,183.88L148.28,183.85L151.07,183.81L153.85,183.77L156.63,183.72L159.42,183.67L162.2,183.61L164.98,183.53L167.77,183.45L170.55,183.35L173.33,183.24L176.12,183.12L178.9,182.98L181.68,182.82L184.47,182.65L187.25,182.45L190.03,182.23L192.82,181.99L195.6,181.73L198.38,181.43L201.17,181.11L203.95,180.76L206.73,180.37L209.52,179.95L212.3,179.49L215.08,178.99L217.87,178.46L220.65,177.88L223.43,177.25L226.22,176.58L229,175.86L231.78,175.08L234.57,174.26L237.35,173.38L240.13,172.44L242.92,171.45L245.7,170.39L248.48,169.28L251.27,168.1L254.05,166.86L256.83,165.55L259.62,164.17L262.4,162.73L265.18,161.22L267.97,159.64L270.75,157.99L273.53,156.27L276.32,154.48L279.1,152.62L281.88,150.69L284.67,148.7L287.45,146.63L290.23,144.5L293.02,142.31L295.8,140.05L298.58,137.73L301.37,135.35L304.15,132.92L306.93,130.43L309.72,127.89L312.5,125.3L315.28,122.68L318.07,120.01L320.85,117.3L323.63,114.57L326.42,111.81L329.2,109.03L331.98,106.23L334.77,103.42L337.55,100.62L340.33,97.81L343.12,95.02L345.9,92.24L348.68,89.48L351.47,86.76L354.25,84.07L357.03,81.43L359.82,78.84L362.6,76.32L365.38,73.86L368.17,71.48L370.95,69.19L373.73,66.99L376.52,64.89L379.3,62.9L382.08,61.03L384.87,59.28L387.65,57.67L390.43,56.2L393.22,54.88L396,53.71L398.78,52.71L401.57,51.88L404.35,51.22L407.13,50.74L409.92,50.45L412.7,50.36L415.48,50.45L418.27,50.75L421.05,51.26L423.83,51.96L426.62,52.88L429.4,54.01L432.18,55.34L434.97,56.89L437.75,58.64L440.53,60.6L443.32,62.77L446.1,65.13L448.88,67.69L451.67,70.43L454.45,73.36L457.23,76.47L460.02,79.74L462.8,83.16L465.58,86.73L468.37,90.44L471.15,94.27L473.93,98.21L476.72,102.24L479.5,106.34L482.28,110.51L485.07,114.73L487.85,118.97L490.63,123.22L493.42,127.46L496.2,131.68L498.98,135.84L501.77,139.94L504.55,143.95L507.33,147.85L510.12,151.62L512.9,155.25L515.68,158.72L518.47,162L521.25,165.08L524.03,167.96L526.82,170.6L529.6,173.01L532.38,175.18L535.17,177.09L537.95,178.75L540.73,180.16L543.52,181.32L546.3,182.24L549.08,182.94L551.87,183.44L554.65,183.75L557.43,183.92L560.22,183.99L563,184" stroke="#07645f" stroke-width="2.8" fill="none"/>
+<line x1="312.5" y1="184" x2="312.5" y2="125.3" stroke="#a04429" stroke-width="1.7" stroke-dasharray="6 5"/>
+<circle cx="312.5" cy="125.3" r="5.7" fill="#a04429" stroke="none" stroke-width="1.5"/>
+<line x1="412.7" y1="184" x2="412.7" y2="50.36" stroke="#a04429" stroke-width="1.7" stroke-dasharray="6 5"/>
+<circle cx="412.7" cy="50.36" r="5.7" fill="#a04429" stroke="none" stroke-width="1.5"/>
+<text x="232.34" y="73" font-size="18" fill="#4d636c" text-anchor="middle">p = 0.5</text>
+<line x1="257.39" y1="80" x2="307.49" y2="119.3" stroke="#4d636c" stroke-width="1.6"/>
+<text x="477.83" y="41" font-size="17" fill="#a04429" text-anchor="middle">Peak at 0.7</text>
+</svg>

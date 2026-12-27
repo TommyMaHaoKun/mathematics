@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="448" height="328" viewBox="0 0 448 328">
+<path d="M 190,43.424 L 70,161 L 364,161 Z" stroke="#192D36" stroke-width="2.2" fill="#EDF5F3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 70,161 L 190,278.576 L 364,161" stroke="#486069" stroke-width="1.7" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="6 5"/>
+<path d="M 163.944,300.278 A 168 168 0 0 0 163.944,21.722" stroke="#00645F" stroke-width="1.8" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 207.94,20.483 A 210 210 0 0 0 207.94,301.517" stroke="#A24423" stroke-width="1.8" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="288.198" y="91.851" fill="#192D36" font-family="Libertinus Serif" font-size="18" text-anchor="middle">5</text>
+<text x="116.003" y="94.137" fill="#192D36" font-family="Libertinus Serif" font-size="18" text-anchor="middle">4</text>
+<text x="217" y="183.21" fill="#192D36" font-family="Libertinus Serif" font-size="18" text-anchor="middle">7</text>
+<circle cx="190" cy="43.424" r="3.5" stroke="none" stroke-width="1.5" fill="#192D36" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="190" y="24.634" fill="#192D36" font-family="Libertinus Serif" font-size="18" text-anchor="middle" font-style="italic">A</text>
+<circle cx="70" cy="161" r="3.5" stroke="none" stroke-width="1.5" fill="#192D36" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="45" y="167.21" fill="#192D36" font-family="Libertinus Serif" font-size="18" text-anchor="middle" font-style="italic">B</text>
+<circle cx="364" cy="161" r="3.5" stroke="none" stroke-width="1.5" fill="#192D36" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="389" y="167.21" fill="#192D36" font-family="Libertinus Serif" font-size="18" text-anchor="middle" font-style="italic">C</text>
+<circle cx="190" cy="278.576" r="3.8" stroke="none" stroke-width="1.5" fill="#486069" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="190" y="309.786" fill="#486069" font-family="Libertinus Serif" font-size="18" text-anchor="middle" font-style="italic">A′</text>
+</svg>

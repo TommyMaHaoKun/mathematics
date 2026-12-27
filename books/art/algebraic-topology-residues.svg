@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 179" font-family="Arial, sans-serif" font-size="20" stroke-linecap="round" stroke-linejoin="round">
+<g transform="translate(300 64)" >
+<path d="M-264.6 0 L262.9 0" stroke="#193640" stroke-width="2.2" fill="none" /><path d="M269.5 0 L258.5 -5 L260.92 0 L258.5 5 Z" stroke="#193640" stroke-width="1" fill="#193640" />
+<path d="M-245 -5 L-245 5" stroke="#193640" stroke-width="1.8" fill="none" />
+<text x="-245" y="26" text-anchor="middle" fill="#193640" font-size="17" >−5</text>
+<path d="M-196 -5 L-196 5" stroke="#193640" stroke-width="1.8" fill="none" />
+<text x="-196" y="26" text-anchor="middle" fill="#193640" font-size="17" >−4</text>
+<path d="M-147 -5 L-147 5" stroke="#193640" stroke-width="1.8" fill="none" />
+<text x="-147" y="26" text-anchor="middle" fill="#193640" font-size="17" >−3</text>
+<path d="M-98 -5 L-98 5" stroke="#193640" stroke-width="1.8" fill="none" />
+<text x="-98" y="26" text-anchor="middle" fill="#193640" font-size="17" >−2</text>
+<path d="M-49 -5 L-49 5" stroke="#193640" stroke-width="1.8" fill="none" />
+<text x="-49" y="26" text-anchor="middle" fill="#193640" font-size="17" >−1</text>
+<path d="M0 -5 L0 5" stroke="#193640" stroke-width="1.8" fill="none" />
+<text x="0" y="26" text-anchor="middle" fill="#193640" font-size="17" >0</text>
+<path d="M49 -5 L49 5" stroke="#193640" stroke-width="1.8" fill="none" />
+<text x="49" y="26" text-anchor="middle" fill="#193640" font-size="17" >1</text>
+<path d="M98 -5 L98 5" stroke="#193640" stroke-width="1.8" fill="none" />
+<text x="98" y="26" text-anchor="middle" fill="#193640" font-size="17" >2</text>
+<path d="M147 -5 L147 5" stroke="#193640" stroke-width="1.8" fill="none" />
+<text x="147" y="26" text-anchor="middle" fill="#193640" font-size="17" >3</text>
+<path d="M196 -5 L196 5" stroke="#193640" stroke-width="1.8" fill="none" />
+<text x="196" y="26" text-anchor="middle" fill="#193640" font-size="17" >4</text>
+<path d="M245 -5 L245 5" stroke="#193640" stroke-width="1.8" fill="none" />
+<text x="245" y="26" text-anchor="middle" fill="#193640" font-size="17" >5</text>
+
+<ellipse cx="-245" cy="0" rx="6.8" ry="6.8" stroke="#ffffff" stroke-width="1.5" fill="#ab4727" />
+<ellipse cx="-196" cy="0" rx="6.8" ry="6.8" stroke="#ffffff" stroke-width="1.5" fill="#38538a" />
+<ellipse cx="-147" cy="0" rx="6.8" ry="6.8" stroke="#ffffff" stroke-width="1.5" fill="#076b68" />
+<ellipse cx="-98" cy="0" rx="6.8" ry="6.8" stroke="#ffffff" stroke-width="1.5" fill="#ab4727" />
+<ellipse cx="-49" cy="0" rx="6.8" ry="6.8" stroke="#ffffff" stroke-width="1.5" fill="#38538a" />
+<ellipse cx="0" cy="0" rx="6.8" ry="6.8" stroke="#ffffff" stroke-width="1.5" fill="#076b68" />
+<ellipse cx="49" cy="0" rx="6.8" ry="6.8" stroke="#ffffff" stroke-width="1.5" fill="#ab4727" />
+<ellipse cx="98" cy="0" rx="6.8" ry="6.8" stroke="#ffffff" stroke-width="1.5" fill="#38538a" />
+<ellipse cx="147" cy="0" rx="6.8" ry="6.8" stroke="#ffffff" stroke-width="1.5" fill="#076b68" />
+<ellipse cx="196" cy="0" rx="6.8" ry="6.8" stroke="#ffffff" stroke-width="1.5" fill="#ab4727" />
+<ellipse cx="245" cy="0" rx="6.8" ry="6.8" stroke="#ffffff" stroke-width="1.5" fill="#38538a" />
+<path d="M-147 -9 C-147 -66 0 -66 0 -9" stroke="#076b68" stroke-width="2.3" fill="none" />
+<path d="M0 -9 C0 -66 147 -66 147 -9" stroke="#076b68" stroke-width="2.3" fill="none" />
+<g transform="translate(-166 82)" >
+<ellipse cx="-55" cy="0" rx="6.7" ry="6.7" stroke="#ffffff" stroke-width="1.5" fill="#076b68" />
+<text x="10" y="6" text-anchor="middle" fill="#076b68" font-size="19" >class 0</text>
+</g>
+<g transform="translate(0 82)" >
+<ellipse cx="-55" cy="0" rx="6.7" ry="6.7" stroke="#ffffff" stroke-width="1.5" fill="#ab4727" />
+<text x="10" y="6" text-anchor="middle" fill="#ab4727" font-size="19" >class 1</text>
+</g>
+<g transform="translate(166 82)" >
+<ellipse cx="-55" cy="0" rx="6.7" ry="6.7" stroke="#ffffff" stroke-width="1.5" fill="#38538a" />
+<text x="10" y="6" text-anchor="middle" fill="#38538a" font-size="19" >class 2</text>
+</g>
+</g>
+</svg>

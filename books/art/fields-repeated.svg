@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="531" height="228" viewBox="0 0 531 228">
+<g stroke-linejoin="round" stroke-linecap="round" font-family="Arial, sans-serif" font-size="21" fill="#16343e">
+<line x1="114.86842105263158" y1="51" x2="70.13157894736842" y2="119" stroke="#00675f" stroke-width="2" />
+<path d="M71.55,109.1 70.13,119 78.66,113.78" fill="none" stroke="#00675f" stroke-width="2" />
+<line x1="130" y1="51" x2="130" y2="119" stroke="#00675f" stroke-width="2" />
+<path d="M125.74,109.95 130,119 134.26,109.95" fill="none" stroke="#00675f" stroke-width="2" />
+<line x1="145.1315789473684" y1="51" x2="189.8684210526316" y2="119" stroke="#00675f" stroke-width="2" />
+<path d="M181.34,113.78 189.87,119 188.45,109.1" fill="none" stroke="#00675f" stroke-width="2" />
+<line x1="393" y1="51" x2="393" y2="119" stroke="#b04a27" stroke-width="2" />
+<path d="M388.74,109.95 393,119 397.26,109.95" fill="none" stroke="#b04a27" stroke-width="2" />
+<rect x="49" y="8" width="162" height="40" rx="5" fill="#e1f3ef" stroke="#00675f" stroke-width="1.6"/>
+<text x="130" y="35" font-size="20" fill="#00675f" text-anchor="middle" >x³ − x</text>
+<rect x="310" y="8" width="166" height="40" rx="5" fill="#fae9df" stroke="#b04a27" stroke-width="1.6"/>
+<text x="393" y="35" font-size="20" fill="#b04a27" text-anchor="middle" >x³ − t</text>
+<rect x="24.5" y="122" width="61" height="40" rx="5" fill="#e1f3ef" stroke="#00675f" stroke-width="1.6"/>
+<text x="55" y="149" font-size="20" fill="#00675f" text-anchor="middle" >0</text>
+<rect x="99.5" y="122" width="61" height="40" rx="5" fill="#e1f3ef" stroke="#00675f" stroke-width="1.6"/>
+<text x="130" y="149" font-size="20" fill="#00675f" text-anchor="middle" >1</text>
+<rect x="174.5" y="122" width="61" height="40" rx="5" fill="#e1f3ef" stroke="#00675f" stroke-width="1.6"/>
+<text x="205" y="149" font-size="20" fill="#00675f" text-anchor="middle" >−1</text>
+<rect x="350" y="122" width="86" height="40" rx="5" fill="#fae9df" stroke="#b04a27" stroke-width="1.6"/>
+<text x="393" y="149" font-size="20" fill="#b04a27" text-anchor="middle" >β</text>
+<line x1="263" y1="14" x2="263" y2="222" stroke="#c4d4d6" stroke-width="1.4" stroke-dasharray="7 6"/>
+<text x="130" y="205" font-size="19" fill="#00675f" text-anchor="middle" >three simple roots</text>
+<text x="393" y="205" font-size="19" fill="#b04a27" text-anchor="middle" >one root, three copies</text>
+<text x="444" y="92" font-size="18" fill="#b04a27" text-anchor="middle" >β³ = t</text>
+
+</g>
+</svg>

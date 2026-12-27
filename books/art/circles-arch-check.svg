@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="492" height="230" viewBox="0 0 492 230">
+<path d="M 447,159 A 335 335 0 0 0 45,159" stroke="#00645F" stroke-width="3.1" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 447,159 A 427.125 427.125 0 0 0 45,159" stroke="#A24423" stroke-width="3.1" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="7 5"/>
+<path d="M 45,159 L 447,159" stroke="#192D36" stroke-width="2.3" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 45,159 L 222.6,25.8" stroke="#192D36" stroke-width="1.8" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 78.6,133.8 A 42 42 0 0 1 87,159" stroke="#00645F" stroke-width="2.2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="130.402" y="148.61" fill="#00645F" font-family="Libertinus Serif" font-size="18" text-anchor="middle" font-style="italic">x</text>
+<path d="M 273,92 L 315,25" stroke="#00645F" stroke-width="1.5" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="325" y="31.21" fill="#00645F" font-family="Libertinus Serif" font-size="18" text-anchor="start">20 cm rise</text>
+<path d="M 302,113 L 332,192" stroke="#A24423" stroke-width="1.5" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="340" y="204.21" fill="#A24423" font-family="Libertinus Serif" font-size="18" text-anchor="start">15 cm rise</text>
+<circle cx="45" cy="159" r="3.8" stroke="none" stroke-width="1.5" fill="#192D36" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="35.991" y="179.627" fill="#192D36" font-family="Libertinus Serif" font-size="18" text-anchor="middle" font-style="italic">A</text>
+<circle cx="447" cy="159" r="3.8" stroke="none" stroke-width="1.5" fill="#192D36" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="459.021" y="177.231" fill="#192D36" font-family="Libertinus Serif" font-size="18" text-anchor="middle" font-style="italic">B</text>
+<circle cx="222.6" cy="25.8" r="3.8" stroke="none" stroke-width="1.5" fill="#192D36" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="230.581" y="17" fill="#192D36" font-family="Libertinus Serif" font-size="18" text-anchor="middle" font-style="italic">U</text>
+</svg>

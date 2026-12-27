@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="482" height="253" viewBox="0 0 482 253">
+<ellipse cx="192" cy="129" rx="160" ry="96" stroke="#00645F" stroke-width="2.6" fill="#EDF5F3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 392,236.2 L 392,16.36" stroke="#486069" stroke-width="2.2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 288,52.2 L 392,52.2" stroke="#A24423" stroke-width="2.3" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 288,52.2 L 320,129" stroke="#A24423" stroke-width="2.3" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 381,52.2 L 381,63.2 L 392,63.2" stroke="#00645F" stroke-width="1.9" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 320,129 L 392,129" stroke="#486069" stroke-width="1.4" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="4 4"/>
+<circle cx="288" cy="52.2" r="3.8" stroke="none" stroke-width="1.5" fill="#192D36" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="284.05" y="39.825" fill="#192D36" font-family="Libertinus Serif" font-size="18" text-anchor="middle" font-style="italic">P</text>
+<circle cx="320" cy="129" r="3.8" stroke="none" stroke-width="1.5" fill="#192D36" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="312.508" y="153.754" fill="#192D36" font-family="Libertinus Serif" font-size="18" text-anchor="middle">F₂</text>
+<circle cx="392" cy="52.2" r="3.8" stroke="none" stroke-width="1.5" fill="#192D36" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="411" y="58.41" fill="#192D36" font-family="Libertinus Serif" font-size="18" text-anchor="middle" font-style="italic">M</text>
+<text x="340" y="42.065" fill="#A24423" font-family="Libertinus Serif" font-size="17" text-anchor="middle">3.25</text>
+<text x="282" y="96.465" fill="#A24423" font-family="Libertinus Serif" font-size="17" text-anchor="middle">2.6</text>
+<text x="406.4" y="161.72" fill="#486069" font-family="Libertinus Serif" font-size="16" text-anchor="start">x = 6.25</text>
+</svg>

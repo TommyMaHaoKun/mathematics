@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="545" height="194" viewBox="0 0 545 194" font-family="Arial, sans-serif" text-anchor="middle" stroke-linecap="round" stroke-linejoin="round">
+<path d="M248 12 L248 182" fill="none" stroke="#B9CFCC" stroke-width="1.35"/>
+<text x="118" y="22" text-anchor="middle" fill="#192D36" font-size="21" font-family="Times New Roman, serif" font-style="italic">D</text>
+<text x="395" y="22" text-anchor="middle" fill="#192D36" font-size="21" font-family="Times New Roman, serif" font-style="italic">I</text>
+<circle cx="118" cy="69" r="17" fill="#FFFFFF" stroke="#00645F" stroke-width="2"/>
+<text x="118" y="75.08" text-anchor="middle" fill="#00645F" font-size="19" font-family="Times New Roman, serif" font-style="italic">1<tspan dy="4.37" font-size="13.87">v</tspan><tspan dy="-4.37" font-size="1"> </tspan></text>
+<circle cx="317" cy="69" r="16" fill="#FFFFFF" stroke="#00645F" stroke-width="2"/>
+<text x="317" y="75.72" text-anchor="middle" fill="#00645F" font-size="21" font-family="Times New Roman, serif" font-style="italic">σ</text>
+<circle cx="474" cy="69" r="16" fill="#FFFFFF" stroke="#00645F" stroke-width="2"/>
+<text x="474" y="75.72" text-anchor="middle" fill="#00645F" font-size="21" font-family="Times New Roman, serif" font-style="italic">τ</text>
+<path d="M340 69 L 449.1 69" fill="none" stroke="#00645F" stroke-width="2"/>
+<path d="M442 73.14 L451 69 L442 64.86 Z" fill="#00645F" stroke="#00645F" stroke-width="1"/>
+<text x="396" y="55" text-anchor="middle" fill="#00645F" font-size="20" font-family="Times New Roman, serif" font-style="italic">1<tspan dy="4.6" font-size="14.6">e</tspan><tspan dy="-4.6" font-size="1"> </tspan></text>
+<text x="118" y="119" text-anchor="middle" fill="#486069" font-size="17">one vertex</text>
+<text x="118" y="146" text-anchor="middle" fill="#486069" font-size="17">no edges</text>
+<text x="395" y="119" text-anchor="middle" fill="#486069" font-size="17">two vertices</text>
+<text x="395" y="146" text-anchor="middle" fill="#486069" font-size="17">one directed edge</text>
+<text x="118" y="182" text-anchor="middle" fill="#295D8F" font-size="17">D → G picks a vertex</text>
+<text x="395" y="182" text-anchor="middle" fill="#295D8F" font-size="17">I → G picks an edge</text>
+</svg>

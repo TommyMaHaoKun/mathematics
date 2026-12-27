@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="543" height="229" viewBox="0 0 543 229">
+<g stroke-linejoin="round" stroke-linecap="round" font-family="Arial, sans-serif" font-size="21" fill="#16343e">
+<rect x="22" y="17" width="84" height="48" rx="5" fill="#e1f3ef" stroke="#00675f" stroke-width="1.6"/>
+<text x="64" y="48" font-size="20" fill="#00675f" text-anchor="middle" >3</text>
+<line x1="64" y1="76" x2="64" y2="155" stroke="#00675f" stroke-width="2" />
+<path d="M59.74,145.95 64,155 68.26,145.95" fill="none" stroke="#00675f" stroke-width="2" />
+<rect x="22" y="167" width="84" height="48" rx="5" fill="#e1f3ef" stroke="#00675f" stroke-width="1.6"/>
+<text x="64" y="198" font-size="20" fill="#00675f" text-anchor="middle" >3</text>
+<rect x="126" y="17" width="84" height="48" rx="5" fill="#e1f3ef" stroke="#00675f" stroke-width="1.6"/>
+<text x="168" y="48" font-size="20" fill="#00675f" text-anchor="middle" >−2x</text>
+<line x1="168" y1="76" x2="168" y2="155" stroke="#00675f" stroke-width="2" />
+<path d="M163.74,145.95 168,155 172.26,145.95" fill="none" stroke="#00675f" stroke-width="2" />
+<rect x="126" y="167" width="84" height="48" rx="5" fill="#e1f3ef" stroke="#00675f" stroke-width="1.6"/>
+<text x="168" y="198" font-size="20" fill="#00675f" text-anchor="middle" >−2x</text>
+<rect x="230" y="17" width="84" height="48" rx="5" fill="#fae9df" stroke="#b04a27" stroke-width="1.6"/>
+<text x="272" y="48" font-size="20" fill="#b04a27" text-anchor="middle" >5x²</text>
+<line x1="272" y1="76" x2="272" y2="155" stroke="#b04a27" stroke-width="2" />
+<path d="M267.74,145.95 272,155 276.26,145.95" fill="none" stroke="#b04a27" stroke-width="2" />
+<rect x="230" y="167" width="84" height="48" rx="5" fill="#ffffff" stroke="#627980" stroke-width="1.6"/>
+<text x="272" y="198" font-size="20" fill="#627980" text-anchor="middle" >0</text>
+<rect x="334" y="17" width="84" height="48" rx="5" fill="#fae9df" stroke="#b04a27" stroke-width="1.6"/>
+<text x="376" y="48" font-size="20" fill="#b04a27" text-anchor="middle" >7x³</text>
+<line x1="376" y1="76" x2="376" y2="155" stroke="#b04a27" stroke-width="2" />
+<path d="M371.74,145.95 376,155 380.26,145.95" fill="none" stroke="#b04a27" stroke-width="2" />
+<rect x="334" y="167" width="84" height="48" rx="5" fill="#ffffff" stroke="#627980" stroke-width="1.6"/>
+<text x="376" y="198" font-size="20" fill="#627980" text-anchor="middle" >0</text>
+<rect x="438" y="17" width="84" height="48" rx="5" fill="#fae9df" stroke="#b04a27" stroke-width="1.6"/>
+<text x="480" y="48" font-size="20" fill="#b04a27" text-anchor="middle" >−x⁴</text>
+<line x1="480" y1="76" x2="480" y2="155" stroke="#b04a27" stroke-width="2" />
+<path d="M475.74,145.95 480,155 484.26,145.95" fill="none" stroke="#b04a27" stroke-width="2" />
+<rect x="438" y="167" width="84" height="48" rx="5" fill="#ffffff" stroke="#627980" stroke-width="1.6"/>
+<text x="480" y="198" font-size="20" fill="#627980" text-anchor="middle" >0</text>
+<text x="271" y="111" font-size="18" fill="#16343e" text-anchor="middle" ></text>
+
+</g>
+</svg>

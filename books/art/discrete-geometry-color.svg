@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 411 303" fill="none" stroke-linejoin="round" stroke-linecap="round" font-family="sans-serif">
+<polygon points="45,259 303,259 303,173 131,173 131,44 45,44" fill="#ffffff" stroke="#18363b" stroke-width="2.5"/>
+<line x1="45" y1="259" x2="131" y2="173" stroke="#47676d" stroke-width="2.4" stroke-dasharray="6 5"/>
+<line x1="303" y1="259" x2="131" y2="173" stroke="#47676d" stroke-width="2.4" stroke-dasharray="6 5"/>
+<line x1="131" y1="173" x2="45" y2="44" stroke="#47676d" stroke-width="2.4" stroke-dasharray="6 5"/>
+<circle cx="45" cy="259" r="16" fill="#e5f3f0" stroke="#0b6763" stroke-width="2.2"/>
+<text x="45" y="265.46" text-anchor="middle" font-size="19" font-weight="700" fill="#0b6763">1</text>
+<text x="18" y="266" text-anchor="middle" font-size="19" font-weight="700" fill="#47676d">A</text>
+<circle cx="303" cy="259" r="16" fill="#fcecdf" stroke="#a94527" stroke-width="2.2"/>
+<text x="303" y="265.46" text-anchor="middle" font-size="19" font-weight="700" fill="#a94527">2</text>
+<text x="332" y="266" text-anchor="middle" font-size="19" font-weight="700" fill="#47676d">B</text>
+<circle cx="303" cy="173" r="16" fill="#e5f3f0" stroke="#0b6763" stroke-width="2.2"/>
+<text x="303" y="179.46" text-anchor="middle" font-size="19" font-weight="700" fill="#0b6763">1</text>
+<text x="332" y="180" text-anchor="middle" font-size="19" font-weight="700" fill="#47676d">C</text>
+<circle cx="131" cy="173" r="16" fill="#18363b" stroke="#18363b" stroke-width="2.2"/>
+<text x="131" y="179.46" text-anchor="middle" font-size="19" font-weight="700" fill="#ffffff">3</text>
+<text x="151" y="154" text-anchor="middle" font-size="19" font-weight="700" fill="#47676d">D</text>
+<circle cx="131" cy="44" r="16" fill="#e5f3f0" stroke="#0b6763" stroke-width="2.2"/>
+<text x="131" y="50.46" text-anchor="middle" font-size="19" font-weight="700" fill="#0b6763">1</text>
+<text x="159" y="51" text-anchor="middle" font-size="19" font-weight="700" fill="#47676d">E</text>
+<circle cx="45" cy="44" r="16" fill="#fcecdf" stroke="#a94527" stroke-width="2.2"/>
+<text x="45" y="50.46" text-anchor="middle" font-size="19" font-weight="700" fill="#a94527">2</text>
+<text x="19" y="50" text-anchor="middle" font-size="19" font-weight="700" fill="#47676d">F</text>
+</svg>

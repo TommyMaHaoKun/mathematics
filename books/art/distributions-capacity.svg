@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 594 257" font-family="Arial, sans-serif" stroke-linejoin="round" stroke-linecap="round">
+<text x="75" y="25" font-size="18" fill="#4d636c" text-anchor="start">Chance of enough seats</text>
+<text x="65" y="168.3" font-size="17" fill="#4d636c" text-anchor="end">60%</text>
+<text x="65" y="139.98" font-size="17" fill="#4d636c" text-anchor="end">70%</text>
+<text x="65" y="111.66" font-size="17" fill="#4d636c" text-anchor="end">80%</text>
+<text x="65" y="83.35" font-size="17" fill="#4d636c" text-anchor="end">90%</text>
+<text x="65" y="55.03" font-size="17" fill="#4d636c" text-anchor="end">100%</text>
+<line x1="75" y1="42" x2="75" y2="185" stroke="#4d636c" stroke-width="1.6"/>
+<line x1="75" y1="185" x2="558" y2="185" stroke="#4d636c" stroke-width="1.6"/>
+<line x1="103.41" y1="185" x2="103.41" y2="190" stroke="#4d636c" stroke-width="1.7"/>
+<text x="103.41" y="210" font-size="17" fill="#4d636c" text-anchor="middle">4</text>
+<line x1="174.44" y1="185" x2="174.44" y2="190" stroke="#4d636c" stroke-width="1.7"/>
+<text x="174.44" y="210" font-size="17" fill="#4d636c" text-anchor="middle">5</text>
+<line x1="245.47" y1="185" x2="245.47" y2="190" stroke="#4d636c" stroke-width="1.7"/>
+<text x="245.47" y="210" font-size="17" fill="#4d636c" text-anchor="middle">6</text>
+<line x1="316.5" y1="185" x2="316.5" y2="190" stroke="#4d636c" stroke-width="1.7"/>
+<text x="316.5" y="210" font-size="17" fill="#4d636c" text-anchor="middle">7</text>
+<line x1="387.53" y1="185" x2="387.53" y2="190" stroke="#4d636c" stroke-width="1.7"/>
+<text x="387.53" y="210" font-size="17" fill="#4d636c" text-anchor="middle">8</text>
+<line x1="458.56" y1="185" x2="458.56" y2="190" stroke="#4d636c" stroke-width="1.7"/>
+<text x="458.56" y="210" font-size="17" fill="#4d636c" text-anchor="middle">9</text>
+<line x1="529.59" y1="185" x2="529.59" y2="190" stroke="#4d636c" stroke-width="1.7"/>
+<text x="529.59" y="210" font-size="17" fill="#4d636c" text-anchor="middle">10</text>
+<text x="316.5" y="237" font-size="18" fill="#4d636c" text-anchor="middle">Seats available</text>
+<path d="M103.41,110.87L174.44,91.84L245.47,77.91L316.5,67.44L387.53,59.94L458.56,55.03L529.59,52.1" stroke="#07645f" stroke-width="2.4" fill="none"/>
+<circle cx="103.41" cy="110.87" r="5.2" fill="#07645f" stroke="none" stroke-width="1.5"/>
+<circle cx="174.44" cy="91.84" r="5.2" fill="#07645f" stroke="none" stroke-width="1.5"/>
+<circle cx="245.47" cy="77.91" r="5.2" fill="#07645f" stroke="none" stroke-width="1.5"/>
+<circle cx="316.5" cy="67.44" r="5.2" fill="#07645f" stroke="none" stroke-width="1.5"/>
+<circle cx="387.53" cy="59.94" r="5.2" fill="#07645f" stroke="none" stroke-width="1.5"/>
+<circle cx="458.56" cy="55.03" r="5.2" fill="#07645f" stroke="none" stroke-width="1.5"/>
+<circle cx="529.59" cy="52.1" r="5.2" fill="#07645f" stroke="none" stroke-width="1.5"/>
+<path d="M103.41,101.39L174.44,72.84L245.47,58.57L316.5,52.45L387.53,50.16L458.56,49.39L529.59,49.16" stroke="#a04429" stroke-width="2.4" fill="none" stroke-dasharray="6 5"/>
+<rect x="98.61" y="96.59" width="9.6" height="9.6" fill="#a04429" stroke="none" stroke-width="1.5" rx="0"/>
+<rect x="169.64" y="68.04" width="9.6" height="9.6" fill="#a04429" stroke="none" stroke-width="1.5" rx="0"/>
+<rect x="240.67" y="53.77" width="9.6" height="9.6" fill="#a04429" stroke="none" stroke-width="1.5" rx="0"/>
+<rect x="311.7" y="47.65" width="9.6" height="9.6" fill="#a04429" stroke="none" stroke-width="1.5" rx="0"/>
+<rect x="382.73" y="45.36" width="9.6" height="9.6" fill="#a04429" stroke="none" stroke-width="1.5" rx="0"/>
+<rect x="453.76" y="44.59" width="9.6" height="9.6" fill="#a04429" stroke="none" stroke-width="1.5" rx="0"/>
+<rect x="524.79" y="44.36" width="9.6" height="9.6" fill="#a04429" stroke="none" stroke-width="1.5" rx="0"/>
+<line x1="75" y1="63.24" x2="558" y2="63.24" stroke="#4d636c" stroke-width="1.7" stroke-dasharray="6 5"/>
+<text x="92.05" y="55.24" font-size="17" fill="#4d636c" text-anchor="middle">95%</text>
+<text x="352.01" y="148.19" font-size="18" fill="#07645f" text-anchor="middle">Mixed hours</text>
+<line x1="352.01" y1="136.86" x2="369.77" y2="67.49" stroke="#07645f" stroke-width="1.5"/>
+<text x="174.44" y="162.35" font-size="18" fill="#a04429" text-anchor="middle">Single rate</text>
+<path d="M160.24,148.19L121.88,108.54L123.3,96.37" stroke="#a04429" stroke-width="1.7" fill="none"/>
+</svg>

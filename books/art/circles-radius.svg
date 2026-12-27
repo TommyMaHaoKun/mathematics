@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="448" height="266" viewBox="0 0 448 266">
+<path d="M 407.354,145.572 A 204 204 0 0 0 40.646,145.572" stroke="#486069" stroke-width="1.4" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="4 5"/>
+<path d="M 346.4,71.8 A 204 204 0 0 0 101.6,71.8" stroke="#00645F" stroke-width="3.1" fill="#EDF5F3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 224,235 L 101.6,71.8 L 346.4,71.8 Z" stroke="#192D36" stroke-width="2.1" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 224,235 L 224,31" stroke="#A24423" stroke-width="2.1" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 235,71.8 L 235,82.8 L 224,82.8" stroke="#00645F" stroke-width="1.9" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="101.6" cy="71.8" r="3.8" stroke="none" stroke-width="1.5" fill="#192D36" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="81.6" y="78.01" fill="#192D36" font-family="Libertinus Serif" font-size="18" text-anchor="middle" font-style="italic">A</text>
+<circle cx="346.4" cy="71.8" r="3.8" stroke="none" stroke-width="1.5" fill="#192D36" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="366.4" y="78.01" fill="#192D36" font-family="Libertinus Serif" font-size="18" text-anchor="middle" font-style="italic">B</text>
+<circle cx="224" cy="71.8" r="3.8" stroke="none" stroke-width="1.5" fill="#192D36" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="208.679" y="90.866" fill="#192D36" font-family="Libertinus Serif" font-size="18" text-anchor="middle" font-style="italic">M</text>
+<circle cx="224" cy="31" r="3.8" stroke="none" stroke-width="1.5" fill="#192D36" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="224" y="17.21" fill="#192D36" font-family="Libertinus Serif" font-size="18" text-anchor="middle" font-style="italic">T</text>
+<circle cx="224" cy="235" r="3.8" stroke="none" stroke-width="1.5" fill="#192D36" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="224" y="261.21" fill="#192D36" font-family="Libertinus Serif" font-size="18" text-anchor="middle" font-style="italic">O</text>
+<text x="207" y="57.61" fill="#A24423" font-family="Libertinus Serif" font-size="18" text-anchor="middle">20</text>
+<text x="253" y="159.61" fill="#A24423" font-family="Libertinus Serif" font-size="18" text-anchor="middle">r − 20</text>
+<text x="285.2" y="93.01" fill="#192D36" font-family="Libertinus Serif" font-size="18" text-anchor="middle">60</text>
+<text x="297.978" y="169.239" fill="#192D36" font-family="Libertinus Serif" font-size="18" text-anchor="middle" font-style="italic">r</text>
+</svg>

@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="527" height="222" viewBox="0 0 527 222">
+<g stroke-linejoin="round" stroke-linecap="round" font-family="Arial, sans-serif" font-size="21" fill="#16343e">
+<line x1="287.3066666666667" y1="53" x2="392.6933333333333" y2="157" stroke="#b04a27" stroke-width="2" />
+<path d="M383.26,153.68 392.69,157 389.25,147.61" fill="none" stroke="#b04a27" stroke-width="2" />
+<text x="386" y="96" font-size="18" fill="#b04a27" text-anchor="middle" >x / σ(x)</text>
+<line x1="365" y1="180" x2="162" y2="180" stroke="#b04a27" stroke-width="2" />
+<path d="M171.05,175.74 162,180 171.05,184.26" fill="none" stroke="#b04a27" stroke-width="2" />
+<text x="263.5" y="208" font-size="18" fill="#b04a27" text-anchor="middle" >σ(x) / σ²(x)</text>
+<line x1="134.46" y1="157" x2="240.54" y2="53" stroke="#b04a27" stroke-width="2" />
+<path d="M237.06,62.38 240.54,53 231.1,56.29" fill="none" stroke="#b04a27" stroke-width="2" />
+<text x="135.5" y="96" font-size="18" fill="#b04a27" text-anchor="middle" >σ²(x) / x</text>
+<rect x="218.5" y="10" width="91" height="40" rx="5" fill="#e1f3ef" stroke="#00675f" stroke-width="1.6"/>
+<text x="264" y="37" font-size="20" fill="#00675f" text-anchor="middle" >x</text>
+<rect x="368" y="160" width="96" height="40" rx="5" fill="#e1f3ef" stroke="#00675f" stroke-width="1.6"/>
+<text x="416" y="187" font-size="20" fill="#00675f" text-anchor="middle" >σ(x)</text>
+<rect x="63" y="160" width="96" height="40" rx="5" fill="#e1f3ef" stroke="#00675f" stroke-width="1.6"/>
+<text x="111" y="187" font-size="20" fill="#00675f" text-anchor="middle" >σ²(x)</text>
+<text x="264" y="148" font-size="20" fill="#00675f" text-anchor="middle" >product 1</text>
+
+</g>
+</svg>

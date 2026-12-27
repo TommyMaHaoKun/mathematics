@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 154" stroke-linecap="round" stroke-linejoin="round">
+<title>The relation groups numbers by their remainder on division by three.</title>
+<rect x="21" y="6" width="162" height="112" rx="46" stroke="#1A3540" fill="#FFFFFF" stroke-width="2"/>
+<circle cx="67" cy="62" r="19" fill="#FFFFFF" stroke="#1A3540" stroke-width="2"/>
+<text x="67" y="69.015" fill="#1A3540" font-family="Libertinus Serif" font-size="23" text-anchor="middle">3</text>
+<circle cx="137" cy="62" r="19" fill="#FFFFFF" stroke="#1A3540" stroke-width="2"/>
+<text x="137" y="69.015" fill="#1A3540" font-family="Libertinus Serif" font-size="23" text-anchor="middle">6</text>
+<text x="102" y="146" fill="#1A3540" font-family="Libertinus Serif" font-size="21" text-anchor="middle">[3] = [6]</text>
+<rect x="199" y="6" width="162" height="112" rx="46" stroke="#A6401D" fill="#FDF0DA" stroke-width="2"/>
+<circle cx="247" cy="40" r="19" fill="#FFFFFF" stroke="#A6401D" stroke-width="2"/>
+<text x="247" y="47.015" fill="#A6401D" font-family="Libertinus Serif" font-size="23" text-anchor="middle">1</text>
+<circle cx="313" cy="40" r="19" fill="#FFFFFF" stroke="#A6401D" stroke-width="2"/>
+<text x="313" y="47.015" fill="#A6401D" font-family="Libertinus Serif" font-size="23" text-anchor="middle">4</text>
+<circle cx="280" cy="89" r="19" fill="#FFFFFF" stroke="#A6401D" stroke-width="2"/>
+<text x="280" y="96.015" fill="#A6401D" font-family="Libertinus Serif" font-size="23" text-anchor="middle">7</text>
+<text x="280" y="146" fill="#A6401D" font-family="Libertinus Serif" font-size="21" text-anchor="middle">[1] = [4] = [7]</text>
+<rect x="377" y="6" width="162" height="112" rx="46" stroke="#00645F" fill="#DBF0EC" stroke-width="2"/>
+<circle cx="425" cy="40" r="19" fill="#FFFFFF" stroke="#00645F" stroke-width="2"/>
+<text x="425" y="47.015" fill="#00645F" font-family="Libertinus Serif" font-size="23" text-anchor="middle">2</text>
+<circle cx="491" cy="40" r="19" fill="#FFFFFF" stroke="#00645F" stroke-width="2"/>
+<text x="491" y="47.015" fill="#00645F" font-family="Libertinus Serif" font-size="23" text-anchor="middle">5</text>
+<circle cx="458" cy="89" r="19" fill="#FFFFFF" stroke="#00645F" stroke-width="2"/>
+<text x="458" y="96.015" fill="#00645F" font-family="Libertinus Serif" font-size="23" text-anchor="middle">8</text>
+<text x="458" y="146" fill="#00645F" font-family="Libertinus Serif" font-size="21" text-anchor="middle">[2] = [5] = [8]</text>
+</svg>

@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="536" height="203" viewBox="0 0 536 203" font-family="Arial, sans-serif" text-anchor="middle" stroke-linecap="round" stroke-linejoin="round">
+<rect x="37" y="36" width="78" height="34" rx="6" fill="#EDF5F3" stroke="none" stroke-width="1.5"/>
+<text x="76" y="59.4" text-anchor="middle" fill="#00645F" font-size="20" font-family="Times New Roman, serif">(0, 0)</text>
+<text x="76" y="27" text-anchor="middle" fill="#00645F" font-size="16">forced 0</text>
+<rect x="227" y="36" width="78" height="34" rx="6" fill="#EDF5F3" stroke="none" stroke-width="1.5"/>
+<text x="266" y="59.4" text-anchor="middle" fill="#00645F" font-size="20" font-family="Times New Roman, serif">(1, 0)</text>
+<text x="266" y="27" text-anchor="middle" fill="#00645F" font-size="16">forced 0</text>
+<rect x="417" y="36" width="78" height="34" rx="6" fill="#FBEEE6" stroke="none" stroke-width="1.5"/>
+<text x="456" y="59.4" text-anchor="middle" fill="#A24423" font-size="20" font-family="Times New Roman, serif">(2, 0)</text>
+<text x="456" y="27" text-anchor="middle" fill="#A24423" font-size="16">free</text>
+<rect x="37" y="141" width="78" height="34" rx="6" fill="#FBEEE6" stroke="none" stroke-width="1.5"/>
+<text x="76" y="164.4" text-anchor="middle" fill="#A24423" font-size="20" font-family="Times New Roman, serif">(0, 1)</text>
+<text x="76" y="195" text-anchor="middle" fill="#A24423" font-size="16">free</text>
+<rect x="227" y="141" width="78" height="34" rx="6" fill="#EDF5F3" stroke="none" stroke-width="1.5"/>
+<text x="266" y="164.4" text-anchor="middle" fill="#00645F" font-size="20" font-family="Times New Roman, serif">(1, 1)</text>
+<text x="266" y="195" text-anchor="middle" fill="#00645F" font-size="16">forced 1</text>
+<rect x="417" y="141" width="78" height="34" rx="6" fill="#EDF5F3" stroke="none" stroke-width="1.5"/>
+<text x="456" y="164.4" text-anchor="middle" fill="#00645F" font-size="20" font-family="Times New Roman, serif">(2, 1)</text>
+<text x="456" y="195" text-anchor="middle" fill="#00645F" font-size="16">forced 1</text>
+<path d="M111 76 L 229.3 135.15" fill="none" stroke="#00645F" stroke-width="2"/>
+<path d="M221.1 135.68 L231 136 L224.8 128.27 Z" fill="#00645F" stroke="#00645F" stroke-width="1"/>
+<path d="M301 76 L 419.3 135.15" fill="none" stroke="#00645F" stroke-width="2"/>
+<path d="M411.1 135.68 L421 136 L414.8 128.27 Z" fill="#00645F" stroke="#00645F" stroke-width="1"/>
+</svg>

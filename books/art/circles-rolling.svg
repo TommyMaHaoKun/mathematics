@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="500" height="195" viewBox="0 0 500 195">
+<path d="M 12,142.068 L 484,142.068" stroke="#192D36" stroke-width="1.8" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="76" cy="87" r="55.068" stroke="#00645F" stroke-width="2.8" fill="#EDF5F3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 76,87 L 76,142.068" stroke="#192D36" stroke-width="2.3" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="76" cy="87" r="3.8" stroke="none" stroke-width="1.5" fill="#192D36" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 76,87 L 123.69,59.466" stroke="#486069" stroke-width="1.4" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 76,87 L 28.31,59.466" stroke="#486069" stroke-width="1.4" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 20.042,44.832 A 70.068 70.068 0 0 1 134.764,48.838" stroke="#A24423" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 136.68,51.966 L 127.596,45.896 L 135.018,41.168 Z" stroke="none" stroke-width="0" fill="#A24423" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="76" cy="142.068" r="5" stroke="none" stroke-width="1.5" fill="#A24423" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="422" cy="87" r="55.068" stroke="#00645F" stroke-width="2.8" fill="#EDF5F3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 422,87 L 422,142.068" stroke="#192D36" stroke-width="2.3" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="422" cy="87" r="3.8" stroke="none" stroke-width="1.5" fill="#192D36" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 422,87 L 469.69,59.466" stroke="#486069" stroke-width="1.4" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 422,87 L 374.31,59.466" stroke="#486069" stroke-width="1.4" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 366.042,44.832 A 70.068 70.068 0 0 1 480.764,48.838" stroke="#A24423" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 482.68,51.966 L 473.596,45.896 L 481.018,41.168 Z" stroke="none" stroke-width="0" fill="#A24423" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="422" cy="142.068" r="5" stroke="none" stroke-width="1.5" fill="#A24423" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 76,145.068 L 76,167.068" stroke="#A24423" stroke-width="1.1" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 422,145.068 L 422,167.068" stroke="#A24423" stroke-width="1.1" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 79.08,162.068 L 418.92,162.068" stroke="#A24423" stroke-width="1.4" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 422,162.068 L 415,165.148 L 415,158.988 Z" stroke="none" stroke-width="0" fill="#A24423" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 76,162.068 L 83,158.988 L 83,165.148 Z" stroke="none" stroke-width="0" fill="#A24423" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="249" y="183.933" fill="#A24423" font-family="Libertinus Serif" font-size="17" text-anchor="middle">one circumference</text>
+<path d="M 165,84 L 326.04,84" stroke="#192D36" stroke-width="1.9" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 330,84 L 321,87.96 L 321,80.04 Z" stroke="none" stroke-width="0" fill="#192D36" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="248" y="72.21" fill="#192D36" font-family="Libertinus Serif" font-size="18" text-anchor="middle">one turn</text>
+</svg>

@@ -1,0 +1,21 @@
+<svg viewBox="0 0 552 249" xmlns="http://www.w3.org/2000/svg" font-family="Arial, sans-serif" font-size="19" fill="#152e36">
+<defs><marker id="at" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto"><path d="M0,0L7,3.5L0,7L1.8,3.5Z" fill="#08655f"/></marker><marker id="ar" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto"><path d="M0,0L7,3.5L0,7L1.8,3.5Z" fill="#a04429"/></marker><marker id="am" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto"><path d="M0,0L7,3.5L0,7L1.8,3.5Z" fill="#607179"/></marker><marker id="ai" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto"><path d="M0,0L7,3.5L0,7L1.8,3.5Z" fill="#152e36"/></marker></defs>
+<line x1="27" y1="199" x2="521" y2="199" stroke="#607179" stroke-width="1.6" marker-end="url(#am)"></line>
+<line x1="238" y1="220" x2="238" y2="8" stroke="#607179" stroke-width="1.6" marker-end="url(#am)"></line>
+<text x="217" y="25" text-anchor="middle" font-size="19" fill="#152e36">ct</text>
+<text x="530" y="225" text-anchor="middle" font-size="19" fill="#152e36">x</text>
+<line x1="238" y1="199" x2="62" y2="23" stroke="#a04429" stroke-width="2"></line>
+<line x1="238" y1="199" x2="414" y2="23" stroke="#a04429" stroke-width="2"></line>
+<line x1="238" y1="199" x2="343.6" y2="23" stroke="#08655f" stroke-width="3"></line>
+<circle cx="317.2" cy="67" r="4" fill="#08655f"></circle>
+<text x="32" y="21" text-anchor="middle" font-size="19" fill="#a04429">Light</text>
+<text x="447" y="21" text-anchor="middle" font-size="19" fill="#a04429">Light</text>
+<text x="100" y="138" text-anchor="middle" font-size="19" fill="#152e36">Outside cone</text>
+<text x="268" y="45" text-anchor="middle" font-size="19" fill="#08655f">Clock</text>
+<line x1="294" y1="42" x2="330.4" y2="45" stroke="#08655f" stroke-width="1.5"></line>
+<circle cx="238" cy="199" r="4" fill="#152e36"></circle>
+<text x="212" y="224" text-anchor="middle" font-size="19" fill="#152e36">O</text>
+<line x1="238" y1="67" x2="317.2" y2="67" stroke="#cfdcde" stroke-width="1.5" stroke-dasharray="5 4"></line>
+<line x1="317.2" y1="67" x2="317.2" y2="199" stroke="#cfdcde" stroke-width="1.5" stroke-dasharray="5 4"></line>
+<text x="344" y="77" text-anchor="middle" font-size="19" fill="#08655f">A</text>
+</svg>

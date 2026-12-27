@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 235" stroke-linecap="round" stroke-linejoin="round">
+<title>A point is sent from X to Y. A function on Y pulls back to a function on X by composition.</title>
+<rect x="15" y="14" width="160" height="62" rx="4" stroke="#00645F" fill="#DBF0EC" stroke-width="2"/>
+<text x="95" y="54" fill="#00645F" font-family="Libertinus Serif" font-size="28" text-anchor="middle">X</text>
+<rect x="425" y="14" width="160" height="62" rx="4" stroke="#00645F" fill="#DBF0EC" stroke-width="2"/>
+<text x="505" y="54" fill="#00645F" font-family="Libertinus Serif" font-size="28" text-anchor="middle">Y</text>
+<rect x="15" y="157" width="160" height="62" rx="4" stroke="#3269A3" fill="#EBF2FC" stroke-width="2"/>
+<text x="95" y="197" fill="#3269A3" font-family="Libertinus Serif" font-size="28" text-anchor="middle">ℂ[X]</text>
+<rect x="425" y="157" width="160" height="62" rx="4" stroke="#3269A3" fill="#EBF2FC" stroke-width="2"/>
+<text x="505" y="197" fill="#3269A3" font-family="Libertinus Serif" font-size="28" text-anchor="middle">ℂ[Y]</text>
+<path d="M182 45L411 45" stroke="#00645F" fill="none" stroke-width="2.5"/>
+<path d="M418 45L408 40.8L408 49.2Z" stroke="#00645F" fill="#00645F" stroke-width="1"/>
+<path d="M418 188L189 188" stroke="#3269A3" fill="none" stroke-width="2.5"/>
+<path d="M182 188L192 192.2L192 183.8Z" stroke="#3269A3" fill="#3269A3" stroke-width="1"/>
+<text x="300" y="30" fill="#00645F" font-family="Libertinus Serif" font-size="27" text-anchor="middle" font-style="italic">F</text>
+<text x="300" y="176" fill="#3269A3" font-family="Libertinus Serif" font-size="23" text-anchor="middle">pullback</text>
+<text x="95" y="115" fill="#00645F" font-family="Libertinus Serif" font-size="25" text-anchor="middle" font-style="italic">p</text>
+<text x="505" y="115" fill="#00645F" font-family="Libertinus Serif" font-size="25" text-anchor="middle" font-style="italic">F(p)</text>
+<text x="95" y="142" fill="#3269A3" font-family="Libertinus Serif" font-size="23" text-anchor="middle">h ∘ F</text>
+<text x="505" y="142" fill="#3269A3" font-family="Libertinus Serif" font-size="23" text-anchor="middle" font-style="italic">h</text>
+<text x="300" y="127" fill="#1A3540" font-family="Libertinus Serif" font-size="23" text-anchor="middle">(h ∘ F)(p) = h(F(p))</text>
+</svg>

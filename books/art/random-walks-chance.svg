@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 592 252" font-family="Arial, sans-serif" stroke-linejoin="round" stroke-linecap="round">
+<text x="67" y="30" font-size="18" fill="#4d636c" text-anchor="start">Chance of reaching 5 before 0</text>
+<text x="57" y="191.94" font-size="17" fill="#4d636c" text-anchor="end">0</text>
+<text x="57" y="158.53" font-size="17" fill="#4d636c" text-anchor="end">0.25</text>
+<text x="57" y="125.12" font-size="17" fill="#4d636c" text-anchor="end">0.5</text>
+<text x="57" y="91.71" font-size="17" fill="#4d636c" text-anchor="end">0.75</text>
+<text x="57" y="58.3" font-size="17" fill="#4d636c" text-anchor="end">1</text>
+<line x1="67" y1="47" x2="67" y2="190" stroke="#4d636c" stroke-width="1.6"/>
+<line x1="67" y1="190" x2="557" y2="190" stroke="#4d636c" stroke-width="1.6"/>
+<line x1="76.42" y1="190" x2="76.42" y2="195" stroke="#4d636c" stroke-width="1.7"/>
+<text x="76.42" y="215" font-size="17" fill="#4d636c" text-anchor="middle">0</text>
+<line x1="170.65" y1="190" x2="170.65" y2="195" stroke="#4d636c" stroke-width="1.7"/>
+<text x="170.65" y="215" font-size="17" fill="#4d636c" text-anchor="middle">1</text>
+<line x1="264.88" y1="190" x2="264.88" y2="195" stroke="#4d636c" stroke-width="1.7"/>
+<text x="264.88" y="215" font-size="17" fill="#4d636c" text-anchor="middle">2</text>
+<line x1="359.12" y1="190" x2="359.12" y2="195" stroke="#4d636c" stroke-width="1.7"/>
+<text x="359.12" y="215" font-size="17" fill="#4d636c" text-anchor="middle">3</text>
+<line x1="453.35" y1="190" x2="453.35" y2="195" stroke="#4d636c" stroke-width="1.7"/>
+<text x="453.35" y="215" font-size="17" fill="#4d636c" text-anchor="middle">4</text>
+<line x1="547.58" y1="190" x2="547.58" y2="195" stroke="#4d636c" stroke-width="1.7"/>
+<text x="547.58" y="215" font-size="17" fill="#4d636c" text-anchor="middle">5</text>
+<text x="312" y="242" font-size="18" fill="#4d636c" text-anchor="middle">Starting position</text>
+<path d="M76.42,185.99L170.65,159.26L264.88,132.53L359.12,105.8L453.35,79.07L547.58,52.35" stroke="#4d636c" stroke-width="2.7" fill="none"/>
+<circle cx="76.42" cy="185.99" r="4.2" fill="#4d636c" stroke="none" stroke-width="1.5"/>
+<circle cx="170.65" cy="159.26" r="4.2" fill="#4d636c" stroke="none" stroke-width="1.5"/>
+<circle cx="264.88" cy="132.53" r="4.2" fill="#4d636c" stroke="none" stroke-width="1.5"/>
+<circle cx="359.12" cy="105.8" r="4.2" fill="#4d636c" stroke="none" stroke-width="1.5"/>
+<circle cx="453.35" cy="79.07" r="4.2" fill="#4d636c" stroke="none" stroke-width="1.5"/>
+<circle cx="547.58" cy="52.35" r="4.2" fill="#4d636c" stroke="none" stroke-width="1.5"/>
+<path d="M76.42,185.99L170.65,117.01L264.88,82.52L359.12,65.28L453.35,56.66L547.58,52.35" stroke="#07645f" stroke-width="2.7" fill="none"/>
+<circle cx="76.42" cy="185.99" r="4.2" fill="#07645f" stroke="none" stroke-width="1.5"/>
+<circle cx="170.65" cy="117.01" r="4.2" fill="#07645f" stroke="none" stroke-width="1.5"/>
+<circle cx="264.88" cy="82.52" r="4.2" fill="#07645f" stroke="none" stroke-width="1.5"/>
+<circle cx="359.12" cy="65.28" r="4.2" fill="#07645f" stroke="none" stroke-width="1.5"/>
+<circle cx="453.35" cy="56.66" r="4.2" fill="#07645f" stroke="none" stroke-width="1.5"/>
+<circle cx="547.58" cy="52.35" r="4.2" fill="#07645f" stroke="none" stroke-width="1.5"/>
+<path d="M76.42,185.99L170.65,181.68L264.88,173.06L359.12,155.81L453.35,121.32L547.58,52.35" stroke="#a04429" stroke-width="2.7" fill="none"/>
+<circle cx="76.42" cy="185.99" r="4.2" fill="#a04429" stroke="none" stroke-width="1.5"/>
+<circle cx="170.65" cy="181.68" r="4.2" fill="#a04429" stroke="none" stroke-width="1.5"/>
+<circle cx="264.88" cy="173.06" r="4.2" fill="#a04429" stroke="none" stroke-width="1.5"/>
+<circle cx="359.12" cy="155.81" r="4.2" fill="#a04429" stroke="none" stroke-width="1.5"/>
+<circle cx="453.35" cy="121.32" r="4.2" fill="#a04429" stroke="none" stroke-width="1.5"/>
+<circle cx="547.58" cy="52.35" r="4.2" fill="#a04429" stroke="none" stroke-width="1.5"/>
+<text x="165" y="51" font-size="18" fill="#07645f" text-anchor="middle">p = 2/3</text>
+<text x="263" y="157" font-size="18" fill="#a04429" text-anchor="middle">p = 1/3</text>
+<text x="312" y="101" font-size="18" fill="#4d636c" text-anchor="middle">p = 1/2</text>
+</svg>

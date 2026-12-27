@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 582 246" font-family="Arial, sans-serif" stroke-linejoin="round" stroke-linecap="round">
+<line x1="30" y1="161" x2="556" y2="161" stroke="#4d636c" stroke-width="1.6"/>
+<circle cx="373" cy="142" r="13" fill="#07645f" stroke="none" stroke-width="1.5"/>
+<circle cx="373" cy="109" r="13" fill="#07645f" stroke="none" stroke-width="1.5"/>
+<circle cx="373" cy="76" r="13" fill="#07645f" stroke="none" stroke-width="1.5"/>
+<circle cx="533" cy="142" r="13" fill="#a04429" stroke="none" stroke-width="1.5"/>
+<circle cx="479.67" cy="142" r="13" fill="#07645f" stroke="none" stroke-width="1.5"/>
+<circle cx="426.33" cy="142" r="13" fill="#07645f" stroke="none" stroke-width="1.5"/>
+<circle cx="426.33" cy="109" r="13" fill="#07645f" stroke="none" stroke-width="1.5"/>
+<circle cx="319.67" cy="142" r="13" fill="#07645f" stroke="none" stroke-width="1.5"/>
+<circle cx="319.67" cy="109" r="13" fill="#07645f" stroke="none" stroke-width="1.5"/>
+<circle cx="319.67" cy="76" r="13" fill="#07645f" stroke="none" stroke-width="1.5"/>
+<circle cx="266.33" cy="142" r="13" fill="#07645f" stroke="none" stroke-width="1.5"/>
+<circle cx="266.33" cy="109" r="13" fill="#07645f" stroke="none" stroke-width="1.5"/>
+<circle cx="266.33" cy="76" r="13" fill="#07645f" stroke="none" stroke-width="1.5"/>
+<circle cx="213" cy="142" r="13" fill="#07645f" stroke="none" stroke-width="1.5"/>
+<circle cx="213" cy="109" r="13" fill="#07645f" stroke="none" stroke-width="1.5"/>
+<circle cx="213" cy="76" r="13" fill="#07645f" stroke="none" stroke-width="1.5"/>
+<circle cx="159.67" cy="142" r="13" fill="#07645f" stroke="none" stroke-width="1.5"/>
+<circle cx="159.67" cy="109" r="13" fill="#07645f" stroke="none" stroke-width="1.5"/>
+<circle cx="106.33" cy="142" r="13" fill="#07645f" stroke="none" stroke-width="1.5"/>
+<circle cx="53" cy="142" r="13" fill="#a04429" stroke="none" stroke-width="1.5"/>
+<line x1="53" y1="161" x2="53" y2="166" stroke="#4d636c" stroke-width="1.6"/>
+<text x="53" y="188" font-size="18" fill="#4d636c" text-anchor="middle">−6</text>
+<line x1="133" y1="161" x2="133" y2="166" stroke="#4d636c" stroke-width="1.6"/>
+<text x="133" y="188" font-size="18" fill="#4d636c" text-anchor="middle">−4</text>
+<line x1="213" y1="161" x2="213" y2="166" stroke="#4d636c" stroke-width="1.6"/>
+<text x="213" y="188" font-size="18" fill="#4d636c" text-anchor="middle">−2</text>
+<line x1="293" y1="161" x2="293" y2="166" stroke="#4d636c" stroke-width="1.6"/>
+<text x="293" y="188" font-size="18" fill="#4d636c" text-anchor="middle">0</text>
+<line x1="373" y1="161" x2="373" y2="166" stroke="#4d636c" stroke-width="1.6"/>
+<text x="373" y="188" font-size="18" fill="#4d636c" text-anchor="middle">2</text>
+<line x1="453" y1="161" x2="453" y2="166" stroke="#4d636c" stroke-width="1.6"/>
+<text x="453" y="188" font-size="18" fill="#4d636c" text-anchor="middle">4</text>
+<line x1="533" y1="161" x2="533" y2="166" stroke="#4d636c" stroke-width="1.6"/>
+<text x="533" y="188" font-size="18" fill="#4d636c" text-anchor="middle">6</text>
+<text x="292" y="226" font-size="19" fill="#4d636c" text-anchor="middle">Mean time saved in minutes</text>
+<text x="53" y="99" font-size="18" fill="#a04429" text-anchor="middle">−6</text>
+<text x="533" y="99" font-size="18" fill="#a04429" text-anchor="middle">+6</text>
+<line x1="53" y1="108" x2="53" y2="121" stroke="#a04429" stroke-width="1.6"/>
+<line x1="533" y1="108" x2="533" y2="121" stroke="#a04429" stroke-width="1.6"/>
+<text x="293" y="27" font-size="19" fill="#4d636c" text-anchor="middle">Twenty assignments</text>
+</svg>

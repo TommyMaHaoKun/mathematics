@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="490" height="255" viewBox="0 0 490 255">
+<g stroke-linejoin="round" stroke-linecap="round" font-family="Arial, sans-serif" font-size="21" fill="#16343e">
+<rect x="192" y="8" width="148" height="46" rx="5" fill="#e1f3ef" stroke="#00675f" stroke-width="1.6"/>
+<text x="266" y="38" font-size="20" fill="#00675f" text-anchor="middle" >x³ − 2</text>
+<line x1="266" y1="58" x2="266" y2="96" stroke="#627980" stroke-width="2" />
+<path d="M261.74,86.95 266,96 270.26,86.95" fill="none" stroke="#627980" stroke-width="2" />
+<text x="362" y="83" font-size="19" fill="#627980" text-anchor="middle" >impose x³ = 2</text>
+<rect x="170.5" y="100" width="191" height="42" rx="5" fill="#e1f3ef" stroke="#00675f" stroke-width="1.6"/>
+<text x="266" y="128" font-size="20" fill="#00675f" text-anchor="middle" >a + bα + cα²</text>
+<line x1="266" y1="145" x2="266" y2="194" stroke="#b04a27" stroke-width="2" />
+<path d="M261.74,184.95 266,194 270.26,184.95" fill="none" stroke="#b04a27" stroke-width="2" />
+<text x="357" y="176.5" font-size="19" fill="#b04a27" text-anchor="middle" >multiply by α</text>
+<rect x="170.5" y="199.5" width="191" height="41" rx="5" fill="#fae9df" stroke="#b04a27" stroke-width="1.6"/>
+<text x="266" y="227" font-size="20" fill="#b04a27" text-anchor="middle" >2c + aα + bα²</text>
+<text x="68" y="127" font-size="21" fill="#00675f" text-anchor="middle" >(a, b, c)</text>
+<text x="68" y="227" font-size="21" fill="#b04a27" text-anchor="middle" >(2c, a, b)</text>
+<line x1="68" y1="147" x2="68" y2="197" stroke="#627980" stroke-width="2" />
+<path d="M63.74,187.95 68,197 72.26,187.95" fill="none" stroke="#627980" stroke-width="2" />
+
+</g>
+</svg>

@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="555" height="190" viewBox="0 0 555 190" font-family="Arial, sans-serif" text-anchor="middle" stroke-linecap="round" stroke-linejoin="round">
+<text x="72" y="46" text-anchor="middle" fill="#192D36" font-size="23" font-family="Times New Roman, serif" font-style="italic">C<tspan dy="5.29" font-size="16.79">n+1</tspan><tspan dy="-5.29" font-size="1"> </tspan></text>
+<text x="72" y="166" text-anchor="middle" fill="#192D36" font-size="23" font-family="Times New Roman, serif" font-style="italic">D<tspan dy="5.29" font-size="16.79">n+1</tspan><tspan dy="-5.29" font-size="1"> </tspan></text>
+<path d="M72 65 L 72 134.1" fill="none" stroke="#A24423" stroke-width="2"/>
+<path d="M67.86 127 L72 136 L76.14 127 Z" fill="#A24423" stroke="#A24423" stroke-width="1"/>
+<text x="104" y="110" text-anchor="middle" fill="#A24423" font-size="20" font-family="Times New Roman, serif" font-style="italic">F<tspan dy="4.6" font-size="14.6">n+1</tspan><tspan dy="-4.6" font-size="1"> </tspan></text>
+<path d="M111 40 L 239.1 40" fill="none" stroke="#00645F" stroke-width="2"/>
+<path d="M232 44.14 L241 40 L232 35.86 Z" fill="#00645F" stroke="#00645F" stroke-width="1"/>
+<path d="M111 160 L 239.1 160" fill="none" stroke="#00645F" stroke-width="2"/>
+<path d="M232 164.14 L241 160 L232 155.86 Z" fill="#00645F" stroke="#00645F" stroke-width="1"/>
+<text x="177" y="26" text-anchor="middle" fill="#00645F" font-size="20" font-family="Times New Roman, serif" font-style="italic">d<tspan dy="4.6" font-size="14.6">n+1</tspan><tspan dy="-4.6" font-size="1"> </tspan></text>
+<text x="177" y="145" text-anchor="middle" fill="#00645F" font-size="20" font-family="Times New Roman, serif" font-style="italic">∂<tspan dy="4.6" font-size="14.6">n+1</tspan><tspan dy="-4.6" font-size="1"> </tspan></text>
+<text x="277" y="46" text-anchor="middle" fill="#192D36" font-size="23" font-family="Times New Roman, serif" font-style="italic">C<tspan dy="5.29" font-size="16.79">n</tspan><tspan dy="-5.29" font-size="1"> </tspan></text>
+<text x="277" y="166" text-anchor="middle" fill="#192D36" font-size="23" font-family="Times New Roman, serif" font-style="italic">D<tspan dy="5.29" font-size="16.79">n</tspan><tspan dy="-5.29" font-size="1"> </tspan></text>
+<path d="M277 65 L 277 134.1" fill="none" stroke="#A24423" stroke-width="2"/>
+<path d="M272.86 127 L277 136 L281.14 127 Z" fill="#A24423" stroke="#A24423" stroke-width="1"/>
+<text x="309" y="110" text-anchor="middle" fill="#A24423" font-size="20" font-family="Times New Roman, serif" font-style="italic">F<tspan dy="4.6" font-size="14.6">n</tspan><tspan dy="-4.6" font-size="1"> </tspan></text>
+<path d="M316 40 L 444.1 40" fill="none" stroke="#00645F" stroke-width="2"/>
+<path d="M437 44.14 L446 40 L437 35.86 Z" fill="#00645F" stroke="#00645F" stroke-width="1"/>
+<path d="M316 160 L 444.1 160" fill="none" stroke="#00645F" stroke-width="2"/>
+<path d="M437 164.14 L446 160 L437 155.86 Z" fill="#00645F" stroke="#00645F" stroke-width="1"/>
+<text x="382" y="26" text-anchor="middle" fill="#00645F" font-size="20" font-family="Times New Roman, serif" font-style="italic">d<tspan dy="4.6" font-size="14.6">n</tspan><tspan dy="-4.6" font-size="1"> </tspan></text>
+<text x="382" y="145" text-anchor="middle" fill="#00645F" font-size="20" font-family="Times New Roman, serif" font-style="italic">∂<tspan dy="4.6" font-size="14.6">n</tspan><tspan dy="-4.6" font-size="1"> </tspan></text>
+<text x="482" y="46" text-anchor="middle" fill="#192D36" font-size="23" font-family="Times New Roman, serif" font-style="italic">C<tspan dy="5.29" font-size="16.79">n−1</tspan><tspan dy="-5.29" font-size="1"> </tspan></text>
+<text x="482" y="166" text-anchor="middle" fill="#192D36" font-size="23" font-family="Times New Roman, serif" font-style="italic">D<tspan dy="5.29" font-size="16.79">n−1</tspan><tspan dy="-5.29" font-size="1"> </tspan></text>
+<path d="M482 65 L 482 134.1" fill="none" stroke="#A24423" stroke-width="2"/>
+<path d="M477.86 127 L482 136 L486.14 127 Z" fill="#A24423" stroke="#A24423" stroke-width="1"/>
+<text x="514" y="110" text-anchor="middle" fill="#A24423" font-size="20" font-family="Times New Roman, serif" font-style="italic">F<tspan dy="4.6" font-size="14.6">n−1</tspan><tspan dy="-4.6" font-size="1"> </tspan></text>
+</svg>

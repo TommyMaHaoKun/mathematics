@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 591 178" font-family="Arial, sans-serif" stroke-linejoin="round" stroke-linecap="round">
+<line x1="42" y1="87" x2="552" y2="87" stroke="#4d636c" stroke-width="2"/>
+<circle cx="42" cy="87" r="8.5" fill="#07645f" stroke="none" stroke-width="1.5"/>
+<text x="42" y="118" font-size="17" fill="#07645f" text-anchor="middle">9</text>
+<circle cx="93" cy="87" r="4.2" fill="#4d636c" stroke="none" stroke-width="1.5"/>
+<text x="93" y="118" font-size="17" fill="#4d636c" text-anchor="middle">10</text>
+<circle cx="144" cy="87" r="4.2" fill="#4d636c" stroke="none" stroke-width="1.5"/>
+<text x="144" y="118" font-size="17" fill="#4d636c" text-anchor="middle">11</text>
+<circle cx="195" cy="87" r="4.2" fill="#4d636c" stroke="none" stroke-width="1.5"/>
+<text x="195" y="118" font-size="17" fill="#4d636c" text-anchor="middle">12</text>
+<circle cx="246" cy="87" r="8.5" fill="#a04429" stroke="none" stroke-width="1.5"/>
+<text x="246" y="118" font-size="17" fill="#a04429" text-anchor="middle">13</text>
+<circle cx="297" cy="87" r="4.2" fill="#4d636c" stroke="none" stroke-width="1.5"/>
+<text x="297" y="118" font-size="17" fill="#4d636c" text-anchor="middle">14</text>
+<circle cx="348" cy="87" r="4.2" fill="#4d636c" stroke="none" stroke-width="1.5"/>
+<text x="348" y="118" font-size="17" fill="#4d636c" text-anchor="middle">15</text>
+<circle cx="399" cy="87" r="8.5" fill="#07645f" stroke="none" stroke-width="1.5"/>
+<text x="399" y="118" font-size="17" fill="#07645f" text-anchor="middle">16</text>
+<circle cx="450" cy="87" r="4.2" fill="#4d636c" stroke="none" stroke-width="1.5"/>
+<text x="450" y="118" font-size="17" fill="#4d636c" text-anchor="middle">17</text>
+<circle cx="501" cy="87" r="4.2" fill="#4d636c" stroke="none" stroke-width="1.5"/>
+<text x="501" y="118" font-size="17" fill="#4d636c" text-anchor="middle">18</text>
+<circle cx="552" cy="87" r="4.2" fill="#4d636c" stroke="none" stroke-width="1.5"/>
+<text x="552" y="118" font-size="17" fill="#4d636c" text-anchor="middle">19</text>
+<line x1="42" y1="41" x2="42" y2="70" stroke="#07645f" stroke-width="1.6"/>
+<line x1="246" y1="41" x2="246" y2="70" stroke="#a04429" stroke-width="1.6"/>
+<line x1="399" y1="41" x2="399" y2="70" stroke="#07645f" stroke-width="1.6"/>
+<text x="42" y="31" font-size="19" fill="#07645f" text-anchor="middle">k²</text>
+<text x="246" y="31" font-size="19" fill="#a04429" text-anchor="middle">n</text>
+<text x="399" y="31" font-size="19" fill="#07645f" text-anchor="middle">(k + 1)²</text>
+<text x="287" y="159" font-size="17" fill="#4d636c" text-anchor="middle">For nonnegative terms the partial sums can only rise</text>
+</svg>

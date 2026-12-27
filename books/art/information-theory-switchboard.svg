@@ -1,0 +1,21 @@
+<svg viewBox="0 0 555 183" xmlns="http://www.w3.org/2000/svg" font-family="Arial, sans-serif" font-size="19" fill="#152e36">
+<defs><marker id="at" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto"><path d="M0,0L7,3.5L0,7L1.8,3.5Z" fill="#08655f"/></marker><marker id="ar" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto"><path d="M0,0L7,3.5L0,7L1.8,3.5Z" fill="#a04429"/></marker><marker id="am" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto"><path d="M0,0L7,3.5L0,7L1.8,3.5Z" fill="#607179"/></marker><marker id="ai" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto"><path d="M0,0L7,3.5L0,7L1.8,3.5Z" fill="#152e36"/></marker></defs>
+<rect x="15" y="10" width="130" height="49" stroke="#08655f" fill="#e1f1ef" stroke-width="1.6"></rect>
+<text x="80" y="41" text-anchor="middle" font-size="19" fill="#08655f">12 cues</text>
+<rect x="213" y="10" width="130" height="49" stroke="#08655f" fill="#e1f1ef" stroke-width="1.6"></rect>
+<text x="278" y="41" text-anchor="middle" font-size="19" fill="#08655f">Index</text>
+<rect x="410" y="10" width="130" height="49" stroke="#08655f" fill="#e1f1ef" stroke-width="1.6"></rect>
+<text x="475" y="41" text-anchor="middle" font-size="19" fill="#08655f">42 uses</text>
+<rect x="410" y="123" width="130" height="49" stroke="#a04429" fill="#f7eadc" stroke-width="1.6"></rect>
+<text x="475" y="154" text-anchor="middle" font-size="19" fill="#a04429">Received</text>
+<rect x="213" y="123" width="130" height="49" stroke="#a04429" fill="#f7eadc" stroke-width="1.6"></rect>
+<text x="278" y="154" text-anchor="middle" font-size="19" fill="#a04429">Estimate</text>
+<rect x="15" y="123" width="130" height="49" stroke="#a04429" fill="#f7eadc" stroke-width="1.6"></rect>
+<text x="80" y="154" text-anchor="middle" font-size="19" fill="#a04429">Playback</text>
+<line x1="146" y1="34" x2="210" y2="34" stroke="#08655f" stroke-width="3" marker-end="url(#at)"></line>
+<line x1="344" y1="34" x2="407" y2="34" stroke="#08655f" stroke-width="3" marker-end="url(#at)"></line>
+<line x1="475" y1="60" x2="475" y2="120" stroke="#607179" stroke-width="3" marker-end="url(#am)"></line>
+<text x="456" y="96" text-anchor="end" font-size="19" fill="#607179">Independent flips</text>
+<line x1="409" y1="147" x2="345" y2="147" stroke="#a04429" stroke-width="3" marker-end="url(#ar)"></line>
+<line x1="212" y1="147" x2="147" y2="147" stroke="#a04429" stroke-width="3" marker-end="url(#ar)"></line>
+</svg>

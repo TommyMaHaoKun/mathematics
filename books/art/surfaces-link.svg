@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 251" font-family="Arial, sans-serif" font-size="20" stroke-linecap="round" stroke-linejoin="round">
+<g transform="translate(144 116)" >
+<path d="M0 0 L0 -83 L78.94 -25.65 Z" stroke="#526873" stroke-width="2.1" fill="#e4ebf8" />
+<path d="M0 0 L78.94 -25.65 L48.79 67.15 Z" stroke="#526873" stroke-width="2.1" fill="#d9efeb" />
+<path d="M0 0 L48.79 67.15 L-48.79 67.15 Z" stroke="#526873" stroke-width="2.1" fill="#e4ebf8" />
+<path d="M0 0 L-48.79 67.15 L-78.94 -25.65 Z" stroke="#526873" stroke-width="2.1" fill="#d9efeb" />
+<path d="M0 0 L-78.94 -25.65 L0 -83 Z" stroke="#526873" stroke-width="2.1" fill="#e4ebf8" />
+<path d="M0 -47.31 L44.99 -14.62 L27.81 38.27 L-27.81 38.27 L-44.99 -14.62 Z" stroke="#ab4727" stroke-width="3.3" fill="none" />
+<text x="0" y="-95.09" text-anchor="middle" fill="#193640" font-size="20" >2</text>
+<text x="97.09" y="-24.55" text-anchor="middle" fill="#193640" font-size="20" >3</text>
+<text x="60.01" y="89.59" text-anchor="middle" fill="#193640" font-size="20" >5</text>
+<text x="-60.01" y="89.59" text-anchor="middle" fill="#193640" font-size="20" >6</text>
+<text x="-97.09" y="-24.55" text-anchor="middle" fill="#193640" font-size="20" >4</text>
+<ellipse cx="0" cy="0" rx="15" ry="15" stroke="#076b68" stroke-width="1" fill="#076b68" />
+<text x="0" y="7" text-anchor="middle" fill="#ffffff" font-size="21" >1</text>
+<text x="0" y="123" text-anchor="middle" fill="#193640" font-size="20" >around vertex 1</text>
+</g>
+<path d="M269 109 L320.2 109" stroke="#526873" stroke-width="2.5" fill="none" /><path d="M328 109 L315 103 L317.86 109 L315 115 Z" stroke="#526873" stroke-width="1" fill="#526873" />
+<g transform="translate(467 116)" >
+<path d="M0 -83 L78.94 -25.65 L48.79 67.15 L-48.79 67.15 L-78.94 -25.65 Z" stroke="#ab4727" stroke-width="3.2" fill="none" />
+<ellipse cx="0" cy="-83" rx="16" ry="16" stroke="#ab4727" stroke-width="2.5" fill="#ffffff" /><text x="0" y="-76" text-anchor="middle" fill="#193640" font-size="21" >2</text>
+<ellipse cx="78.94" cy="-25.65" rx="16" ry="16" stroke="#ab4727" stroke-width="2.5" fill="#ffffff" /><text x="78.94" y="-18.65" text-anchor="middle" fill="#193640" font-size="21" >3</text>
+<ellipse cx="48.79" cy="67.15" rx="16" ry="16" stroke="#ab4727" stroke-width="2.5" fill="#ffffff" /><text x="48.79" y="74.15" text-anchor="middle" fill="#193640" font-size="21" >5</text>
+<ellipse cx="-48.79" cy="67.15" rx="16" ry="16" stroke="#ab4727" stroke-width="2.5" fill="#ffffff" /><text x="-48.79" y="74.15" text-anchor="middle" fill="#193640" font-size="21" >6</text>
+<ellipse cx="-78.94" cy="-25.65" rx="16" ry="16" stroke="#ab4727" stroke-width="2.5" fill="#ffffff" /><text x="-78.94" y="-18.65" text-anchor="middle" fill="#193640" font-size="21" >4</text>
+<text x="0" y="123" text-anchor="middle" fill="#193640" font-size="20" >its link</text>
+</g>
+</svg>

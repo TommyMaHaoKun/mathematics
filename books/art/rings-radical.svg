@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="555" height="269" viewBox="0 0 555 269">
+<g stroke-linejoin="round" stroke-linecap="round" font-family="Arial, sans-serif" font-size="21" fill="#16343e">
+<rect x="148" y="8.5" width="232" height="45" rx="5" fill="#e1f3ef" stroke="#00675f" stroke-width="1.6"/>
+<text x="264" y="38" font-size="20" fill="#00675f" text-anchor="middle" >[g] in ℚ[x] / (x²(x − 1)³)</text>
+<line x1="216" y1="55" x2="138" y2="99" stroke="#00675f" stroke-width="2" />
+<path d="M143.79,90.84 138,99 147.97,98.26" fill="none" stroke="#00675f" stroke-width="2" />
+<text x="135" y="73" font-size="19" fill="#00675f" text-anchor="middle" >mod x²</text>
+<line x1="316" y1="55" x2="398" y2="99" stroke="#00675f" stroke-width="2" />
+<path d="M388.01,98.48 398,99 392.04,90.97" fill="none" stroke="#00675f" stroke-width="2" />
+<text x="423" y="74" font-size="19" fill="#00675f" text-anchor="middle" >mod (x − 1)³</text>
+<rect x="26" y="104.5" width="200" height="41" rx="5" fill="#e1f3ef" stroke="#00675f" stroke-width="1.6"/>
+<text x="126" y="132" font-size="20" fill="#00675f" text-anchor="middle" >a + b x</text>
+<rect x="291" y="104.5" width="222" height="41" rx="5" fill="#e1f3ef" stroke="#00675f" stroke-width="1.6"/>
+<text x="402" y="132" font-size="20" fill="#00675f" text-anchor="middle" >c + d t + e t²</text>
+<line x1="126" y1="150" x2="126" y2="211" stroke="#b04a27" stroke-width="2" />
+<path d="M121.74,201.95 126,211 130.26,201.95" fill="none" stroke="#b04a27" stroke-width="2" />
+<text x="189" y="186.5" font-size="19" fill="#b04a27" text-anchor="middle" >discard b</text>
+<line x1="402" y1="150" x2="402" y2="211" stroke="#b04a27" stroke-width="2" />
+<path d="M397.74,201.95 402,211 406.26,201.95" fill="none" stroke="#b04a27" stroke-width="2" />
+<text x="474" y="186.5" font-size="19" fill="#b04a27" text-anchor="middle" >discard d, e</text>
+<rect x="57" y="215.5" width="138" height="41" rx="5" fill="#fae9df" stroke="#b04a27" stroke-width="1.6"/>
+<text x="126" y="243" font-size="20" fill="#b04a27" text-anchor="middle" >a = g(0)</text>
+<rect x="333" y="215.5" width="138" height="41" rx="5" fill="#fae9df" stroke="#b04a27" stroke-width="1.6"/>
+<text x="402" y="243" font-size="20" fill="#b04a27" text-anchor="middle" >c = g(1)</text>
+
+</g>
+</svg>

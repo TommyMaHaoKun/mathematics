@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="590" height="220" viewBox="0 0 590 220">
+<g stroke-linejoin="round" stroke-linecap="round" font-family="Arial, sans-serif" font-size="21" fill="#16343e">
+<text x="295" y="23" font-size="21" fill="#00675f" text-anchor="middle" >exponent</text>
+<text x="295" y="208" font-size="21" fill="#b04a27" text-anchor="middle" >power of two</text>
+<rect x="19" y="43" width="54" height="39" rx="4" fill="#e1f3ef" stroke="#00675f" stroke-width="1.8"/>
+<text x="46" y="70" font-size="21" fill="#00675f" text-anchor="middle" >−2</text>
+<line x1="46" y1="86" x2="46" y2="121" stroke="#627980" stroke-width="1.8" />
+<path d="M42.59,113.76 46,121 49.41,113.76" fill="none" stroke="#627980" stroke-width="1.8" />
+<rect x="16" y="127" width="60" height="42" rx="4" fill="#fae9df" stroke="#b04a27" stroke-width="1.8"/>
+<text x="46" y="155" font-size="21" fill="#b04a27" text-anchor="middle" >1/4</text>
+<line x1="76" y1="62" x2="98" y2="62" stroke="#00675f" stroke-width="1.7" />
+<path d="M91.67,64.98 98,62 91.67,59.02" fill="none" stroke="#00675f" stroke-width="1.7" />
+<line x1="79" y1="148" x2="96" y2="148" stroke="#b04a27" stroke-width="1.7" />
+<path d="M89.67,150.98 96,148 89.67,145.02" fill="none" stroke="#b04a27" stroke-width="1.7" />
+<rect x="102" y="43" width="54" height="39" rx="4" fill="#e1f3ef" stroke="#00675f" stroke-width="1.8"/>
+<text x="129" y="70" font-size="21" fill="#00675f" text-anchor="middle" >−1</text>
+<line x1="129" y1="86" x2="129" y2="121" stroke="#627980" stroke-width="1.8" />
+<path d="M125.59,113.76 129,121 132.41,113.76" fill="none" stroke="#627980" stroke-width="1.8" />
+<rect x="99" y="127" width="60" height="42" rx="4" fill="#fae9df" stroke="#b04a27" stroke-width="1.8"/>
+<text x="129" y="155" font-size="21" fill="#b04a27" text-anchor="middle" >1/2</text>
+<line x1="159" y1="62" x2="181" y2="62" stroke="#00675f" stroke-width="1.7" />
+<path d="M174.67,64.98 181,62 174.67,59.02" fill="none" stroke="#00675f" stroke-width="1.7" />
+<line x1="162" y1="148" x2="179" y2="148" stroke="#b04a27" stroke-width="1.7" />
+<path d="M172.67,150.98 179,148 172.67,145.02" fill="none" stroke="#b04a27" stroke-width="1.7" />
+<rect x="185" y="43" width="54" height="39" rx="4" fill="#e1f3ef" stroke="#00675f" stroke-width="1.8"/>
+<text x="212" y="70" font-size="21" fill="#00675f" text-anchor="middle" >0</text>
+<line x1="212" y1="86" x2="212" y2="121" stroke="#627980" stroke-width="1.8" />
+<path d="M208.59,113.76 212,121 215.41,113.76" fill="none" stroke="#627980" stroke-width="1.8" />
+<rect x="182" y="127" width="60" height="42" rx="4" fill="#fae9df" stroke="#b04a27" stroke-width="1.8"/>
+<text x="212" y="155" font-size="21" fill="#b04a27" text-anchor="middle" >1</text>
+<line x1="242" y1="62" x2="264" y2="62" stroke="#00675f" stroke-width="1.7" />
+<path d="M257.67,64.98 264,62 257.67,59.02" fill="none" stroke="#00675f" stroke-width="1.7" />
+<line x1="245" y1="148" x2="262" y2="148" stroke="#b04a27" stroke-width="1.7" />
+<path d="M255.67,150.98 262,148 255.67,145.02" fill="none" stroke="#b04a27" stroke-width="1.7" />
+<rect x="268" y="43" width="54" height="39" rx="4" fill="#e1f3ef" stroke="#00675f" stroke-width="1.8"/>
+<text x="295" y="70" font-size="21" fill="#00675f" text-anchor="middle" >1</text>
+<line x1="295" y1="86" x2="295" y2="121" stroke="#627980" stroke-width="1.8" />
+<path d="M291.59,113.76 295,121 298.41,113.76" fill="none" stroke="#627980" stroke-width="1.8" />
+<rect x="265" y="127" width="60" height="42" rx="4" fill="#fae9df" stroke="#b04a27" stroke-width="1.8"/>
+<text x="295" y="155" font-size="21" fill="#b04a27" text-anchor="middle" >2</text>
+<line x1="325" y1="62" x2="347" y2="62" stroke="#00675f" stroke-width="1.7" />
+<path d="M340.67,64.98 347,62 340.67,59.02" fill="none" stroke="#00675f" stroke-width="1.7" />
+<line x1="328" y1="148" x2="345" y2="148" stroke="#b04a27" stroke-width="1.7" />
+<path d="M338.67,150.98 345,148 338.67,145.02" fill="none" stroke="#b04a27" stroke-width="1.7" />
+<rect x="351" y="43" width="54" height="39" rx="4" fill="#e1f3ef" stroke="#00675f" stroke-width="1.8"/>
+<text x="378" y="70" font-size="21" fill="#00675f" text-anchor="middle" >2</text>
+<line x1="378" y1="86" x2="378" y2="121" stroke="#627980" stroke-width="1.8" />
+<path d="M374.59,113.76 378,121 381.41,113.76" fill="none" stroke="#627980" stroke-width="1.8" />
+<rect x="348" y="127" width="60" height="42" rx="4" fill="#fae9df" stroke="#b04a27" stroke-width="1.8"/>
+<text x="378" y="155" font-size="21" fill="#b04a27" text-anchor="middle" >4</text>
+<line x1="408" y1="62" x2="430" y2="62" stroke="#00675f" stroke-width="1.7" />
+<path d="M423.67,64.98 430,62 423.67,59.02" fill="none" stroke="#00675f" stroke-width="1.7" />
+<line x1="411" y1="148" x2="428" y2="148" stroke="#b04a27" stroke-width="1.7" />
+<path d="M421.67,150.98 428,148 421.67,145.02" fill="none" stroke="#b04a27" stroke-width="1.7" />
+<rect x="434" y="43" width="54" height="39" rx="4" fill="#e1f3ef" stroke="#00675f" stroke-width="1.8"/>
+<text x="461" y="70" font-size="21" fill="#00675f" text-anchor="middle" >3</text>
+<line x1="461" y1="86" x2="461" y2="121" stroke="#627980" stroke-width="1.8" />
+<path d="M457.59,113.76 461,121 464.41,113.76" fill="none" stroke="#627980" stroke-width="1.8" />
+<rect x="431" y="127" width="60" height="42" rx="4" fill="#fae9df" stroke="#b04a27" stroke-width="1.8"/>
+<text x="461" y="155" font-size="21" fill="#b04a27" text-anchor="middle" >8</text>
+<line x1="491" y1="62" x2="513" y2="62" stroke="#00675f" stroke-width="1.7" />
+<path d="M506.67,64.98 513,62 506.67,59.02" fill="none" stroke="#00675f" stroke-width="1.7" />
+<line x1="494" y1="148" x2="511" y2="148" stroke="#b04a27" stroke-width="1.7" />
+<path d="M504.67,150.98 511,148 504.67,145.02" fill="none" stroke="#b04a27" stroke-width="1.7" />
+<rect x="517" y="43" width="54" height="39" rx="4" fill="#e1f3ef" stroke="#00675f" stroke-width="1.8"/>
+<text x="544" y="70" font-size="21" fill="#00675f" text-anchor="middle" >4</text>
+<line x1="544" y1="86" x2="544" y2="121" stroke="#627980" stroke-width="1.8" />
+<path d="M540.59,113.76 544,121 547.41,113.76" fill="none" stroke="#627980" stroke-width="1.8" />
+<rect x="514" y="127" width="60" height="42" rx="4" fill="#fae9df" stroke="#b04a27" stroke-width="1.8"/>
+<text x="544" y="155" font-size="21" fill="#b04a27" text-anchor="middle" >16</text>
+
+</g>
+</svg>

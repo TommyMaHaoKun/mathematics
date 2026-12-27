@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 202" font-family="Arial, sans-serif" font-size="20" stroke-linecap="round" stroke-linejoin="round">
+<g transform="translate(300 101)" >
+
+<path d="M-156 0 L0 -86" stroke="#076b68" stroke-width="3.5" fill="none" />
+<path d="M0 -86 L156 0" stroke="#076b68" stroke-width="3.5" fill="none" />
+<path d="M-156 0 L0 -30" stroke="#076b68" stroke-width="3.5" fill="none" /><path d="M-67.08 -17.1 L-79.88 -20.14 L-76.27 -15.33 L-77.84 -9.53 Z" stroke="#076b68" stroke-width="1" fill="#076b68" />
+<path d="M0 -30 L156 0" stroke="#076b68" stroke-width="3.5" fill="none" /><path d="M88.92 -12.9 L78.16 -20.47 L79.73 -14.67 L76.12 -9.86 Z" stroke="#076b68" stroke-width="1" fill="#076b68" />
+<path d="M156 0 L0 30" stroke="#ab4727" stroke-width="3.5" fill="none" /><path d="M67.08 17.1 L79.88 20.14 L76.27 15.33 L77.84 9.53 Z" stroke="#ab4727" stroke-width="1" fill="#ab4727" />
+<path d="M0 30 L-156 0" stroke="#ab4727" stroke-width="3.5" fill="none" /><path d="M-88.92 12.9 L-78.16 20.47 L-79.73 14.67 L-76.12 9.86 Z" stroke="#ab4727" stroke-width="1" fill="#ab4727" />
+<path d="M156 0 L0 86" stroke="#ab4727" stroke-width="3.5" fill="none" />
+<path d="M0 86 L-156 0" stroke="#ab4727" stroke-width="3.5" fill="none" />
+<ellipse cx="0" cy="-86" rx="5.7" ry="5.7" stroke="#ffffff" stroke-width="1.5" fill="#193640" />
+<ellipse cx="0" cy="-30" rx="5.7" ry="5.7" stroke="#ffffff" stroke-width="1.5" fill="#193640" />
+<ellipse cx="0" cy="30" rx="5.7" ry="5.7" stroke="#ffffff" stroke-width="1.5" fill="#193640" />
+<ellipse cx="0" cy="86" rx="5.7" ry="5.7" stroke="#ffffff" stroke-width="1.5" fill="#193640" />
+<ellipse cx="-156" cy="0" rx="5.7" ry="5.7" stroke="#ffffff" stroke-width="1.5" fill="#193640" /><text x="-174" y="7" text-anchor="middle" fill="#193640" font-size="18" >p</text>
+<ellipse cx="156" cy="0" rx="5.7" ry="5.7" stroke="#ffffff" stroke-width="1.5" fill="#193640" /><text x="174" y="7" text-anchor="middle" fill="#193640" font-size="18" >q</text>
+
+<text x="0" y="-54" text-anchor="middle" fill="#076b68" font-size="19" >A</text>
+<text x="0" y="64" text-anchor="middle" fill="#ab4727" font-size="19" >B</text>
+</g>
+</svg>

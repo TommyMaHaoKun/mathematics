@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="503" height="326" viewBox="0 0 503 326">
+<g stroke-linejoin="round" stroke-linecap="round" font-family="Arial, sans-serif" font-size="21" fill="#16343e">
+<circle cx="171" cy="168" r="119" fill="none" stroke="#c4d4d6" stroke-width="1.5"/>
+<circle cx="290" cy="168" r="17" fill="#ffffff" stroke="#627980" stroke-width="2"/>
+<text x="290" y="174.12" font-size="18" fill="#627980" text-anchor="middle" >0</text>
+<circle cx="274.0570230503482" cy="227.49999999999997" r="17" fill="#fae9df" stroke="#b04a27" stroke-width="2"/>
+<text x="274.0570230503482" y="233.61999999999998" font-size="18" fill="#b04a27" text-anchor="middle" >11</text>
+<circle cx="230.50000000000006" cy="271.05702305034816" r="17" fill="#ffffff" stroke="#627980" stroke-width="2"/>
+<text x="230.50000000000006" y="277.17702305034817" font-size="18" fill="#627980" text-anchor="middle" >10</text>
+<circle cx="171.00000000000003" cy="287" r="17" fill="#ffffff" stroke="#627980" stroke-width="2"/>
+<text x="171.00000000000003" y="293.12" font-size="18" fill="#627980" text-anchor="middle" >9</text>
+<circle cx="111.50000000000003" cy="271.0570230503482" r="17" fill="#ffffff" stroke="#627980" stroke-width="2"/>
+<text x="111.50000000000003" y="277.1770230503482" font-size="18" fill="#627980" text-anchor="middle" >8</text>
+<circle cx="67.94297694965178" cy="227.49999999999994" r="17" fill="#fae9df" stroke="#b04a27" stroke-width="2"/>
+<text x="67.94297694965178" y="233.61999999999995" font-size="18" fill="#b04a27" text-anchor="middle" >7</text>
+<circle cx="52" cy="168.00000000000003" r="17" fill="#ffffff" stroke="#627980" stroke-width="2"/>
+<text x="52" y="174.12000000000003" font-size="18" fill="#627980" text-anchor="middle" >6</text>
+<circle cx="67.94297694965175" cy="108.50000000000009" r="17" fill="#fae9df" stroke="#b04a27" stroke-width="2"/>
+<text x="67.94297694965175" y="114.62000000000009" font-size="18" fill="#b04a27" text-anchor="middle" >5</text>
+<circle cx="111.49999999999994" cy="64.94297694965184" r="17" fill="#ffffff" stroke="#627980" stroke-width="2"/>
+<text x="111.49999999999994" y="71.06297694965184" font-size="18" fill="#627980" text-anchor="middle" >4</text>
+<circle cx="170.99999999999997" cy="49" r="17" fill="#ffffff" stroke="#627980" stroke-width="2"/>
+<text x="170.99999999999997" y="55.12" font-size="18" fill="#627980" text-anchor="middle" >3</text>
+<circle cx="230.5" cy="64.94297694965181" r="17" fill="#ffffff" stroke="#627980" stroke-width="2"/>
+<text x="230.5" y="71.06297694965181" font-size="18" fill="#627980" text-anchor="middle" >2</text>
+<circle cx="274.05702305034816" cy="108.49999999999994" r="17" fill="#fae9df" stroke="#b04a27" stroke-width="2"/>
+<text x="274.05702305034816" y="114.61999999999995" font-size="18" fill="#b04a27" text-anchor="middle" >1</text>
+<line x1="326" y1="67" x2="493" y2="67" stroke="#c4d4d6" stroke-width="1.7"/>
+<text x="354" y="54" font-size="20" fill="#00675f" text-anchor="middle">Order</text>
+<text x="444" y="54" font-size="20" fill="#00675f" text-anchor="middle">Exponents</text>
+<text x="354" y="97" font-size="21" fill="#b04a27" text-anchor="middle">12</text>
+<text x="444" y="97" font-size="21" fill="#b04a27" text-anchor="middle">1, 5, 7, 11</text>
+<text x="354" y="135" font-size="21" fill="#16343e" text-anchor="middle">6</text>
+<text x="444" y="135" font-size="21" fill="#16343e" text-anchor="middle">2, 10</text>
+<text x="354" y="173" font-size="21" fill="#16343e" text-anchor="middle">4</text>
+<text x="444" y="173" font-size="21" fill="#16343e" text-anchor="middle">3, 9</text>
+<text x="354" y="211" font-size="21" fill="#16343e" text-anchor="middle">3</text>
+<text x="444" y="211" font-size="21" fill="#16343e" text-anchor="middle">4, 8</text>
+<text x="354" y="249" font-size="21" fill="#16343e" text-anchor="middle">2</text>
+<text x="444" y="249" font-size="21" fill="#16343e" text-anchor="middle">6</text>
+<text x="354" y="287" font-size="21" fill="#16343e" text-anchor="middle">1</text>
+<text x="444" y="287" font-size="21" fill="#16343e" text-anchor="middle">0</text>
+<text x="171" y="174" font-size="25" fill="#00675f" text-anchor="middle" >ζᵏ</text>
+
+</g>
+</svg>

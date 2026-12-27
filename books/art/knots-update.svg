@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 190" font-family="Arial, sans-serif" font-size="20" stroke-linecap="round" stroke-linejoin="round">
+<g transform="translate(150 95)" >
+<g transform="translate(0 0)" >
+<path d="M47 -47 L-47 47" stroke="#076b68" stroke-width="5.5" fill="none" />
+<path d="M-47 -47 L47 47" stroke="#ffffff" stroke-width="15.5" fill="none" />
+<path d="M-47 -47 L47 47" stroke="#076b68" stroke-width="5.5" fill="none" />
+<text x="-49" y="-65" text-anchor="middle" fill="#193640" font-size="22" >x</text>
+<text x="49" y="-65" text-anchor="middle" fill="#193640" font-size="22" >y</text>
+<text x="-49" y="76" text-anchor="middle" fill="#193640" font-size="21" >2x − y</text>
+<text x="49" y="76" text-anchor="middle" fill="#193640" font-size="21" >x</text>
+</g>
+</g>
+<g transform="translate(450 95)" >
+<g transform="translate(0 0)" >
+<path d="M-47 -47 L47 47" stroke="#076b68" stroke-width="5.5" fill="none" />
+<path d="M47 -47 L-47 47" stroke="#ffffff" stroke-width="15.5" fill="none" />
+<path d="M47 -47 L-47 47" stroke="#076b68" stroke-width="5.5" fill="none" />
+<text x="-49" y="-65" text-anchor="middle" fill="#193640" font-size="22" >x</text>
+<text x="49" y="-65" text-anchor="middle" fill="#193640" font-size="22" >y</text>
+<text x="-49" y="76" text-anchor="middle" fill="#193640" font-size="21" >y</text>
+<text x="49" y="76" text-anchor="middle" fill="#193640" font-size="21" >2y − x</text>
+</g>
+</g>
+<path d="M300 15 L300 171" stroke="#bed0d2" stroke-width="1.7" fill="none" />
+</svg>

@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="479" height="208" viewBox="0 0 479 208">
+<circle cx="45.5" cy="95" r="40" stroke="#00645F" stroke-width="2.4" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="126.5" cy="95" r="28" stroke="#A24423" stroke-width="2.4" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 45.5,95 L 126.5,95" stroke="#486069" stroke-width="1.6" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="5 4"/>
+<circle cx="45.5" cy="95" r="3.8" stroke="none" stroke-width="1.5" fill="#00645F" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="126.5" cy="95" r="3.8" stroke="none" stroke-width="1.5" fill="#A24423" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="80" y="182.21" fill="#192D36" font-family="Libertinus Serif" font-size="18" text-anchor="middle">apart</text>
+<circle cx="213" cy="95" r="40" stroke="#00645F" stroke-width="2.4" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="281" cy="95" r="28" stroke="#A24423" stroke-width="2.4" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 213,95 L 281,95" stroke="#486069" stroke-width="1.6" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="5 4"/>
+<circle cx="213" cy="95" r="3.8" stroke="none" stroke-width="1.5" fill="#00645F" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="281" cy="95" r="3.8" stroke="none" stroke-width="1.5" fill="#A24423" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="253" cy="95" r="3.8" stroke="none" stroke-width="1.5" fill="#192D36" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="241" y="182.21" fill="#192D36" font-family="Libertinus Serif" font-size="18" text-anchor="middle">outer contact</text>
+<circle cx="385.5" cy="95" r="40" stroke="#00645F" stroke-width="2.4" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="430.5" cy="95" r="28" stroke="#A24423" stroke-width="2.4" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 385.5,95 L 430.5,95" stroke="#486069" stroke-width="1.6" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="5 4"/>
+<circle cx="385.5" cy="95" r="3.8" stroke="none" stroke-width="1.5" fill="#00645F" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="430.5" cy="95" r="3.8" stroke="none" stroke-width="1.5" fill="#A24423" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="417.067" cy="119.567" r="3.8" stroke="none" stroke-width="1.5" fill="#192D36" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="417.067" cy="70.433" r="3.8" stroke="none" stroke-width="1.5" fill="#192D36" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="402" y="182.21" fill="#192D36" font-family="Libertinus Serif" font-size="18" text-anchor="middle">two crossings</text>
+</svg>

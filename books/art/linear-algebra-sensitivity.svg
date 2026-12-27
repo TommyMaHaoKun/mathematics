@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="556" height="238" viewBox="0 0 556 238">
+<g stroke-linejoin="round" stroke-linecap="round" font-family="Arial, sans-serif" font-size="21" fill="#16343e">
+<text x="100" y="24" font-size="20" fill="#16343e" text-anchor="middle" >input change</text>
+<text x="456" y="24" font-size="20" fill="#16343e" text-anchor="middle" >output change</text>
+<rect x="15" y="45" width="170" height="56" rx="5" fill="#e1f3ef" stroke="#00675f" stroke-width="1.6"/>
+<rect x="371" y="45" width="170" height="56" rx="5" fill="#e1f3ef" stroke="#00675f" stroke-width="1.6"/>
+<rect x="15" y="143" width="170" height="56" rx="5" fill="#fae9df" stroke="#b04a27" stroke-width="1.6"/>
+<rect x="371" y="143" width="170" height="56" rx="5" fill="#fae9df" stroke="#b04a27" stroke-width="1.6"/>
+<text x="100" y="81" font-size="23" fill="#00675f" text-anchor="middle" >(1, 1)</text>
+<text x="456" y="81" font-size="23" fill="#00675f" text-anchor="middle" >(2, 2)</text>
+<text x="100" y="179" font-size="23" fill="#b04a27" text-anchor="middle" >(1, −1)</text>
+<text x="456" y="178" font-size="19" fill="#b04a27" text-anchor="middle" >(0.002, −0.002)</text>
+<line x1="200" y1="73" x2="357" y2="73" stroke="#00675f" stroke-width="2.8" />
+<path d="M347.05,77.69 357,73 347.05,68.31" fill="none" stroke="#00675f" stroke-width="2.8" />
+<line x1="200" y1="171" x2="357" y2="171" stroke="#b04a27" stroke-width="2.8" />
+<path d="M347.05,175.69 357,171 347.05,166.31" fill="none" stroke="#b04a27" stroke-width="2.8" />
+<text x="278" y="61" font-size="20" fill="#00675f" text-anchor="middle" >× 2</text>
+<text x="278" y="159" font-size="20" fill="#b04a27" text-anchor="middle" >× 0.002</text>
+<line x1="357" y1="99" x2="200" y2="99" stroke="#627980" stroke-width="1.7" />
+<path d="M209.95,94.31 200,99 209.95,103.69" fill="none" stroke="#627980" stroke-width="1.7" />
+<line x1="357" y1="197" x2="200" y2="197" stroke="#627980" stroke-width="1.7" />
+<path d="M209.95,192.31 200,197 209.95,201.69" fill="none" stroke="#627980" stroke-width="1.7" />
+<text x="278" y="121" font-size="19" fill="#627980" text-anchor="middle" >÷ 2</text>
+<text x="278" y="219" font-size="19" fill="#627980" text-anchor="middle" >÷ 0.002</text>
+
+</g>
+</svg>

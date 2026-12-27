@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 115" stroke-linecap="round" stroke-linejoin="round">
+<title>The single available seat is 4. Seats 1 and 6 are at the aisles, and both are taken.</title>
+<rect x="55" y="10" width="50" height="46" rx="7" stroke="#476270" fill="#FFFFFF" stroke-width="2"/>
+<rect x="53" y="48" width="54" height="16" rx="5" stroke="#476270" fill="#FFFFFF" stroke-width="2"/>
+<text x="80" y="37" fill="#476270" font-family="Libertinus Serif" font-size="23" text-anchor="middle">1</text>
+<path d="M71 81l18 18M89 81l-18 18" stroke="#476270" fill="none" stroke-width="3"/>
+<rect x="127" y="10" width="50" height="46" rx="7" stroke="#476270" fill="#FFFFFF" stroke-width="2"/>
+<rect x="125" y="48" width="54" height="16" rx="5" stroke="#476270" fill="#FFFFFF" stroke-width="2"/>
+<text x="152" y="37" fill="#476270" font-family="Libertinus Serif" font-size="23" text-anchor="middle">2</text>
+<path d="M143 81l18 18M161 81l-18 18" stroke="#476270" fill="none" stroke-width="3"/>
+<rect x="199" y="10" width="50" height="46" rx="7" stroke="#476270" fill="#FFFFFF" stroke-width="2"/>
+<rect x="197" y="48" width="54" height="16" rx="5" stroke="#476270" fill="#FFFFFF" stroke-width="2"/>
+<text x="224" y="37" fill="#476270" font-family="Libertinus Serif" font-size="23" text-anchor="middle">3</text>
+<path d="M215 81l18 18M233 81l-18 18" stroke="#476270" fill="none" stroke-width="3"/>
+<rect x="271" y="10" width="50" height="46" rx="7" stroke="#00645F" fill="#DBF0EC" stroke-width="2"/>
+<rect x="269" y="48" width="54" height="16" rx="5" stroke="#00645F" fill="#DBF0EC" stroke-width="2"/>
+<text x="296" y="37" fill="#00645F" font-family="Libertinus Serif" font-size="23" text-anchor="middle">4</text>
+<circle cx="296" cy="90" r="11" fill="#DBF0EC" stroke="#00645F" stroke-width="3"/>
+<rect x="343" y="10" width="50" height="46" rx="7" stroke="#476270" fill="#FFFFFF" stroke-width="2"/>
+<rect x="341" y="48" width="54" height="16" rx="5" stroke="#476270" fill="#FFFFFF" stroke-width="2"/>
+<text x="368" y="37" fill="#476270" font-family="Libertinus Serif" font-size="23" text-anchor="middle">5</text>
+<path d="M359 81l18 18M377 81l-18 18" stroke="#476270" fill="none" stroke-width="3"/>
+<rect x="415" y="10" width="50" height="46" rx="7" stroke="#476270" fill="#FFFFFF" stroke-width="2"/>
+<rect x="413" y="48" width="54" height="16" rx="5" stroke="#476270" fill="#FFFFFF" stroke-width="2"/>
+<text x="440" y="37" fill="#476270" font-family="Libertinus Serif" font-size="23" text-anchor="middle">6</text>
+<path d="M431 81l18 18M449 81l-18 18" stroke="#476270" fill="none" stroke-width="3"/>
+<path d="M36 10v56" stroke="#A6401D" fill="none" stroke-width="1.7" stroke-dasharray="7 6"/>
+<text x="36" y="96" fill="#A6401D" font-family="Libertinus Serif" font-size="19" text-anchor="middle">Aisle</text>
+<path d="M484 10v56" stroke="#A6401D" fill="none" stroke-width="1.7" stroke-dasharray="7 6"/>
+<text x="484" y="96" fill="#A6401D" font-family="Libertinus Serif" font-size="19" text-anchor="middle">Aisle</text>
+</svg>

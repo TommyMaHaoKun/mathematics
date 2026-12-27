@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 570 194" stroke-linecap="round" stroke-linejoin="round">
+<title>The predicate R combines the term s of x with the constant c. Only the full expression has a truth value.</title>
+<path d="M252 33L170 98" stroke="#476270" fill="none" stroke-width="2.2"/>
+<path d="M252 33L334 98" stroke="#476270" fill="none" stroke-width="2.2"/>
+<path d="M170 98L170 164" stroke="#476270" fill="none" stroke-width="2.2"/>
+<circle cx="252" cy="32" r="24" fill="#FDF0DA" stroke="#A6401D" stroke-width="2"/>
+<text x="252" y="39.93" fill="#A6401D" font-family="Libertinus Serif" font-size="26" text-anchor="middle">R</text>
+<circle cx="170" cy="98" r="21" fill="#DBF0EC" stroke="#00645F" stroke-width="2"/>
+<text x="170" y="105.32" fill="#00645F" font-family="Libertinus Serif" font-size="24" text-anchor="middle">s</text>
+<circle cx="170" cy="164" r="21" fill="#DBF0EC" stroke="#00645F" stroke-width="2"/>
+<text x="170" y="171.32" fill="#00645F" font-family="Libertinus Serif" font-size="24" text-anchor="middle">x</text>
+<circle cx="334" cy="98" r="21" fill="#DBF0EC" stroke="#00645F" stroke-width="2"/>
+<text x="334" y="105.32" fill="#00645F" font-family="Libertinus Serif" font-size="24" text-anchor="middle">c</text>
+<text x="305" y="40" fill="#A6401D" font-family="Libertinus Serif" font-size="24" text-anchor="start">Truth value</text>
+<text x="128" y="105" fill="#00645F" font-family="Libertinus Serif" font-size="24" text-anchor="end">Term</text>
+<text x="373" y="105" fill="#00645F" font-family="Libertinus Serif" font-size="24" text-anchor="start">Constant</text>
+<text x="128" y="171" fill="#00645F" font-family="Libertinus Serif" font-size="24" text-anchor="end">Variable</text>
+</svg>

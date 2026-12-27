@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 235" font-family="Arial, sans-serif" font-size="20" stroke-linecap="round" stroke-linejoin="round">
+<g transform="translate(116 35)" >
+<path d="M0 154 L154 154 L154 0 Z" stroke="none" stroke-width="0" fill="#e4ebf8" />
+<path d="M0 154 L154 0 L0 0 Z" stroke="none" stroke-width="0" fill="#fae6d7" />
+
+<path d="M154 154 L0 154" stroke="#ab4727" stroke-width="4.8" fill="none" /><path d="M66.22 154 L78.22 159.4 L75.58 154 L78.22 148.6 Z" stroke="#ab4727" stroke-width="1" fill="#ab4727" />
+<path d="M154 0 L154 154" stroke="#38538a" stroke-width="4.8" fill="none" /><path d="M154 87.78 L159.4 75.78 L154 78.42 L148.6 75.78 Z" stroke="#38538a" stroke-width="1" fill="#38538a" />
+<path d="M154 0 L0 0" stroke="#ab4727" stroke-width="4.8" fill="none" /><path d="M66.22 0 L78.22 5.4 L75.58 0 L78.22 -5.4 Z" stroke="#ab4727" stroke-width="1" fill="#ab4727" />
+<path d="M0 0 L0 154" stroke="#38538a" stroke-width="4.8" fill="none" /><path d="M0 87.78 L5.4 75.78 L0 78.42 L-5.4 75.78 Z" stroke="#38538a" stroke-width="1" fill="#38538a" />
+<path d="M0 154 L154 0" stroke="#193640" stroke-width="2.5" fill="none" />
+<ellipse cx="0" cy="154" rx="5" ry="5" stroke="#ffffff" stroke-width="1.5" fill="#193640" /><text x="-15" y="165" text-anchor="middle" fill="#193640" font-size="18" >8</text>
+<ellipse cx="154" cy="154" rx="5" ry="5" stroke="#ffffff" stroke-width="1.5" fill="#193640" /><text x="170" y="165" text-anchor="middle" fill="#193640" font-size="18" >6</text>
+<ellipse cx="154" cy="0" rx="5" ry="5" stroke="#ffffff" stroke-width="1.5" fill="#193640" /><text x="170" y="-4" text-anchor="middle" fill="#193640" font-size="18" >0</text>
+<ellipse cx="0" cy="0" rx="5" ry="5" stroke="#ffffff" stroke-width="1.5" fill="#193640" /><text x="-16" y="-4" text-anchor="middle" fill="#193640" font-size="18" >2</text>
+<text x="43" y="58" text-anchor="middle" fill="#ab4727" font-size="24" >1</text><text x="109" y="118" text-anchor="middle" fill="#38538a" font-size="24" >0</text><text x="77" y="-11" text-anchor="middle" fill="#ab4727" font-size="19" >α</text><text x="77" y="179" text-anchor="middle" fill="#ab4727" font-size="19" >α</text><text x="-17" y="82" text-anchor="middle" fill="#38538a" font-size="19" >β</text><text x="171" y="82" text-anchor="middle" fill="#38538a" font-size="19" >β</text>
+</g>
+<g transform="translate(368 75)" >
+<text x="0" y="2" text-anchor="start" fill="#193640" font-size="20" >[0, 2, 8]</text>
+<text x="0" y="30" text-anchor="start" fill="#ab4727" font-size="19" >α then β</text>
+<text x="0" y="82" text-anchor="start" fill="#193640" font-size="20" >[0, 6, 8]</text>
+<text x="0" y="110" text-anchor="start" fill="#38538a" font-size="19" >β then α</text>
+</g>
+</svg>

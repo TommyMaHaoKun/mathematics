@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="560" height="174" viewBox="0 0 560 174" font-family="Arial, sans-serif" text-anchor="middle" stroke-linecap="round" stroke-linejoin="round">
+<text x="50" y="38" text-anchor="middle" fill="#192D36" font-size="23" font-family="Times New Roman, serif" font-style="italic">T</text>
+<text x="239" y="38" text-anchor="middle" fill="#192D36" font-size="23" font-family="Times New Roman, serif" font-style="italic">E</text>
+<text x="401" y="38" text-anchor="middle" fill="#192D36" font-size="23" font-family="Times New Roman, serif" font-style="italic">X</text>
+<text x="401" y="148" text-anchor="middle" fill="#192D36" font-size="23" font-family="Times New Roman, serif" font-style="italic">Y</text>
+<path d="M72 31 L 214.1 31" fill="none" stroke="#295D8F" stroke-width="2" stroke-dasharray="6 5"/>
+<path d="M207 35.14 L216 31 L207 26.86 Z" fill="#295D8F" stroke="#295D8F" stroke-width="1"/>
+<text x="144" y="22" text-anchor="middle" fill="#295D8F" font-size="20" font-family="Times New Roman, serif" font-style="italic">k</text>
+<path d="M261 31 L 377.1 31" fill="none" stroke="#00645F" stroke-width="2"/>
+<path d="M370 35.14 L379 31 L370 26.86 Z" fill="#00645F" stroke="#00645F" stroke-width="1"/>
+<text x="320" y="22" text-anchor="middle" fill="#00645F" font-size="21" font-family="Times New Roman, serif" font-style="italic">e</text>
+<path d="M391 52 Q347 86 389.5 118.84" fill="none" stroke="#A24423" stroke-width="2"/>
+<path d="M381.35 117.77 L391 120 L386.41 111.22 Z" fill="#A24423" stroke="#A24423" stroke-width="1"/>
+<path d="M411 52 Q455 86 412.5 118.84" fill="none" stroke="#A24423" stroke-width="2"/>
+<path d="M415.59 111.22 L411 120 L420.65 117.77 Z" fill="#A24423" stroke="#A24423" stroke-width="1"/>
+<text x="350" y="91" text-anchor="middle" fill="#A24423" font-size="21" font-family="Times New Roman, serif" font-style="italic">f</text>
+<text x="453" y="91" text-anchor="middle" fill="#A24423" font-size="21" font-family="Times New Roman, serif" font-style="italic">g</text>
+<path d="M56 50 Q219.33 157.5 380.42 50.05" fill="none" stroke="#486069" stroke-width="2"/>
+<path d="M376.81 57.44 L382 49 L372.22 50.55 Z" fill="#486069" stroke="#486069" stroke-width="1"/>
+<text x="208" y="133" text-anchor="middle" fill="#486069" font-size="21" font-family="Times New Roman, serif" font-style="italic">h</text>
+</svg>

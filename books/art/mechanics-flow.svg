@@ -1,0 +1,14 @@
+<svg viewBox="0 0 550 206" xmlns="http://www.w3.org/2000/svg" font-family="Arial, sans-serif" font-size="19" fill="#152e36">
+<defs><marker id="at" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto"><path d="M0,0L7,3.5L0,7L1.8,3.5Z" fill="#08655f"/></marker><marker id="ar" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto"><path d="M0,0L7,3.5L0,7L1.8,3.5Z" fill="#a04429"/></marker><marker id="am" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto"><path d="M0,0L7,3.5L0,7L1.8,3.5Z" fill="#607179"/></marker><marker id="ai" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto"><path d="M0,0L7,3.5L0,7L1.8,3.5Z" fill="#152e36"/></marker></defs>
+<path d="M30,30L183,30L327,65L518,65L518,135L327,135L183,170L30,170Z" fill="#e1f1ef" stroke="#e1f1ef" stroke-width="1"></path>
+<path d="M30,30L183,30L327,65L518,65" fill="none" stroke="#607179" stroke-width="3"></path>
+<path d="M30,170L183,170L327,135L518,135" fill="none" stroke="#607179" stroke-width="3"></path>
+<rect x="56" y="30" width="53" height="140" stroke="#08655f" fill="#b4dedb" stroke-width="1.7"></rect>
+<rect x="362" y="65" width="106" height="70" stroke="#08655f" fill="#b4dedb" stroke-width="1.7"></rect>
+<line x1="56" y1="100" x2="109" y2="100" stroke="#08655f" stroke-width="3" marker-end="url(#at)"></line>
+<line x1="362" y1="100" x2="468" y2="100" stroke="#08655f" stroke-width="3" marker-end="url(#at)"></line>
+<line x1="30" y1="100" x2="518" y2="100" stroke="#607179" stroke-width="1.1" stroke-dasharray="3 5"></line>
+<text x="86" y="195" text-anchor="middle" font-size="19" fill="#152e36">Inlet</text>
+<text x="421" y="162" text-anchor="middle" font-size="19" fill="#152e36">Outlet</text>
+<text x="419" y="48" text-anchor="middle" font-size="19" fill="#08655f">Faster flow</text>
+</svg>

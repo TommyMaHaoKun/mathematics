@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="620" height="224" viewBox="0 0 620 224">
+<g stroke-linejoin="round" stroke-linecap="round" font-family="Arial, sans-serif" font-size="21" fill="#16343e">
+<text x="162" y="23" font-size="20" fill="#00675f" text-anchor="middle" >one packet</text>
+<text x="352" y="23" font-size="20" fill="#00675f" text-anchor="middle" >same size</text>
+<text x="507" y="23" font-size="20" fill="#b04a27" text-anchor="middle" >loose</text>
+<rect x="87" y="35" width="150" height="62" rx="7" fill="#e1f3ef" stroke="#00675f" stroke-width="2.5"/>
+<path d="M88 39 l74 30 74 -30" fill="none" stroke="#00675f" stroke-width="2" />
+<text x="162" y="87" font-size="23" fill="#00675f" text-anchor="middle" font-style="italic">x</text>
+<rect x="277" y="35" width="150" height="62" rx="7" fill="#e1f3ef" stroke="#00675f" stroke-width="2.5"/>
+<path d="M278 39 l74 30 74 -30" fill="none" stroke="#00675f" stroke-width="2" />
+<text x="352" y="87" font-size="23" fill="#00675f" text-anchor="middle" font-style="italic">x</text>
+<circle cx="463" cy="68" r="16" fill="#fae9df" stroke="#b04a27" stroke-width="2.5"/>
+<circle cx="463" cy="68" r="4" fill="#ffffff" stroke="#b04a27" stroke-width="1.5"/>
+<circle cx="506" cy="68" r="16" fill="#fae9df" stroke="#b04a27" stroke-width="2.5"/>
+<circle cx="506" cy="68" r="4" fill="#ffffff" stroke="#b04a27" stroke-width="1.5"/>
+<circle cx="549" cy="68" r="16" fill="#fae9df" stroke="#b04a27" stroke-width="2.5"/>
+<circle cx="549" cy="68" r="4" fill="#ffffff" stroke="#b04a27" stroke-width="1.5"/>
+<line x1="61" y1="123" x2="561" y2="123" stroke="#c4d4d6" stroke-width="2" />
+<circle cx="91" cy="159" r="15" fill="#ffffff" stroke="#16343e" stroke-width="2"/>
+<circle cx="91" cy="159" r="4" fill="#ffffff" stroke="#627980" stroke-width="1.5"/>
+<circle cx="135" cy="159" r="15" fill="#ffffff" stroke="#16343e" stroke-width="2"/>
+<circle cx="135" cy="159" r="4" fill="#ffffff" stroke="#627980" stroke-width="1.5"/>
+<circle cx="179" cy="159" r="15" fill="#ffffff" stroke="#16343e" stroke-width="2"/>
+<circle cx="179" cy="159" r="4" fill="#ffffff" stroke="#627980" stroke-width="1.5"/>
+<circle cx="223" cy="159" r="15" fill="#ffffff" stroke="#16343e" stroke-width="2"/>
+<circle cx="223" cy="159" r="4" fill="#ffffff" stroke="#627980" stroke-width="1.5"/>
+<circle cx="267" cy="159" r="15" fill="#ffffff" stroke="#16343e" stroke-width="2"/>
+<circle cx="267" cy="159" r="4" fill="#ffffff" stroke="#627980" stroke-width="1.5"/>
+<circle cx="311" cy="159" r="15" fill="#ffffff" stroke="#16343e" stroke-width="2"/>
+<circle cx="311" cy="159" r="4" fill="#ffffff" stroke="#627980" stroke-width="1.5"/>
+<circle cx="355" cy="159" r="15" fill="#ffffff" stroke="#16343e" stroke-width="2"/>
+<circle cx="355" cy="159" r="4" fill="#ffffff" stroke="#627980" stroke-width="1.5"/>
+<circle cx="399" cy="159" r="15" fill="#ffffff" stroke="#16343e" stroke-width="2"/>
+<circle cx="399" cy="159" r="4" fill="#ffffff" stroke="#627980" stroke-width="1.5"/>
+<circle cx="443" cy="159" r="15" fill="#ffffff" stroke="#16343e" stroke-width="2"/>
+<circle cx="443" cy="159" r="4" fill="#ffffff" stroke="#627980" stroke-width="1.5"/>
+<circle cx="487" cy="159" r="15" fill="#ffffff" stroke="#16343e" stroke-width="2"/>
+<circle cx="487" cy="159" r="4" fill="#ffffff" stroke="#627980" stroke-width="1.5"/>
+<circle cx="531" cy="159" r="15" fill="#ffffff" stroke="#16343e" stroke-width="2"/>
+<circle cx="531" cy="159" r="4" fill="#ffffff" stroke="#627980" stroke-width="1.5"/>
+<text x="311" y="211" font-size="21" fill="#16343e" text-anchor="middle" >11 buttons altogether</text>
+
+</g>
+</svg>

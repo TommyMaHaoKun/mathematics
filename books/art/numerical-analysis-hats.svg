@@ -1,0 +1,20 @@
+<svg viewBox="0 0 551 220" xmlns="http://www.w3.org/2000/svg" font-family="Arial, sans-serif" font-size="19" fill="#152e36">
+<defs><marker id="at" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto"><path d="M0,0L7,3.5L0,7L1.8,3.5Z" fill="#08655f"/></marker><marker id="ar" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto"><path d="M0,0L7,3.5L0,7L1.8,3.5Z" fill="#a04429"/></marker><marker id="am" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto"><path d="M0,0L7,3.5L0,7L1.8,3.5Z" fill="#607179"/></marker><marker id="ai" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto"><path d="M0,0L7,3.5L0,7L1.8,3.5Z" fill="#152e36"/></marker></defs>
+<path d="M45,172L155,63L265,172Z" fill="#e1f1ef" stroke="#08655f" stroke-width="2.3"></path>
+<path d="M155,172L265,63L375,172" fill="none" stroke="#a04429" stroke-width="2.8"></path>
+<line x1="38" y1="172" x2="500" y2="172" stroke="#607179" stroke-width="1.5"></line>
+<circle cx="45" cy="172" r="4" fill="#152e36"></circle>
+<text x="45" y="201" text-anchor="middle" font-size="19" fill="#152e36">0</text>
+<circle cx="155" cy="172" r="4" fill="#152e36"></circle>
+<text x="155" y="201" text-anchor="middle" font-size="19" fill="#152e36">¼</text>
+<circle cx="265" cy="172" r="4" fill="#152e36"></circle>
+<text x="265" y="201" text-anchor="middle" font-size="19" fill="#152e36">½</text>
+<circle cx="375" cy="172" r="4" fill="#152e36"></circle>
+<text x="375" y="201" text-anchor="middle" font-size="19" fill="#152e36">¾</text>
+<circle cx="485" cy="172" r="4" fill="#152e36"></circle>
+<text x="485" y="201" text-anchor="middle" font-size="19" fill="#152e36">1</text>
+<text x="150" y="41" text-anchor="middle" font-size="19" fill="#08655f">First hat</text>
+<text x="299" y="41" text-anchor="middle" font-size="19" fill="#a04429">Second hat</text>
+<text x="448" y="115" text-anchor="middle" font-size="19" fill="#607179">Zero here</text>
+<line x1="447" y1="126" x2="447" y2="164" stroke="#607179" stroke-width="1.5"></line>
+</svg>

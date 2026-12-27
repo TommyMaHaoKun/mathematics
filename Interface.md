@@ -20,6 +20,17 @@
 | Loading indicator | Show that a requested view or article is being retrieved. |
 | This atlas requires JavaScript to draw the connections between topics. | Explain how to display the site if scripting is disabled. |
 
+## Textbooks
+
+| Element or text | Reader purpose |
+| --- | --- |
+| Download icon | Distinguish a file download from a link to another article. |
+| Textbook PDF | Save the current subject’s book for reading offline. |
+| {Subject} textbook PDF | Identify the book available from a subtopic or a related research record. |
+| Ages {min}–{max} · {pages} pages | Check the intended reader and length before downloading. |
+| Download {Subject} textbook (PDF) | Identify the book and file type on hover or with a screen reader. |
+| Ages {min}–{max} · {lessons} lessons · {pages} pages | Check the course level and scope from a compact link. |
+
 ## Subjects, prerequisites and network
 
 | Element or text | Reader purpose |

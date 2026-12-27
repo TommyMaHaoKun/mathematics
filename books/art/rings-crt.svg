@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="550" height="278" viewBox="0 0 550 278">
+<g stroke-linejoin="round" stroke-linecap="round" font-family="Arial, sans-serif" font-size="21" fill="#16343e">
+<text x="78" y="30" font-size="19" fill="#16343e" text-anchor="middle" >modulo 12</text>
+<text x="462" y="30" font-size="19" fill="#16343e" text-anchor="middle" >modulo 4 and 3</text>
+<rect x="32.5" y="61.5" width="91" height="41" rx="5" fill="#e1f3ef" stroke="#00675f" stroke-width="1.6"/>
+<text x="78" y="89" font-size="20" fill="#00675f" text-anchor="middle" >9</text>
+<rect x="400.5" y="61.5" width="123" height="41" rx="5" fill="#e1f3ef" stroke="#00675f" stroke-width="1.6"/>
+<text x="462" y="89" font-size="20" fill="#00675f" text-anchor="middle" >(1, 0)</text>
+<line x1="145" y1="82" x2="381" y2="82" stroke="#00675f" stroke-width="2" />
+<path d="M371.95,86.26 381,82 371.95,77.74" fill="none" stroke="#00675f" stroke-width="2" />
+<text x="263" y="72" font-size="18" fill="#00675f" text-anchor="middle" >first coordinate</text>
+<rect x="32.5" y="138.5" width="91" height="41" rx="5" fill="#fae9df" stroke="#b04a27" stroke-width="1.6"/>
+<text x="78" y="166" font-size="20" fill="#b04a27" text-anchor="middle" >4</text>
+<rect x="400.5" y="138.5" width="123" height="41" rx="5" fill="#fae9df" stroke="#b04a27" stroke-width="1.6"/>
+<text x="462" y="166" font-size="20" fill="#b04a27" text-anchor="middle" >(0, 1)</text>
+<line x1="145" y1="159" x2="381" y2="159" stroke="#b04a27" stroke-width="2" />
+<path d="M371.95,163.26 381,159 371.95,154.74" fill="none" stroke="#b04a27" stroke-width="2" />
+<text x="263" y="149" font-size="18" fill="#b04a27" text-anchor="middle" >second coordinate</text>
+<rect x="32.5" y="215.5" width="91" height="41" rx="5" fill="#e5f1fa" stroke="#205b84" stroke-width="1.6"/>
+<text x="78" y="243" font-size="20" fill="#205b84" text-anchor="middle" >1</text>
+<rect x="400.5" y="215.5" width="123" height="41" rx="5" fill="#e5f1fa" stroke="#205b84" stroke-width="1.6"/>
+<text x="462" y="243" font-size="20" fill="#205b84" text-anchor="middle" >(1, 1)</text>
+<line x1="145" y1="236" x2="381" y2="236" stroke="#205b84" stroke-width="2" />
+<path d="M371.95,240.26 381,236 371.95,231.74" fill="none" stroke="#205b84" stroke-width="2" />
+<text x="263" y="226" font-size="18" fill="#205b84" text-anchor="middle" >both coordinates</text>
+
+</g>
+</svg>

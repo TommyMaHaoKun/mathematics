@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 209" font-family="Arial, sans-serif" font-size="20" stroke-linecap="round" stroke-linejoin="round">
+<path d="M69 101 L131 21 L151 105 Z" stroke="#526873" stroke-width="2" fill="#f3f9f6" />
+<path d="M131 21 L263 21 L151 105 Z" stroke="#526873" stroke-width="2" fill="#d9efeb" />
+<path d="M263 21 L151 105 L241 87 Z" stroke="#526873" stroke-width="2" fill="#f3f9f6" />
+<path d="M69 101 L131 183 L151 105 Z" stroke="#526873" stroke-width="2" fill="#d9efeb" />
+<path d="M131 183 L151 105 L241 87 Z" stroke="#526873" stroke-width="2" fill="#f3f9f6" />
+<path d="M263 183 L131 183 L241 87 Z" stroke="#526873" stroke-width="2" fill="#d9efeb" />
+<path d="M327 101 L263 183 L241 87 Z" stroke="#526873" stroke-width="2" fill="#f3f9f6" />
+<path d="M263 21 L327 101 L241 87 Z" stroke="#526873" stroke-width="2" fill="#d9efeb" />
+<path d="M69 101 L131 21 L263 21 L327 101 L263 183 L131 183 Z" stroke="#076b68" stroke-width="3.8" fill="none" />
+<ellipse cx="151" cy="105" rx="22" ry="22" stroke="#ab4727" stroke-width="2.7" fill="none" stroke-dasharray="6 6"/>
+<ellipse cx="241" cy="87" rx="22" ry="22" stroke="#ab4727" stroke-width="2.7" fill="none" stroke-dasharray="6 6"/>
+<ellipse cx="69" cy="101" rx="6" ry="6" stroke="#ffffff" stroke-width="1.5" fill="#076b68" />
+<ellipse cx="131" cy="21" rx="6" ry="6" stroke="#ffffff" stroke-width="1.5" fill="#076b68" />
+<ellipse cx="263" cy="21" rx="6" ry="6" stroke="#ffffff" stroke-width="1.5" fill="#076b68" />
+<ellipse cx="327" cy="101" rx="6" ry="6" stroke="#ffffff" stroke-width="1.5" fill="#076b68" />
+<ellipse cx="263" cy="183" rx="6" ry="6" stroke="#ffffff" stroke-width="1.5" fill="#076b68" />
+<ellipse cx="131" cy="183" rx="6" ry="6" stroke="#ffffff" stroke-width="1.5" fill="#076b68" />
+<ellipse cx="151" cy="105" rx="6" ry="6" stroke="#ffffff" stroke-width="1.5" fill="#ab4727" />
+<ellipse cx="241" cy="87" rx="6" ry="6" stroke="#ffffff" stroke-width="1.5" fill="#ab4727" />
+<text x="378" y="53" text-anchor="start" fill="#076b68" font-size="19" >boundary vertices</text><text x="576" y="53" text-anchor="end" fill="#076b68" font-size="20" font-weight="bold" >6</text>
+<text x="378" y="89" text-anchor="start" fill="#ab4727" font-size="19" >interior vertices</text><text x="576" y="89" text-anchor="end" fill="#ab4727" font-size="20" font-weight="bold" >2</text>
+<text x="378" y="125" text-anchor="start" fill="#193640" font-size="19" >triangles</text><text x="576" y="125" text-anchor="end" fill="#193640" font-size="20" font-weight="bold" >8</text>
+<text x="378" y="161" text-anchor="start" fill="#193640" font-size="19" >total edges</text><text x="576" y="161" text-anchor="end" fill="#193640" font-size="20" font-weight="bold" >15</text>
+</svg>

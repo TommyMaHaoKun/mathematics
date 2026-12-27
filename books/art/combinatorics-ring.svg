@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 567 297" fill="none" stroke-linejoin="round" stroke-linecap="round" font-family="sans-serif">
+<circle cx="148" cy="151" r="101" fill="#ffffff" stroke="#aac6c5" stroke-width="4"/>
+<circle cx="148" cy="50" r="15" fill="#fcecdf" stroke="#a94527" stroke-width="2.5"/>
+<circle cx="148" cy="50" r="5.2" fill="#a94527" stroke="#a94527" stroke-width="1"/>
+<text x="148" y="24.387" text-anchor="middle" font-size="18" font-weight="700" fill="#a94527">1</text>
+<circle cx="198.5" cy="63.53" r="15" fill="#47676d" stroke="#18363b" stroke-width="2.5"/>
+
+<text x="214.3065" y="42.15189" text-anchor="middle" font-size="18" font-weight="700" fill="#18363b">2</text>
+<circle cx="235.47" cy="100.5" r="15" fill="#47676d" stroke="#18363b" stroke-width="2.5"/>
+
+<text x="262.84811" y="90.6935" text-anchor="middle" font-size="18" font-weight="700" fill="#18363b">3</text>
+<circle cx="249" cy="151" r="15" fill="#fcecdf" stroke="#a94527" stroke-width="2.5"/>
+<circle cx="249" cy="151" r="5.2" fill="#a94527" stroke="#a94527" stroke-width="1"/>
+<text x="280.613" y="157" text-anchor="middle" font-size="18" font-weight="700" fill="#18363b">4</text>
+<circle cx="235.47" cy="201.5" r="15" fill="#47676d" stroke="#18363b" stroke-width="2.5"/>
+
+<text x="262.84811" y="223.3065" text-anchor="middle" font-size="18" font-weight="700" fill="#18363b">5</text>
+<circle cx="198.5" cy="238.47" r="15" fill="#fcecdf" stroke="#a94527" stroke-width="2.5"/>
+<circle cx="198.5" cy="238.47" r="5.2" fill="#a94527" stroke="#a94527" stroke-width="1"/>
+<text x="214.3065" y="271.84811" text-anchor="middle" font-size="18" font-weight="700" fill="#18363b">6</text>
+<circle cx="148" cy="252" r="15" fill="#47676d" stroke="#18363b" stroke-width="2.5"/>
+
+<text x="148" y="289.613" text-anchor="middle" font-size="18" font-weight="700" fill="#18363b">7</text>
+<circle cx="97.5" cy="238.47" r="15" fill="#47676d" stroke="#18363b" stroke-width="2.5"/>
+
+<text x="81.6935" y="271.84811" text-anchor="middle" font-size="18" font-weight="700" fill="#18363b">8</text>
+<circle cx="60.53" cy="201.5" r="15" fill="#47676d" stroke="#18363b" stroke-width="2.5"/>
+
+<text x="33.15189" y="223.3065" text-anchor="middle" font-size="18" font-weight="700" fill="#18363b">9</text>
+<circle cx="47" cy="151" r="15" fill="#fcecdf" stroke="#a94527" stroke-width="2.5"/>
+<circle cx="47" cy="151" r="5.2" fill="#a94527" stroke="#a94527" stroke-width="1"/>
+<text x="15.387" y="157" text-anchor="middle" font-size="18" font-weight="700" fill="#18363b">10</text>
+<circle cx="60.53" cy="100.5" r="15" fill="#47676d" stroke="#18363b" stroke-width="2.5"/>
+
+<text x="33.15189" y="90.6935" text-anchor="middle" font-size="18" font-weight="700" fill="#18363b">11</text>
+<circle cx="97.5" cy="63.53" r="15" fill="#47676d" stroke="#18363b" stroke-width="2.5"/>
+
+<text x="81.6935" y="42.15189" text-anchor="middle" font-size="18" font-weight="700" fill="#18363b">12</text>
+<circle cx="148" cy="50" r="20" fill="none" stroke="#a94527" stroke-width="2"/>
+<path d="M 130 100 A 56 56 0 0 1 203 145" stroke="#0b6763" stroke-width="2.5" fill="none"/>
+<line x1="201" y1="137" x2="203" y2="145" stroke="#0b6763" stroke-width="3"/>
+<polygon points="203,145 194.0914493169688,135.53227985585417 206.40508818190008,132.45387013962136" fill="#0b6763" stroke="#0b6763" stroke-width="1"/>
+<text x="148" y="159" text-anchor="middle" font-size="19" font-weight="700" fill="#0b6763">Start at 1</text>
+<line x1="300" y1="26" x2="300" y2="269" stroke="#aac6c5" stroke-width="1.5"/>
+<text x="382" y="55" text-anchor="middle" font-size="20" font-weight="700" fill="#47676d">From / to</text>
+<text x="507" y="55" text-anchor="middle" font-size="20" font-weight="700" fill="#47676d">Dark</text>
+<rect x="329" y="74" width="225" height="39" rx="6" fill="#f3f7f6" stroke="none" stroke-width="2"/>
+<text x="382" y="101" text-anchor="middle" font-size="20" font-weight="400" fill="#18363b">1 to 4</text>
+<text x="507" y="101" text-anchor="middle" font-size="21" font-weight="700" fill="#a94527">2</text>
+<rect x="329" y="121" width="225" height="39" rx="6" fill="#ffffff" stroke="none" stroke-width="2"/>
+<text x="382" y="148" text-anchor="middle" font-size="20" font-weight="400" fill="#18363b">4 to 6</text>
+<text x="507" y="148" text-anchor="middle" font-size="21" font-weight="700" fill="#a94527">1</text>
+<rect x="329" y="168" width="225" height="39" rx="6" fill="#f3f7f6" stroke="none" stroke-width="2"/>
+<text x="382" y="195" text-anchor="middle" font-size="20" font-weight="400" fill="#18363b">6 to 10</text>
+<text x="507" y="195" text-anchor="middle" font-size="21" font-weight="700" fill="#a94527">3</text>
+<rect x="329" y="215" width="225" height="39" rx="6" fill="#ffffff" stroke="none" stroke-width="2"/>
+<text x="382" y="242" text-anchor="middle" font-size="20" font-weight="400" fill="#18363b">10 to 1</text>
+<text x="507" y="242" text-anchor="middle" font-size="21" font-weight="700" fill="#a94527">2</text>
+</svg>

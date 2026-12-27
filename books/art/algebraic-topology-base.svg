@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 225" font-family="Arial, sans-serif" font-size="20" stroke-linecap="round" stroke-linejoin="round">
+<g transform="translate(195 109)" >
+<ellipse cx="-77" cy="-15" rx="69" ry="69" stroke="#076b68" stroke-width="4" fill="none" />
+<path d="M-145 -4 L-141.32 -18.78 L-146.75 -14.78 L-153.16 -16.86 Z" stroke="#076b68" stroke-width="1" fill="#076b68" />
+<text x="-77" y="-10" text-anchor="middle" fill="#076b68" font-size="23" >α</text>
+<path d="M-8 -15 L-4.67 -12.98 L-1.33 -10.96 L2 -8.97 L5.33 -7.01 L8.67 -5.08 L12 -3.2 L15.33 -1.39 L18.67 0.37 L22 2.05 L25.33 3.64 L28.67 5.15 L32 6.55 L35.33 7.85 L38.67 9.04 L42 10.11 L45.33 11.07 L48.67 11.89 L52 12.58 L55.33 13.14 L58.67 13.56 L62 13.84 L65.33 13.98 L68.67 13.98 L72 13.84 L75.33 13.56 L78.67 13.14 L82 12.58 L85.33 11.89 L88.67 11.07 L92 10.11 L95.33 9.04 L98.67 7.85 L102 6.55 L105.33 5.15 L108.67 3.64 L112 2.05 L115.33 0.37 L118.67 -1.39 L122 -3.2 L125.33 -5.08 L128.67 -7.01 L132 -8.97 L135.33 -10.96 L138.67 -12.98 L142 -15 L145.33 -17.02 L148.67 -19.04 L152 -21.03 L155.33 -22.99 L158.67 -24.92 L162 -26.8 L165.33 -28.61 L168.67 -30.37 L172 -32.05 L175.33 -33.64 L178.67 -35.15 L182 -36.55 L185.33 -37.85 L188.67 -39.04 L192 -40.11 L195.33 -41.07 L198.67 -41.89 L202 -42.58 L205.33 -43.14 L208.67 -43.56 L212 -43.84 L215.33 -43.98 L218.67 -43.98 L222 -43.84 L225.33 -43.56 L228.67 -43.14 L232 -42.58 L235.33 -41.89 L238.67 -41.07 L242 -40.11 L245.33 -39.04 L248.67 -37.85 L252 -36.55 L255.33 -35.15 L258.67 -33.64 L262 -32.05 L265.33 -30.37 L268.67 -28.61 L272 -26.8 L275.33 -24.92 L278.67 -22.99 L282 -21.03 L285.33 -19.04 L288.67 -17.02 L292 -15" stroke="#ab4727" stroke-width="4.1" fill="none" /><path d="M172 -32.05 L157.7 -31.68 L162.9 -27.57 L162.97 -20.95 Z" stroke="#ab4727" stroke-width="1" fill="#ab4727" />
+<ellipse cx="-8" cy="-15" rx="6" ry="6" stroke="#ffffff" stroke-width="1.5" fill="#193640" /><text x="2" y="-29" text-anchor="middle" fill="#193640" font-size="20" >p</text>
+<ellipse cx="292" cy="-15" rx="6" ry="6" stroke="#ffffff" stroke-width="1.5" fill="#193640" /><text x="309" y="-9" text-anchor="middle" fill="#193640" font-size="20" >q</text>
+<text x="145" y="22" text-anchor="middle" fill="#ab4727" font-size="22" >η</text>
+<text x="103" y="107" text-anchor="middle" fill="#526873" font-size="18" >begin at q and travel back to p</text>
+</g>
+</svg>

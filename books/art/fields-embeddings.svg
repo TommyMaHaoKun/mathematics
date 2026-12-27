@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="494" height="251" viewBox="0 0 494 251">
+<g stroke-linejoin="round" stroke-linecap="round" font-family="Arial, sans-serif" font-size="21" fill="#16343e">
+<line x1="140.5" y1="108.32730263157895" x2="314.81720430107526" y2="55" stroke="#00675f" stroke-width="2" />
+<path d="M307.41,61.72 314.82,55 304.92,53.57" fill="none" stroke="#00675f" stroke-width="2" />
+<text x="233" y="62.5" font-size="18" fill="#00675f" text-anchor="middle" >real</text>
+<line x1="140.5" y1="125" x2="314.5" y2="125" stroke="#b04a27" stroke-width="2" />
+<path d="M305.45,129.26 314.5,125 305.45,120.74" fill="none" stroke="#b04a27" stroke-width="2" />
+<text x="232" y="116" font-size="18" fill="#b04a27" text-anchor="middle" >nonreal</text>
+<line x1="140.5" y1="141.67269736842104" x2="314.81720430107526" y2="195" stroke="#b04a27" stroke-width="2" />
+<path d="M304.92,196.43 314.82,195 307.41,188.28" fill="none" stroke="#b04a27" stroke-width="2" />
+<text x="233" y="195.5" font-size="18" fill="#b04a27" text-anchor="middle" >nonreal</text>
+<rect x="34.5" y="105" width="103" height="40" rx="5" fill="#e1f3ef" stroke="#00675f" stroke-width="1.6"/>
+<text x="86" y="132" font-size="20" fill="#00675f" text-anchor="middle" >∛2</text>
+<rect x="317.5" y="12" width="145" height="40" rx="5" fill="#e1f3ef" stroke="#00675f" stroke-width="1.6"/>
+<text x="390" y="39" font-size="20" fill="#00675f" text-anchor="middle" >∛2</text>
+<rect x="317.5" y="105" width="145" height="40" rx="5" fill="#fae9df" stroke="#b04a27" stroke-width="1.6"/>
+<text x="390" y="132" font-size="20" fill="#b04a27" text-anchor="middle" >ω ∛2</text>
+<rect x="317.5" y="198" width="145" height="40" rx="5" fill="#fae9df" stroke="#b04a27" stroke-width="1.6"/>
+<text x="390" y="225" font-size="20" fill="#b04a27" text-anchor="middle" >ω² ∛2</text>
+
+</g>
+</svg>

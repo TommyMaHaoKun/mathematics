@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 594 239" font-family="Arial, sans-serif" stroke-linejoin="round" stroke-linecap="round">
+<text x="61" y="25" font-size="18" fill="#4d636c" text-anchor="start">Position</text>
+<line x1="61" y1="163.5" x2="563" y2="163.5" stroke="#bdcfce" stroke-width="1.2"/>
+<text x="51" y="169.45" font-size="17" fill="#4d636c" text-anchor="end">−1</text>
+<line x1="61" y1="136.5" x2="563" y2="136.5" stroke="#bdcfce" stroke-width="1.2"/>
+<text x="51" y="142.45" font-size="17" fill="#4d636c" text-anchor="end">0</text>
+<line x1="61" y1="109.5" x2="563" y2="109.5" stroke="#bdcfce" stroke-width="1.2"/>
+<text x="51" y="115.45" font-size="17" fill="#4d636c" text-anchor="end">1</text>
+<line x1="61" y1="82.5" x2="563" y2="82.5" stroke="#bdcfce" stroke-width="1.2"/>
+<text x="51" y="88.45" font-size="17" fill="#4d636c" text-anchor="end">2</text>
+<line x1="61" y1="55.5" x2="563" y2="55.5" stroke="#bdcfce" stroke-width="1.2"/>
+<text x="51" y="61.45" font-size="17" fill="#4d636c" text-anchor="end">3</text>
+<line x1="61" y1="42" x2="61" y2="177" stroke="#4d636c" stroke-width="1.6"/>
+<line x1="61" y1="177" x2="563" y2="177" stroke="#4d636c" stroke-width="1.6"/>
+<line x1="61" y1="177" x2="61" y2="182" stroke="#4d636c" stroke-width="1.7"/>
+<text x="61" y="202" font-size="17" fill="#4d636c" text-anchor="middle">0</text>
+<line x1="116.78" y1="177" x2="116.78" y2="182" stroke="#4d636c" stroke-width="1.7"/>
+<text x="116.78" y="202" font-size="17" fill="#4d636c" text-anchor="middle">1</text>
+<line x1="172.56" y1="177" x2="172.56" y2="182" stroke="#4d636c" stroke-width="1.7"/>
+<text x="172.56" y="202" font-size="17" fill="#4d636c" text-anchor="middle">2</text>
+<line x1="228.33" y1="177" x2="228.33" y2="182" stroke="#4d636c" stroke-width="1.7"/>
+<text x="228.33" y="202" font-size="17" fill="#4d636c" text-anchor="middle">3</text>
+<line x1="284.11" y1="177" x2="284.11" y2="182" stroke="#4d636c" stroke-width="1.7"/>
+<text x="284.11" y="202" font-size="17" fill="#4d636c" text-anchor="middle">4</text>
+<line x1="339.89" y1="177" x2="339.89" y2="182" stroke="#4d636c" stroke-width="1.7"/>
+<text x="339.89" y="202" font-size="17" fill="#4d636c" text-anchor="middle">5</text>
+<line x1="395.67" y1="177" x2="395.67" y2="182" stroke="#4d636c" stroke-width="1.7"/>
+<text x="395.67" y="202" font-size="17" fill="#4d636c" text-anchor="middle">6</text>
+<line x1="451.44" y1="177" x2="451.44" y2="182" stroke="#4d636c" stroke-width="1.7"/>
+<text x="451.44" y="202" font-size="17" fill="#4d636c" text-anchor="middle">7</text>
+<line x1="507.22" y1="177" x2="507.22" y2="182" stroke="#4d636c" stroke-width="1.7"/>
+<text x="507.22" y="202" font-size="17" fill="#4d636c" text-anchor="middle">8</text>
+<line x1="563" y1="177" x2="563" y2="182" stroke="#4d636c" stroke-width="1.7"/>
+<text x="563" y="202" font-size="17" fill="#4d636c" text-anchor="middle">9</text>
+<text x="312" y="229" font-size="18" fill="#4d636c" text-anchor="middle">Time</text>
+<path d="M61,136.5L116.78,109.5L172.56,136.5L228.33,109.5L284.11,82.5L339.89,109.5L395.67,136.5L451.44,163.5L507.22,136.5L563,109.5" stroke="#4d636c" stroke-width="2.6" fill="none" stroke-dasharray="6 5"/>
+<circle cx="61" cy="136.5" r="4.8" fill="#4d636c" stroke="none" stroke-width="1.5"/>
+<circle cx="116.78" cy="109.5" r="4.8" fill="#4d636c" stroke="none" stroke-width="1.5"/>
+<circle cx="172.56" cy="136.5" r="4.8" fill="#4d636c" stroke="none" stroke-width="1.5"/>
+<circle cx="228.33" cy="109.5" r="4.8" fill="#4d636c" stroke="none" stroke-width="1.5"/>
+<circle cx="284.11" cy="82.5" r="4.8" fill="#4d636c" stroke="none" stroke-width="1.5"/>
+<circle cx="339.89" cy="109.5" r="4.8" fill="#4d636c" stroke="none" stroke-width="1.5"/>
+<circle cx="395.67" cy="136.5" r="4.8" fill="#4d636c" stroke="none" stroke-width="1.5"/>
+<circle cx="451.44" cy="163.5" r="4.8" fill="#4d636c" stroke="none" stroke-width="1.5"/>
+<circle cx="507.22" cy="136.5" r="4.8" fill="#4d636c" stroke="none" stroke-width="1.5"/>
+<circle cx="563" cy="109.5" r="4.8" fill="#4d636c" stroke="none" stroke-width="1.5"/>
+<path d="M61,136.5L116.78,109.5L172.56,136.5L228.33,109.5L284.11,82.5L339.89,82.5L395.67,82.5L451.44,82.5L507.22,82.5L563,82.5" stroke="#07645f" stroke-width="3" fill="none"/>
+<circle cx="61" cy="136.5" r="5.2" fill="#07645f" stroke="none" stroke-width="1.5"/>
+<circle cx="116.78" cy="109.5" r="5.2" fill="#07645f" stroke="none" stroke-width="1.5"/>
+<circle cx="172.56" cy="136.5" r="5.2" fill="#07645f" stroke="none" stroke-width="1.5"/>
+<circle cx="228.33" cy="109.5" r="5.2" fill="#07645f" stroke="none" stroke-width="1.5"/>
+<circle cx="284.11" cy="82.5" r="5.2" fill="#07645f" stroke="none" stroke-width="1.5"/>
+<circle cx="339.89" cy="82.5" r="5.2" fill="#07645f" stroke="none" stroke-width="1.5"/>
+<circle cx="395.67" cy="82.5" r="5.2" fill="#07645f" stroke="none" stroke-width="1.5"/>
+<circle cx="451.44" cy="82.5" r="5.2" fill="#07645f" stroke="none" stroke-width="1.5"/>
+<circle cx="507.22" cy="82.5" r="5.2" fill="#07645f" stroke="none" stroke-width="1.5"/>
+<circle cx="563" cy="82.5" r="5.2" fill="#07645f" stroke="none" stroke-width="1.5"/>
+<line x1="284.11" y1="163.5" x2="284.11" y2="58.2" stroke="#a04429" stroke-width="1.6" stroke-dasharray="6 5"/>
+<text x="284.11" y="52.8" font-size="18" fill="#a04429" text-anchor="middle">Stop</text>
+<text x="479.33" y="70.35" font-size="17" fill="#07645f" text-anchor="middle">Stopped path</text>
+<text x="507.22" y="110.85" font-size="17" fill="#4d636c" text-anchor="middle">Original</text>
+</svg>

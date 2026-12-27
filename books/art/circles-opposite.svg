@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="490" height="247" viewBox="0 0 490 247">
+<circle cx="116" cy="124" r="94" stroke="#486069" stroke-width="1.5" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 28.243,90.313 L 173.872,49.927 L 205.893,151.483 L 99.677,216.572 Z" stroke="#192D36" stroke-width="2.1" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 28.243,90.313 A 94 94 0 1 0 205.893,151.483" stroke="#A24423" stroke-width="4.3" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 151.709,56.073 A 23 23 0 0 0 180.788,71.862" stroke="#A24423" stroke-width="2.2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="153.354" y="93.581" fill="#A24423" font-family="Libertinus Serif" font-size="17" text-anchor="middle">92°</text>
+<path d="M 28.243,90.313 L 205.893,151.483" stroke="#486069" stroke-width="1.7" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="5 4"/>
+<circle cx="28.243" cy="90.313" r="3.8" stroke="none" stroke-width="1.5" fill="#192D36" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="12.373" y="90.431" fill="#192D36" font-family="Libertinus Serif" font-size="18" text-anchor="middle" font-style="italic">A</text>
+<circle cx="173.872" cy="49.927" r="3.8" stroke="none" stroke-width="1.5" fill="#192D36" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="184.338" y="42.741" fill="#192D36" font-family="Libertinus Serif" font-size="18" text-anchor="middle" font-style="italic">B</text>
+<circle cx="205.893" cy="151.483" r="3.8" stroke="none" stroke-width="1.5" fill="#192D36" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="222.15" y="162.663" fill="#192D36" font-family="Libertinus Serif" font-size="18" text-anchor="middle" font-style="italic">C</text>
+<circle cx="99.677" cy="216.572" r="3.8" stroke="none" stroke-width="1.5" fill="#192D36" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="96.725" y="239.524" fill="#192D36" font-family="Libertinus Serif" font-size="18" text-anchor="middle" font-style="italic">D</text>
+<circle cx="368" cy="124" r="94" stroke="#486069" stroke-width="1.5" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 280.243,90.313 L 425.872,49.927 L 457.893,151.483 L 351.677,216.572 Z" stroke="#192D36" stroke-width="2.1" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 457.893,151.483 A 94 94 0 0 0 280.243,90.313" stroke="#00645F" stroke-width="4.3" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 340.351,196.554 A 23 23 0 0 1 371.288,204.554" stroke="#00645F" stroke-width="2.2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="362.443" y="180.807" fill="#00645F" font-family="Libertinus Serif" font-size="17" text-anchor="middle">88°</text>
+<path d="M 280.243,90.313 L 457.893,151.483" stroke="#486069" stroke-width="1.7" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="5 4"/>
+<circle cx="280.243" cy="90.313" r="3.8" stroke="none" stroke-width="1.5" fill="#192D36" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="264.373" y="90.431" fill="#192D36" font-family="Libertinus Serif" font-size="18" text-anchor="middle" font-style="italic">A</text>
+<circle cx="425.872" cy="49.927" r="3.8" stroke="none" stroke-width="1.5" fill="#192D36" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="436.338" y="42.741" fill="#192D36" font-family="Libertinus Serif" font-size="18" text-anchor="middle" font-style="italic">B</text>
+<circle cx="457.893" cy="151.483" r="3.8" stroke="none" stroke-width="1.5" fill="#192D36" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="474.15" y="162.663" fill="#192D36" font-family="Libertinus Serif" font-size="18" text-anchor="middle" font-style="italic">C</text>
+<circle cx="351.677" cy="216.572" r="3.8" stroke="none" stroke-width="1.5" fill="#192D36" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="348.725" y="239.524" fill="#192D36" font-family="Libertinus Serif" font-size="18" text-anchor="middle" font-style="italic">D</text>
+</svg>

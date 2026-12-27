@@ -1,0 +1,15 @@
+<svg viewBox="0 0 558 215" xmlns="http://www.w3.org/2000/svg" font-family="Arial, sans-serif" font-size="19" fill="#152e36">
+<defs><marker id="at" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto"><path d="M0,0L7,3.5L0,7L1.8,3.5Z" fill="#08655f"/></marker><marker id="ar" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto"><path d="M0,0L7,3.5L0,7L1.8,3.5Z" fill="#a04429"/></marker><marker id="am" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto"><path d="M0,0L7,3.5L0,7L1.8,3.5Z" fill="#607179"/></marker><marker id="ai" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto"><path d="M0,0L7,3.5L0,7L1.8,3.5Z" fill="#152e36"/></marker></defs>
+<path d="M17.2,50.98L24.96,58.89L32.72,66.5L40.48,73.82L48.24,80.85L56,87.59L63.76,94.03L71.52,100.18L79.28,106.03L87.04,111.59L94.8,116.87L102.56,121.84L110.32,126.53L118.08,130.92L125.84,135.02L133.6,138.82L141.36,142.34L149.12,145.56L156.88,148.49L164.64,151.12L172.4,153.47L180.16,155.51L187.92,157.27L195.68,158.74L203.44,159.91L211.2,160.79L218.96,161.37L226.72,161.66L234.48,161.66L242.24,161.37L250,160.79L257.76,159.91L265.52,158.74L273.28,157.27L281.04,155.51L288.8,153.47L296.56,151.12L304.32,148.49L312.08,145.56L319.84,142.34L327.6,138.83L335.36,135.02L343.12,130.92L350.88,126.53L358.64,121.84L366.4,116.87L374.16,111.59L381.92,106.03L389.68,100.18L397.44,94.03L405.2,87.59L412.96,80.85L420.72,73.82L428.48,66.5L436.24,58.89L444,50.98L451.76,42.79L459.52,34.3L467.28,25.51L475.04,16.43" fill="none" stroke="#08655f" stroke-width="2.8"></path>
+<line x1="56" y1="87.59" x2="444" y2="50.98" stroke="#607179" stroke-width="2"></line>
+<line x1="288.8" y1="153.47" x2="288.8" y2="65.62" stroke="#a04429" stroke-width="1.8" stroke-dasharray="4 4"></line>
+<circle cx="56" cy="87.59" r="4.5" fill="#08655f"></circle>
+<text x="56" y="202" text-anchor="middle" font-size="19" fill="#152e36">a</text>
+<circle cx="288.8" cy="153.47" r="4.5" fill="#08655f"></circle>
+<text x="288.8" y="202" text-anchor="middle" font-size="19" fill="#152e36">0.4a + 0.6b</text>
+<circle cx="444" cy="50.98" r="4.5" fill="#08655f"></circle>
+<text x="444" y="202" text-anchor="middle" font-size="19" fill="#152e36">b</text>
+<circle cx="288.8" cy="65.62" r="4.5" fill="#a04429"></circle>
+<text x="190" y="52" text-anchor="middle" font-size="19" fill="#152e36">Chord</text>
+<text x="413" y="165" text-anchor="middle" font-size="19" fill="#08655f">Graph</text>
+</svg>

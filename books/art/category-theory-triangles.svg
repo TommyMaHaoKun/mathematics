@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="564" height="201" viewBox="0 0 564 201" font-family="Arial, sans-serif" text-anchor="middle" stroke-linecap="round" stroke-linejoin="round">
+<path d="M282 12 L282 189" fill="none" stroke="#B9CFCC" stroke-width="1.35"/>
+<text x="51" y="170" text-anchor="middle" fill="#192D36" font-size="23" font-family="Times New Roman, serif" font-style="italic">L X</text>
+<text x="233" y="170" text-anchor="middle" fill="#192D36" font-size="23" font-family="Times New Roman, serif" font-style="italic">L X</text>
+<text x="142" y="31" text-anchor="middle" fill="#192D36" font-size="23" font-family="Times New Roman, serif" font-style="italic">L R L X</text>
+<path d="M69 146 L 130.98 48.6" fill="none" stroke="#A24423" stroke-width="2"/>
+<path d="M130.66 56.82 L132 47 L123.68 52.37 Z" fill="#A24423" stroke="#A24423" stroke-width="1"/>
+<path d="M152 47 L 213.98 144.4" fill="none" stroke="#00645F" stroke-width="2"/>
+<path d="M206.68 140.63 L215 146 L213.66 136.18 Z" fill="#00645F" stroke="#00645F" stroke-width="1"/>
+<path d="M86 163 L 196.1 163" fill="none" stroke="#486069" stroke-width="2" stroke-dasharray="6 5"/>
+<path d="M189 167.14 L198 163 L189 158.86 Z" fill="#486069" stroke="#486069" stroke-width="1"/>
+<text x="69" y="88" text-anchor="middle" fill="#A24423" font-size="21" font-family="Times New Roman, serif" font-style="italic">L η<tspan dy="4.83" font-size="15.33">X</tspan><tspan dy="-4.83" font-size="1"> </tspan></text>
+<text x="217" y="88" text-anchor="middle" fill="#00645F" font-size="21" font-family="Times New Roman, serif" font-style="italic">ε<tspan dy="4.83" font-size="15.33">LX</tspan><tspan dy="-4.83" font-size="1"> </tspan></text>
+<text x="142" y="191" text-anchor="middle" fill="#486069" font-size="16">identity</text>
+<text x="331" y="170" text-anchor="middle" fill="#192D36" font-size="23" font-family="Times New Roman, serif" font-style="italic">R Y</text>
+<text x="513" y="170" text-anchor="middle" fill="#192D36" font-size="23" font-family="Times New Roman, serif" font-style="italic">R Y</text>
+<text x="422" y="31" text-anchor="middle" fill="#192D36" font-size="23" font-family="Times New Roman, serif" font-style="italic">R L R Y</text>
+<path d="M349 146 L 410.98 48.6" fill="none" stroke="#A24423" stroke-width="2"/>
+<path d="M410.66 56.82 L412 47 L403.68 52.37 Z" fill="#A24423" stroke="#A24423" stroke-width="1"/>
+<path d="M432 47 L 493.98 144.4" fill="none" stroke="#00645F" stroke-width="2"/>
+<path d="M486.68 140.63 L495 146 L493.66 136.18 Z" fill="#00645F" stroke="#00645F" stroke-width="1"/>
+<path d="M366 163 L 476.1 163" fill="none" stroke="#486069" stroke-width="2" stroke-dasharray="6 5"/>
+<path d="M469 167.14 L478 163 L469 158.86 Z" fill="#486069" stroke="#486069" stroke-width="1"/>
+<text x="349" y="88" text-anchor="middle" fill="#A24423" font-size="21" font-family="Times New Roman, serif" font-style="italic">η<tspan dy="4.83" font-size="15.33">RY</tspan><tspan dy="-4.83" font-size="1"> </tspan></text>
+<text x="497" y="88" text-anchor="middle" fill="#00645F" font-size="21" font-family="Times New Roman, serif" font-style="italic">R ε<tspan dy="4.83" font-size="15.33">Y</tspan><tspan dy="-4.83" font-size="1"> </tspan></text>
+<text x="422" y="191" text-anchor="middle" fill="#486069" font-size="16">identity</text>
+</svg>

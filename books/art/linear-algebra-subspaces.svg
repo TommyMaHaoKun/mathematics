@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="556" height="206" viewBox="0 0 556 206">
+<g stroke-linejoin="round" stroke-linecap="round" font-family="Arial, sans-serif" font-size="21" fill="#16343e">
+<text x="105" y="24" font-size="21" fill="#16343e" text-anchor="middle" >inputs</text>
+<text x="451" y="24" font-size="21" fill="#16343e" text-anchor="middle" >outputs</text>
+<rect x="12" y="38" width="188" height="70" rx="7" fill="#e1f3ef" stroke="#00675f" stroke-width="1.6"/>
+<rect x="356" y="38" width="188" height="70" rx="7" fill="#e1f3ef" stroke="#00675f" stroke-width="1.6"/>
+<rect x="12" y="125" width="188" height="70" rx="7" fill="#fae9df" stroke="#b04a27" stroke-width="1.6"/>
+<rect x="356" y="125" width="188" height="70" rx="7" fill="#fae9df" stroke="#b04a27" stroke-width="1.6"/>
+<text x="106" y="68" font-size="20" fill="#00675f" text-anchor="middle" >row space</text>
+<text x="106" y="94" font-size="18" fill="#00675f" text-anchor="middle" >r dimensions</text>
+<text x="450" y="68" font-size="20" fill="#00675f" text-anchor="middle" >column space</text>
+<text x="450" y="94" font-size="18" fill="#00675f" text-anchor="middle" >r dimensions</text>
+<text x="106" y="154" font-size="20" fill="#b04a27" text-anchor="middle" >kernel</text>
+<text x="106" y="179" font-size="18" fill="#b04a27" text-anchor="middle" >n − r dimensions</text>
+<text x="450" y="154" font-size="20" fill="#b04a27" text-anchor="middle" >left kernel</text>
+<text x="450" y="179" font-size="18" fill="#b04a27" text-anchor="middle" >m − r dimensions</text>
+<line x1="212" y1="79" x2="343" y2="79" stroke="#00675f" stroke-width="2.8" />
+<path d="M333.05,83.69 343,79 333.05,74.31" fill="none" stroke="#00675f" stroke-width="2.8" />
+<text x="277" y="65" font-size="19" fill="#00675f" text-anchor="middle" >bijection</text>
+<line x1="212" y1="159" x2="280" y2="159" stroke="#b04a27" stroke-width="2.7" />
+<path d="M270.05,163.69 280,159 270.05,154.31" fill="none" stroke="#b04a27" stroke-width="2.7" />
+<text x="297" y="166" font-size="23" fill="#b04a27" text-anchor="middle" >0</text>
+
+</g>
+</svg>

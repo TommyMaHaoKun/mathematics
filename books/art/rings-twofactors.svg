@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="558" height="222" viewBox="0 0 558 222">
+<g stroke-linejoin="round" stroke-linecap="round" font-family="Arial, sans-serif" font-size="21" fill="#16343e">
+<rect x="237" y="17.5" width="84" height="41" rx="5" fill="#e1f3ef" stroke="#00675f" stroke-width="1.6"/>
+<text x="279" y="45" font-size="20" fill="#00675f" text-anchor="middle" >6</text>
+<line x1="234" y1="43" x2="134" y2="101" stroke="#00675f" stroke-width="2" />
+<path d="M139.69,92.78 134,101 143.96,100.15" fill="none" stroke="#00675f" stroke-width="2" />
+<rect x="26.5" y="103" width="215" height="54" rx="5" fill="#e1f3ef" stroke="#00675f" stroke-width="1.6"/>
+<text x="134" y="137" font-size="20" fill="#00675f" text-anchor="middle" >2 × 3</text>
+<text x="134" y="193" font-size="21" fill="#00675f" text-anchor="middle" >norms 4 and 9</text>
+<line x1="324" y1="43" x2="424" y2="101" stroke="#b04a27" stroke-width="2" />
+<path d="M414.04,100.15 424,101 418.31,92.78" fill="none" stroke="#b04a27" stroke-width="2" />
+<rect x="316.5" y="103" width="215" height="54" rx="5" fill="#fae9df" stroke="#b04a27" stroke-width="1.6"/>
+<text x="424" y="137" font-size="20" fill="#b04a27" text-anchor="middle" >(1 + w)(1 − w)</text>
+<text x="424" y="193" font-size="21" fill="#b04a27" text-anchor="middle" >norms 6 and 6</text>
+<text x="279" y="82" font-size="18" fill="#627980" text-anchor="middle" >norm 36</text>
+
+</g>
+</svg>

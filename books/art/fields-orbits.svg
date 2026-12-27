@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="479" height="237" viewBox="0 0 479 237">
+<g stroke-linejoin="round" stroke-linecap="round" font-family="Arial, sans-serif" font-size="21" fill="#16343e">
+<line x1="134.5" y1="67.38268590217984" x2="171.58587988004848" y2="131.61731409782016" stroke="#00675f" stroke-width="2.2" />
+<path d="M163.37,125.91 171.59,131.62 170.75,121.65" fill="none" stroke="#00675f" stroke-width="2.2" />
+<line x1="158.08587988004848" y1="155" x2="83.91412011995156" y2="155.00000000000003" stroke="#00675f" stroke-width="2.2" />
+<path d="M92.96,150.74 83.91,155 92.96,159.26" fill="none" stroke="#00675f" stroke-width="2.2" />
+<line x1="70.41412011995156" y1="131.61731409782018" x2="107.5" y2="67.38268590217984" stroke="#00675f" stroke-width="2.2" />
+<path d="M106.66,77.35 107.5,67.38 99.29,73.09" fill="none" stroke="#00675f" stroke-width="2.2" />
+<circle cx="121" cy="44" r="23" fill="#ffffff" stroke="#00675f" stroke-width="2"/>
+<text x="121" y="50.46" font-size="19" fill="#00675f" text-anchor="middle" >α</text>
+<circle cx="185.08587988004848" cy="155" r="23" fill="#ffffff" stroke="#00675f" stroke-width="2"/>
+<text x="185.08587988004848" y="161.46" font-size="19" fill="#00675f" text-anchor="middle" >α²</text>
+<circle cx="56.91412011995156" cy="155.00000000000003" r="23" fill="#ffffff" stroke="#00675f" stroke-width="2"/>
+<text x="56.91412011995156" y="161.46000000000004" font-size="19" fill="#00675f" text-anchor="middle" >α⁴</text>
+<line x1="367.5" y1="67.38268590217984" x2="404.5858798800485" y2="131.61731409782016" stroke="#b04a27" stroke-width="2.2" />
+<path d="M396.37,125.91 404.59,131.62 403.75,121.65" fill="none" stroke="#b04a27" stroke-width="2.2" />
+<line x1="391.0858798800485" y1="155" x2="316.9141201199516" y2="155.00000000000003" stroke="#b04a27" stroke-width="2.2" />
+<path d="M325.96,150.74 316.91,155 325.96,159.26" fill="none" stroke="#b04a27" stroke-width="2.2" />
+<line x1="303.4141201199516" y1="131.61731409782018" x2="340.5" y2="67.38268590217984" stroke="#b04a27" stroke-width="2.2" />
+<path d="M339.66,77.35 340.5,67.38 332.29,73.09" fill="none" stroke="#b04a27" stroke-width="2.2" />
+<circle cx="354" cy="44" r="23" fill="#ffffff" stroke="#b04a27" stroke-width="2"/>
+<text x="354" y="50.46" font-size="19" fill="#b04a27" text-anchor="middle" >α³</text>
+<circle cx="418.0858798800485" cy="155" r="23" fill="#ffffff" stroke="#b04a27" stroke-width="2"/>
+<text x="418.0858798800485" y="161.46" font-size="19" fill="#b04a27" text-anchor="middle" >α⁶</text>
+<circle cx="289.9141201199516" cy="155.00000000000003" r="23" fill="#ffffff" stroke="#b04a27" stroke-width="2"/>
+<text x="289.9141201199516" y="161.46000000000004" font-size="19" fill="#b04a27" text-anchor="middle" >α⁵</text>
+<text x="121" y="219" font-size="20" fill="#00675f" text-anchor="middle" >x³ + x + 1</text>
+<text x="354" y="219" font-size="20" fill="#b04a27" text-anchor="middle" >x³ + x² + 1</text>
+<line x1="237" y1="16" x2="237" y2="217" stroke="#c4d4d6" stroke-width="1.3" stroke-dasharray="7 6"/>
+
+</g>
+</svg>

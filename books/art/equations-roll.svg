@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="564" height="179" viewBox="0 0 564 179">
+<g stroke-linejoin="round" stroke-linecap="round" font-family="Arial, sans-serif" font-size="21" fill="#16343e">
+<rect x="24" y="63" width="43" height="53" rx="0" fill="#e1f3ef" stroke="#00675f" stroke-width="2"/>
+<text x="45.5" y="97" font-size="19" fill="#00675f" text-anchor="middle" >1</text>
+<rect x="67" y="63" width="43" height="53" rx="0" fill="#e1f3ef" stroke="#00675f" stroke-width="2"/>
+<text x="88.5" y="97" font-size="19" fill="#00675f" text-anchor="middle" >2</text>
+<rect x="110" y="63" width="43" height="53" rx="0" fill="#e1f3ef" stroke="#00675f" stroke-width="2"/>
+<text x="131.5" y="97" font-size="19" fill="#00675f" text-anchor="middle" >3</text>
+<rect x="153" y="63" width="43" height="53" rx="0" fill="#e1f3ef" stroke="#00675f" stroke-width="2"/>
+<text x="174.5" y="97" font-size="19" fill="#00675f" text-anchor="middle" >4</text>
+<rect x="196" y="63" width="43" height="53" rx="0" fill="#fae9df" stroke="#b04a27" stroke-width="2"/>
+<text x="217.5" y="97" font-size="19" fill="#b04a27" text-anchor="middle" >5</text>
+<rect x="239" y="63" width="43" height="53" rx="0" fill="#fae9df" stroke="#b04a27" stroke-width="2"/>
+<text x="260.5" y="97" font-size="19" fill="#b04a27" text-anchor="middle" >6</text>
+<rect x="282" y="63" width="43" height="53" rx="0" fill="#fae9df" stroke="#b04a27" stroke-width="2"/>
+<text x="303.5" y="97" font-size="19" fill="#b04a27" text-anchor="middle" >7</text>
+<rect x="325" y="63" width="43" height="53" rx="0" fill="#ffffff" stroke="#627980" stroke-width="2"/>
+<text x="346.5" y="97" font-size="19" fill="#627980" text-anchor="middle" >8</text>
+<rect x="368" y="63" width="43" height="53" rx="0" fill="#ffffff" stroke="#627980" stroke-width="2"/>
+<text x="389.5" y="97" font-size="19" fill="#627980" text-anchor="middle" >9</text>
+<rect x="411" y="63" width="43" height="53" rx="0" fill="#ffffff" stroke="#627980" stroke-width="2"/>
+<text x="432.5" y="97" font-size="19" fill="#627980" text-anchor="middle" >10</text>
+<rect x="454" y="63" width="43" height="53" rx="0" fill="#ffffff" stroke="#627980" stroke-width="2"/>
+<text x="475.5" y="97" font-size="19" fill="#627980" text-anchor="middle" >11</text>
+<rect x="497" y="63" width="43" height="53" rx="0" fill="#ffffff" stroke="#627980" stroke-width="2"/>
+<text x="518.5" y="97" font-size="19" fill="#627980" text-anchor="middle" >12</text>
+<path d="M28 54 v-10 h164 v10" fill="none" stroke="#00675f" stroke-width="2" />
+<text x="110" y="31" font-size="20" fill="#00675f" text-anchor="middle" >1/3 of roll</text>
+<path d="M200 54 v-10 h121 v10" fill="none" stroke="#b04a27" stroke-width="2" />
+<text x="260.5" y="31" font-size="20" fill="#b04a27" text-anchor="middle" >1/4 of roll</text>
+<path d="M329 54 v-10 h207 v10" fill="none" stroke="#627980" stroke-width="2" />
+<text x="432.5" y="31" font-size="20" fill="#627980" text-anchor="middle" >15 m left</text>
+<path d="M24 125 v12 h516 v-12" fill="none" stroke="#16343e" stroke-width="2" />
+<text x="282" y="164" font-size="21" fill="#16343e" text-anchor="middle" >x meters</text>
+
+</g>
+</svg>

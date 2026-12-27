@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 588 262" font-family="Arial, sans-serif" stroke-linejoin="round" stroke-linecap="round">
+<text x="43" y="29" font-size="18" fill="#4d636c" text-anchor="start">Wait in minutes</text>
+<line x1="43" y1="184.42" x2="263" y2="184.42" stroke="#bdcfce" stroke-width="1.2"/>
+<text x="33" y="190.37" font-size="17" fill="#4d636c" text-anchor="end">0</text>
+<line x1="43" y1="141.83" x2="263" y2="141.83" stroke="#bdcfce" stroke-width="1.2"/>
+<text x="33" y="147.78" font-size="17" fill="#4d636c" text-anchor="end">2</text>
+<line x1="43" y1="99.24" x2="263" y2="99.24" stroke="#bdcfce" stroke-width="1.2"/>
+<text x="33" y="105.19" font-size="17" fill="#4d636c" text-anchor="end">4</text>
+<line x1="43" y1="56.65" x2="263" y2="56.65" stroke="#bdcfce" stroke-width="1.2"/>
+<text x="33" y="62.6" font-size="17" fill="#4d636c" text-anchor="end">6</text>
+<line x1="43" y1="46" x2="43" y2="194" stroke="#4d636c" stroke-width="1.6"/>
+<line x1="43" y1="194" x2="263" y2="194" stroke="#4d636c" stroke-width="1.6"/>
+<line x1="61.33" y1="194" x2="61.33" y2="199" stroke="#4d636c" stroke-width="1.7"/>
+<text x="61.33" y="219" font-size="17" fill="#4d636c" text-anchor="middle">1</text>
+<line x1="107.17" y1="194" x2="107.17" y2="199" stroke="#4d636c" stroke-width="1.7"/>
+<text x="107.17" y="219" font-size="17" fill="#4d636c" text-anchor="middle">2</text>
+<line x1="153" y1="194" x2="153" y2="199" stroke="#4d636c" stroke-width="1.7"/>
+<text x="153" y="219" font-size="17" fill="#4d636c" text-anchor="middle">3</text>
+<line x1="198.83" y1="194" x2="198.83" y2="199" stroke="#4d636c" stroke-width="1.7"/>
+<text x="198.83" y="219" font-size="17" fill="#4d636c" text-anchor="middle">4</text>
+<line x1="244.67" y1="194" x2="244.67" y2="199" stroke="#4d636c" stroke-width="1.7"/>
+<text x="244.67" y="219" font-size="17" fill="#4d636c" text-anchor="middle">5</text>
+<text x="153" y="246" font-size="18" fill="#4d636c" text-anchor="middle">Jobs ahead</text>
+<line x1="153" y1="46" x2="153" y2="194" stroke="#a04429" stroke-width="1.6" stroke-dasharray="6 5"/>
+<line x1="43" y1="99.24" x2="263" y2="99.24" stroke="#a04429" stroke-width="1.6" stroke-dasharray="6 5"/>
+<circle cx="61.33" cy="141.83" r="6.6" fill="#07645f" stroke="#ffffff" stroke-width="1.1"/>
+<circle cx="107.17" cy="99.24" r="6.6" fill="#07645f" stroke="#ffffff" stroke-width="1.1"/>
+<circle cx="153" cy="120.53" r="6.6" fill="#07645f" stroke="#ffffff" stroke-width="1.1"/>
+<circle cx="198.83" cy="56.65" r="6.6" fill="#07645f" stroke="#ffffff" stroke-width="1.1"/>
+<circle cx="244.67" cy="77.94" r="6.6" fill="#07645f" stroke="#ffffff" stroke-width="1.1"/>
+<text x="332" y="29" font-size="18" fill="#4d636c" text-anchor="start">Error in millimeters</text>
+<line x1="332" y1="184.42" x2="552" y2="184.42" stroke="#bdcfce" stroke-width="1.2"/>
+<text x="322" y="190.37" font-size="17" fill="#4d636c" text-anchor="end">0</text>
+<line x1="332" y1="141.83" x2="552" y2="141.83" stroke="#bdcfce" stroke-width="1.2"/>
+<text x="322" y="147.78" font-size="17" fill="#4d636c" text-anchor="end">2</text>
+<line x1="332" y1="99.24" x2="552" y2="99.24" stroke="#bdcfce" stroke-width="1.2"/>
+<text x="322" y="105.19" font-size="17" fill="#4d636c" text-anchor="end">4</text>
+<line x1="332" y1="56.65" x2="552" y2="56.65" stroke="#bdcfce" stroke-width="1.2"/>
+<text x="322" y="62.6" font-size="17" fill="#4d636c" text-anchor="end">6</text>
+<line x1="332" y1="46" x2="332" y2="194" stroke="#4d636c" stroke-width="1.6"/>
+<line x1="332" y1="194" x2="552" y2="194" stroke="#4d636c" stroke-width="1.6"/>
+<line x1="350.33" y1="194" x2="350.33" y2="199" stroke="#4d636c" stroke-width="1.7"/>
+<text x="350.33" y="219" font-size="17" fill="#4d636c" text-anchor="middle">1</text>
+<line x1="396.17" y1="194" x2="396.17" y2="199" stroke="#4d636c" stroke-width="1.7"/>
+<text x="396.17" y="219" font-size="17" fill="#4d636c" text-anchor="middle">2</text>
+<line x1="442" y1="194" x2="442" y2="199" stroke="#4d636c" stroke-width="1.7"/>
+<text x="442" y="219" font-size="17" fill="#4d636c" text-anchor="middle">3</text>
+<line x1="487.83" y1="194" x2="487.83" y2="199" stroke="#4d636c" stroke-width="1.7"/>
+<text x="487.83" y="219" font-size="17" fill="#4d636c" text-anchor="middle">4</text>
+<line x1="533.67" y1="194" x2="533.67" y2="199" stroke="#4d636c" stroke-width="1.7"/>
+<text x="533.67" y="219" font-size="17" fill="#4d636c" text-anchor="middle">5</text>
+<text x="442" y="246" font-size="18" fill="#4d636c" text-anchor="middle">Setting</text>
+<circle cx="350.33" cy="99.24" r="6.6" fill="#a04429" stroke="#ffffff" stroke-width="1.1"/>
+<circle cx="396.17" cy="163.12" r="6.6" fill="#a04429" stroke="#ffffff" stroke-width="1.1"/>
+<circle cx="442" cy="184.42" r="6.6" fill="#a04429" stroke="#ffffff" stroke-width="1.1"/>
+<circle cx="487.83" cy="163.12" r="6.6" fill="#a04429" stroke="#ffffff" stroke-width="1.1"/>
+<circle cx="533.67" cy="99.24" r="6.6" fill="#a04429" stroke="#ffffff" stroke-width="1.1"/>
+</svg>

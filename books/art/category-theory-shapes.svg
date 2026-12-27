@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="560" height="193" viewBox="0 0 560 193" font-family="Arial, sans-serif" text-anchor="middle" stroke-linecap="round" stroke-linejoin="round">
+<text x="132" y="23" text-anchor="middle" fill="#486069" font-size="17">index category J</text>
+<circle cx="54" cy="105" r="17" fill="#FFFFFF" stroke="#192D36" stroke-width="2"/>
+<text x="54" y="111.72" text-anchor="middle" fill="#192D36" font-size="21" font-family="Times New Roman, serif" font-style="italic">v</text>
+<circle cx="210" cy="105" r="17" fill="#FFFFFF" stroke="#192D36" stroke-width="2"/>
+<text x="210" y="111.72" text-anchor="middle" fill="#192D36" font-size="21" font-family="Times New Roman, serif" font-style="italic">e</text>
+<path d="M72 94 Q132 38 190.61 92.7" fill="none" stroke="#00645F" stroke-width="2"/>
+<path d="M182.6 90.89 L192 94 L188.25 84.83 Z" fill="#00645F" stroke="#00645F" stroke-width="1"/>
+<path d="M72 116 Q132 172 190.61 117.3" fill="none" stroke="#A24423" stroke-width="2"/>
+<path d="M188.25 125.17 L192 116 L182.6 119.11 Z" fill="#A24423" stroke="#A24423" stroke-width="1"/>
+<text x="132" y="53" text-anchor="middle" fill="#00645F" font-size="21" font-family="Times New Roman, serif" font-style="italic">σ</text>
+<text x="132" y="169" text-anchor="middle" fill="#A24423" font-size="21" font-family="Times New Roman, serif" font-style="italic">τ</text>
+<path d="M279 12 L279 181" fill="none" stroke="#B9CFCC" stroke-width="1.35"/>
+<text x="421" y="23" text-anchor="middle" fill="#486069" font-size="17">graph data</text>
+<text x="347" y="112" text-anchor="middle" fill="#192D36" font-size="23" font-family="Times New Roman, serif" font-style="italic">V<tspan dy="5.29" font-size="16.79">G</tspan><tspan dy="-5.29" font-size="1"> </tspan></text>
+<text x="502" y="112" text-anchor="middle" fill="#192D36" font-size="23" font-family="Times New Roman, serif" font-style="italic">E<tspan dy="5.29" font-size="16.79">G</tspan><tspan dy="-5.29" font-size="1"> </tspan></text>
+<path d="M477 94 Q423.5 38 371.31 92.63" fill="none" stroke="#00645F" stroke-width="2"/>
+<path d="M373.22 84.63 L370 94 L379.21 90.35 Z" fill="#00645F" stroke="#00645F" stroke-width="1"/>
+<path d="M477 116 Q423.5 172 371.31 117.37" fill="none" stroke="#A24423" stroke-width="2"/>
+<path d="M379.21 119.65 L370 116 L373.22 125.37 Z" fill="#A24423" stroke="#A24423" stroke-width="1"/>
+<text x="422" y="53" text-anchor="middle" fill="#00645F" font-size="21" font-family="Times New Roman, serif" font-style="italic">s<tspan dy="4.83" font-size="15.33">G</tspan><tspan dy="-4.83" font-size="1"> </tspan></text>
+<text x="422" y="169" text-anchor="middle" fill="#A24423" font-size="21" font-family="Times New Roman, serif" font-style="italic">t<tspan dy="4.83" font-size="15.33">G</tspan><tspan dy="-4.83" font-size="1"> </tspan></text>
+</svg>

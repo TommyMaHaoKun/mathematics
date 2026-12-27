@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="498" height="243" viewBox="0 0 498 243">
+<path d="M 45,211 L 45,32" stroke="#DBE8EA" stroke-width="1.3" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="45" y="234.52" fill="#486069" font-family="Libertinus Serif" font-size="16" text-anchor="middle">0</text>
+<path d="M 148.75,211 L 148.75,32" stroke="#DBE8EA" stroke-width="1.3" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="148.75" y="234.52" fill="#486069" font-family="Libertinus Serif" font-size="16" text-anchor="middle">π/2</text>
+<path d="M 252.5,211 L 252.5,32" stroke="#DBE8EA" stroke-width="1.3" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="252.5" y="234.52" fill="#486069" font-family="Libertinus Serif" font-size="16" text-anchor="middle">π</text>
+<path d="M 356.25,211 L 356.25,32" stroke="#DBE8EA" stroke-width="1.3" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="356.25" y="234.52" fill="#486069" font-family="Libertinus Serif" font-size="16" text-anchor="middle">3π/2</text>
+<path d="M 460,211 L 460,32" stroke="#DBE8EA" stroke-width="1.3" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="460" y="234.52" fill="#486069" font-family="Libertinus Serif" font-size="16" text-anchor="middle">2π</text>
+<path d="M 45,211 L 460,211" stroke="#DBE8EA" stroke-width="1.3" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="36" y="216.52" fill="#486069" font-family="Libertinus Serif" font-size="16" text-anchor="end">−1</text>
+<path d="M 45,181.167 L 460,181.167" stroke="#DBE8EA" stroke-width="1.3" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="36" y="186.687" fill="#486069" font-family="Libertinus Serif" font-size="16" text-anchor="end">0</text>
+<path d="M 45,151.333 L 460,151.333" stroke="#DBE8EA" stroke-width="1.3" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="36" y="156.853" fill="#486069" font-family="Libertinus Serif" font-size="16" text-anchor="end">1</text>
+<path d="M 45,121.5 L 460,121.5" stroke="#DBE8EA" stroke-width="1.3" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="36" y="127.02" fill="#486069" font-family="Libertinus Serif" font-size="16" text-anchor="end">2</text>
+<path d="M 45,91.667 L 460,91.667" stroke="#DBE8EA" stroke-width="1.3" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="36" y="97.187" fill="#486069" font-family="Libertinus Serif" font-size="16" text-anchor="end">3</text>
+<path d="M 45,61.833 L 460,61.833" stroke="#DBE8EA" stroke-width="1.3" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="36" y="67.353" fill="#486069" font-family="Libertinus Serif" font-size="16" text-anchor="end">4</text>
+<path d="M 45,32 L 460,32" stroke="#DBE8EA" stroke-width="1.3" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="36" y="37.52" fill="#486069" font-family="Libertinus Serif" font-size="16" text-anchor="end">5</text>
+<path d="M 41,181.167 L 470.48,181.167" stroke="#192D36" stroke-width="1.6" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 474,181.167 L 466,184.687 L 466,177.647 Z" stroke="none" stroke-width="0" fill="#192D36" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="485" y="187.377" fill="#192D36" font-family="Libertinus Serif" font-size="18" text-anchor="middle" font-style="italic">t</text>
+<path d="M 45,178.167 L 45,184.167" stroke="#192D36" stroke-width="1.5" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 148.75,178.167 L 148.75,184.167" stroke="#192D36" stroke-width="1.5" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 252.5,178.167 L 252.5,184.167" stroke="#192D36" stroke-width="1.5" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 356.25,178.167 L 356.25,184.167" stroke="#192D36" stroke-width="1.5" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 460,178.167 L 460,184.167" stroke="#192D36" stroke-width="1.5" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 45,215 L 45,20.52" stroke="#192D36" stroke-width="1.6" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 45,17 L 48.52,25 L 41.48,25 Z" stroke="none" stroke-width="0" fill="#192D36" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="59" y="23.21" fill="#192D36" font-family="Libertinus Serif" font-size="18" text-anchor="middle" font-style="italic">y</text>
+<path d="M 42,211 L 48,211" stroke="#192D36" stroke-width="1.5" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 42,181.167 L 48,181.167" stroke="#192D36" stroke-width="1.5" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 42,151.333 L 48,151.333" stroke="#192D36" stroke-width="1.5" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 42,121.5 L 48,121.5" stroke="#192D36" stroke-width="1.5" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 42,91.667 L 48,91.667" stroke="#192D36" stroke-width="1.5" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 42,61.833 L 48,61.833" stroke="#192D36" stroke-width="1.5" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 42,32 L 48,32" stroke="#192D36" stroke-width="1.5" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 45,121.5 L 460,121.5" stroke="#A24423" stroke-width="1.9" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="5 4"/>
+<path d="M 45,121.5 L 47.075,118.689 L 49.15,115.88 L 51.225,113.077 L 53.3,110.283 L 55.375,107.499 L 57.45,104.729 L 59.525,101.976 L 61.6,99.242 L 63.675,96.53 L 65.75,93.843 L 67.825,91.183 L 69.9,88.553 L 71.975,85.955 L 74.05,83.393 L 76.125,80.868 L 78.2,78.383 L 80.275,75.941 L 82.35,73.544 L 84.425,71.194 L 86.5,68.893 L 88.575,66.645 L 90.65,64.451 L 92.725,62.313 L 94.8,60.233 L 96.875,58.214 L 98.95,56.257 L 101.025,54.365 L 103.1,52.539 L 105.175,50.781 L 107.25,49.093 L 109.325,47.476 L 111.4,45.933 L 113.475,44.464 L 115.55,43.071 L 117.625,41.755 L 119.7,40.518 L 121.775,39.361 L 123.85,38.285 L 125.925,37.291 L 128,36.38 L 130.075,35.554 L 132.15,34.812 L 134.225,34.155 L 136.3,33.585 L 138.375,33.102 L 140.45,32.706 L 142.525,32.397 L 144.6,32.177 L 146.675,32.044 L 148.75,32 L 150.825,32.044 L 152.9,32.177 L 154.975,32.397 L 157.05,32.706 L 159.125,33.102 L 161.2,33.585 L 163.275,34.155 L 165.35,34.812 L 167.425,35.554 L 169.5,36.38 L 171.575,37.291 L 173.65,38.285 L 175.725,39.361 L 177.8,40.518 L 179.875,41.755 L 181.95,43.071 L 184.025,44.464 L 186.1,45.933 L 188.175,47.476 L 190.25,49.093 L 192.325,50.781 L 194.4,52.539 L 196.475,54.365 L 198.55,56.257 L 200.625,58.214 L 202.7,60.233 L 204.775,62.313 L 206.85,64.451 L 208.925,66.645 L 211,68.893 L 213.075,71.194 L 215.15,73.544 L 217.225,75.941 L 219.3,78.383 L 221.375,80.868 L 223.45,83.393 L 225.525,85.955 L 227.6,88.553 L 229.675,91.183 L 231.75,93.843 L 233.825,96.53 L 235.9,99.242 L 237.975,101.976 L 240.05,104.729 L 242.125,107.499 L 244.2,110.283 L 246.275,113.077 L 248.35,115.88 L 250.425,118.689 L 252.5,121.5 L 254.575,124.311 L 256.65,127.12 L 258.725,129.923 L 260.8,132.717 L 262.875,135.501 L 264.95,138.271 L 267.025,141.024 L 269.1,143.758 L 271.175,146.47 L 273.25,149.157 L 275.325,151.817 L 277.4,154.447 L 279.475,157.045 L 281.55,159.607 L 283.625,162.132 L 285.7,164.617 L 287.775,167.059 L 289.85,169.456 L 291.925,171.806 L 294,174.107 L 296.075,176.355 L 298.15,178.549 L 300.225,180.687 L 302.3,182.767 L 304.375,184.786 L 306.45,186.743 L 308.525,188.635 L 310.6,190.461 L 312.675,192.219 L 314.75,193.907 L 316.825,195.524 L 318.9,197.067 L 320.975,198.536 L 323.05,199.929 L 325.125,201.245 L 327.2,202.482 L 329.275,203.639 L 331.35,204.715 L 333.425,205.709 L 335.5,206.62 L 337.575,207.446 L 339.65,208.188 L 341.725,208.845 L 343.8,209.415 L 345.875,209.898 L 347.95,210.294 L 350.025,210.603 L 352.1,210.823 L 354.175,210.956 L 356.25,211 L 358.325,210.956 L 360.4,210.823 L 362.475,210.603 L 364.55,210.294 L 366.625,209.898 L 368.7,209.415 L 370.775,208.845 L 372.85,208.188 L 374.925,207.446 L 377,206.62 L 379.075,205.709 L 381.15,204.715 L 383.225,203.639 L 385.3,202.482 L 387.375,201.245 L 389.45,199.929 L 391.525,198.536 L 393.6,197.067 L 395.675,195.524 L 397.75,193.907 L 399.825,192.219 L 401.9,190.461 L 403.975,188.635 L 406.05,186.743 L 408.125,184.786 L 410.2,182.767 L 412.275,180.687 L 414.35,178.549 L 416.425,176.355 L 418.5,174.107 L 420.575,171.806 L 422.65,169.456 L 424.725,167.059 L 426.8,164.617 L 428.875,162.132 L 430.95,159.607 L 433.025,157.045 L 435.1,154.447 L 437.175,151.817 L 439.25,149.157 L 441.325,146.47 L 443.4,143.758 L 445.475,141.024 L 447.55,138.271 L 449.625,135.501 L 451.7,132.717 L 453.775,129.923 L 455.85,127.12 L 457.925,124.311 L 460,121.5" stroke="#00645F" stroke-width="2.7" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="45" cy="121.5" r="4.1" stroke="#FFFFFF" stroke-width="1.5" fill="#00645F" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="148.75" cy="32" r="4.1" stroke="#FFFFFF" stroke-width="1.5" fill="#00645F" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="252.5" cy="121.5" r="4.1" stroke="#FFFFFF" stroke-width="1.5" fill="#00645F" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="356.25" cy="211" r="4.1" stroke="#FFFFFF" stroke-width="1.5" fill="#00645F" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="460" cy="121.5" r="4.1" stroke="#FFFFFF" stroke-width="1.5" fill="#00645F" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 280.901,117.98 L 280.901,35.52" stroke="#A24423" stroke-width="1.6" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 280.901,32 L 284.421,40 L 277.381,40 Z" stroke="none" stroke-width="0" fill="#A24423" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 280.901,121.5 L 277.381,113.5 L 284.421,113.5 Z" stroke="none" stroke-width="0" fill="#A24423" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 292.484,64.267 L 303.664,64.267 L 303.664,83.267 L 292.484,83.267 Z" stroke="none" stroke-width="0" fill="white" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="298.074" y="79.632" fill="#A24423" font-family="Libertinus Serif" font-size="17" text-anchor="middle">3</text>
+</svg>

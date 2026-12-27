@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 160" stroke-linecap="round" stroke-linejoin="round">
+<title>Four successive right turns lead from north through east, south and west to north.</title>
+<circle cx="60" cy="60" r="44" fill="#DBF0EC" stroke="#00645F" stroke-width="2.5"/>
+<path d="M99 60L103 60" stroke="#476270" fill="none" stroke-width="2"/>
+<path d="M60 99L60 103" stroke="#476270" fill="none" stroke-width="2"/>
+<path d="M21 60L17 60" stroke="#476270" fill="none" stroke-width="2"/>
+<path d="M60 21L60 17" stroke="#476270" fill="none" stroke-width="2"/>
+<path d="M60 76L60 45" stroke="#00645F" fill="none" stroke-width="4"/>
+<path d="M60 29L52.02 48L67.98 48Z" stroke="#00645F" fill="#00645F" stroke-width="1"/>
+<text x="60" y="143" fill="#1A3540" font-family="Libertinus Serif" font-size="26" text-anchor="middle">0   N</text>
+<path d="M110 60L124 60" stroke="#476270" fill="none" stroke-width="2"/>
+<path d="M130 60L121 56.22L121 63.78Z" stroke="#476270" fill="#476270" stroke-width="1"/>
+<circle cx="180" cy="60" r="44" fill="#FFFFFF" stroke="#A7C7C5" stroke-width="2.5"/>
+<path d="M219 60L223 60" stroke="#476270" fill="none" stroke-width="2"/>
+<path d="M180 99L180 103" stroke="#476270" fill="none" stroke-width="2"/>
+<path d="M141 60L137 60" stroke="#476270" fill="none" stroke-width="2"/>
+<path d="M180 21L180 17" stroke="#476270" fill="none" stroke-width="2"/>
+<path d="M164 60L195 60" stroke="#A6401D" fill="none" stroke-width="4"/>
+<path d="M211 60L192 52.02L192 67.98Z" stroke="#A6401D" fill="#A6401D" stroke-width="1"/>
+<text x="180" y="143" fill="#1A3540" font-family="Libertinus Serif" font-size="26" text-anchor="middle">1   E</text>
+<path d="M230 60L244 60" stroke="#476270" fill="none" stroke-width="2"/>
+<path d="M250 60L241 56.22L241 63.78Z" stroke="#476270" fill="#476270" stroke-width="1"/>
+<circle cx="300" cy="60" r="44" fill="#FFFFFF" stroke="#A7C7C5" stroke-width="2.5"/>
+<path d="M339 60L343 60" stroke="#476270" fill="none" stroke-width="2"/>
+<path d="M300 99L300 103" stroke="#476270" fill="none" stroke-width="2"/>
+<path d="M261 60L257 60" stroke="#476270" fill="none" stroke-width="2"/>
+<path d="M300 21L300 17" stroke="#476270" fill="none" stroke-width="2"/>
+<path d="M300 44L300 75" stroke="#A6401D" fill="none" stroke-width="4"/>
+<path d="M300 91L307.98 72L292.02 72Z" stroke="#A6401D" fill="#A6401D" stroke-width="1"/>
+<text x="300" y="143" fill="#1A3540" font-family="Libertinus Serif" font-size="26" text-anchor="middle">2   S</text>
+<path d="M350 60L364 60" stroke="#476270" fill="none" stroke-width="2"/>
+<path d="M370 60L361 56.22L361 63.78Z" stroke="#476270" fill="#476270" stroke-width="1"/>
+<circle cx="420" cy="60" r="44" fill="#FFFFFF" stroke="#A7C7C5" stroke-width="2.5"/>
+<path d="M459 60L463 60" stroke="#476270" fill="none" stroke-width="2"/>
+<path d="M420 99L420 103" stroke="#476270" fill="none" stroke-width="2"/>
+<path d="M381 60L377 60" stroke="#476270" fill="none" stroke-width="2"/>
+<path d="M420 21L420 17" stroke="#476270" fill="none" stroke-width="2"/>
+<path d="M436 60L405 60" stroke="#A6401D" fill="none" stroke-width="4"/>
+<path d="M389 60L408 67.98L408 52.02Z" stroke="#A6401D" fill="#A6401D" stroke-width="1"/>
+<text x="420" y="143" fill="#1A3540" font-family="Libertinus Serif" font-size="26" text-anchor="middle">3   W</text>
+<path d="M470 60L484 60" stroke="#476270" fill="none" stroke-width="2"/>
+<path d="M490 60L481 56.22L481 63.78Z" stroke="#476270" fill="#476270" stroke-width="1"/>
+<circle cx="540" cy="60" r="44" fill="#DBF0EC" stroke="#00645F" stroke-width="2.5"/>
+<path d="M579 60L583 60" stroke="#476270" fill="none" stroke-width="2"/>
+<path d="M540 99L540 103" stroke="#476270" fill="none" stroke-width="2"/>
+<path d="M501 60L497 60" stroke="#476270" fill="none" stroke-width="2"/>
+<path d="M540 21L540 17" stroke="#476270" fill="none" stroke-width="2"/>
+<path d="M540 76L540 45" stroke="#00645F" fill="none" stroke-width="4"/>
+<path d="M540 29L532.02 48L547.98 48Z" stroke="#00645F" fill="#00645F" stroke-width="1"/>
+<text x="540" y="143" fill="#1A3540" font-family="Libertinus Serif" font-size="26" text-anchor="middle">4   N</text>
+</svg>

@@ -1,0 +1,101 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 572 241" fill="none" stroke-linejoin="round" stroke-linecap="round" font-family="sans-serif">
+<line x1="40" y1="189" x2="40" y2="42" stroke="#aac6c5" stroke-width="1.35"/>
+
+<line x1="89" y1="189" x2="89" y2="42" stroke="#aac6c5" stroke-width="1.35"/>
+
+<line x1="138" y1="189" x2="138" y2="42" stroke="#aac6c5" stroke-width="1.35"/>
+
+<line x1="187" y1="189" x2="187" y2="42" stroke="#aac6c5" stroke-width="1.35"/>
+
+<line x1="236" y1="189" x2="236" y2="42" stroke="#aac6c5" stroke-width="1.35"/>
+
+<line x1="40" y1="189" x2="236" y2="189" stroke="#aac6c5" stroke-width="1.35"/>
+
+<line x1="40" y1="140" x2="236" y2="140" stroke="#aac6c5" stroke-width="1.35"/>
+
+<line x1="40" y1="91" x2="236" y2="91" stroke="#aac6c5" stroke-width="1.35"/>
+
+<line x1="40" y1="42" x2="236" y2="42" stroke="#aac6c5" stroke-width="1.35"/>
+
+<polygon points="40,189 138,140 187,91 89,140" fill="#f3f7f6" stroke="#0b6763" stroke-width="2.5"/>
+<polygon points="40,189 138,140 89,140" fill="#fcecdf" stroke="#a94527" stroke-width="2.5"/>
+<circle cx="40" cy="189" r="4" fill="#47676d" stroke="none" stroke-width="2"/>
+<circle cx="40" cy="140" r="4" fill="#47676d" stroke="none" stroke-width="2"/>
+<circle cx="40" cy="91" r="4" fill="#47676d" stroke="none" stroke-width="2"/>
+<circle cx="40" cy="42" r="4" fill="#47676d" stroke="none" stroke-width="2"/>
+<circle cx="89" cy="189" r="4" fill="#47676d" stroke="none" stroke-width="2"/>
+<circle cx="89" cy="140" r="4" fill="#47676d" stroke="none" stroke-width="2"/>
+<circle cx="89" cy="91" r="4" fill="#47676d" stroke="none" stroke-width="2"/>
+<circle cx="89" cy="42" r="4" fill="#47676d" stroke="none" stroke-width="2"/>
+<circle cx="138" cy="189" r="4" fill="#47676d" stroke="none" stroke-width="2"/>
+<circle cx="138" cy="140" r="4" fill="#47676d" stroke="none" stroke-width="2"/>
+<circle cx="138" cy="91" r="4" fill="#47676d" stroke="none" stroke-width="2"/>
+<circle cx="138" cy="42" r="4" fill="#47676d" stroke="none" stroke-width="2"/>
+<circle cx="187" cy="189" r="4" fill="#47676d" stroke="none" stroke-width="2"/>
+<circle cx="187" cy="140" r="4" fill="#47676d" stroke="none" stroke-width="2"/>
+<circle cx="187" cy="91" r="4" fill="#47676d" stroke="none" stroke-width="2"/>
+<circle cx="187" cy="42" r="4" fill="#47676d" stroke="none" stroke-width="2"/>
+<circle cx="236" cy="189" r="4" fill="#47676d" stroke="none" stroke-width="2"/>
+<circle cx="236" cy="140" r="4" fill="#47676d" stroke="none" stroke-width="2"/>
+<circle cx="236" cy="91" r="4" fill="#47676d" stroke="none" stroke-width="2"/>
+<circle cx="236" cy="42" r="4" fill="#47676d" stroke="none" stroke-width="2"/>
+<circle cx="40" cy="189" r="4.5" fill="#18363b" stroke="#18363b" stroke-width="1.8"/>
+<text x="25" y="197" text-anchor="middle" font-size="17" font-weight="700" fill="#18363b">O</text>
+<circle cx="138" cy="140" r="4.5" fill="#18363b" stroke="#18363b" stroke-width="1.8"/>
+<text x="154" y="148" text-anchor="middle" font-size="17" font-weight="700" fill="#18363b">A</text>
+<circle cx="89" cy="140" r="4.5" fill="#18363b" stroke="#18363b" stroke-width="1.8"/>
+<text x="76" y="131" text-anchor="middle" font-size="17" font-weight="700" fill="#18363b">B</text>
+<circle cx="187" cy="91" r="4.5" fill="#18363b" stroke="#18363b" stroke-width="1.8"/>
+<text x="187" y="77" text-anchor="middle" font-size="17" font-weight="700" fill="#18363b">A + B</text>
+<line x1="285" y1="21" x2="285" y2="223" stroke="#aac6c5" stroke-width="1.6"/>
+<line x1="328" y1="189" x2="328" y2="42" stroke="#aac6c5" stroke-width="1.35"/>
+
+<line x1="377" y1="189" x2="377" y2="42" stroke="#aac6c5" stroke-width="1.35"/>
+
+<line x1="426" y1="189" x2="426" y2="42" stroke="#aac6c5" stroke-width="1.35"/>
+
+<line x1="475" y1="189" x2="475" y2="42" stroke="#aac6c5" stroke-width="1.35"/>
+
+<line x1="524" y1="189" x2="524" y2="42" stroke="#aac6c5" stroke-width="1.35"/>
+
+<line x1="328" y1="189" x2="524" y2="189" stroke="#aac6c5" stroke-width="1.35"/>
+
+<line x1="328" y1="140" x2="524" y2="140" stroke="#aac6c5" stroke-width="1.35"/>
+
+<line x1="328" y1="91" x2="524" y2="91" stroke="#aac6c5" stroke-width="1.35"/>
+
+<line x1="328" y1="42" x2="524" y2="42" stroke="#aac6c5" stroke-width="1.35"/>
+
+<polygon points="328,189 475,140 524,42 377,91" fill="#f3f7f6" stroke="#0b6763" stroke-width="2.5"/>
+<polygon points="328,189 475,140 377,91" fill="#fcecdf" stroke="#a94527" stroke-width="2.5"/>
+<circle cx="328" cy="189" r="4" fill="#47676d" stroke="none" stroke-width="2"/>
+<circle cx="328" cy="140" r="4" fill="#47676d" stroke="none" stroke-width="2"/>
+<circle cx="328" cy="91" r="4" fill="#47676d" stroke="none" stroke-width="2"/>
+<circle cx="328" cy="42" r="4" fill="#47676d" stroke="none" stroke-width="2"/>
+<circle cx="377" cy="189" r="4" fill="#47676d" stroke="none" stroke-width="2"/>
+<circle cx="377" cy="140" r="4" fill="#47676d" stroke="none" stroke-width="2"/>
+<circle cx="377" cy="91" r="4" fill="#47676d" stroke="none" stroke-width="2"/>
+<circle cx="377" cy="42" r="4" fill="#47676d" stroke="none" stroke-width="2"/>
+<circle cx="426" cy="189" r="4" fill="#47676d" stroke="none" stroke-width="2"/>
+<circle cx="426" cy="140" r="4" fill="#47676d" stroke="none" stroke-width="2"/>
+<circle cx="426" cy="91" r="4" fill="#47676d" stroke="none" stroke-width="2"/>
+<circle cx="426" cy="42" r="4" fill="#47676d" stroke="none" stroke-width="2"/>
+<circle cx="475" cy="189" r="4" fill="#47676d" stroke="none" stroke-width="2"/>
+<circle cx="475" cy="140" r="4" fill="#47676d" stroke="none" stroke-width="2"/>
+<circle cx="475" cy="91" r="4" fill="#47676d" stroke="none" stroke-width="2"/>
+<circle cx="475" cy="42" r="4" fill="#47676d" stroke="none" stroke-width="2"/>
+<circle cx="524" cy="189" r="4" fill="#47676d" stroke="none" stroke-width="2"/>
+<circle cx="524" cy="140" r="4" fill="#47676d" stroke="none" stroke-width="2"/>
+<circle cx="524" cy="91" r="4" fill="#47676d" stroke="none" stroke-width="2"/>
+<circle cx="524" cy="42" r="4" fill="#47676d" stroke="none" stroke-width="2"/>
+<circle cx="328" cy="189" r="4.5" fill="#18363b" stroke="#18363b" stroke-width="1.8"/>
+<text x="313" y="197" text-anchor="middle" font-size="17" font-weight="700" fill="#18363b">O</text>
+<circle cx="475" cy="140" r="4.5" fill="#18363b" stroke="#18363b" stroke-width="1.8"/>
+<text x="491" y="148" text-anchor="middle" font-size="17" font-weight="700" fill="#18363b">A</text>
+<circle cx="377" cy="91" r="4.5" fill="#18363b" stroke="#18363b" stroke-width="1.8"/>
+<text x="364" y="82" text-anchor="middle" font-size="17" font-weight="700" fill="#18363b">B</text>
+<circle cx="524" cy="42" r="4.5" fill="#18363b" stroke="#18363b" stroke-width="1.8"/>
+<text x="524" y="28" text-anchor="middle" font-size="17" font-weight="700" fill="#18363b">A + B</text>
+<text x="132" y="226" text-anchor="middle" font-size="19" font-weight="700" fill="#18363b">No extra points</text>
+<text x="426" y="226" text-anchor="middle" font-size="19" font-weight="700" fill="#18363b">Extra grid points</text>
+</svg>

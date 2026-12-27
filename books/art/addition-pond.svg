@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 304">
+  <defs>
+    <linearGradient id="water" x1="0" x2="0" y1="0" y2="1">
+      <stop stop-color="#dbf3ec"/><stop offset="1" stop-color="#a9d9d4"/>
+    </linearGradient>
+    <g id="duck" stroke="#163e48" stroke-width="3.2" stroke-linejoin="round" stroke-linecap="round">
+      <g fill="#fffefa">
+        <path d="M7 53Q23 57 40 48T72 50Q73 43 71 33C59 16 73 3 86 4C106 5 107 28 95 37Q90 43 98 55C113 85 76 98 42 91Q18 86 7 53Z"/>
+        <path d="M26 60Q52 41 73 61Q64 78 49 77Q30 75 26 60Z" fill="#e9e2c9"/>
+      </g>
+      <path d="M100 22L119 28Q110 36 95 32Z" fill="#e99742"/>
+      <circle cx="89" cy="19" r="3.5" fill="#163e48"/>
+      <path d="M17 92q13 -6 30 0t29 0t35 -1m-81 11h15m16 1h40" stroke="#358485" fill="none"/>
+    </g>
+    <g id="flags" stroke-linecap="round">
+      <path d="M16 115q2 -49 -13 -69q22 11 21 68q7 -26 21 -39l-13 39" fill="#679066"/>
+      <path d="M20 115l-1 -85m10 84q4 -73 19 -100" stroke="#44786c" stroke-width="4" fill="none"/>
+      <path d="M19 35l-1 -23m28 11l6 -14" stroke="#994b2c" stroke-width="10"/>
+    </g>
+  </defs>
+  <path d="M44 113Q111 40 235 69Q317 87 367 72Q566 15 697 85Q788 135 726 234Q691 290 570 270Q477 254 422 279Q299 317 210 271Q160 245 84 249Q-27 239 44 113" fill="url(#water)"/>
+  <use href="#flags" transform="translate(67 1)"/>
+  <use href="#flags" transform="translate(692 4) scale(-.83 .83)"/>
+  <use href="#duck" transform="translate(133 49) scale(.87)"/>
+  <use href="#duck" transform="translate(85 134) scale(.99)"/>
+  <use href="#duck" transform="translate(246 163) scale(.93)"/>
+  <use href="#duck" transform="translate(600 46) scale(-.92 .92)"/>
+  <use href="#duck" transform="translate(675 154) scale(-.99 .99)"/>
+  <g stroke="#639985" fill="#b2c990" stroke-width="2.6">
+    <path d="M377 124a47 16 2 1 1 15 11l11 -10Z"/>
+    <path d="M430 234a31 11 0 1 1 12 8l4 -10Z"/>
+  </g>
+  <g fill="none" stroke="#478e91" stroke-linecap="round" stroke-width="3">
+    <path d="M30 167h23m-7 -10h20m205 -63h41m-33 -9h15m42 63h28m-11 9h20m117 31h40m-21 11h11m173 -38h20m-7 -9h16"/>
+  </g>
+</svg>

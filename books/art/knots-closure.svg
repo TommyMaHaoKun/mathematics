@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 365" font-family="Arial, sans-serif" font-size="20" stroke-linecap="round" stroke-linejoin="round">
+<g transform="translate(54 71)" >
+<path d="M0 0 L0 13" stroke="#076b68" stroke-width="4.9" fill="none" />
+<path d="M68 0 L68 13" stroke="#ab4727" stroke-width="4.9" fill="none" />
+<path d="M136 0 L136 13" stroke="#38538a" stroke-width="4.9" fill="none" />
+<path d="M136 13 L136 68" stroke="#38538a" stroke-width="4.9" fill="none" />
+<path d="M68 13 C68 34.45 0 46.55 0 68" stroke="#ab4727" stroke-width="4.9" fill="none" />
+<path d="M12.19 28.7 L17.1 31.72 L22.48 34.68 L28.16 37.6 L34 40.5 L39.84 43.4 L45.52 46.32 L50.9 49.28 L55.81 52.3" stroke="#ffffff" stroke-width="14.9" fill="none" />
+<path d="M0 13 C0 34.45 68 46.55 68 68" stroke="#076b68" stroke-width="4.9" fill="none" />
+<path d="M0 68 L0 123" stroke="#ab4727" stroke-width="4.9" fill="none" />
+<path d="M68 68 C68 89.45 136 101.55 136 123" stroke="#076b68" stroke-width="4.9" fill="none" />
+<path d="M123.81 83.7 L118.9 86.72 L113.52 89.68 L107.84 92.6 L102 95.5 L96.16 98.4 L90.48 101.32 L85.1 104.28 L80.19 107.3" stroke="#ffffff" stroke-width="14.9" fill="none" />
+<path d="M136 68 C136 89.45 68 101.55 68 123" stroke="#38538a" stroke-width="4.9" fill="none" />
+<path d="M136 123 L136 178" stroke="#076b68" stroke-width="4.9" fill="none" />
+<path d="M68 123 C68 144.45 0 156.55 0 178" stroke="#38538a" stroke-width="4.9" fill="none" />
+<path d="M12.19 138.7 L17.1 141.72 L22.48 144.68 L28.16 147.6 L34 150.5 L39.84 153.4 L45.52 156.32 L50.9 159.28 L55.81 162.3" stroke="#ffffff" stroke-width="14.9" fill="none" />
+<path d="M0 123 C0 144.45 68 156.55 68 178" stroke="#ab4727" stroke-width="4.9" fill="none" />
+<path d="M0 178 L0 191" stroke="#38538a" stroke-width="4.9" fill="none" />
+<path d="M68 178 L68 191" stroke="#ab4727" stroke-width="4.9" fill="none" />
+<path d="M136 178 L136 191" stroke="#076b68" stroke-width="4.9" fill="none" />
+<ellipse cx="0" cy="0" rx="4.5" ry="4.5" stroke="#ffffff" stroke-width="1.5" fill="#076b68" />
+<ellipse cx="0" cy="191" rx="4.5" ry="4.5" stroke="#ffffff" stroke-width="1.5" fill="#38538a" />
+<text x="0" y="-12" text-anchor="middle" fill="#076b68" font-size="18" >1</text>
+<text x="0" y="214" text-anchor="middle" fill="#38538a" font-size="18" >3</text>
+<ellipse cx="68" cy="0" rx="4.5" ry="4.5" stroke="#ffffff" stroke-width="1.5" fill="#ab4727" />
+<ellipse cx="68" cy="191" rx="4.5" ry="4.5" stroke="#ffffff" stroke-width="1.5" fill="#ab4727" />
+<text x="68" y="-12" text-anchor="middle" fill="#ab4727" font-size="18" >2</text>
+<text x="68" y="214" text-anchor="middle" fill="#ab4727" font-size="18" >2</text>
+<ellipse cx="136" cy="0" rx="4.5" ry="4.5" stroke="#ffffff" stroke-width="1.5" fill="#38538a" />
+<ellipse cx="136" cy="191" rx="4.5" ry="4.5" stroke="#ffffff" stroke-width="1.5" fill="#076b68" />
+<text x="136" y="-12" text-anchor="middle" fill="#38538a" font-size="18" >3</text>
+<text x="136" y="214" text-anchor="middle" fill="#076b68" font-size="18" >1</text>
+</g>
+<g transform="translate(341 71)" >
+<path d="M0 0 V-43 Q0 -60 17 -60 H199 Q216 -60 216 -43 V234 Q216 251 199 251 H17 Q0 251 0 234 V191" stroke="#076b68" stroke-width="4.9" fill="none" />
+<path d="M68 0 V-23 Q68 -40 85 -40 H179 Q196 -40 196 -23 V214 Q196 231 179 231 H85 Q68 231 68 214 V191" stroke="#ab4727" stroke-width="4.9" fill="none" />
+<path d="M136 0 V-5 Q136 -20 151 -20 H161 Q176 -20 176 -5 V196 Q176 211 161 211 H151 Q136 211 136 196 V191" stroke="#076b68" stroke-width="4.9" fill="none" />
+<path d="M0 0 L0 13" stroke="#076b68" stroke-width="4.9" fill="none" />
+<path d="M68 0 L68 13" stroke="#ab4727" stroke-width="4.9" fill="none" />
+<path d="M136 0 L136 13" stroke="#076b68" stroke-width="4.9" fill="none" />
+<path d="M136 13 L136 68" stroke="#076b68" stroke-width="4.9" fill="none" />
+<path d="M68 13 C68 34.45 0 46.55 0 68" stroke="#ab4727" stroke-width="4.9" fill="none" />
+<path d="M12.19 28.7 L17.1 31.72 L22.48 34.68 L28.16 37.6 L34 40.5 L39.84 43.4 L45.52 46.32 L50.9 49.28 L55.81 52.3" stroke="#ffffff" stroke-width="14.9" fill="none" />
+<path d="M0 13 C0 34.45 68 46.55 68 68" stroke="#076b68" stroke-width="4.9" fill="none" />
+<path d="M0 68 L0 123" stroke="#ab4727" stroke-width="4.9" fill="none" />
+<path d="M68 68 C68 89.45 136 101.55 136 123" stroke="#076b68" stroke-width="4.9" fill="none" />
+<path d="M123.81 83.7 L118.9 86.72 L113.52 89.68 L107.84 92.6 L102 95.5 L96.16 98.4 L90.48 101.32 L85.1 104.28 L80.19 107.3" stroke="#ffffff" stroke-width="14.9" fill="none" />
+<path d="M136 68 C136 89.45 68 101.55 68 123" stroke="#076b68" stroke-width="4.9" fill="none" />
+<path d="M136 123 L136 178" stroke="#076b68" stroke-width="4.9" fill="none" />
+<path d="M68 123 C68 144.45 0 156.55 0 178" stroke="#076b68" stroke-width="4.9" fill="none" />
+<path d="M12.19 138.7 L17.1 141.72 L22.48 144.68 L28.16 147.6 L34 150.5 L39.84 153.4 L45.52 156.32 L50.9 159.28 L55.81 162.3" stroke="#ffffff" stroke-width="14.9" fill="none" />
+<path d="M0 123 C0 144.45 68 156.55 68 178" stroke="#ab4727" stroke-width="4.9" fill="none" />
+<path d="M0 178 L0 191" stroke="#076b68" stroke-width="4.9" fill="none" />
+<path d="M68 178 L68 191" stroke="#ab4727" stroke-width="4.9" fill="none" />
+<path d="M136 178 L136 191" stroke="#076b68" stroke-width="4.9" fill="none" />
+<path d="M216 80.22 L210 93.22 L216 90.36 L222 93.22 Z" stroke="#076b68" stroke-width="1" fill="#076b68" />
+<path d="M0 10.66 L6 -2.34 L0 0.52 L-6 -2.34 Z" stroke="#076b68" stroke-width="1" fill="#076b68" />
+<path d="M196 80.22 L190 93.22 L196 90.36 L202 93.22 Z" stroke="#ab4727" stroke-width="1" fill="#ab4727" />
+<path d="M68 10.66 L74 -2.34 L68 0.52 L62 -2.34 Z" stroke="#ab4727" stroke-width="1" fill="#ab4727" />
+<path d="M176 80.22 L170 93.22 L176 90.36 L182 93.22 Z" stroke="#076b68" stroke-width="1" fill="#076b68" />
+<path d="M136 10.66 L142 -2.34 L136 0.52 L130 -2.34 Z" stroke="#076b68" stroke-width="1" fill="#076b68" />
+</g>
+<path d="M222 159 L294.2 159" stroke="#526873" stroke-width="2.5" fill="none" /><path d="M302 159 L289 153 L291.86 159 L289 165 Z" stroke="#526873" stroke-width="1" fill="#526873" />
+<text x="122" y="352" text-anchor="middle" fill="#193640" font-size="20" >strand labels</text>
+<text x="451" y="352" text-anchor="middle" fill="#193640" font-size="20" >components</text>
+</svg>

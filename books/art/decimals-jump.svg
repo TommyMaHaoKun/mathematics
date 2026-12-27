@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 301">
+  <defs>
+    <pattern id="sand" width="72" height="55" patternUnits="userSpaceOnUse">
+      <rect width="72" height="55" fill="#f6dcab"/>
+      <path d="M8 35l6 -1m18 -19l2 1m26 29l5 -1m-11 -21h4" stroke="#dab67d" stroke-linecap="round" stroke-width="3"/>
+    </pattern>
+    <g id="print" fill="#b48854" stroke="#a47849" stroke-width="3">
+      <path d="M-33 0Q-14 -32 14 -19L32 -11L31 9Q-2 26 -25 15Q-38 13 -33 0"/>
+      <path d="M39 -11Q78 -30 89 -4Q89 25 39 13Z"/>
+      <path d="M-18 -5L-4 7L9 -7L22 3M56 -6L69 4" fill="none" stroke="#dbc18f" stroke-width="5"/>
+    </g>
+    <g id="tenth">
+      <path d="M0 0V34M35 0V17" fill="none" stroke="#1c4245" stroke-width="4"/>
+    </g>
+  </defs>
+  <rect x="4" y="5" width="792" height="290" fill="#93b69e" rx="10"/>
+  <rect x="22" y="25" width="752" height="178" fill="url(#sand)" stroke="#34494b" stroke-width="4"/>
+  <rect x="22" y="25" width="28" height="178" fill="#fffaf0" stroke="#234148" stroke-width="4"/>
+  <use href="#print" transform="translate(575 76) rotate(-4)"/>
+  <use href="#print" transform="translate(589 145) rotate(9)"/>
+  <path d="M50 22V210M540 31V210" stroke="#9b412b" stroke-width="4" stroke-dasharray="8 5"/>
+  <rect x="23" y="210" width="752" height="64" fill="#fff6d1" stroke="#1a484f" stroke-width="4"/>
+  <rect x="50" y="213" width="490" height="58" fill="#90d4bd"/>
+  <g transform="translate(50 211)">
+    <use href="#tenth"/>
+    <use href="#tenth" x="70"/>
+    <use href="#tenth" x="140"/>
+    <use href="#tenth" x="210"/>
+    <use href="#tenth" x="280"/>
+    <use href="#tenth" x="350"/>
+    <use href="#tenth" x="420"/>
+    <use href="#tenth" x="490"/>
+    <use href="#tenth" x="560"/>
+    <use href="#tenth" x="630"/>
+    <path d="M700 0V34" stroke="#1c4245" stroke-width="4"/>
+  </g>
+  <path d="M535 186l5 14l5 -14Z" fill="#9b412b" stroke="#9b412b" stroke-width="4"/>
+</svg>

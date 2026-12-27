@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="522" height="337" viewBox="0 0 522 337">
+<g stroke-linejoin="round" stroke-linecap="round" font-family="Arial, sans-serif" font-size="21" fill="#16343e">
+<rect x="74" y="249.5" width="102" height="53" rx="5" fill="#fae9df" stroke="#b04a27" stroke-width="1.6"/>
+<text x="125" y="283" font-size="22" fill="#b04a27" text-anchor="middle" >−1−α</text>
+<rect x="210" y="249.5" width="102" height="53" rx="5" fill="#e1f3ef" stroke="#00675f" stroke-width="1.6"/>
+<text x="261" y="283" font-size="22" fill="#00675f" text-anchor="middle" >−α</text>
+<rect x="346" y="249.5" width="102" height="53" rx="5" fill="#fae9df" stroke="#b04a27" stroke-width="1.6"/>
+<text x="397" y="283" font-size="22" fill="#b04a27" text-anchor="middle" >1−α</text>
+<rect x="74" y="137.5" width="102" height="53" rx="5" fill="#e1f3ef" stroke="#00675f" stroke-width="1.6"/>
+<text x="125" y="171" font-size="22" fill="#00675f" text-anchor="middle" >−1</text>
+<rect x="210" y="137.5" width="102" height="53" rx="5" fill="#ffffff" stroke="#627980" stroke-width="1.6"/>
+<text x="261" y="171" font-size="22" fill="#627980" text-anchor="middle" >0</text>
+<rect x="346" y="137.5" width="102" height="53" rx="5" fill="#e1f3ef" stroke="#00675f" stroke-width="1.6"/>
+<text x="397" y="171" font-size="22" fill="#00675f" text-anchor="middle" >1</text>
+<rect x="74" y="25.5" width="102" height="53" rx="5" fill="#fae9df" stroke="#b04a27" stroke-width="1.6"/>
+<text x="125" y="59" font-size="22" fill="#b04a27" text-anchor="middle" >−1 + α</text>
+<rect x="210" y="25.5" width="102" height="53" rx="5" fill="#e1f3ef" stroke="#00675f" stroke-width="1.6"/>
+<text x="261" y="59" font-size="22" fill="#00675f" text-anchor="middle" >α</text>
+<rect x="346" y="25.5" width="102" height="53" rx="5" fill="#fae9df" stroke="#b04a27" stroke-width="1.6"/>
+<text x="397" y="59" font-size="22" fill="#b04a27" text-anchor="middle" >1 + α</text>
+<line x1="397" y1="130" x2="319" y2="73" stroke="#00675f" stroke-width="2" />
+<path d="M328.82,74.9 319,73 323.79,81.78" fill="none" stroke="#00675f" stroke-width="2" />
+<line x1="205" y1="75" x2="128" y2="129" stroke="#00675f" stroke-width="2" />
+<path d="M132.96,120.32 128,129 137.85,127.29" fill="none" stroke="#00675f" stroke-width="2" />
+<line x1="128" y1="199" x2="205" y2="253" stroke="#00675f" stroke-width="2" />
+<path d="M195.15,251.29 205,253 200.04,244.32" fill="none" stroke="#00675f" stroke-width="2" />
+<line x1="319" y1="253" x2="397" y2="199" stroke="#00675f" stroke-width="2" />
+<path d="M391.99,207.65 397,199 387.14,200.65" fill="none" stroke="#00675f" stroke-width="2" />
+<path d="M397 19 Q260 -8 125 19" fill="none" stroke="#b04a27" stroke-width="2" />
+<path d="M137,11 125,19 139,22" fill="none" stroke="#b04a27" stroke-width="2" />
+<path d="M65 52 Q35 164 65 276" fill="none" stroke="#b04a27" stroke-width="2" />
+<path d="M57,266 65,276 68,263" fill="none" stroke="#b04a27" stroke-width="2" />
+<path d="M125 309 Q261 337 397 309" fill="none" stroke="#b04a27" stroke-width="2" />
+<path d="M384,306 397,309 386,317" fill="none" stroke="#b04a27" stroke-width="2" />
+<path d="M457 276 Q487 164 457 52" fill="none" stroke="#b04a27" stroke-width="2" />
+<path d="M454,66 457,52 466,64" fill="none" stroke="#b04a27" stroke-width="2" />
+
+</g>
+</svg>

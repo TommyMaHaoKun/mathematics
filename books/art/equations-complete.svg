@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="557" height="228" viewBox="0 0 557 228">
+<g stroke-linejoin="round" stroke-linecap="round" font-family="Arial, sans-serif" font-size="21" fill="#16343e">
+<rect x="26" y="46" width="117" height="117" rx="0" fill="#e1f3ef" stroke="#00675f" stroke-width="2"/>
+<rect x="143" y="46" width="96" height="117" rx="0" fill="#fae9df" stroke="#b04a27" stroke-width="2"/>
+<line x1="191" y1="46" x2="191" y2="163" stroke="#b04a27" stroke-width="2" stroke-dasharray="7 6"/>
+<text x="84" y="111" font-size="24" fill="#00675f" text-anchor="middle" >x²</text>
+<text x="167" y="110" font-size="19" fill="#b04a27" text-anchor="middle" >3x</text>
+<text x="215" y="110" font-size="19" fill="#b04a27" text-anchor="middle" >3x</text>
+<text x="85" y="32" font-size="20" fill="#16343e" text-anchor="middle" >x</text>
+<text x="191" y="32" font-size="20" fill="#16343e" text-anchor="middle" >6</text>
+<line x1="259" y1="107" x2="326" y2="107" stroke="#16343e" stroke-width="2.5" />
+<path d="M316.05,111.69 326,107 316.05,102.31" fill="none" stroke="#16343e" stroke-width="2.5" />
+<rect x="351" y="46" width="117" height="117" rx="0" fill="#e1f3ef" stroke="#00675f" stroke-width="2"/>
+<rect x="468" y="46" width="48" height="117" rx="0" fill="#fae9df" stroke="#b04a27" stroke-width="2"/>
+<rect x="351" y="163" width="117" height="48" rx="0" fill="#fae9df" stroke="#b04a27" stroke-width="2"/>
+<path d="M468 211 h48 v-48" fill="none" stroke="#16343e" stroke-width="2" stroke-dasharray="7 6"/>
+<text x="409" y="111" font-size="24" fill="#00675f" text-anchor="middle" >x²</text>
+<text x="492" y="111" font-size="19" fill="#b04a27" text-anchor="middle" >3x</text>
+<text x="409" y="194" font-size="19" fill="#b04a27" text-anchor="middle" >3x</text>
+<text x="492" y="194" font-size="19" fill="#16343e" text-anchor="middle" >9</text>
+<text x="409" y="32" font-size="20" fill="#16343e" text-anchor="middle" >x</text>
+<text x="492" y="32" font-size="20" fill="#16343e" text-anchor="middle" >3</text>
+<text x="531" y="111" font-size="20" fill="#16343e" text-anchor="middle" >x</text>
+<text x="531" y="194" font-size="20" fill="#16343e" text-anchor="middle" >3</text>
+
+</g>
+</svg>

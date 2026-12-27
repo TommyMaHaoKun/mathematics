@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="464" height="208" viewBox="0 0 464 208">
+<circle cx="116" cy="102" r="83" stroke="#00645F" stroke-width="1.9" fill="#EDF5F3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 116,102 L 199,102 A 83 83 0 0 0 116,19 Z" stroke="#A24423" stroke-width="2.8" fill="#FCEDE4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 116,88 L 130,88 L 130,102" stroke="#A24423" stroke-width="1.9" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="116" y="155.21" fill="#00645F" font-family="Libertinus Serif" font-size="18" text-anchor="middle">three quarters</text>
+<path d="M 302,173 L 443,173 A 141 141 0 0 0 302,32 Z" stroke="#00645F" stroke-width="3" fill="#EDF5F3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 302,32 L 443,173" stroke="#192D36" stroke-width="2.1" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 302,173 L 302,32 L 443,173 Z" stroke="#192D36" stroke-width="1.8" fill="#FFFFFF" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 302,159 L 316,159 L 316,173" stroke="#00645F" stroke-width="1.9" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="282" y="108.71" fill="#192D36" font-family="Libertinus Serif" font-size="18" text-anchor="middle">10</text>
+<text x="372.5" y="195.21" fill="#192D36" font-family="Libertinus Serif" font-size="18" text-anchor="middle">10</text>
+</svg>

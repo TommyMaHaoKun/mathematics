@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 211" font-family="Arial, sans-serif" font-size="20" stroke-linecap="round" stroke-linejoin="round">
+<g transform="translate(35 15)" >
+<rect x="0" y="104" width="52" height="52" rx="0" stroke="#bed0d2" stroke-width="1.7" fill="#d9efeb" />
+<text x="26" y="136" text-anchor="middle" fill="#526873" font-size="17" >1</text>
+<rect x="52" y="104" width="52" height="52" rx="0" stroke="#bed0d2" stroke-width="1.7" fill="#d9efeb" />
+<text x="78" y="136" text-anchor="middle" fill="#526873" font-size="17" >2</text>
+<rect x="104" y="104" width="52" height="52" rx="0" stroke="#bed0d2" stroke-width="1.7" fill="#d9efeb" />
+<text x="130" y="136" text-anchor="middle" fill="#526873" font-size="17" >3</text>
+<rect x="156" y="104" width="52" height="52" rx="0" stroke="#bed0d2" stroke-width="1.7" fill="#d9efeb" />
+<text x="182" y="136" text-anchor="middle" fill="#526873" font-size="17" >4</text>
+<rect x="208" y="104" width="52" height="52" rx="0" stroke="#bed0d2" stroke-width="1.7" fill="#d9efeb" />
+<text x="234" y="136" text-anchor="middle" fill="#526873" font-size="17" >5</text>
+<rect x="260" y="104" width="52" height="52" rx="0" stroke="#bed0d2" stroke-width="1.7" fill="#d9efeb" />
+<text x="286" y="136" text-anchor="middle" fill="#526873" font-size="17" >6</text>
+<rect x="0" y="52" width="52" height="52" rx="0" stroke="#bed0d2" stroke-width="1.7" fill="#d9efeb" />
+<text x="26" y="84" text-anchor="middle" fill="#526873" font-size="17" >7</text>
+<rect x="52" y="52" width="52" height="52" rx="0" stroke="#bed0d2" stroke-width="1.7" fill="#d9efeb" />
+<text x="78" y="84" text-anchor="middle" fill="#526873" font-size="17" >8</text>
+<rect x="104" y="52" width="52" height="52" rx="0" stroke="#bed0d2" stroke-width="1.7" fill="#fae6d7" />
+<text x="130" y="84" text-anchor="middle" fill="#ab4727" font-size="17" >9</text>
+<rect x="156" y="52" width="52" height="52" rx="0" stroke="#bed0d2" stroke-width="1.7" fill="#ffffff" />
+<text x="182" y="84" text-anchor="middle" fill="#526873" font-size="17" >10</text>
+<rect x="208" y="52" width="52" height="52" rx="0" stroke="#bed0d2" stroke-width="1.7" fill="#ffffff" />
+<text x="234" y="84" text-anchor="middle" fill="#526873" font-size="17" >11</text>
+<rect x="260" y="52" width="52" height="52" rx="0" stroke="#bed0d2" stroke-width="1.7" fill="#ffffff" />
+<text x="286" y="84" text-anchor="middle" fill="#526873" font-size="17" >12</text>
+<rect x="0" y="0" width="52" height="52" rx="0" stroke="#bed0d2" stroke-width="1.7" fill="#ffffff" />
+<text x="26" y="32" text-anchor="middle" fill="#526873" font-size="17" >13</text>
+<rect x="52" y="0" width="52" height="52" rx="0" stroke="#bed0d2" stroke-width="1.7" fill="#ffffff" />
+<text x="78" y="32" text-anchor="middle" fill="#526873" font-size="17" >14</text>
+<rect x="104" y="0" width="52" height="52" rx="0" stroke="#bed0d2" stroke-width="1.7" fill="#ffffff" />
+<text x="130" y="32" text-anchor="middle" fill="#526873" font-size="17" >15</text>
+<rect x="156" y="0" width="52" height="52" rx="0" stroke="#bed0d2" stroke-width="1.7" fill="#ffffff" />
+<text x="182" y="32" text-anchor="middle" fill="#526873" font-size="17" >16</text>
+<rect x="208" y="0" width="52" height="52" rx="0" stroke="#bed0d2" stroke-width="1.7" fill="#ffffff" />
+<text x="234" y="32" text-anchor="middle" fill="#526873" font-size="17" >17</text>
+<rect x="260" y="0" width="52" height="52" rx="0" stroke="#bed0d2" stroke-width="1.7" fill="#ffffff" />
+<text x="286" y="32" text-anchor="middle" fill="#526873" font-size="17" >18</text>
+<path d="M0 156 L312 156" stroke="#076b68" stroke-width="4" fill="none" />
+<path d="M104 104 L156 104" stroke="#ab4727" stroke-width="4" fill="none" />
+<path d="M104 104 L104 52" stroke="#ab4727" stroke-width="4" fill="none" />
+<path d="M-12 156 L-12 7.8" stroke="#526873" stroke-width="2" fill="none" /><path d="M-12 0 L-18 13 L-12 10.14 L-6 13 Z" stroke="#526873" stroke-width="1" fill="#526873" />
+<text x="-16" y="184" text-anchor="middle" fill="#526873" font-size="17" >t</text>
+<text x="154" y="184" text-anchor="middle" fill="#526873" font-size="17" >s</text>
+</g>
+<path d="M371 93 L391.2 93" stroke="#526873" stroke-width="2.2" fill="none" /><path d="M399 93 L386 87 L388.86 93 L386 99 Z" stroke="#526873" stroke-width="1" fill="#526873" />
+<g transform="translate(423 42)" >
+<rect x="0" y="0" width="109" height="109" rx="0" stroke="#bed0d2" stroke-width="2" fill="#fae6d7" />
+<path d="M0 109 L109 109" stroke="#ab4727" stroke-width="5" fill="none" />
+<path d="M0 109 L0 0" stroke="#ab4727" stroke-width="5" fill="none" />
+<ellipse cx="0" cy="109" rx="5.5" ry="5.5" stroke="#ffffff" stroke-width="1.5" fill="#ab4727" />
+<text x="54" y="60" text-anchor="middle" fill="#ab4727" font-size="22" >9</text>
+<text x="55" y="144" text-anchor="middle" fill="#193640" font-size="17" >known edges</text>
+</g>
+</svg>

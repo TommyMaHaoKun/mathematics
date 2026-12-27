@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 242" font-family="Arial, sans-serif" font-size="20" stroke-linecap="round" stroke-linejoin="round">
+<g transform="translate(135 111)" >
+<ellipse cx="0" cy="0" rx="94" ry="94" stroke="#076b68" stroke-width="3" fill="#d9efeb" />
+<ellipse cx="-40" cy="7" rx="26" ry="26" stroke="#ab4727" stroke-width="3" fill="#ffffff" />
+<ellipse cx="40" cy="7" rx="26" ry="26" stroke="#ab4727" stroke-width="3" fill="#ffffff" />
+<text x="0" y="126" text-anchor="middle" fill="#193640" font-size="19" >three boundary circles</text>
+</g>
+<path d="M252 112 L320.2 112" stroke="#526873" stroke-width="2.5" fill="none" /><path d="M328 112 L315 106 L317.86 112 L315 118 Z" stroke="#526873" stroke-width="1" fill="#526873" />
+<text x="292" y="96" text-anchor="middle" fill="#526873" font-size="18" >stretch</text>
+<g transform="translate(469 111)" >
+<path d="M-65 -84 L-65 -20 C-65 6 -104 11 -104 48 L-104 84 A37 10 0 0 0 -30 84 V48 Q-30 11 0 11 Q30 11 30 48 V84 A37 10 0 0 0 104 84 V48 C104 11 65 6 65 -20 L65 -84 Z" stroke="#526873" stroke-width="2.6" fill="#d9efeb" />
+<ellipse cx="0" cy="-84" rx="65" ry="14" stroke="#076b68" stroke-width="3" fill="#ffffff" />
+<path d="M-104 84 a37 10 0 0 1 74 0" stroke="#ab4727" stroke-width="2" fill="none" stroke-dasharray="6 6"/>
+<path d="M-104 84 a37 10 0 0 0 74 0" stroke="#ab4727" stroke-width="3" fill="none" />
+<path d="M30 84 a37 10 0 0 1 74 0" stroke="#ab4727" stroke-width="2" fill="none" stroke-dasharray="6 6"/>
+<path d="M30 84 a37 10 0 0 0 74 0" stroke="#ab4727" stroke-width="3" fill="none" />
+<text x="0" y="126" text-anchor="middle" fill="#193640" font-size="19" >a pair of pants</text>
+</g>
+</svg>

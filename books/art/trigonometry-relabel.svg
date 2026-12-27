@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="493" height="236" viewBox="0 0 493 236">
+<path d="M 33,191 L 207,191 L 207,54 Z" stroke="#192D36" stroke-width="2.2" fill="#EDF5F3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 193,191 L 193,177 L 207,177" stroke="#486069" stroke-width="1.9" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 33,191 L 207,191" stroke="#00645F" stroke-width="2.8" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 207,191 L 207,54" stroke="#A24423" stroke-width="2.8" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 63,191 A 30 30 0 0 0 56.571,172.441" stroke="#192D36" stroke-width="2.2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="78.355" y="181.152" fill="#192D36" font-family="Libertinus Serif" font-size="17" text-anchor="middle" font-style="italic">α</text>
+<text x="120" y="218.865" fill="#00645F" font-family="Libertinus Serif" font-size="17" text-anchor="middle">adjacent</text>
+<text x="104" y="112.365" fill="#192D36" font-family="Libertinus Serif" font-size="17" text-anchor="middle" transform="rotate(-38.22 104 106.5)">hypotenuse</text>
+<text x="228" y="128.365" fill="#A24423" font-family="Libertinus Serif" font-size="17" text-anchor="middle" transform="rotate(-90 228 122.5)">opposite</text>
+<path d="M 278,191 L 452,191 L 452,54 Z" stroke="#192D36" stroke-width="2.2" fill="#EDF5F3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 438,191 L 438,177 L 452,177" stroke="#486069" stroke-width="1.9" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 278,191 L 452,191" stroke="#A24423" stroke-width="2.8" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 452,191 L 452,54" stroke="#00645F" stroke-width="2.8" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 433.143,68.847 A 24 24 0 0 0 452,78" stroke="#192D36" stroke-width="2.2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="433.223" y="98.549" fill="#192D36" font-family="Libertinus Serif" font-size="17" text-anchor="middle" font-style="italic">β</text>
+<text x="365" y="218.865" fill="#A24423" font-family="Libertinus Serif" font-size="17" text-anchor="middle">opposite</text>
+<text x="349" y="112.365" fill="#192D36" font-family="Libertinus Serif" font-size="17" text-anchor="middle" transform="rotate(-38.22 349 106.5)">hypotenuse</text>
+<text x="473" y="128.365" fill="#00645F" font-family="Libertinus Serif" font-size="17" text-anchor="middle" transform="rotate(-90 473 122.5)">adjacent</text>
+</svg>

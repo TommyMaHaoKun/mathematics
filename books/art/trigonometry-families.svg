@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="494" height="258" viewBox="0 0 494 258">
+<circle cx="249" cy="126" r="97" stroke="#00645F" stroke-width="2.5" fill="#EDF5F3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 97,126 L 395.48,126" stroke="#192D36" stroke-width="1.5" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 399,126 L 391,129.52 L 391,122.48 Z" stroke="none" stroke-width="0" fill="#192D36" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 249,243 L 249,13.52" stroke="#192D36" stroke-width="1.5" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 249,10 L 252.52,18 L 245.48,18 Z" stroke="none" stroke-width="0" fill="#192D36" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 87,174.5 L 405,174.5" stroke="#A24423" stroke-width="2.2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="52" y="180.71" fill="#A24423" font-family="Libertinus Serif" font-size="18" text-anchor="middle">−½</text>
+<path d="M 249,126 L 164.996,174.5" stroke="#192D36" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="164.996" cy="174.5" r="4.5" stroke="#FFFFFF" stroke-width="1.5" fill="#A24423" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 225.617,139.5 A 27 27 0 0 1 222,126" stroke="#A24423" stroke-width="2.2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="149.201" y="205.031" fill="#A24423" font-family="Libertinus Serif" font-size="18" text-anchor="middle">7π/6</text>
+<path d="M 249,126 L 333.004,174.5" stroke="#192D36" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="333.004" cy="174.5" r="4.5" stroke="#FFFFFF" stroke-width="1.5" fill="#A24423" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 272.383,139.5 A 27 27 0 0 0 276,126" stroke="#A24423" stroke-width="2.2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="348.799" y="205.031" fill="#A24423" font-family="Libertinus Serif" font-size="18" text-anchor="middle">11π/6</text>
+<text x="356" y="111.865" fill="#192D36" font-family="Libertinus Serif" font-size="17" text-anchor="middle">0</text>
+<text x="139" y="111.865" fill="#192D36" font-family="Libertinus Serif" font-size="17" text-anchor="middle">π</text>
+</svg>

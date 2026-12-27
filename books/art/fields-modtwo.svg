@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="526" height="271" viewBox="0 0 526 271">
+<g stroke-linejoin="round" stroke-linecap="round" font-family="Arial, sans-serif" font-size="21" fill="#16343e">
+<line x1="262.2613636363636" y1="49" x2="262.7386363636364" y2="91" stroke="#627980" stroke-width="2" />
+<path d="M258.38,82 262.74,91 266.89,81.9" fill="none" stroke="#627980" stroke-width="2" />
+<line x1="229.16091954022988" y1="137" x2="168.83908045977012" y2="178" stroke="#627980" stroke-width="2" />
+<path d="M173.93,169.39 168.84,178 178.72,176.44" fill="none" stroke="#627980" stroke-width="2" />
+<line x1="298.1609195402299" y1="137" x2="360.8390804597701" y2="178" stroke="#627980" stroke-width="2" />
+<path d="M350.94,176.61 360.84,178 355.6,169.48" fill="none" stroke="#627980" stroke-width="2" />
+<rect x="185" y="6" width="154" height="40" rx="5" fill="#e1f3ef" stroke="#00675f" stroke-width="1.6"/>
+<text x="262" y="33" font-size="20" fill="#00675f" text-anchor="middle" >x⁴ + x³ + 1</text>
+<rect x="155" y="94" width="216" height="40" rx="5" fill="#e1f3ef" stroke="#00675f" stroke-width="1.6"/>
+<text x="263" y="121" font-size="20" fill="#00675f" text-anchor="middle" >reduction mod 2</text>
+<rect x="38.5" y="181" width="193" height="40" rx="5" fill="#fae9df" stroke="#b04a27" stroke-width="1.6"/>
+<text x="135" y="208" font-size="20" fill="#b04a27" text-anchor="middle" >linear × cubic</text>
+<rect x="284.5" y="181" width="223" height="40" rx="5" fill="#fae9df" stroke="#b04a27" stroke-width="1.6"/>
+<text x="396" y="208" font-size="20" fill="#b04a27" text-anchor="middle" >quadratic × quadratic</text>
+<text x="135" y="254" font-size="19" fill="#b04a27" text-anchor="middle" >no root</text>
+<text x="396" y="254" font-size="19" fill="#b04a27" text-anchor="middle" >remainder x</text>
+
+</g>
+</svg>

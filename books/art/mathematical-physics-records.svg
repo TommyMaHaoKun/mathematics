@@ -1,0 +1,15 @@
+<svg viewBox="0 0 555 203" xmlns="http://www.w3.org/2000/svg" font-family="Arial, sans-serif" font-size="19" fill="#152e36">
+<defs><marker id="at" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto"><path d="M0,0L7,3.5L0,7L1.8,3.5Z" fill="#08655f"/></marker><marker id="ar" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto"><path d="M0,0L7,3.5L0,7L1.8,3.5Z" fill="#a04429"/></marker><marker id="am" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto"><path d="M0,0L7,3.5L0,7L1.8,3.5Z" fill="#607179"/></marker><marker id="ai" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto"><path d="M0,0L7,3.5L0,7L1.8,3.5Z" fill="#152e36"/></marker></defs>
+<line x1="18" y1="144" x2="173" y2="144" stroke="#607179" stroke-width="1.5"></line>
+<rect x="40" y="24" width="39" height="120" stroke="#08655f" fill="#e1f1ef" stroke-width="1.9"></rect>
+<rect x="109" y="114" width="39" height="30" stroke="#a04429" fill="#f7eadc" stroke-width="1.9"></rect>
+<text x="96" y="197" text-anchor="middle" font-size="19" fill="#152e36">Initial</text>
+<line x1="202" y1="144" x2="357" y2="144" stroke="#607179" stroke-width="1.5"></line>
+<rect x="224" y="72" width="39" height="72" stroke="#08655f" fill="#e1f1ef" stroke-width="1.9"></rect>
+<rect x="293" y="140.112" width="39" height="3.888" stroke="#a04429" fill="#f7eadc" stroke-width="1.9"></rect>
+<text x="280" y="197" text-anchor="middle" font-size="19" fill="#152e36">Record A</text>
+<line x1="386" y1="144" x2="541" y2="144" stroke="#607179" stroke-width="1.5"></line>
+<circle cx="427" cy="144" r="3.8" fill="#08655f"></circle>
+<rect x="477" y="144" width="39" height="30" stroke="#a04429" fill="#f7eadc" stroke-width="1.9"></rect>
+<text x="464" y="197" text-anchor="middle" font-size="19" fill="#152e36">Record B</text>
+</svg>

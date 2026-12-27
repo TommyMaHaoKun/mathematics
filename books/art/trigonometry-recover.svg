@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="467" height="266" viewBox="0 0 467 266">
+<circle cx="203" cy="134" r="102" stroke="#00645F" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 43,134 L 395.6,134" stroke="#486069" stroke-width="1.8" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 400,134 L 390,138.4 L 390,129.6 Z" stroke="none" stroke-width="0" fill="#486069" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 203,253 L 203,14.4" stroke="#486069" stroke-width="1.8" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 203,10 L 207.4,20 L 198.6,20 Z" stroke="none" stroke-width="0" fill="#486069" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 203,134 L 141.8,134 L 141.8,52.4 Z" stroke="#192D36" stroke-width="2.1" fill="#EDF5F3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 152.8,134 L 152.8,123 L 141.8,123" stroke="#00645F" stroke-width="1.9" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 174,134 A 29 29 0 0 1 185.6,110.8" stroke="#00645F" stroke-width="2.2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="161.856" y="119.293" fill="#00645F" font-family="Libertinus Serif" font-size="17" text-anchor="middle" font-style="italic">α</text>
+<path d="M 276,134 A 73 73 0 0 0 159.2,75.6" stroke="#A24423" stroke-width="1.8" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="256.563" y="71.653" fill="#A24423" font-family="Libertinus Serif" font-size="18" text-anchor="middle" font-style="italic">θ</text>
+<circle cx="203" cy="134" r="3.8" stroke="none" stroke-width="1.5" fill="#192D36" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="211.947" y="153.475" fill="#192D36" font-family="Libertinus Serif" font-size="18" text-anchor="middle" font-style="italic">O</text>
+<circle cx="141.8" cy="52.4" r="3.8" stroke="none" stroke-width="1.5" fill="#192D36" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="131.515" y="46.353" fill="#192D36" font-family="Libertinus Serif" font-size="18" text-anchor="middle" font-style="italic">P</text>
+<text x="183.37" y="89.18" fill="#192D36" font-family="Libertinus Serif" font-size="18" text-anchor="middle">1</text>
+<text x="171" y="158.865" fill="#192D36" font-family="Libertinus Serif" font-size="17" text-anchor="middle">−3/5</text>
+<text x="122" y="114.865" fill="#192D36" font-family="Libertinus Serif" font-size="17" text-anchor="middle">4/5</text>
+</svg>

@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="568" height="233" viewBox="0 0 568 233">
+<g stroke-linejoin="round" stroke-linecap="round" font-family="Arial, sans-serif" font-size="21" fill="#16343e">
+<path d="M91,42 152,103 91,164 30,103 91,42" fill="#e1f3ef" stroke="#00675f" stroke-width="2.4" />
+<line x1="91" y1="21" x2="91" y2="186" stroke="#b04a27" stroke-width="3" stroke-dasharray="7 6"/>
+<circle cx="91" cy="42" r="4" fill="#00675f" stroke="#00675f" stroke-width="2"/>
+<circle cx="152" cy="103" r="4" fill="#00675f" stroke="#00675f" stroke-width="2"/>
+<circle cx="91" cy="164" r="4" fill="#00675f" stroke="#00675f" stroke-width="2"/>
+<circle cx="30" cy="103" r="4" fill="#00675f" stroke="#00675f" stroke-width="2"/>
+<text x="91" y="216" font-size="21" fill="#16343e" text-anchor="middle" >s</text>
+<path d="M284,42 345,103 284,164 223,103 284,42" fill="#e1f3ef" stroke="#00675f" stroke-width="2.4" />
+<line x1="202" y1="103" x2="366" y2="103" stroke="#b04a27" stroke-width="3" stroke-dasharray="7 6"/>
+<circle cx="284" cy="42" r="4" fill="#00675f" stroke="#00675f" stroke-width="2"/>
+<circle cx="345" cy="103" r="4" fill="#00675f" stroke="#00675f" stroke-width="2"/>
+<circle cx="284" cy="164" r="4" fill="#00675f" stroke="#00675f" stroke-width="2"/>
+<circle cx="223" cy="103" r="4" fill="#00675f" stroke="#00675f" stroke-width="2"/>
+<text x="284" y="216" font-size="21" fill="#16343e" text-anchor="middle" >rsr⁻¹</text>
+<path d="M477,42 538,103 477,164 416,103 477,42" fill="#e1f3ef" stroke="#00675f" stroke-width="2.4" />
+<line x1="425" y1="155" x2="529" y2="51" stroke="#b04a27" stroke-width="3" stroke-dasharray="7 6"/>
+<circle cx="477" cy="42" r="4" fill="#00675f" stroke="#00675f" stroke-width="2"/>
+<circle cx="538" cy="103" r="4" fill="#00675f" stroke="#00675f" stroke-width="2"/>
+<circle cx="477" cy="164" r="4" fill="#00675f" stroke="#00675f" stroke-width="2"/>
+<circle cx="416" cy="103" r="4" fill="#00675f" stroke="#00675f" stroke-width="2"/>
+<text x="477" y="216" font-size="21" fill="#16343e" text-anchor="middle" >rs</text>
+
+</g>
+</svg>

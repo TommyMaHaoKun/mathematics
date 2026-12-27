@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 262" font-family="Arial, sans-serif" font-size="20" stroke-linecap="round" stroke-linejoin="round">
+<g transform="translate(156 125)" >
+<ellipse cx="0" cy="0" rx="102" ry="102" stroke="#076b68" stroke-width="2.6" fill="#d9efeb" />
+<ellipse cx="51" cy="0" rx="51" ry="51" stroke="#ab4727" stroke-width="3" fill="#fae6d7" />
+<path d="M-102 0 L102 0" stroke="#526873" stroke-width="1.5" fill="none" stroke-dasharray="6 6"/>
+<path d="M0 -102 L0 102" stroke="#526873" stroke-width="1.5" fill="none" stroke-dasharray="6 6"/>
+<path d="M0 -102 L0 -6" stroke="#526873" stroke-width="1.8" fill="none" /><path d="M0 0 L4.8 -10 L0 -7.8 L-4.8 -10 Z" stroke="#526873" stroke-width="1" fill="#526873" />
+<path d="M102 0 L55.24 -46.76" stroke="#526873" stroke-width="1.8" fill="none" /><path d="M51 -51 L54.68 -40.53 L56.52 -45.48 L61.47 -47.32 Z" stroke="#526873" stroke-width="1" fill="#526873" />
+<path d="M0 102 L97.76 4.24" stroke="#526873" stroke-width="1.8" fill="none" /><path d="M102 0 L91.53 3.68 L96.48 5.52 L98.32 10.47 Z" stroke="#526873" stroke-width="1" fill="#526873" />
+<path d="M-102 0 L45.31 49.1" stroke="#526873" stroke-width="1.8" fill="none" /><path d="M51 51 L43.03 43.28 L43.6 48.53 L40 52.39 Z" stroke="#526873" stroke-width="1" fill="#526873" />
+<ellipse cx="40.8" cy="-20.4" rx="6.3" ry="6.3" stroke="#ffffff" stroke-width="1.5" fill="#193640" />
+<text x="40" y="-36" text-anchor="middle" fill="#193640" font-size="20" >p</text>
+</g>
+<g transform="translate(330 75)" >
+<path d="M0 0 L37 0" stroke="#076b68" stroke-width="3" fill="none" />
+<text x="56" y="7" text-anchor="start" fill="#076b68" font-size="20" >unit disk</text>
+<path d="M0 48 L37 48" stroke="#ab4727" stroke-width="3" fill="none" />
+<text x="56" y="55" text-anchor="start" fill="#ab4727" font-size="20" >image disk</text>
+<ellipse cx="18" cy="98" rx="6" ry="6" stroke="#ffffff" stroke-width="1.5" fill="#193640" />
+<text x="56" y="105" text-anchor="start" fill="#193640" font-size="20" >fixed point</text>
+</g>
+</svg>

@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 585 190" stroke-linecap="round" stroke-linejoin="round">
+<title>Match the first elements and then the successors at every position.</title>
+<text x="31" y="41" fill="#00645F" font-family="Libertinus Serif" font-size="24" text-anchor="middle" font-style="italic">N</text>
+<rect x="72" y="11" width="114" height="46" rx="22" stroke="#00645F" fill="#DBF0EC" stroke-width="2"/>
+<text x="129" y="41" fill="#00645F" font-family="Libertinus Serif" font-size="23" text-anchor="middle">0</text>
+<path d="M191 34L230 34" stroke="#00645F" fill="none" stroke-width="2"/>
+<path d="M237 34L227 29.8L227 38.2Z" stroke="#00645F" fill="#00645F" stroke-width="1"/>
+<path d="M129 61L129 121" stroke="#476270" fill="none" stroke-width="1.8" stroke-dasharray="7 6"/>
+<path d="M129 127L132.78 118L125.22 118Z" stroke="#476270" fill="#476270" stroke-width="1"/>
+<rect x="244" y="11" width="114" height="46" rx="22" stroke="#00645F" fill="#DBF0EC" stroke-width="2"/>
+<text x="301" y="41" fill="#00645F" font-family="Libertinus Serif" font-size="23" text-anchor="middle">S(0)</text>
+<path d="M363 34L402 34" stroke="#00645F" fill="none" stroke-width="2"/>
+<path d="M409 34L399 29.8L399 38.2Z" stroke="#00645F" fill="#00645F" stroke-width="1"/>
+<path d="M301 61L301 121" stroke="#476270" fill="none" stroke-width="1.8" stroke-dasharray="7 6"/>
+<path d="M301 127L304.78 118L297.22 118Z" stroke="#476270" fill="#476270" stroke-width="1"/>
+<rect x="416" y="11" width="114" height="46" rx="22" stroke="#00645F" fill="#DBF0EC" stroke-width="2"/>
+<text x="473" y="41" fill="#00645F" font-family="Libertinus Serif" font-size="23" text-anchor="middle">S(S(0))</text>
+<path d="M535 34L574 34" stroke="#00645F" fill="none" stroke-width="2"/>
+<path d="M581 34L571 29.8L571 38.2Z" stroke="#00645F" fill="#00645F" stroke-width="1"/>
+<path d="M473 61L473 121" stroke="#476270" fill="none" stroke-width="1.8" stroke-dasharray="7 6"/>
+<path d="M473 127L476.78 118L469.22 118Z" stroke="#476270" fill="#476270" stroke-width="1"/>
+<text x="31" y="162" fill="#A6401D" font-family="Libertinus Serif" font-size="24" text-anchor="middle" font-style="italic">M</text>
+<rect x="72" y="132" width="114" height="46" rx="22" stroke="#A6401D" fill="#FDF0DA" stroke-width="2"/>
+<text x="129" y="162" fill="#A6401D" font-family="Libertinus Serif" font-size="23" text-anchor="middle">e</text>
+<path d="M191 155L230 155" stroke="#A6401D" fill="none" stroke-width="2"/>
+<path d="M237 155L227 150.8L227 159.2Z" stroke="#A6401D" fill="#A6401D" stroke-width="1"/>
+<rect x="244" y="132" width="114" height="46" rx="22" stroke="#A6401D" fill="#FDF0DA" stroke-width="2"/>
+<text x="301" y="162" fill="#A6401D" font-family="Libertinus Serif" font-size="23" text-anchor="middle">T(e)</text>
+<path d="M363 155L402 155" stroke="#A6401D" fill="none" stroke-width="2"/>
+<path d="M409 155L399 150.8L399 159.2Z" stroke="#A6401D" fill="#A6401D" stroke-width="1"/>
+<rect x="416" y="132" width="114" height="46" rx="22" stroke="#A6401D" fill="#FDF0DA" stroke-width="2"/>
+<text x="473" y="162" fill="#A6401D" font-family="Libertinus Serif" font-size="23" text-anchor="middle">T(T(e))</text>
+<path d="M535 155L574 155" stroke="#A6401D" fill="none" stroke-width="2"/>
+<path d="M581 155L571 150.8L571 159.2Z" stroke="#A6401D" fill="#A6401D" stroke-width="1"/>
+</svg>

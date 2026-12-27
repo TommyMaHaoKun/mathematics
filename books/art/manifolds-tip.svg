@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 245" font-family="Arial, sans-serif" font-size="20" stroke-linecap="round" stroke-linejoin="round">
+<g transform="translate(48 169)" >
+<path d="M0 0 L87 0" stroke="#076b68" stroke-width="6" fill="none" />
+<path d="M87 0 L87 -87" stroke="#526873" stroke-width="6" fill="none" />
+<path d="M87 -87 L159.2 -87" stroke="#ab4727" stroke-width="3.4" fill="none" /><path d="M167 -87 L154 -93 L156.86 -87 L154 -81 Z" stroke="#ab4727" stroke-width="1" fill="#ab4727" />
+<path d="M87 -87 L87 -148.2" stroke="#38538a" stroke-width="3.4" fill="none" /><path d="M87 -156 L81 -143 L87 -145.86 L93 -143 Z" stroke="#38538a" stroke-width="1" fill="#38538a" />
+<path d="M87 0 L87 -61.2" stroke="#38538a" stroke-width="3" fill="none" /><path d="M87 -69 L81 -56 L87 -58.86 L93 -56 Z" stroke="#38538a" stroke-width="1" fill="#38538a" />
+<ellipse cx="0" cy="0" rx="5.5" ry="5.5" stroke="#ffffff" stroke-width="1.5" fill="#193640" />
+<ellipse cx="87" cy="0" rx="5.5" ry="5.5" stroke="#ffffff" stroke-width="1.5" fill="#193640" />
+<ellipse cx="87" cy="-87" rx="5.5" ry="5.5" stroke="#ffffff" stroke-width="1.5" fill="#193640" />
+<text x="0" y="28" text-anchor="middle" fill="#193640" font-size="20" >O</text>
+<text x="88" y="28" text-anchor="middle" fill="#193640" font-size="20" >p</text>
+<text x="67" y="-85" text-anchor="middle" fill="#193640" font-size="20" >q</text>
+<text x="96" y="62" text-anchor="middle" fill="#193640" font-size="20" >two tip directions</text>
+</g>
+<g transform="translate(321 169)" >
+<path d="M0 0 L105 0" stroke="#076b68" stroke-width="6" fill="none" />
+<path d="M105 0 L210 0" stroke="#526873" stroke-width="6" fill="none" />
+<path d="M105 0 L105 -53.2" stroke="#38538a" stroke-width="3" fill="none" /><path d="M105 -61 L99 -48 L105 -50.86 L111 -48 Z" stroke="#38538a" stroke-width="1" fill="#38538a" />
+<path d="M210 0 L210 -81.2" stroke="#38538a" stroke-width="3.4" fill="none" /><path d="M210 -89 L204 -76 L210 -78.86 L216 -76 Z" stroke="#38538a" stroke-width="1" fill="#38538a" />
+<ellipse cx="0" cy="0" rx="5.5" ry="5.5" stroke="#ffffff" stroke-width="1.5" fill="#193640" />
+<ellipse cx="105" cy="0" rx="5.5" ry="5.5" stroke="#ffffff" stroke-width="1.5" fill="#193640" />
+<ellipse cx="210" cy="0" rx="5.5" ry="5.5" stroke="#ffffff" stroke-width="1.5" fill="#193640" />
+<text x="0" y="28" text-anchor="middle" fill="#193640" font-size="20" >O</text>
+<text x="105" y="28" text-anchor="middle" fill="#193640" font-size="20" >p</text>
+<text x="210" y="28" text-anchor="middle" fill="#193640" font-size="20" >q</text>
+<text x="115" y="62" text-anchor="middle" fill="#193640" font-size="20" >one tip direction</text>
+<path d="M170 0 L254 0" stroke="#ab4727" stroke-width="1.7" fill="none" stroke-dasharray="6 6"/>
+<path d="M242 -7 L254 7" stroke="#ab4727" stroke-width="2.7" fill="none" />
+<path d="M242 7 L254 -7" stroke="#ab4727" stroke-width="2.7" fill="none" />
+</g>
+</svg>

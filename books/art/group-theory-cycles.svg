@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="505" height="226" viewBox="0 0 505 226">
+<g stroke-linejoin="round" stroke-linecap="round" font-family="Arial, sans-serif" font-size="21" fill="#16343e">
+<circle cx="108" cy="96" r="65" fill="none" stroke="#c4d4d6" stroke-width="1.5"/>
+<line x1="117" y1="46.588457268119896" x2="155.29165124598853" y2="112.9115427318801" stroke="#00675f" stroke-width="2.2" />
+<path d="M147.9,107.78 155.29,112.91 154.54,103.94" fill="none" stroke="#00675f" stroke-width="2.2" />
+<line x1="146.29165124598853" y1="128.5" x2="69.7083487540115" y2="128.50000000000003" stroke="#00675f" stroke-width="2.2" />
+<path d="M77.85,124.67 69.71,128.5 77.85,132.33" fill="none" stroke="#00675f" stroke-width="2.2" />
+<line x1="60.708348754011496" y1="112.91154273188013" x2="99" y2="46.588457268119896" stroke="#00675f" stroke-width="2.2" />
+<path d="M98.25,55.56 99,46.59 91.61,51.72" fill="none" stroke="#00675f" stroke-width="2.2" />
+<circle cx="108" cy="31" r="14" fill="#ffffff" stroke="#00675f" stroke-width="1.9"/>
+<text x="108" y="38" font-size="19" fill="#00675f" text-anchor="middle" >1</text>
+<circle cx="164.29165124598853" cy="128.5" r="14" fill="#ffffff" stroke="#00675f" stroke-width="1.9"/>
+<text x="164.29165124598853" y="135.5" font-size="19" fill="#00675f" text-anchor="middle" >4</text>
+<circle cx="51.7083487540115" cy="128.50000000000003" r="14" fill="#ffffff" stroke="#00675f" stroke-width="1.9"/>
+<text x="51.7083487540115" y="135.50000000000003" font-size="19" fill="#00675f" text-anchor="middle" >2</text>
+<circle cx="250" cy="96" r="62" fill="none" stroke="#b04a27" stroke-width="2.2"/>
+<path d="M305,72 312,88 319,72" fill="none" stroke="#b04a27" stroke-width="2.4" />
+<path d="M181,120 188,104 195,120" fill="none" stroke="#b04a27" stroke-width="2.4" />
+<circle cx="250" cy="34" r="15" fill="#ffffff" stroke="#b04a27" stroke-width="1.9"/>
+<circle cx="250" cy="158" r="15" fill="#ffffff" stroke="#b04a27" stroke-width="1.9"/>
+<text x="250" y="40" font-size="20" fill="#b04a27" text-anchor="middle" >3</text>
+<text x="250" y="165" font-size="20" fill="#b04a27" text-anchor="middle" >5</text>
+<circle cx="404" cy="96" r="43" fill="none" stroke="#627980" stroke-width="2.2"/>
+<path d="M438,78 447,96 455,78" fill="none" stroke="#627980" stroke-width="2.4" />
+<circle cx="404" cy="53" r="15" fill="#ffffff" stroke="#627980" stroke-width="1.9"/>
+<text x="404" y="60" font-size="20" fill="#627980" text-anchor="middle" >6</text>
+<text x="108" y="206" font-size="20" fill="#00675f" text-anchor="middle" >length 3</text>
+<text x="250" y="206" font-size="20" fill="#b04a27" text-anchor="middle" >length 2</text>
+<text x="404" y="206" font-size="20" fill="#627980" text-anchor="middle" >fixed</text>
+
+</g>
+</svg>

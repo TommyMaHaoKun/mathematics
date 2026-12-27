@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 590 247" font-family="Arial, sans-serif" stroke-linejoin="round" stroke-linecap="round">
+<text x="53" y="24" font-size="18" fill="#4d636c" text-anchor="start">Sum of squared residuals in squared minutes</text>
+<text x="43" y="191.95" font-size="17" fill="#4d636c" text-anchor="end">0</text>
+<line x1="53" y1="148.82" x2="558" y2="148.82" stroke="#bdcfce" stroke-width="1.2"/>
+<text x="43" y="154.77" font-size="17" fill="#4d636c" text-anchor="end">20</text>
+<line x1="53" y1="111.64" x2="558" y2="111.64" stroke="#bdcfce" stroke-width="1.2"/>
+<text x="43" y="117.59" font-size="17" fill="#4d636c" text-anchor="end">40</text>
+<line x1="53" y1="74.46" x2="558" y2="74.46" stroke="#bdcfce" stroke-width="1.2"/>
+<text x="43" y="80.41" font-size="17" fill="#4d636c" text-anchor="end">60</text>
+<line x1="53" y1="41" x2="53" y2="186" stroke="#4d636c" stroke-width="1.6"/>
+<line x1="53" y1="186" x2="558" y2="186" stroke="#4d636c" stroke-width="1.6"/>
+<line x1="59.16" y1="186" x2="59.16" y2="191" stroke="#4d636c" stroke-width="1.7"/>
+<text x="59.16" y="211" font-size="17" fill="#4d636c" text-anchor="middle">0</text>
+<line x1="120.74" y1="186" x2="120.74" y2="191" stroke="#4d636c" stroke-width="1.7"/>
+<text x="120.74" y="211" font-size="17" fill="#4d636c" text-anchor="middle">0.5</text>
+<line x1="182.33" y1="186" x2="182.33" y2="191" stroke="#4d636c" stroke-width="1.7"/>
+<text x="182.33" y="211" font-size="17" fill="#4d636c" text-anchor="middle">1</text>
+<line x1="243.91" y1="186" x2="243.91" y2="191" stroke="#4d636c" stroke-width="1.7"/>
+<text x="243.91" y="211" font-size="17" fill="#4d636c" text-anchor="middle">1.5</text>
+<line x1="305.5" y1="186" x2="305.5" y2="191" stroke="#4d636c" stroke-width="1.7"/>
+<text x="305.5" y="211" font-size="17" fill="#4d636c" text-anchor="middle">2</text>
+<line x1="367.09" y1="186" x2="367.09" y2="191" stroke="#4d636c" stroke-width="1.7"/>
+<text x="367.09" y="211" font-size="17" fill="#4d636c" text-anchor="middle">2.5</text>
+<line x1="428.67" y1="186" x2="428.67" y2="191" stroke="#4d636c" stroke-width="1.7"/>
+<text x="428.67" y="211" font-size="17" fill="#4d636c" text-anchor="middle">3</text>
+<line x1="490.26" y1="186" x2="490.26" y2="191" stroke="#4d636c" stroke-width="1.7"/>
+<text x="490.26" y="211" font-size="17" fill="#4d636c" text-anchor="middle">3.5</text>
+<line x1="551.84" y1="186" x2="551.84" y2="191" stroke="#4d636c" stroke-width="1.7"/>
+<text x="551.84" y="211" font-size="17" fill="#4d636c" text-anchor="middle">4</text>
+<text x="305.5" y="238" font-size="18" fill="#4d636c" text-anchor="middle">Slope in minutes per panel</text>
+<path d="M59.16,48.44L61.9,51.31L64.63,54.16L67.37,56.97L70.11,59.75L72.84,62.49L75.58,65.21L78.32,67.89L81.06,70.54L83.79,73.16L86.53,75.75L89.27,78.3L92,80.82L94.74,83.31L97.48,85.77L100.22,88.2L102.95,90.59L105.69,92.95L108.43,95.28L111.16,97.58L113.9,99.84L116.64,102.08L119.38,104.28L122.11,106.45L124.85,108.58L127.59,110.69L130.32,112.76L133.06,114.8L135.8,116.81L138.54,118.79L141.27,120.73L144.01,122.64L146.75,124.52L149.48,126.37L152.22,128.18L154.96,129.97L157.7,131.72L160.43,133.44L163.17,135.12L165.91,136.78L168.64,138.4L171.38,139.99L174.12,141.55L176.86,143.08L179.59,144.57L182.33,146.03L185.07,147.46L187.8,148.86L190.54,150.23L193.28,151.56L196.01,152.86L198.75,154.13L201.49,155.37L204.23,156.57L206.96,157.74L209.7,158.88L212.44,159.99L215.17,161.07L217.91,162.11L220.65,163.13L223.39,164.11L226.12,165.05L228.86,165.97L231.6,166.85L234.33,167.7L237.07,168.52L239.81,169.31L242.55,170.07L245.28,170.79L248.02,171.48L250.76,172.14L253.49,172.76L256.23,173.36L258.97,173.92L261.71,174.45L264.44,174.95L267.18,175.42L269.92,175.85L272.65,176.25L275.39,176.62L278.13,176.96L280.87,177.26L283.6,177.54L286.34,177.78L289.08,177.99L291.81,178.16L294.55,178.31L297.29,178.42L300.03,178.5L302.76,178.55L305.5,178.56L308.24,178.55L310.97,178.5L313.71,178.42L316.45,178.31L319.19,178.16L321.92,177.99L324.66,177.78L327.4,177.54L330.13,177.26L332.87,176.96L335.61,176.62L338.35,176.25L341.08,175.85L343.82,175.42L346.56,174.95L349.29,174.45L352.03,173.92L354.77,173.36L357.51,172.76L360.24,172.14L362.98,171.48L365.72,170.79L368.45,170.07L371.19,169.31L373.93,168.52L376.67,167.7L379.4,166.85L382.14,165.97L384.88,165.05L387.61,164.11L390.35,163.13L393.09,162.11L395.83,161.07L398.56,159.99L401.3,158.88L404.04,157.74L406.77,156.57L409.51,155.37L412.25,154.13L414.99,152.86L417.72,151.56L420.46,150.23L423.2,148.86L425.93,147.46L428.67,146.03L431.41,144.57L434.14,143.08L436.88,141.55L439.62,139.99L442.36,138.4L445.09,136.78L447.83,135.12L450.57,133.44L453.3,131.72L456.04,129.97L458.78,128.18L461.52,126.37L464.25,124.52L466.99,122.64L469.73,120.73L472.46,118.79L475.2,116.81L477.94,114.8L480.68,112.76L483.41,110.69L486.15,108.58L488.89,106.45L491.62,104.28L494.36,102.08L497.1,99.84L499.84,97.58L502.57,95.28L505.31,92.95L508.05,90.59L510.78,88.2L513.52,85.77L516.26,83.31L519,80.82L521.73,78.3L524.47,75.75L527.21,73.16L529.94,70.54L532.68,67.89L535.42,65.21L538.16,62.49L540.89,59.75L543.63,56.97L546.37,54.16L549.1,51.31L551.84,48.44" stroke="#07645f" stroke-width="3.2" fill="none"/>
+<circle cx="59.16" cy="48.44" r="5" fill="#07645f" stroke="none" stroke-width="1.5"/>
+<circle cx="182.33" cy="146.03" r="5" fill="#07645f" stroke="none" stroke-width="1.5"/>
+<circle cx="305.5" cy="178.56" r="5" fill="#a04429" stroke="none" stroke-width="1.5"/>
+<circle cx="428.67" cy="146.03" r="5" fill="#07645f" stroke="none" stroke-width="1.5"/>
+<circle cx="551.84" cy="48.44" r="5" fill="#07645f" stroke="none" stroke-width="1.5"/>
+<line x1="182.33" y1="186" x2="182.33" y2="145.03" stroke="#4d636c" stroke-width="1.1" stroke-dasharray="6 5"/>
+<text x="171.33" y="168.2" font-size="17" fill="#07645f" text-anchor="end">21.5</text>
+<line x1="428.67" y1="186" x2="428.67" y2="145.03" stroke="#4d636c" stroke-width="1.1" stroke-dasharray="6 5"/>
+<text x="439.67" y="168.2" font-size="17" fill="#07645f" text-anchor="start">21.5</text>
+<text x="305.5" y="91.19" font-size="18" fill="#a04429" text-anchor="middle">Minimum at slope 2</text>
+<line x1="305.5" y1="98.63" x2="305.5" y2="167.41" stroke="#a04429" stroke-width="2"/>
+<path d="M305.5,167.41L309.02,159.41L301.98,159.41L305.5,167.41" stroke="#a04429" stroke-width="1.6" fill="#a04429"/>
+<text x="80.1" y="56.29" font-size="17" fill="#07645f" text-anchor="start">74</text>
+<text x="530.9" y="56.29" font-size="17" fill="#07645f" text-anchor="end">74</text>
+</svg>

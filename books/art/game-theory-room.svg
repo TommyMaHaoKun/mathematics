@@ -1,0 +1,15 @@
+<svg viewBox="0 0 542 207" xmlns="http://www.w3.org/2000/svg" font-family="Arial, sans-serif" font-size="19" fill="#152e36">
+<defs><marker id="at" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto"><path d="M0,0L7,3.5L0,7L1.8,3.5Z" fill="#08655f"/></marker><marker id="ar" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto"><path d="M0,0L7,3.5L0,7L1.8,3.5Z" fill="#a04429"/></marker><marker id="am" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto"><path d="M0,0L7,3.5L0,7L1.8,3.5Z" fill="#607179"/></marker><marker id="ai" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto"><path d="M0,0L7,3.5L0,7L1.8,3.5Z" fill="#152e36"/></marker></defs>
+<path d="M54,100L164,36L381,36L489,100" fill="none" stroke="#08655f" stroke-width="2.6"></path>
+<line x1="253" y1="36" x2="292" y2="36" stroke="#08655f" stroke-width="2.6" marker-end="url(#at)"></line>
+<path d="M54,100L164,166L381,166L489,100" fill="none" stroke="#a04429" stroke-width="2.6"></path>
+<line x1="253" y1="166" x2="292" y2="166" stroke="#a04429" stroke-width="2.6" marker-end="url(#ar)"></line>
+<circle cx="54" cy="100" r="4" fill="#152e36"></circle>
+<circle cx="489" cy="100" r="4" fill="#152e36"></circle>
+<text x="271" y="24" text-anchor="middle" font-size="19" fill="#08655f">Practice room</text>
+<text x="270" y="67" text-anchor="middle" font-size="19" fill="#08655f">Cost = number using it</text>
+<text x="271" y="147" text-anchor="middle" font-size="19" fill="#a04429">Cost = 4</text>
+<text x="271" y="194" text-anchor="middle" font-size="19" fill="#a04429">Open-air stage</text>
+<text x="49" y="130" text-anchor="middle" font-size="19" fill="#152e36">Start</text>
+<text x="491" y="130" text-anchor="middle" font-size="19" fill="#152e36">Finish</text>
+</svg>

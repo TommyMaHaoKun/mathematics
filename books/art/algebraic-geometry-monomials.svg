@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 267" stroke-linecap="round" stroke-linejoin="round">
+<title>The fifteen monomials of total degree four in three variables arranged by the power of Z.</title>
+<text x="232" y="33" fill="#00645F" font-family="Libertinus Serif" font-size="24" text-anchor="middle">Z⁴</text>
+<text x="557" y="33" fill="#476270" font-family="Libertinus Serif" font-size="23" text-anchor="middle">1</text>
+<text x="188" y="82" fill="#00645F" font-family="Libertinus Serif" font-size="24" text-anchor="middle">XZ³</text>
+<text x="276" y="82" fill="#00645F" font-family="Libertinus Serif" font-size="24" text-anchor="middle">YZ³</text>
+<text x="557" y="82" fill="#476270" font-family="Libertinus Serif" font-size="23" text-anchor="middle">2</text>
+<text x="144" y="131" fill="#00645F" font-family="Libertinus Serif" font-size="24" text-anchor="middle">X²Z²</text>
+<text x="232" y="131" fill="#00645F" font-family="Libertinus Serif" font-size="24" text-anchor="middle">XYZ²</text>
+<text x="320" y="131" fill="#00645F" font-family="Libertinus Serif" font-size="24" text-anchor="middle">Y²Z²</text>
+<text x="557" y="131" fill="#476270" font-family="Libertinus Serif" font-size="23" text-anchor="middle">3</text>
+<text x="100" y="180" fill="#00645F" font-family="Libertinus Serif" font-size="24" text-anchor="middle">X³Z</text>
+<text x="188" y="180" fill="#00645F" font-family="Libertinus Serif" font-size="24" text-anchor="middle">X²YZ</text>
+<text x="276" y="180" fill="#00645F" font-family="Libertinus Serif" font-size="24" text-anchor="middle">XY²Z</text>
+<text x="364" y="180" fill="#00645F" font-family="Libertinus Serif" font-size="24" text-anchor="middle">Y³Z</text>
+<text x="557" y="180" fill="#476270" font-family="Libertinus Serif" font-size="23" text-anchor="middle">4</text>
+<text x="56" y="229" fill="#A6401D" font-family="Libertinus Serif" font-size="24" text-anchor="middle">X⁴</text>
+<text x="144" y="229" fill="#A6401D" font-family="Libertinus Serif" font-size="24" text-anchor="middle">X³Y</text>
+<text x="232" y="229" fill="#A6401D" font-family="Libertinus Serif" font-size="24" text-anchor="middle">X²Y²</text>
+<text x="320" y="229" fill="#A6401D" font-family="Libertinus Serif" font-size="24" text-anchor="middle">XY³</text>
+<text x="408" y="229" fill="#A6401D" font-family="Libertinus Serif" font-size="24" text-anchor="middle">Y⁴</text>
+<text x="557" y="229" fill="#476270" font-family="Libertinus Serif" font-size="23" text-anchor="middle">5</text>
+<path d="M492 4L492 237" stroke="#A7C7C5" fill="none" stroke-width="1.6"/>
+<path d="M516 233L592 233" stroke="#476270" fill="none" stroke-width="1.4"/>
+<text x="557" y="259" fill="#1A3540" font-family="Libertinus Serif" font-size="24" text-anchor="middle">15</text>
+</svg>

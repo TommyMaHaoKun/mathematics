@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="520" height="249" viewBox="0 0 520 249">
+<g stroke-linejoin="round" stroke-linecap="round" font-family="Arial, sans-serif" font-size="21" fill="#16343e">
+<line x1="156" y1="58.24871130596428" x2="199.88010851410843" y2="134.25128869403568" stroke="#00675f" stroke-width="2.2" />
+<path d="M191.67,128.55 199.88,134.25 199.05,124.29" fill="none" stroke="#00675f" stroke-width="2.2" />
+<line x1="185.88010851410843" y1="158.49999999999997" x2="98.11989148589161" y2="158.50000000000003" stroke="#00675f" stroke-width="2.2" />
+<path d="M107.17,154.24 98.12,158.5 107.17,162.76" fill="none" stroke="#00675f" stroke-width="2.2" />
+<line x1="84.11989148589161" y1="134.25128869403574" x2="128" y2="58.248711305964285" stroke="#00675f" stroke-width="2.2" />
+<path d="M127.16,68.21 128,58.25 119.79,63.95" fill="none" stroke="#00675f" stroke-width="2.2" />
+<circle cx="142" cy="34" r="24" fill="#ffffff" stroke="#00675f" stroke-width="2"/>
+<text x="142" y="40.12" font-size="18" fill="#00675f" text-anchor="middle" >1</text>
+<circle cx="213.88010851410843" cy="158.49999999999997" r="24" fill="#ffffff" stroke="#00675f" stroke-width="2"/>
+<text x="213.88010851410843" y="164.61999999999998" font-size="18" fill="#00675f" text-anchor="middle" >α</text>
+<circle cx="70.11989148589161" cy="158.50000000000003" r="24" fill="#ffffff" stroke="#00675f" stroke-width="2"/>
+<text x="70.11989148589161" y="164.62000000000003" font-size="18" fill="#00675f" text-anchor="middle" >α+1</text>
+<circle cx="386" cy="116" r="21" fill="#ffffff" stroke="#b04a27" stroke-width="2"/>
+<text x="386" y="123" font-size="21" fill="#b04a27" text-anchor="middle" >0</text>
+<path d="M402,100 C467,23 469,209 401,132" fill="none" stroke="#b04a27" stroke-width="2.2" />
+<line x1="414" y1="146" x2="402" y2="132" stroke="#b04a27" stroke-width="2" />
+<path d="M409.3,135.28 402,132 404.12,139.71" fill="none" stroke="#b04a27" stroke-width="2" />
+<text x="142" y="227" font-size="20" fill="#00675f" text-anchor="middle" >three nonzero elements</text>
+<text x="386" y="227" font-size="20" fill="#b04a27" text-anchor="middle" >zero stays fixed</text>
+
+</g>
+</svg>

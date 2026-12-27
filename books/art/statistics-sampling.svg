@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 584 208" font-family="Arial, sans-serif" stroke-linejoin="round" stroke-linecap="round">
+<line x1="161" y1="43" x2="559" y2="43" stroke="#bdcfce" stroke-width="1.8"/>
+<text x="8" y="35" font-size="19" fill="#4d636c" text-anchor="start">One visit</text>
+<circle cx="168" cy="32" r="7.6" fill="#4d636c" stroke="none" stroke-width="1.5"/>
+<circle cx="264" cy="32" r="7.6" fill="#4d636c" stroke="none" stroke-width="1.5"/>
+<circle cx="360" cy="32" r="7.6" fill="#4d636c" stroke="none" stroke-width="1.5"/>
+<circle cx="456" cy="32" r="7.6" fill="#4d636c" stroke="none" stroke-width="1.5"/>
+<circle cx="552" cy="32" r="7.6" fill="#4d636c" stroke="none" stroke-width="1.5"/>
+<line x1="168" y1="43" x2="168" y2="47" stroke="#4d636c" stroke-width="1.6"/>
+<line x1="216" y1="43" x2="216" y2="47" stroke="#4d636c" stroke-width="1.6"/>
+<line x1="264" y1="43" x2="264" y2="47" stroke="#4d636c" stroke-width="1.6"/>
+<line x1="312" y1="43" x2="312" y2="47" stroke="#4d636c" stroke-width="1.6"/>
+<line x1="360" y1="43" x2="360" y2="47" stroke="#4d636c" stroke-width="1.6"/>
+<line x1="408" y1="43" x2="408" y2="47" stroke="#4d636c" stroke-width="1.6"/>
+<line x1="456" y1="43" x2="456" y2="47" stroke="#4d636c" stroke-width="1.6"/>
+<line x1="504" y1="43" x2="504" y2="47" stroke="#4d636c" stroke-width="1.6"/>
+<line x1="552" y1="43" x2="552" y2="47" stroke="#4d636c" stroke-width="1.6"/>
+<line x1="161" y1="96" x2="559" y2="96" stroke="#bdcfce" stroke-width="1.8"/>
+<text x="8" y="88" font-size="19" fill="#07645f" text-anchor="start">Two visits</text>
+<circle cx="216" cy="85" r="7.6" fill="#07645f" stroke="none" stroke-width="1.5"/>
+<circle cx="264" cy="85" r="7.6" fill="#07645f" stroke="none" stroke-width="1.5"/>
+<circle cx="312" cy="85" r="7.6" fill="#07645f" stroke="none" stroke-width="1.5"/>
+<circle cx="312" cy="67" r="7.6" fill="#07645f" stroke="none" stroke-width="1.5"/>
+<circle cx="360" cy="85" r="7.6" fill="#07645f" stroke="none" stroke-width="1.5"/>
+<circle cx="360" cy="67" r="7.6" fill="#07645f" stroke="none" stroke-width="1.5"/>
+<circle cx="408" cy="85" r="7.6" fill="#07645f" stroke="none" stroke-width="1.5"/>
+<circle cx="408" cy="67" r="7.6" fill="#07645f" stroke="none" stroke-width="1.5"/>
+<circle cx="456" cy="85" r="7.6" fill="#07645f" stroke="none" stroke-width="1.5"/>
+<circle cx="504" cy="85" r="7.6" fill="#07645f" stroke="none" stroke-width="1.5"/>
+<line x1="168" y1="96" x2="168" y2="100" stroke="#4d636c" stroke-width="1.6"/>
+<line x1="216" y1="96" x2="216" y2="100" stroke="#4d636c" stroke-width="1.6"/>
+<line x1="264" y1="96" x2="264" y2="100" stroke="#4d636c" stroke-width="1.6"/>
+<line x1="312" y1="96" x2="312" y2="100" stroke="#4d636c" stroke-width="1.6"/>
+<line x1="360" y1="96" x2="360" y2="100" stroke="#4d636c" stroke-width="1.6"/>
+<line x1="408" y1="96" x2="408" y2="100" stroke="#4d636c" stroke-width="1.6"/>
+<line x1="456" y1="96" x2="456" y2="100" stroke="#4d636c" stroke-width="1.6"/>
+<line x1="504" y1="96" x2="504" y2="100" stroke="#4d636c" stroke-width="1.6"/>
+<line x1="552" y1="96" x2="552" y2="100" stroke="#4d636c" stroke-width="1.6"/>
+<line x1="161" y1="149" x2="559" y2="149" stroke="#bdcfce" stroke-width="1.8"/>
+<text x="8" y="141" font-size="19" fill="#a04429" text-anchor="start">Four visits</text>
+<circle cx="312" cy="138" r="7.6" fill="#a04429" stroke="none" stroke-width="1.5"/>
+<circle cx="336" cy="138" r="7.6" fill="#a04429" stroke="none" stroke-width="1.5"/>
+<circle cx="360" cy="138" r="7.6" fill="#a04429" stroke="none" stroke-width="1.5"/>
+<circle cx="384" cy="138" r="7.6" fill="#a04429" stroke="none" stroke-width="1.5"/>
+<circle cx="408" cy="138" r="7.6" fill="#a04429" stroke="none" stroke-width="1.5"/>
+<line x1="168" y1="149" x2="168" y2="153" stroke="#4d636c" stroke-width="1.6"/>
+<text x="168" y="173" font-size="17" fill="#4d636c" text-anchor="middle">0</text>
+<line x1="216" y1="149" x2="216" y2="153" stroke="#4d636c" stroke-width="1.6"/>
+<text x="216" y="173" font-size="17" fill="#4d636c" text-anchor="middle">1</text>
+<line x1="264" y1="149" x2="264" y2="153" stroke="#4d636c" stroke-width="1.6"/>
+<text x="264" y="173" font-size="17" fill="#4d636c" text-anchor="middle">2</text>
+<line x1="312" y1="149" x2="312" y2="153" stroke="#4d636c" stroke-width="1.6"/>
+<text x="312" y="173" font-size="17" fill="#4d636c" text-anchor="middle">3</text>
+<line x1="360" y1="149" x2="360" y2="153" stroke="#4d636c" stroke-width="1.6"/>
+<text x="360" y="173" font-size="17" fill="#4d636c" text-anchor="middle">4</text>
+<line x1="408" y1="149" x2="408" y2="153" stroke="#4d636c" stroke-width="1.6"/>
+<text x="408" y="173" font-size="17" fill="#4d636c" text-anchor="middle">5</text>
+<line x1="456" y1="149" x2="456" y2="153" stroke="#4d636c" stroke-width="1.6"/>
+<text x="456" y="173" font-size="17" fill="#4d636c" text-anchor="middle">6</text>
+<line x1="504" y1="149" x2="504" y2="153" stroke="#4d636c" stroke-width="1.6"/>
+<text x="504" y="173" font-size="17" fill="#4d636c" text-anchor="middle">7</text>
+<line x1="552" y1="149" x2="552" y2="153" stroke="#4d636c" stroke-width="1.6"/>
+<text x="552" y="173" font-size="17" fill="#4d636c" text-anchor="middle">8</text>
+<text x="362" y="201" font-size="18" fill="#4d636c" text-anchor="middle">Sample mean in minutes</text>
+</svg>

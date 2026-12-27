@@ -1,0 +1,101 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 589 286" fill="none" stroke-linejoin="round" stroke-linecap="round" font-family="sans-serif">
+<text x="146" y="24" text-anchor="middle" font-size="19" font-weight="700" fill="#0b6763">Left run</text>
+<text x="444" y="24" text-anchor="middle" font-size="19" font-weight="700" fill="#a94527">Right run</text>
+<rect x="16.5" y="38" width="61" height="44" rx="5" fill="#e5f3f0" stroke="#0b6763" stroke-width="2"/>
+<text x="47" y="67.35" text-anchor="middle" font-size="21" font-weight="700" fill="#18363b">1B</text>
+
+
+<rect x="82.5" y="38" width="61" height="44" rx="5" fill="#e5f3f0" stroke="#0b6763" stroke-width="2"/>
+<text x="113" y="67.35" text-anchor="middle" font-size="21" font-weight="700" fill="#18363b">4A</text>
+
+
+<rect x="148.5" y="38" width="61" height="44" rx="5" fill="#e5f3f0" stroke="#0b6763" stroke-width="2"/>
+<text x="179" y="67.35" text-anchor="middle" font-size="21" font-weight="700" fill="#18363b">4C</text>
+
+
+<rect x="214.5" y="38" width="61" height="44" rx="5" fill="#e5f3f0" stroke="#0b6763" stroke-width="2"/>
+<text x="245" y="67.35" text-anchor="middle" font-size="21" font-weight="700" fill="#18363b">8D</text>
+
+
+<rect x="314.5" y="38" width="61" height="44" rx="5" fill="#fcecdf" stroke="#a94527" stroke-width="2"/>
+<text x="345" y="67.35" text-anchor="middle" font-size="21" font-weight="700" fill="#a94527">2E</text>
+
+
+<rect x="380.5" y="38" width="61" height="44" rx="5" fill="#fcecdf" stroke="#a94527" stroke-width="2"/>
+<text x="411" y="67.35" text-anchor="middle" font-size="21" font-weight="700" fill="#a94527">4G</text>
+
+
+<rect x="446.5" y="38" width="61" height="44" rx="5" fill="#fcecdf" stroke="#a94527" stroke-width="2"/>
+<text x="477" y="67.35" text-anchor="middle" font-size="21" font-weight="700" fill="#a94527">5H</text>
+
+
+<rect x="512.5" y="38" width="61" height="44" rx="5" fill="#fcecdf" stroke="#a94527" stroke-width="2"/>
+<text x="543" y="67.35" text-anchor="middle" font-size="21" font-weight="700" fill="#a94527">6F</text>
+
+
+<path d="M 47 87 C 47 126 63.5 154 63.5 186" stroke="#ffffff" stroke-width="7" fill="none"/>
+<path d="M 47 87 C 47 126 63.5 154 63.5 186" stroke="#0b6763" stroke-width="2.8" fill="none"/>
+<line x1="63.5" y1="185" x2="63.5" y2="197" stroke="#0b6763" stroke-width="2.8"/>
+<polygon points="63.5,197 59.10640477805383,189.14529943118825 67.89359522194617,189.14529943118825" fill="#0b6763" stroke="#0b6763" stroke-width="1"/>
+<path d="M 113 87 C 113 126 195.5 154 195.5 186" stroke="#ffffff" stroke-width="7" fill="none"/>
+<path d="M 113 87 C 113 126 195.5 154 195.5 186" stroke="#0b6763" stroke-width="2.8" fill="none"/>
+<line x1="195.5" y1="185" x2="195.5" y2="197" stroke="#0b6763" stroke-width="2.8"/>
+<polygon points="195.5,197 191.10640477805384,189.14529943118825 199.89359522194616,189.14529943118825" fill="#0b6763" stroke="#0b6763" stroke-width="1"/>
+<path d="M 179 87 C 179 126 261.5 154 261.5 186" stroke="#ffffff" stroke-width="7" fill="none"/>
+<path d="M 179 87 C 179 126 261.5 154 261.5 186" stroke="#0b6763" stroke-width="2.8" fill="none"/>
+<line x1="261.5" y1="185" x2="261.5" y2="197" stroke="#0b6763" stroke-width="2.8"/>
+<polygon points="261.5,197 257.10640477805384,189.14529943118825 265.89359522194616,189.14529943118825" fill="#0b6763" stroke="#0b6763" stroke-width="1"/>
+<path d="M 245 87 C 245 126 525.5 154 525.5 186" stroke="#ffffff" stroke-width="7" fill="none"/>
+<path d="M 245 87 C 245 126 525.5 154 525.5 186" stroke="#0b6763" stroke-width="2.8" fill="none"/>
+<line x1="525.5" y1="185" x2="525.5" y2="197" stroke="#0b6763" stroke-width="2.8"/>
+<polygon points="525.5,197 521.1064047780538,189.14529943118825 529.8935952219462,189.14529943118825" fill="#0b6763" stroke="#0b6763" stroke-width="1"/>
+<path d="M 345 87 C 345 126 129.5 154 129.5 186" stroke="#ffffff" stroke-width="7" fill="none"/>
+<path d="M 345 87 C 345 126 129.5 154 129.5 186" stroke="#a94527" stroke-width="2.8" fill="none" stroke-dasharray="7 5"/>
+<line x1="129.5" y1="185" x2="129.5" y2="197" stroke="#a94527" stroke-width="2.8"/>
+<polygon points="129.5,197 125.10640477805383,189.14529943118825 133.89359522194616,189.14529943118825" fill="#a94527" stroke="#a94527" stroke-width="1"/>
+<path d="M 411 87 C 411 126 327.5 154 327.5 186" stroke="#ffffff" stroke-width="7" fill="none"/>
+<path d="M 411 87 C 411 126 327.5 154 327.5 186" stroke="#a94527" stroke-width="2.8" fill="none" stroke-dasharray="7 5"/>
+<line x1="327.5" y1="185" x2="327.5" y2="197" stroke="#a94527" stroke-width="2.8"/>
+<polygon points="327.5,197 323.10640477805384,189.14529943118825 331.89359522194616,189.14529943118825" fill="#a94527" stroke="#a94527" stroke-width="1"/>
+<path d="M 477 87 C 477 126 393.5 154 393.5 186" stroke="#ffffff" stroke-width="7" fill="none"/>
+<path d="M 477 87 C 477 126 393.5 154 393.5 186" stroke="#a94527" stroke-width="2.8" fill="none" stroke-dasharray="7 5"/>
+<line x1="393.5" y1="185" x2="393.5" y2="197" stroke="#a94527" stroke-width="2.8"/>
+<polygon points="393.5,197 389.10640477805384,189.14529943118825 397.89359522194616,189.14529943118825" fill="#a94527" stroke="#a94527" stroke-width="1"/>
+<path d="M 543 87 C 543 126 459.5 154 459.5 186" stroke="#ffffff" stroke-width="7" fill="none"/>
+<path d="M 543 87 C 543 126 459.5 154 459.5 186" stroke="#a94527" stroke-width="2.8" fill="none" stroke-dasharray="7 5"/>
+<line x1="459.5" y1="185" x2="459.5" y2="197" stroke="#a94527" stroke-width="2.8"/>
+<polygon points="459.5,197 455.10640477805384,189.14529943118825 463.89359522194616,189.14529943118825" fill="#a94527" stroke="#a94527" stroke-width="1"/>
+<rect x="33" y="202" width="61" height="44" rx="5" fill="#e5f3f0" stroke="#0b6763" stroke-width="2"/>
+<text x="63.5" y="231.35" text-anchor="middle" font-size="21" font-weight="700" fill="#18363b">1B</text>
+
+
+<rect x="99" y="202" width="61" height="44" rx="5" fill="#fcecdf" stroke="#a94527" stroke-width="2"/>
+<text x="129.5" y="231.35" text-anchor="middle" font-size="21" font-weight="700" fill="#a94527">2E</text>
+
+
+<rect x="165" y="202" width="61" height="44" rx="5" fill="#e5f3f0" stroke="#0b6763" stroke-width="2"/>
+<text x="195.5" y="231.35" text-anchor="middle" font-size="21" font-weight="700" fill="#18363b">4A</text>
+
+
+<rect x="231" y="202" width="61" height="44" rx="5" fill="#e5f3f0" stroke="#0b6763" stroke-width="2"/>
+<text x="261.5" y="231.35" text-anchor="middle" font-size="21" font-weight="700" fill="#18363b">4C</text>
+
+
+<rect x="297" y="202" width="61" height="44" rx="5" fill="#fcecdf" stroke="#a94527" stroke-width="2"/>
+<text x="327.5" y="231.35" text-anchor="middle" font-size="21" font-weight="700" fill="#a94527">4G</text>
+
+
+<rect x="363" y="202" width="61" height="44" rx="5" fill="#fcecdf" stroke="#a94527" stroke-width="2"/>
+<text x="393.5" y="231.35" text-anchor="middle" font-size="21" font-weight="700" fill="#a94527">5H</text>
+
+
+<rect x="429" y="202" width="61" height="44" rx="5" fill="#fcecdf" stroke="#a94527" stroke-width="2"/>
+<text x="459.5" y="231.35" text-anchor="middle" font-size="21" font-weight="700" fill="#a94527">6F</text>
+
+
+<rect x="495" y="202" width="61" height="44" rx="5" fill="#e5f3f0" stroke="#0b6763" stroke-width="2"/>
+<text x="525.5" y="231.35" text-anchor="middle" font-size="21" font-weight="700" fill="#18363b">8D</text>
+
+
+<text x="294" y="276" text-anchor="middle" font-size="19" font-weight="700" fill="#18363b">Merged run</text>
+</svg>

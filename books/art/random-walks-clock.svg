@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 591 260" font-family="Arial, sans-serif" stroke-linejoin="round" stroke-linecap="round">
+<text x="64" y="29" font-size="18" fill="#4d636c" text-anchor="start">Position</text>
+<line x1="64" y1="172" x2="564" y2="172" stroke="#bdcfce" stroke-width="1.2"/>
+<text x="54" y="177.95" font-size="17" fill="#4d636c" text-anchor="end">−1</text>
+<line x1="64" y1="136" x2="564" y2="136" stroke="#bdcfce" stroke-width="1.2"/>
+<text x="54" y="141.95" font-size="17" fill="#4d636c" text-anchor="end">0</text>
+<line x1="64" y1="100" x2="564" y2="100" stroke="#bdcfce" stroke-width="1.2"/>
+<text x="54" y="105.95" font-size="17" fill="#4d636c" text-anchor="end">1</text>
+<line x1="64" y1="64" x2="564" y2="64" stroke="#bdcfce" stroke-width="1.2"/>
+<text x="54" y="69.95" font-size="17" fill="#4d636c" text-anchor="end">2</text>
+<line x1="64" y1="46" x2="64" y2="190" stroke="#4d636c" stroke-width="1.6"/>
+<line x1="64" y1="190" x2="564" y2="190" stroke="#4d636c" stroke-width="1.6"/>
+<line x1="64" y1="190" x2="64" y2="195" stroke="#4d636c" stroke-width="1.7"/>
+<text x="64" y="215" font-size="17" fill="#4d636c" text-anchor="middle">0</text>
+<line x1="114" y1="190" x2="114" y2="195" stroke="#4d636c" stroke-width="1.7"/>
+<text x="114" y="215" font-size="17" fill="#4d636c" text-anchor="middle">1</text>
+<line x1="164" y1="190" x2="164" y2="195" stroke="#4d636c" stroke-width="1.7"/>
+<text x="164" y="215" font-size="17" fill="#4d636c" text-anchor="middle">2</text>
+<line x1="214" y1="190" x2="214" y2="195" stroke="#4d636c" stroke-width="1.7"/>
+<text x="214" y="215" font-size="17" fill="#4d636c" text-anchor="middle">3</text>
+<line x1="264" y1="190" x2="264" y2="195" stroke="#4d636c" stroke-width="1.7"/>
+<text x="264" y="215" font-size="17" fill="#4d636c" text-anchor="middle">4</text>
+<line x1="314" y1="190" x2="314" y2="195" stroke="#4d636c" stroke-width="1.7"/>
+<text x="314" y="215" font-size="17" fill="#4d636c" text-anchor="middle">5</text>
+<line x1="364" y1="190" x2="364" y2="195" stroke="#4d636c" stroke-width="1.7"/>
+<text x="364" y="215" font-size="17" fill="#4d636c" text-anchor="middle">6</text>
+<line x1="414" y1="190" x2="414" y2="195" stroke="#4d636c" stroke-width="1.7"/>
+<text x="414" y="215" font-size="17" fill="#4d636c" text-anchor="middle">7</text>
+<line x1="464" y1="190" x2="464" y2="195" stroke="#4d636c" stroke-width="1.7"/>
+<text x="464" y="215" font-size="17" fill="#4d636c" text-anchor="middle">8</text>
+<line x1="514" y1="190" x2="514" y2="195" stroke="#4d636c" stroke-width="1.7"/>
+<text x="514" y="215" font-size="17" fill="#4d636c" text-anchor="middle">9</text>
+<line x1="564" y1="190" x2="564" y2="195" stroke="#4d636c" stroke-width="1.7"/>
+<text x="564" y="215" font-size="17" fill="#4d636c" text-anchor="middle">10</text>
+<text x="314" y="242" font-size="18" fill="#4d636c" text-anchor="middle">Time in minutes</text>
+<line x1="64" y1="136" x2="104" y2="136" stroke="#07645f" stroke-width="3"/>
+<circle cx="104" cy="136" r="5" fill="#ffffff" stroke="#07645f" stroke-width="2.1"/>
+<circle cx="104" cy="100" r="5.5" fill="#07645f" stroke="none" stroke-width="1.5"/>
+<line x1="104" y1="100" x2="129" y2="100" stroke="#07645f" stroke-width="3"/>
+<circle cx="129" cy="100" r="5" fill="#ffffff" stroke="#07645f" stroke-width="2.1"/>
+<circle cx="129" cy="136" r="5.5" fill="#07645f" stroke="none" stroke-width="1.5"/>
+<line x1="129" y1="136" x2="269" y2="136" stroke="#07645f" stroke-width="3"/>
+<circle cx="269" cy="136" r="5" fill="#ffffff" stroke="#07645f" stroke-width="2.1"/>
+<circle cx="269" cy="172" r="5.5" fill="#07645f" stroke="none" stroke-width="1.5"/>
+<line x1="269" y1="172" x2="294" y2="172" stroke="#07645f" stroke-width="3"/>
+<circle cx="294" cy="172" r="5" fill="#ffffff" stroke="#07645f" stroke-width="2.1"/>
+<circle cx="294" cy="136" r="5.5" fill="#07645f" stroke="none" stroke-width="1.5"/>
+<line x1="294" y1="136" x2="404" y2="136" stroke="#07645f" stroke-width="3"/>
+<circle cx="404" cy="136" r="5" fill="#ffffff" stroke="#07645f" stroke-width="2.1"/>
+<circle cx="404" cy="100" r="5.5" fill="#07645f" stroke="none" stroke-width="1.5"/>
+<line x1="404" y1="100" x2="519" y2="100" stroke="#07645f" stroke-width="3"/>
+<circle cx="519" cy="100" r="5" fill="#ffffff" stroke="#07645f" stroke-width="2.1"/>
+<circle cx="519" cy="64" r="5.5" fill="#07645f" stroke="none" stroke-width="1.5"/>
+<line x1="519" y1="64" x2="564" y2="64" stroke="#07645f" stroke-width="3"/>
+<line x1="104" y1="187.12" x2="104" y2="178.48" stroke="#a04429" stroke-width="2.8"/>
+<line x1="129" y1="187.12" x2="129" y2="178.48" stroke="#a04429" stroke-width="2.8"/>
+<line x1="269" y1="187.12" x2="269" y2="178.48" stroke="#a04429" stroke-width="2.8"/>
+<line x1="294" y1="187.12" x2="294" y2="178.48" stroke="#a04429" stroke-width="2.8"/>
+<line x1="404" y1="187.12" x2="404" y2="178.48" stroke="#a04429" stroke-width="2.8"/>
+<line x1="519" y1="187.12" x2="519" y2="178.48" stroke="#a04429" stroke-width="2.8"/>
+<text x="216.5" y="78.4" font-size="18" fill="#4d636c" text-anchor="middle">No jump</text>
+<line x1="129" y1="89.92" x2="269" y2="89.92" stroke="#4d636c" stroke-width="1.5"/>
+<line x1="129" y1="85.6" x2="129" y2="94.24" stroke="#4d636c" stroke-width="1.5"/>
+<line x1="269" y1="85.6" x2="269" y2="94.24" stroke="#4d636c" stroke-width="1.5"/>
+</svg>

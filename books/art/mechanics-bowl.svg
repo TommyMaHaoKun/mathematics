@@ -1,0 +1,22 @@
+<svg viewBox="0 0 550 257" xmlns="http://www.w3.org/2000/svg" font-family="Arial, sans-serif" font-size="19" fill="#152e36">
+<defs><marker id="at" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto"><path d="M0,0L7,3.5L0,7L1.8,3.5Z" fill="#08655f"/></marker><marker id="ar" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto"><path d="M0,0L7,3.5L0,7L1.8,3.5Z" fill="#a04429"/></marker><marker id="am" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto"><path d="M0,0L7,3.5L0,7L1.8,3.5Z" fill="#607179"/></marker><marker id="ai" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto"><path d="M0,0L7,3.5L0,7L1.8,3.5Z" fill="#152e36"/></marker></defs>
+<path d="M43.67,54.14L44.69,59.89L45.86,65.61L47.2,71.29L48.7,76.93L50.36,82.53L52.17,88.08L54.14,93.57L56.26,99.01L58.54,104.38L60.96,109.69L63.54,114.93L66.26,120.1L69.13,125.18L72.14,130.18L75.28,135.1L78.57,139.92L81.99,144.65L85.54,149.28L89.22,153.81L93.03,158.24L96.96,162.55L101.02,166.75L105.18,170.84L109.47,174.81L113.86,178.65L118.36,182.37L122.96,185.96L127.66,189.42L132.46,192.75L137.34,195.94L142.32,198.99L147.38,201.9L152.52,204.67L157.74,207.28L163.03,209.76L168.38,212.08L173.8,214.25L179.28,216.26L184.81,218.12L190.4,219.82L196.03,221.37L201.7,222.75L207.4,223.98L213.14,225.04L218.91,225.95L224.7,226.68L230.51,227.26L236.33,227.67L242.16,227.92L248,228L253.84,227.92L259.67,227.67L265.49,227.26L271.3,226.68L277.09,225.95L282.86,225.04L288.6,223.98L294.3,222.75L299.97,221.37L305.6,219.82L311.19,218.12L316.72,216.26L322.2,214.25L327.62,212.08L332.97,209.76L338.26,207.28L343.48,204.67L348.62,201.9L353.68,198.99L358.66,195.94L363.54,192.75L368.34,189.42L373.04,185.96L377.64,182.37L382.14,178.65L386.53,174.81L390.82,170.84L394.98,166.75L399.04,162.55L402.97,158.24L406.78,153.81L410.46,149.28L414.01,144.65L417.43,139.92L420.72,135.1L423.86,130.18L426.87,125.18L429.74,120.1L432.46,114.93L435.04,109.69L437.46,104.38L439.74,99.01L441.86,93.57L443.83,88.08L445.64,82.53L447.3,76.93L448.8,71.29L450.14,65.61L451.31,59.89L452.33,54.14" fill="none" stroke="#152e36" stroke-width="4"></path>
+<circle cx="248" cy="177" r="51" fill="none" stroke="#cfdcde" stroke-width="1.7"></circle>
+<line x1="248" y1="21" x2="248" y2="228" stroke="#607179" stroke-width="1.6" stroke-dasharray="5 4"></line>
+<circle cx="347.3" cy="141.31" r="51" fill="#e1f1ef" stroke="#08655f" stroke-width="2.5"></circle>
+<line x1="248" y1="21" x2="347.3" y2="141.31" stroke="#08655f" stroke-width="2.4"></line>
+<line x1="347.3" y1="141.31" x2="379.76" y2="180.65" stroke="#a04429" stroke-width="2.4"></line>
+<circle cx="248" cy="21" r="4" fill="#152e36"></circle>
+<circle cx="347.3" cy="141.31" r="4" fill="#152e36"></circle>
+<circle cx="379.76" cy="180.65" r="4" fill="#a04429"></circle>
+<path d="M248,81L250.76,80.94L253.51,80.75L256.25,80.43L258.98,79.99L261.68,79.42L264.35,78.73L266.99,77.92L269.59,76.98L272.14,75.93L274.64,74.76L277.08,73.48L279.46,72.09L281.78,70.59L284.02,68.98L286.19,67.27" fill="none" stroke="#a04429" stroke-width="1.6"></path>
+<text x="218" y="25" text-anchor="middle" font-size="19" fill="#152e36">O</text>
+<text x="277" y="103" text-anchor="middle" font-size="19" fill="#a04429">θ</text>
+<text x="304" y="65" text-anchor="middle" font-size="19" fill="#08655f">d</text>
+<text x="371" y="151" text-anchor="middle" font-size="19" fill="#a04429">a</text>
+<text x="129" y="85" text-anchor="middle" font-size="19" fill="#152e36">Track radius R</text>
+<line x1="152" y1="93" x2="93.4" y2="154.1" stroke="#607179" stroke-width="1.5"></line>
+<text x="406" y="205" text-anchor="start" font-size="19" fill="#a04429">Contact</text>
+<line x1="403" y1="197" x2="382" y2="183" stroke="#a04429" stroke-width="1.2"></line>
+<text x="347" y="127" text-anchor="middle" font-size="19" fill="#152e36">C</text>
+</svg>

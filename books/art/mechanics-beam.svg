@@ -1,0 +1,17 @@
+<svg viewBox="0 0 550 201" xmlns="http://www.w3.org/2000/svg" font-family="Arial, sans-serif" font-size="19" fill="#152e36">
+<defs><marker id="at" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto"><path d="M0,0L7,3.5L0,7L1.8,3.5Z" fill="#08655f"/></marker><marker id="ar" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto"><path d="M0,0L7,3.5L0,7L1.8,3.5Z" fill="#a04429"/></marker><marker id="am" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto"><path d="M0,0L7,3.5L0,7L1.8,3.5Z" fill="#607179"/></marker><marker id="ai" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto"><path d="M0,0L7,3.5L0,7L1.8,3.5Z" fill="#152e36"/></marker></defs>
+<rect x="51" y="109" width="444" height="19" stroke="#152e36" fill="#e1f1ef" stroke-width="1.8"></rect>
+<line x1="51" y1="159" x2="51" y2="129" stroke="#08655f" stroke-width="2.3" marker-end="url(#at)"></line>
+<text x="35" y="156" text-anchor="end" font-size="19" fill="#08655f">A</text>
+<line x1="495" y1="189" x2="495" y2="129" stroke="#08655f" stroke-width="2.3" marker-end="url(#at)"></line>
+<text x="479" y="170" text-anchor="end" font-size="19" fill="#08655f">B</text>
+<line x1="347" y1="17" x2="347" y2="107" stroke="#a04429" stroke-width="3.1" marker-end="url(#ar)"></line>
+<text x="366" y="40" text-anchor="start" font-size="19" fill="#a04429">30 N</text>
+<line x1="51" y1="81" x2="51" y2="95" stroke="#607179" stroke-width="1.4"></line>
+<line x1="347" y1="81" x2="347" y2="95" stroke="#607179" stroke-width="1.4"></line>
+<line x1="495" y1="81" x2="495" y2="95" stroke="#607179" stroke-width="1.4"></line>
+<line x1="51" y1="88" x2="495" y2="88" stroke="#607179" stroke-width="1.4"></line>
+<text x="196" y="76" text-anchor="middle" font-size="19" fill="#152e36">2 m</text>
+<text x="425" y="76" text-anchor="middle" font-size="19" fill="#152e36">1 m</text>
+<text x="272" y="168" text-anchor="middle" font-size="19" fill="#152e36">Light horizontal beam</text>
+</svg>

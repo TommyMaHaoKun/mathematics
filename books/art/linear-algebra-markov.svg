@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="562" height="236" viewBox="0 0 562 236">
+<g stroke-linejoin="round" stroke-linecap="round" font-family="Arial, sans-serif" font-size="21" fill="#16343e">
+<circle cx="139" cy="160" r="52" fill="#e1f3ef" stroke="#00675f" stroke-width="2.5"/>
+<circle cx="422" cy="160" r="52" fill="#fae9df" stroke="#b04a27" stroke-width="2.5"/>
+<text x="139" y="167" font-size="22" fill="#00675f" text-anchor="middle" >East</text>
+<text x="422" y="167" font-size="22" fill="#b04a27" text-anchor="middle" >West</text>
+<line x1="199" y1="138" x2="361" y2="138" stroke="#00675f" stroke-width="3.1" />
+<path d="M351.05,142.69 361,138 351.05,133.31" fill="none" stroke="#00675f" stroke-width="3.1" />
+<line x1="361" y1="182" x2="199" y2="182" stroke="#b04a27" stroke-width="3.1" />
+<path d="M208.95,177.31 199,182 208.95,186.69" fill="none" stroke="#b04a27" stroke-width="3.1" />
+<text x="280" y="125" font-size="22" fill="#00675f" text-anchor="middle" >0.2</text>
+<text x="280" y="207" font-size="22" fill="#b04a27" text-anchor="middle" >0.3</text>
+<path d="M90 129 C10 27 194 15 150 97" fill="none" stroke="#00675f" stroke-width="2.8" />
+<path d="M148,84 150,97 161,90" fill="none" stroke="#00675f" stroke-width="2.8" />
+<path d="M471 129 C551 27 367 15 411 97" fill="none" stroke="#b04a27" stroke-width="2.8" />
+<path d="M412,84 411,97 400,90" fill="none" stroke="#b04a27" stroke-width="2.8" />
+<text x="108" y="32" font-size="22" fill="#00675f" text-anchor="middle" >0.8</text>
+<text x="452" y="32" font-size="22" fill="#b04a27" text-anchor="middle" >0.7</text>
+
+</g>
+</svg>

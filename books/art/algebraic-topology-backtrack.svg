@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 219" font-family="Arial, sans-serif" font-size="20" stroke-linecap="round" stroke-linejoin="round">
+<g transform="translate(39 48)" >
+<path d="M0 120 L257.2 120" stroke="#193640" stroke-width="2" fill="none" /><path d="M265 120 L252 114 L254.86 120 L252 126 Z" stroke="#193640" stroke-width="1" fill="#193640" />
+<path d="M0 120 L0 -18.2" stroke="#193640" stroke-width="2" fill="none" /><path d="M0 -26 L-6 -13 L0 -15.86 L6 -13 Z" stroke="#193640" stroke-width="1" fill="#193640" />
+<path d="M0 120 L117 0 L234 120" stroke="#076b68" stroke-width="3.6" fill="none" />
+<path d="M0 120 L117 30 L234 120" stroke="#bed0d2" stroke-width="2.1" fill="none" />
+<path d="M0 120 L117 60 L234 120" stroke="#bed0d2" stroke-width="2.1" fill="none" />
+<path d="M0 120 L117 90 L234 120" stroke="#bed0d2" stroke-width="2.1" fill="none" />
+<path d="M0 120 L117 120 L234 120" stroke="#ab4727" stroke-width="3.6" fill="none" />
+<text x="0" y="144" text-anchor="middle" fill="#193640" font-size="18" >0</text>
+<text x="117" y="144" text-anchor="middle" fill="#193640" font-size="18" >½</text>
+<text x="234" y="144" text-anchor="middle" fill="#193640" font-size="18" >1</text>
+<text x="-19" y="6" text-anchor="middle" fill="#193640" font-size="18" >1</text>
+<text x="263" y="144" text-anchor="middle" fill="#193640" font-size="17" >s</text>
+<text x="19" y="-13" text-anchor="middle" fill="#193640" font-size="17" >u</text>
+</g>
+<g transform="translate(366 50)" >
+<text x="-18" y="-22" text-anchor="end" fill="#193640" font-size="18" >t</text>
+<g transform="translate(0 0)" >
+<path d="M0 0 L201 0" stroke="#bed0d2" stroke-width="2.8" fill="none" />
+<path d="M0 -5 L194.4 -5" stroke="#076b68" stroke-width="3.4" fill="none" /><path d="M201 -5 L190 -10 L192.42 -5 L190 0 Z" stroke="#076b68" stroke-width="1" fill="#076b68" />
+<path d="M201 5 L6.6 5" stroke="#ab4727" stroke-width="3.4" fill="none" /><path d="M0 5 L11 10 L8.58 5 L11 0 Z" stroke="#ab4727" stroke-width="1" fill="#ab4727" />
+<text x="-18" y="6" text-anchor="end" fill="#193640" font-size="17" >0</text>
+</g>
+<g transform="translate(0 42)" >
+<path d="M0 0 L201 0" stroke="#bed0d2" stroke-width="2.8" fill="none" />
+<path d="M0 -5 L144.15 -5" stroke="#076b68" stroke-width="3.4" fill="none" /><path d="M150.75 -5 L139.75 -10 L142.17 -5 L139.75 0 Z" stroke="#076b68" stroke-width="1" fill="#076b68" />
+<path d="M150.75 5 L6.6 5" stroke="#ab4727" stroke-width="3.4" fill="none" /><path d="M0 5 L11 10 L8.58 5 L11 0 Z" stroke="#ab4727" stroke-width="1" fill="#ab4727" />
+<text x="-18" y="6" text-anchor="end" fill="#193640" font-size="17" >¼</text>
+</g>
+<g transform="translate(0 84)" >
+<path d="M0 0 L201 0" stroke="#bed0d2" stroke-width="2.8" fill="none" />
+<path d="M0 -5 L93.9 -5" stroke="#076b68" stroke-width="3.4" fill="none" /><path d="M100.5 -5 L89.5 -10 L91.92 -5 L89.5 0 Z" stroke="#076b68" stroke-width="1" fill="#076b68" />
+<path d="M100.5 5 L6.6 5" stroke="#ab4727" stroke-width="3.4" fill="none" /><path d="M0 5 L11 10 L8.58 5 L11 0 Z" stroke="#ab4727" stroke-width="1" fill="#ab4727" />
+<text x="-18" y="6" text-anchor="end" fill="#193640" font-size="17" >½</text>
+</g>
+<g transform="translate(0 126)" >
+<path d="M0 0 L201 0" stroke="#bed0d2" stroke-width="2.8" fill="none" />
+<path d="M0 -5 L43.65 -5" stroke="#076b68" stroke-width="3.4" fill="none" /><path d="M50.25 -5 L39.25 -10 L41.67 -5 L39.25 0 Z" stroke="#076b68" stroke-width="1" fill="#076b68" />
+<path d="M50.25 5 L6.6 5" stroke="#ab4727" stroke-width="3.4" fill="none" /><path d="M0 5 L11 10 L8.58 5 L11 0 Z" stroke="#ab4727" stroke-width="1" fill="#ab4727" />
+<text x="-18" y="6" text-anchor="end" fill="#193640" font-size="17" >¾</text>
+</g>
+</g>
+</svg>

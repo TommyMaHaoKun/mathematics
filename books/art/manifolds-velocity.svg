@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 252" font-family="Arial, sans-serif" font-size="20" stroke-linecap="round" stroke-linejoin="round">
+<g transform="translate(122 184)" >
+<path d="M-80 0 L204.2 0" stroke="#526873" stroke-width="1.8" fill="none" /><path d="M212 0 L199 -6 L201.86 0 L199 6 Z" stroke="#526873" stroke-width="1" fill="#526873" />
+<path d="M0 45 L0 -163.2" stroke="#526873" stroke-width="1.8" fill="none" /><path d="M0 -171 L-6 -158 L0 -160.86 L6 -158 Z" stroke="#526873" stroke-width="1" fill="#526873" />
+<path d="M107.64 30.95 L109.02 25.68 L110.14 20.35 L111 14.97 L111.59 9.55 L111.92 4.11 L111.99 -1.34 L111.79 -6.78 L111.33 -12.21 L110.61 -17.61 L109.62 -22.97 L108.37 -28.27 L106.87 -33.51 L105.11 -38.67 L103.11 -43.73 L100.86 -48.7 L98.37 -53.54 L95.65 -58.27 L92.7 -62.85 L89.54 -67.28 L86.16 -71.56 L82.58 -75.66 L78.8 -79.59 L74.84 -83.33 L70.69 -86.87 L66.39 -90.2 L61.92 -93.33 L57.31 -96.23 L52.56 -98.9 L47.69 -101.34 L42.7 -103.54 L37.62 -105.49 L32.44 -107.2 L27.19 -108.65 L21.87 -109.84 L16.51 -110.78 L11.1 -111.45 L5.67 -111.86 L0.22 -112 L-5.23 -111.88 L-10.66 -111.49 L-16.07 -110.84 L-21.45 -109.93 L-26.77 -108.75 L-32.02 -107.32 L-37.21 -105.64 L-42.3 -103.71 L-47.29 -101.53 L-52.17 -99.11 L-56.93 -96.45 L-61.56 -93.57 L-66.03 -90.46 L-70.36 -87.14" stroke="#076b68" stroke-width="3.5" fill="none" />
+<path d="M0 0 L67.2 -89.6" stroke="#bed0d2" stroke-width="2" fill="none" />
+<path d="M67.2 -89.6 L67.2 0" stroke="#bed0d2" stroke-width="1.7" fill="none" stroke-dasharray="6 6"/>
+<path d="M67.2 -89.6 L0 -89.6" stroke="#bed0d2" stroke-width="1.7" fill="none" stroke-dasharray="6 6"/>
+<path d="M132.48 -40.64 L-24.19 -158.14" stroke="#526873" stroke-width="1.6" fill="none" stroke-dasharray="6 6"/>
+<path d="M67.2 -89.6 L-8.16 -146.12" stroke="#ab4727" stroke-width="3.5" fill="none" /><path d="M-14.4 -150.8 L-7.6 -138.2 L-6.29 -144.72 L-0.4 -147.8 Z" stroke="#ab4727" stroke-width="1" fill="#ab4727" />
+<ellipse cx="67.2" cy="-89.6" rx="6" ry="6" stroke="#ffffff" stroke-width="1.5" fill="#193640" />
+<text x="86" y="-90" text-anchor="middle" fill="#193640" font-size="20" >p</text>
+<text x="-35" y="-158" text-anchor="middle" fill="#ab4727" font-size="21" >w</text>
+<text x="67" y="25" text-anchor="middle" fill="#193640" font-size="18" >0.6</text>
+<text x="-26" y="-84" text-anchor="middle" fill="#193640" font-size="18" >0.8</text>
+<text x="200" y="25" text-anchor="middle" fill="#193640" font-size="18" >x</text>
+<text x="-41" y="-126" text-anchor="middle" fill="#193640" font-size="18" >y</text>
+</g>
+<g transform="translate(468 157)" >
+<path d="M-110 0 L105 0" stroke="#bed0d2" stroke-width="1.7" fill="none" />
+<path d="M49 -124 L49 41" stroke="#bed0d2" stroke-width="1.7" fill="none" />
+<path d="M49 0 L-60.8 0" stroke="#076b68" stroke-width="3.8" fill="none" /><path d="M-68.6 0 L-55.6 6 L-58.46 0 L-55.6 -6 Z" stroke="#076b68" stroke-width="1" fill="#076b68" />
+<path d="M49 0 L49 -80.4" stroke="#38538a" stroke-width="3.8" fill="none" /><path d="M49 -88.2 L43 -75.2 L49 -78.06 L55 -75.2 Z" stroke="#38538a" stroke-width="1" fill="#38538a" />
+<path d="M49 0 L-62.36 -83.52" stroke="#ab4727" stroke-width="3.8" fill="none" /><path d="M-68.6 -88.2 L-61.8 -75.6 L-60.49 -82.12 L-54.6 -85.2 Z" stroke="#ab4727" stroke-width="1" fill="#ab4727" />
+<path d="M-68.6 -88.2 L49 -88.2" stroke="#526873" stroke-width="1.8" fill="none" stroke-dasharray="3 4"/>
+<path d="M-68.6 -88.2 L-68.6 0" stroke="#526873" stroke-width="1.8" fill="none" stroke-dasharray="3 4"/>
+<ellipse cx="49" cy="0" rx="5.5" ry="5.5" stroke="#ffffff" stroke-width="1.5" fill="#193640" />
+<text x="-9" y="25" text-anchor="middle" fill="#076b68" font-size="20" >−0.8</text>
+<text x="77" y="-41" text-anchor="middle" fill="#38538a" font-size="20" >0.6</text>
+<text x="-75" y="-101" text-anchor="middle" fill="#ab4727" font-size="21" >w</text>
+<text x="-7" y="76" text-anchor="middle" fill="#193640" font-size="18" >coordinate changes</text>
+</g>
+</svg>

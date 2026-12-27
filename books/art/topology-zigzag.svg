@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 223" font-family="Arial, sans-serif" font-size="20" stroke-linecap="round" stroke-linejoin="round">
+<path d="M62 37 L62 167" stroke="#ab4727" stroke-width="5" fill="none" />
+<ellipse cx="62" cy="36" rx="5" ry="5" stroke="#ffffff" stroke-width="1.5" fill="#ab4727" />
+<ellipse cx="62" cy="167" rx="5" ry="5" stroke="#ffffff" stroke-width="1.5" fill="#ab4727" />
+<text x="31" y="43" text-anchor="middle" fill="#193640" font-size="20" >1</text>
+<text x="31" y="174" text-anchor="middle" fill="#193640" font-size="20" >0</text>
+<path d="M62 167 L563 167" stroke="#526873" stroke-width="1.3" fill="none" />
+<text x="62" y="202" text-anchor="middle" fill="#ab4727" font-size="19" >0</text>
+<text x="28" y="107" text-anchor="middle" fill="#ab4727" font-size="22" >V</text>
+<text x="574" y="171" text-anchor="middle" fill="#526873" font-size="19" >x</text>
+<path d="M542 36 L302 167 L222 36 L182 167 L158 36 L142 167 L130.57 36 L122 167 L115.33 36 L110 167 L105.64 36 L102 167 L98.92 36 L96.29 167 L94 36 L92 167 L90.24 36 L88.67 167 L87.26 36 L86 167 L84.86 36 L83.82 167 L82.87 36 L82 167 L81.2 36 L80.46 167 L79.78 36 L79.14 167 L78.55 36 L78 167 L77.48 36 L77 167 L76.55 36 L76.12 167 L75.71 36 L75.33 167 L74.97 36 L74.63 167 L74.31 36 L74 167" stroke="#076b68" stroke-width="2" fill="none" />
+<ellipse cx="542" cy="36" rx="4.5" ry="4.5" stroke="#ffffff" stroke-width="1.5" fill="#076b68" />
+<text x="542" y="202" text-anchor="middle" fill="#193640" font-size="20" >1</text>
+<ellipse cx="302" cy="167" rx="4.5" ry="4.5" stroke="#ffffff" stroke-width="1.5" fill="#076b68" />
+<text x="302" y="202" text-anchor="middle" fill="#193640" font-size="20" >½</text>
+<ellipse cx="222" cy="36" rx="4.5" ry="4.5" stroke="#ffffff" stroke-width="1.5" fill="#076b68" />
+<text x="222" y="202" text-anchor="middle" fill="#193640" font-size="20" >⅓</text>
+<ellipse cx="182" cy="167" rx="4.5" ry="4.5" stroke="#ffffff" stroke-width="1.5" fill="#076b68" />
+<text x="182" y="202" text-anchor="middle" fill="#193640" font-size="20" >¼</text>
+<ellipse cx="158" cy="36" rx="4.5" ry="4.5" stroke="#ffffff" stroke-width="1.5" fill="#076b68" />
+<text x="158" y="202" text-anchor="middle" fill="#193640" font-size="16" >⅕</text>
+<ellipse cx="142" cy="167" rx="4.5" ry="4.5" stroke="#ffffff" stroke-width="1.5" fill="#076b68" />
+<text x="142" y="202" text-anchor="middle" fill="#193640" font-size="16" >⅙</text>
+<path d="M542 44 L542 176" stroke="#bed0d2" stroke-width="1.7" fill="none" stroke-dasharray="6 6"/>
+<path d="M222 44 L222 176" stroke="#bed0d2" stroke-width="1.7" fill="none" stroke-dasharray="6 6"/>
+<path d="M158 44 L158 176" stroke="#bed0d2" stroke-width="1.7" fill="none" stroke-dasharray="6 6"/>
+<text x="439" y="59" text-anchor="middle" fill="#076b68" font-size="23" >G</text>
+<text x="97" y="21" text-anchor="middle" fill="#526873" font-size="23" >…</text>
+</svg>

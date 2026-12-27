@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="538" height="187" viewBox="0 0 538 187" font-family="Arial, sans-serif" text-anchor="middle" stroke-linecap="round" stroke-linejoin="round">
+<text x="143" y="45" text-anchor="middle" fill="#192D36" font-size="22" font-family="Times New Roman, serif" font-style="italic">F A</text>
+<text x="392" y="45" text-anchor="middle" fill="#192D36" font-size="22" font-family="Times New Roman, serif" font-style="italic">F B</text>
+<text x="143" y="161" text-anchor="middle" fill="#192D36" font-size="22" font-family="Times New Roman, serif" font-style="italic">Y</text>
+<text x="392" y="161" text-anchor="middle" fill="#192D36" font-size="22" font-family="Times New Roman, serif" font-style="italic">Z</text>
+<path d="M174 39 L 359.1 39" fill="none" stroke="#00645F" stroke-width="2"/>
+<path d="M352 43.14 L361 39 L352 34.86 Z" fill="#00645F" stroke="#00645F" stroke-width="1"/>
+<path d="M174 155 L 359.1 155" fill="none" stroke="#00645F" stroke-width="2"/>
+<path d="M352 159.14 L361 155 L352 150.86 Z" fill="#00645F" stroke="#00645F" stroke-width="1"/>
+<path d="M143 56 L 143 136.1" fill="none" stroke="#A24423" stroke-width="2"/>
+<path d="M138.86 129 L143 138 L147.14 129 Z" fill="#A24423" stroke="#A24423" stroke-width="1"/>
+<path d="M392 56 L 392 136.1" fill="none" stroke="#A24423" stroke-width="2"/>
+<path d="M387.86 129 L392 138 L396.14 129 Z" fill="#A24423" stroke="#A24423" stroke-width="1"/>
+<text x="267.5" y="31" text-anchor="middle" fill="#00645F" font-size="20" font-family="Times New Roman, serif" font-style="italic">F k</text>
+<text x="267.5" y="147" text-anchor="middle" fill="#00645F" font-size="20" font-family="Times New Roman, serif" font-style="italic">h</text>
+<text x="133" y="103" text-anchor="end" fill="#A24423" font-size="20" font-family="Times New Roman, serif" font-style="italic">u</text>
+<text x="402" y="103" text-anchor="start" fill="#A24423" font-size="20" font-family="Times New Roman, serif" font-style="italic">v</text>
+<path d="M115 138 L 115 57.9" fill="none" stroke="#486069" stroke-width="2" stroke-dasharray="6 5"/>
+<path d="M118.68 64 L115 56 L111.32 64 Z" fill="#486069" stroke="#486069" stroke-width="1"/>
+<path d="M420 138 L 420 57.9" fill="none" stroke="#486069" stroke-width="2" stroke-dasharray="6 5"/>
+<path d="M423.68 64 L420 56 L416.32 64 Z" fill="#486069" stroke="#486069" stroke-width="1"/>
+<text x="54" y="102" text-anchor="middle" fill="#486069" font-size="16">inverse</text>
+<text x="480" y="102" text-anchor="middle" fill="#486069" font-size="16">inverse</text>
+</svg>

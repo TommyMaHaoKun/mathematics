@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="568" height="197" viewBox="0 0 568 197" font-family="Arial, sans-serif" text-anchor="middle" stroke-linecap="round" stroke-linejoin="round">
+<circle cx="36" cy="111" r="15" fill="#FFFFFF" stroke="#192D36" stroke-width="2"/>
+<text x="36" y="117.08" text-anchor="middle" fill="#192D36" font-size="19" font-family="Times New Roman, serif" font-style="italic">a</text>
+<circle cx="234" cy="111" r="15" fill="#FFFFFF" stroke="#192D36" stroke-width="2"/>
+<text x="234" y="117.08" text-anchor="middle" fill="#192D36" font-size="19" font-family="Times New Roman, serif" font-style="italic">d</text>
+<circle cx="135" cy="54" r="15" fill="#FFFFFF" stroke="#192D36" stroke-width="2"/>
+<text x="135" y="60.08" text-anchor="middle" fill="#192D36" font-size="19" font-family="Times New Roman, serif" font-style="italic">b</text>
+<circle cx="135" cy="168" r="15" fill="#FFFFFF" stroke="#192D36" stroke-width="2"/>
+<text x="135" y="174.08" text-anchor="middle" fill="#192D36" font-size="19" font-family="Times New Roman, serif" font-style="italic">c</text>
+<path d="M52 98 L 114.33 63.91" fill="none" stroke="#00645F" stroke-width="2"/>
+<path d="M110.09 70.95 L116 63 L106.12 63.69 Z" fill="#00645F" stroke="#00645F" stroke-width="1"/>
+<path d="M154 63 L 216.33 97.09" fill="none" stroke="#00645F" stroke-width="2"/>
+<path d="M208.12 97.31 L218 98 L212.09 90.05 Z" fill="#00645F" stroke="#00645F" stroke-width="1"/>
+<path d="M52 124 L 114.33 158.09" fill="none" stroke="#A24423" stroke-width="2"/>
+<path d="M106.12 158.31 L116 159 L110.09 151.05 Z" fill="#A24423" stroke="#A24423" stroke-width="1"/>
+<path d="M154 159 L 216.33 124.91" fill="none" stroke="#A24423" stroke-width="2"/>
+<path d="M212.09 131.95 L218 124 L208.12 124.69 Z" fill="#A24423" stroke="#A24423" stroke-width="1"/>
+<text x="135" y="20" text-anchor="middle" fill="#486069" font-size="17">Paths</text>
+<circle cx="324" cy="111" r="15" fill="#FFFFFF" stroke="#192D36" stroke-width="2"/>
+<text x="324" y="117.08" text-anchor="middle" fill="#192D36" font-size="19" font-family="Times New Roman, serif" font-style="italic">1</text>
+<circle cx="522" cy="111" r="15" fill="#FFFFFF" stroke="#192D36" stroke-width="2"/>
+<text x="522" y="117.08" text-anchor="middle" fill="#192D36" font-size="19" font-family="Times New Roman, serif" font-style="italic">6</text>
+<circle cx="423" cy="54" r="15" fill="#FFFFFF" stroke="#192D36" stroke-width="2"/>
+<text x="423" y="60.08" text-anchor="middle" fill="#192D36" font-size="19" font-family="Times New Roman, serif" font-style="italic">2</text>
+<circle cx="423" cy="168" r="15" fill="#FFFFFF" stroke="#192D36" stroke-width="2"/>
+<text x="423" y="174.08" text-anchor="middle" fill="#192D36" font-size="19" font-family="Times New Roman, serif" font-style="italic">3</text>
+<path d="M340 98 L 402.33 63.91" fill="none" stroke="#00645F" stroke-width="2"/>
+<path d="M398.09 70.95 L404 63 L394.12 63.69 Z" fill="#00645F" stroke="#00645F" stroke-width="1"/>
+<path d="M442 63 L 504.33 97.09" fill="none" stroke="#00645F" stroke-width="2"/>
+<path d="M496.12 97.31 L506 98 L500.09 90.05 Z" fill="#00645F" stroke="#00645F" stroke-width="1"/>
+<path d="M340 124 L 402.33 158.09" fill="none" stroke="#A24423" stroke-width="2"/>
+<path d="M394.12 158.31 L404 159 L398.09 151.05 Z" fill="#A24423" stroke="#A24423" stroke-width="1"/>
+<path d="M442 159 L 504.33 124.91" fill="none" stroke="#A24423" stroke-width="2"/>
+<path d="M500.09 131.95 L506 124 L496.12 124.69 Z" fill="#A24423" stroke="#A24423" stroke-width="1"/>
+<path d="M346 111 L 498.1 111" fill="none" stroke="#295D8F" stroke-width="2" stroke-dasharray="6 5"/>
+<path d="M491 115.14 L500 111 L491 106.86 Z" fill="#295D8F" stroke="#295D8F" stroke-width="1"/>
+<text x="423" y="101" text-anchor="middle" fill="#295D8F" font-size="17">divides</text>
+<text x="423" y="20" text-anchor="middle" fill="#486069" font-size="17">Divisibility</text>
+<path d="M260 111 L 302.1 111" fill="none" stroke="#192D36" stroke-width="2"/>
+<path d="M295 115.14 L304 111 L295 106.86 Z" fill="#192D36" stroke="#192D36" stroke-width="1"/>
+<text x="282" y="99" text-anchor="middle" fill="#192D36" font-size="21" font-family="Times New Roman, serif" font-style="italic">F</text>
+</svg>

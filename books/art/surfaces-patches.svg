@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 185" font-family="Arial, sans-serif" font-size="20" stroke-linecap="round" stroke-linejoin="round">
+<g transform="translate(72 83)" >
+<path d="M-61 23 L4 48 L64 -24 L-1 -48 Z" stroke="#076b68" stroke-width="2.4" fill="#d9efeb" />
+<ellipse cx="0" cy="0" rx="34" ry="21" stroke="#ab4727" stroke-width="2" fill="#fae6d7" stroke-dasharray="6 6"/>
+<ellipse cx="0" cy="0" rx="6" ry="6" stroke="#ffffff" stroke-width="1.5" fill="#193640" />
+<text x="0" y="86" text-anchor="middle" fill="#193640" font-size="21" >A</text>
+</g>
+<g transform="translate(224 83)" >
+<path d="M-61 23 L4 48 L64 -24 L-1 -48 Z" stroke="#076b68" stroke-width="2.4" fill="#d9efeb" />
+<path d="M-50 27 A32 24 0 0 1 4 48 L-50 27" stroke="#ab4727" stroke-width="2" fill="#fae6d7" stroke-dasharray="6 6"/>
+<path d="M-50 27 L4 48" stroke="#076b68" stroke-width="3" fill="none" />
+<ellipse cx="-23" cy="37" rx="6" ry="6" stroke="#ffffff" stroke-width="1.5" fill="#193640" />
+<text x="0" y="86" text-anchor="middle" fill="#193640" font-size="21" >B</text>
+</g>
+<g transform="translate(375 83)" >
+<path d="M-60 8 L7 45 L62 -5 L-5 -44 Z" stroke="#076b68" stroke-width="2.5" fill="#d9efeb" />
+<path d="M-60 8 L7 45 L7 2 L-60 -36 Z" stroke="#076b68" stroke-width="2.5" fill="#e4ebf8" />
+<path d="M-60 8 L7 45" stroke="#076b68" stroke-width="2.5" fill="none" />
+<ellipse cx="-26" cy="27" rx="6" ry="6" stroke="#ffffff" stroke-width="1.5" fill="#ab4727" />
+<text x="0" y="86" text-anchor="middle" fill="#193640" font-size="21" >C</text>
+</g>
+<g transform="translate(522 83)" >
+<path d="M-53 2 L14 38 L66 0 L-1 -36 Z" stroke="#076b68" stroke-width="2.5" fill="#d9efeb" />
+<path d="M-53 2 L14 38 L14 -20 L-53 -56 Z" stroke="#076b68" stroke-width="2.5" fill="#e4ebf8" />
+<path d="M-53 2 L14 38 L-8 62 L-75 27 Z" stroke="#076b68" stroke-width="2.5" fill="#fae6d7" />
+<path d="M-53 2 L14 38" stroke="#076b68" stroke-width="3" fill="none" />
+<ellipse cx="-20" cy="20" rx="6" ry="6" stroke="#ffffff" stroke-width="1.5" fill="#ab4727" />
+<text x="0" y="86" text-anchor="middle" fill="#193640" font-size="21" >D</text>
+</g>
+</svg>

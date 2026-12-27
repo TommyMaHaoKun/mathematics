@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="575" height="167" viewBox="0 0 575 167" font-family="Arial, sans-serif" text-anchor="middle" stroke-linecap="round" stroke-linejoin="round">
+<circle cx="22" cy="75" r="10" fill="#FFFFFF" stroke="#486069" stroke-width="2"/>
+<circle cx="90" cy="75" r="10" fill="#FFFFFF" stroke="#486069" stroke-width="2"/>
+<path d="M36 75 L 73.1 75" fill="none" stroke="#486069" stroke-width="1.5" stroke-dasharray="6 5"/>
+<path d="M67 78.68 L75 75 L67 71.32 Z" fill="#486069" stroke="#486069" stroke-width="1"/>
+<text x="56" y="39" text-anchor="middle" fill="#486069" font-size="16">neither</text>
+<text x="56" y="128" text-anchor="middle" fill="#A24423" font-size="22" font-family="Times New Roman, serif" font-style="italic">N<tspan dy="5.06" font-size="16.06">00</tspan><tspan dy="-5.06" font-size="1"> </tspan></text>
+<path d="M115 13 L115 153" fill="none" stroke="#B9CFCC" stroke-width="1.5"/>
+<circle cx="137" cy="75" r="10" fill="#FFFFFF" stroke="#486069" stroke-width="2"/>
+<circle cx="205" cy="75" r="10" fill="#00645F" stroke="#00645F" stroke-width="2"/>
+<path d="M151 75 L 188.1 75" fill="none" stroke="#486069" stroke-width="1.5" stroke-dasharray="6 5"/>
+<path d="M182 78.68 L190 75 L182 71.32 Z" fill="#486069" stroke="#486069" stroke-width="1"/>
+<text x="171" y="39" text-anchor="middle" fill="#486069" font-size="16">target</text>
+<text x="171" y="128" text-anchor="middle" fill="#A24423" font-size="22" font-family="Times New Roman, serif" font-style="italic">N<tspan dy="5.06" font-size="16.06">01</tspan><tspan dy="-5.06" font-size="1"> </tspan></text>
+<path d="M230 13 L230 153" fill="none" stroke="#B9CFCC" stroke-width="1.5"/>
+<circle cx="252" cy="75" r="10" fill="#00645F" stroke="#00645F" stroke-width="2"/>
+<circle cx="320" cy="75" r="10" fill="#FFFFFF" stroke="#486069" stroke-width="2"/>
+<path d="M266 75 L 303.1 75" fill="none" stroke="#486069" stroke-width="1.5" stroke-dasharray="6 5"/>
+<path d="M297 78.68 L305 75 L297 71.32 Z" fill="#486069" stroke="#486069" stroke-width="1"/>
+<text x="286" y="39" text-anchor="middle" fill="#486069" font-size="16">source</text>
+<text x="286" y="128" text-anchor="middle" fill="#A24423" font-size="22" font-family="Times New Roman, serif" font-style="italic">N<tspan dy="5.06" font-size="16.06">10</tspan><tspan dy="-5.06" font-size="1"> </tspan></text>
+<path d="M345 13 L345 153" fill="none" stroke="#B9CFCC" stroke-width="1.5"/>
+<circle cx="367" cy="75" r="10" fill="#00645F" stroke="#00645F" stroke-width="2"/>
+<circle cx="435" cy="75" r="10" fill="#00645F" stroke="#00645F" stroke-width="2"/>
+<path d="M381 75 L 418.1 75" fill="none" stroke="#486069" stroke-width="1.5" stroke-dasharray="6 5"/>
+<path d="M412 78.68 L420 75 L412 71.32 Z" fill="#486069" stroke="#486069" stroke-width="1"/>
+<text x="401" y="39" text-anchor="middle" fill="#486069" font-size="16">both</text>
+<text x="401" y="128" text-anchor="middle" fill="#A24423" font-size="22" font-family="Times New Roman, serif" font-style="italic">N<tspan dy="5.06" font-size="16.06">11</tspan><tspan dy="-5.06" font-size="1"> </tspan></text>
+<path d="M460 13 L460 153" fill="none" stroke="#B9CFCC" stroke-width="1.5"/>
+<circle cx="482" cy="75" r="10" fill="#00645F" stroke="#00645F" stroke-width="2"/>
+<circle cx="550" cy="75" r="10" fill="#00645F" stroke="#00645F" stroke-width="2"/>
+<path d="M496 75 L 533.1 75" fill="none" stroke="#00645F" stroke-width="3"/>
+<path d="M527 78.68 L535 75 L527 71.32 Z" fill="#00645F" stroke="#00645F" stroke-width="1"/>
+<text x="516" y="39" text-anchor="middle" fill="#486069" font-size="16">full edge</text>
+<text x="516" y="128" text-anchor="middle" fill="#00645F" font-size="22" font-family="Times New Roman, serif" font-style="italic">T</text>
+</svg>

@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 594 244" font-family="Arial, sans-serif" stroke-linejoin="round" stroke-linecap="round">
+<text x="57" y="26" font-size="18" fill="#4d636c" text-anchor="start">Position</text>
+<text x="47" y="184.95" font-size="17" fill="#4d636c" text-anchor="end">−2</text>
+<line x1="57" y1="151.8" x2="559" y2="151.8" stroke="#bdcfce" stroke-width="1.2"/>
+<text x="47" y="157.75" font-size="17" fill="#4d636c" text-anchor="end">−1</text>
+<line x1="57" y1="124.6" x2="559" y2="124.6" stroke="#bdcfce" stroke-width="1.2"/>
+<text x="47" y="130.55" font-size="17" fill="#4d636c" text-anchor="end">0</text>
+<line x1="57" y1="97.4" x2="559" y2="97.4" stroke="#bdcfce" stroke-width="1.2"/>
+<text x="47" y="103.35" font-size="17" fill="#4d636c" text-anchor="end">1</text>
+<line x1="57" y1="70.2" x2="559" y2="70.2" stroke="#bdcfce" stroke-width="1.2"/>
+<text x="47" y="76.15" font-size="17" fill="#4d636c" text-anchor="end">2</text>
+<line x1="57" y1="43" x2="559" y2="43" stroke="#bdcfce" stroke-width="1.2"/>
+<text x="47" y="48.95" font-size="17" fill="#4d636c" text-anchor="end">3</text>
+<line x1="57" y1="43" x2="57" y2="179" stroke="#4d636c" stroke-width="1.6"/>
+<line x1="57" y1="179" x2="559" y2="179" stroke="#4d636c" stroke-width="1.6"/>
+<line x1="57" y1="179" x2="57" y2="184" stroke="#4d636c" stroke-width="1.7"/>
+<text x="57" y="204" font-size="17" fill="#4d636c" text-anchor="middle">0</text>
+<line x1="119.75" y1="179" x2="119.75" y2="184" stroke="#4d636c" stroke-width="1.7"/>
+<text x="119.75" y="204" font-size="17" fill="#4d636c" text-anchor="middle">1</text>
+<line x1="182.5" y1="179" x2="182.5" y2="184" stroke="#4d636c" stroke-width="1.7"/>
+<text x="182.5" y="204" font-size="17" fill="#4d636c" text-anchor="middle">2</text>
+<line x1="245.25" y1="179" x2="245.25" y2="184" stroke="#4d636c" stroke-width="1.7"/>
+<text x="245.25" y="204" font-size="17" fill="#4d636c" text-anchor="middle">3</text>
+<line x1="308" y1="179" x2="308" y2="184" stroke="#4d636c" stroke-width="1.7"/>
+<text x="308" y="204" font-size="17" fill="#4d636c" text-anchor="middle">4</text>
+<line x1="370.75" y1="179" x2="370.75" y2="184" stroke="#4d636c" stroke-width="1.7"/>
+<text x="370.75" y="204" font-size="17" fill="#4d636c" text-anchor="middle">5</text>
+<line x1="433.5" y1="179" x2="433.5" y2="184" stroke="#4d636c" stroke-width="1.7"/>
+<text x="433.5" y="204" font-size="17" fill="#4d636c" text-anchor="middle">6</text>
+<line x1="496.25" y1="179" x2="496.25" y2="184" stroke="#4d636c" stroke-width="1.7"/>
+<text x="496.25" y="204" font-size="17" fill="#4d636c" text-anchor="middle">7</text>
+<line x1="559" y1="179" x2="559" y2="184" stroke="#4d636c" stroke-width="1.7"/>
+<text x="559" y="204" font-size="17" fill="#4d636c" text-anchor="middle">8</text>
+<text x="308" y="231" font-size="18" fill="#4d636c" text-anchor="middle">Step number</text>
+<line x1="57" y1="124.6" x2="559" y2="124.6" stroke="#4d636c" stroke-width="2"/>
+<path d="M57,124.6L119.75,97.4L182.5,70.2L245.25,97.4L308,70.2L370.75,43L433.5,70.2L496.25,97.4L559,70.2" stroke="#07645f" stroke-width="3.1" fill="none"/>
+<circle cx="57" cy="124.6" r="5.4" fill="#07645f" stroke="none" stroke-width="1.5"/>
+<circle cx="119.75" cy="97.4" r="5.4" fill="#07645f" stroke="none" stroke-width="1.5"/>
+<circle cx="182.5" cy="70.2" r="5.4" fill="#07645f" stroke="none" stroke-width="1.5"/>
+<circle cx="245.25" cy="97.4" r="5.4" fill="#07645f" stroke="none" stroke-width="1.5"/>
+<circle cx="308" cy="70.2" r="5.4" fill="#07645f" stroke="none" stroke-width="1.5"/>
+<circle cx="370.75" cy="43" r="5.4" fill="#07645f" stroke="none" stroke-width="1.5"/>
+<circle cx="433.5" cy="70.2" r="5.4" fill="#07645f" stroke="none" stroke-width="1.5"/>
+<circle cx="496.25" cy="97.4" r="5.4" fill="#07645f" stroke="none" stroke-width="1.5"/>
+<circle cx="559" cy="70.2" r="5.4" fill="#07645f" stroke="none" stroke-width="1.5"/>
+<path d="M57,124.6L119.75,151.8L182.5,179L245.25,151.8L308,124.6L370.75,151.8L433.5,124.6L496.25,97.4L559,70.2" stroke="#a04429" stroke-width="2.8" fill="none" stroke-dasharray="6 5"/>
+<circle cx="57" cy="124.6" r="4.2" fill="#a04429" stroke="none" stroke-width="1.5"/>
+<circle cx="119.75" cy="151.8" r="4.2" fill="#a04429" stroke="none" stroke-width="1.5"/>
+<circle cx="182.5" cy="179" r="4.2" fill="#a04429" stroke="none" stroke-width="1.5"/>
+<circle cx="245.25" cy="151.8" r="4.2" fill="#a04429" stroke="none" stroke-width="1.5"/>
+<circle cx="308" cy="124.6" r="4.2" fill="#a04429" stroke="none" stroke-width="1.5"/>
+<circle cx="370.75" cy="151.8" r="4.2" fill="#a04429" stroke="none" stroke-width="1.5"/>
+<circle cx="433.5" cy="124.6" r="4.2" fill="#a04429" stroke="none" stroke-width="1.5"/>
+<circle cx="496.25" cy="97.4" r="4.2" fill="#a04429" stroke="none" stroke-width="1.5"/>
+<circle cx="559" cy="70.2" r="4.2" fill="#a04429" stroke="none" stroke-width="1.5"/>
+<text x="241" y="27" font-size="18" fill="#07645f" text-anchor="middle">Path A</text>
+<line x1="234" y1="35" x2="185.5" y2="57.2" stroke="#07645f" stroke-width="1.6"/>
+<text x="444" y="160" font-size="18" fill="#a04429" text-anchor="middle">Path B</text>
+<line x1="411" y1="153" x2="391" y2="131.94" stroke="#a04429" stroke-width="1.6"/>
+</svg>

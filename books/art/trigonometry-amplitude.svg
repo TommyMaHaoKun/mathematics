@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="483" height="247" viewBox="0 0 483 247">
+<path d="M 168,210 L 291,210 L 291,46 Z" stroke="none" stroke-width="0" fill="#EDF5F3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 104,210 L 389.48,210" stroke="#192D36" stroke-width="1.6" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 393,210 L 385,213.52 L 385,206.48 Z" stroke="none" stroke-width="0" fill="#192D36" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 168,226 L 168,15.52" stroke="#192D36" stroke-width="1.6" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 168,12 L 171.52,20 L 164.48,20 Z" stroke="none" stroke-width="0" fill="#192D36" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 291,46 L 291,210" stroke="#A24423" stroke-width="2.5" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 168,210 L 291,210" stroke="#00645F" stroke-width="2.5" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 168,210 L 288.36,49.52" stroke="#192D36" stroke-width="2.6" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 291,46 L 288.52,56.64 L 281.48,51.36 Z" stroke="none" stroke-width="0" fill="#192D36" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 278,210 L 278,197 L 291,197" stroke="#486069" stroke-width="1.9" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 206,210 A 38 38 0 0 0 190.8,179.6" stroke="#192D36" stroke-width="2.2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="218.088" y="190.821" fill="#192D36" font-family="Libertinus Serif" font-size="17" text-anchor="middle" font-style="italic">φ</text>
+<text x="216.722" y="124.581" fill="#192D36" font-family="Libertinus Serif" font-size="18" text-anchor="middle">5</text>
+<text x="229.5" y="234.21" fill="#00645F" font-family="Libertinus Serif" font-size="18" text-anchor="middle">3</text>
+<text x="306" y="134.21" fill="#A24423" font-family="Libertinus Serif" font-size="18" text-anchor="middle">4</text>
+<text x="303" y="47.21" fill="#192D36" font-family="Libertinus Serif" font-size="18" text-anchor="start">(3, 4)</text>
+<circle cx="168" cy="210" r="3.8" stroke="none" stroke-width="1.5" fill="#192D36" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="153.077" y="226.275" fill="#192D36" font-family="Libertinus Serif" font-size="18" text-anchor="middle" font-style="italic">O</text>
+<text x="407" y="216.21" fill="#192D36" font-family="Libertinus Serif" font-size="18" text-anchor="middle" font-style="italic">a</text>
+<text x="182" y="19.21" fill="#192D36" font-family="Libertinus Serif" font-size="18" text-anchor="middle" font-style="italic">b</text>
+</svg>

@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="550" height="233" viewBox="0 0 550 233" font-family="Arial, sans-serif" text-anchor="middle" stroke-linecap="round" stroke-linejoin="round">
+<circle cx="127" cy="113" r="19" fill="#FFFFFF" stroke="#192D36" stroke-width="2"/>
+<text x="127" y="120.04" text-anchor="middle" fill="#192D36" font-size="22" font-family="Times New Roman, serif" font-style="italic">0</text>
+<circle cx="425" cy="113" r="19" fill="#FFFFFF" stroke="#192D36" stroke-width="2"/>
+<text x="425" y="120.04" text-anchor="middle" fill="#192D36" font-size="22" font-family="Times New Roman, serif" font-style="italic">1</text>
+<path d="M116.2 90.4 C56.8 29.2 197.2 29.2 137.8 90.4" fill="none" stroke="#A24423" stroke-width="2"/>
+<path d="M140.73 82.1 L137.8 90.4 L146.01 87.22 Z" fill="#A24423" stroke="#A24423" stroke-width="1"/>
+<path d="M414.2 90.4 C354.8 29.2 495.2 29.2 435.8 90.4" fill="none" stroke="#A24423" stroke-width="2"/>
+<path d="M438.73 82.1 L435.8 90.4 L444.01 87.22 Z" fill="#A24423" stroke="#A24423" stroke-width="1"/>
+<path d="M414.2 135.6 C354.8 196.8 495.2 196.8 435.8 135.6" fill="none" stroke="#00645F" stroke-width="2"/>
+<path d="M444.01 138.78 L435.8 135.6 L438.73 143.9 Z" fill="#00645F" stroke="#00645F" stroke-width="1"/>
+<path d="M150 103 Q276 3 400.51 101.82" fill="none" stroke="#A24423" stroke-width="2"/>
+<path d="M392.38 100.65 L402 103 L397.52 94.16 Z" fill="#A24423" stroke="#A24423" stroke-width="1"/>
+<path d="M402 123 Q276 223 151.49 124.18" fill="none" stroke="#A24423" stroke-width="2"/>
+<path d="M159.62 125.35 L150 123 L154.48 131.84 Z" fill="#A24423" stroke="#A24423" stroke-width="1"/>
+<text x="64" y="47" text-anchor="middle" fill="#A24423" font-size="22" font-family="Times New Roman, serif" font-style="italic">N<tspan dy="5.06" font-size="16.06">00</tspan><tspan dy="-5.06" font-size="1"> </tspan></text>
+<text x="489" y="47" text-anchor="middle" fill="#A24423" font-size="22" font-family="Times New Roman, serif" font-style="italic">N<tspan dy="5.06" font-size="16.06">11</tspan><tspan dy="-5.06" font-size="1"> </tspan></text>
+<text x="486" y="188" text-anchor="middle" fill="#00645F" font-size="22" font-family="Times New Roman, serif" font-style="italic">T</text>
+<text x="276" y="39" text-anchor="middle" fill="#A24423" font-size="22" font-family="Times New Roman, serif" font-style="italic">N<tspan dy="5.06" font-size="16.06">01</tspan><tspan dy="-5.06" font-size="1"> </tspan></text>
+<text x="276" y="207" text-anchor="middle" fill="#A24423" font-size="22" font-family="Times New Roman, serif" font-style="italic">N<tspan dy="5.06" font-size="16.06">10</tspan><tspan dy="-5.06" font-size="1"> </tspan></text>
+<text x="129" y="167" text-anchor="middle" fill="#486069" font-size="17">outside</text>
+<text x="422" y="224" text-anchor="middle" fill="#486069" font-size="17">inside</text>
+</svg>

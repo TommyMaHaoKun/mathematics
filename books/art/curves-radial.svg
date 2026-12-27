@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="463" height="280" viewBox="0 0 463 280">
+<path d="M 120,51 L 120,227" stroke="#B9CFCC" stroke-width="1.8" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 120,51 L 296,51" stroke="#B9CFCC" stroke-width="1.8" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 120,227 A 176 176 0 0 0 296,51" stroke="#00645F" stroke-width="2.6" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 120,51 L 265.911,149.418" stroke="#192D36" stroke-width="2.3" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 265.911,149.418 L 306.766,176.975" stroke="#A24423" stroke-width="3.3" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 120,100 A 49 49 0 0 0 160.623,78.4" stroke="#486069" stroke-width="1.7" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="150.516" y="114.602" fill="#486069" font-family="Libertinus Serif" font-size="18" text-anchor="middle" font-style="italic">φ</text>
+<circle cx="265.911" cy="149.418" r="3.8" stroke="none" stroke-width="1.5" fill="#00645F" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="259.44" y="131.48" fill="#00645F" font-family="Libertinus Serif" font-size="18" text-anchor="middle" font-style="italic">Q</text>
+<circle cx="306.766" cy="176.975" r="3.8" stroke="none" stroke-width="1.5" fill="#A24423" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="323.079" y="190.792" fill="#A24423" font-family="Libertinus Serif" font-size="18" text-anchor="middle" font-style="italic">P</text>
+<circle cx="120" cy="51" r="3.8" stroke="none" stroke-width="1.5" fill="#192D36" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="107.496" y="44.262" fill="#192D36" font-family="Libertinus Serif" font-size="18" text-anchor="middle" font-style="italic">C</text>
+<text x="201.343" y="93.638" fill="#192D36" font-family="Libertinus Serif" font-size="17" text-anchor="middle">1</text>
+<text x="359.36" y="136.41" fill="#A24423" font-family="Libertinus Serif" font-size="18" text-anchor="start">gap</text>
+<path d="M 350.56,135.48 L 290.338,159.196" stroke="#A24423" stroke-width="1.4" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

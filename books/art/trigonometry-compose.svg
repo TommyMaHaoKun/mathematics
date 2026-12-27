@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="502" height="230" viewBox="0 0 502 230">
+<path d="M 31,187 L 162.775,187 L 162.775,87.701 Z" stroke="none" stroke-width="0" fill="#EDF5F3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 63,187 A 32 32 0 0 0 56.556,167.742" stroke="#00645F" stroke-width="2.2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="75.571" y="177.952" fill="#00645F" font-family="Libertinus Serif" font-size="17" text-anchor="middle" font-style="italic">β</text>
+<path d="M 150.775,187 L 150.775,175 L 162.775,175" stroke="#486069" stroke-width="1.9" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 31,187 L 158.375,187" stroke="#00645F" stroke-width="2.6" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 162.775,187 L 152.775,191.4 L 152.775,182.6 Z" stroke="none" stroke-width="0" fill="#00645F" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 162.775,187 L 162.775,92.101" stroke="#A24423" stroke-width="2.6" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 162.775,87.701 L 167.175,97.701 L 158.375,97.701 Z" stroke="none" stroke-width="0" fill="#A24423" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 31,187 L 159.261,90.349" stroke="#192D36" stroke-width="2.4" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 162.775,87.701 L 157.436,97.233 L 152.141,90.205 Z" stroke="none" stroke-width="0" fill="#192D36" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="87.86" y="131.581" fill="#192D36" font-family="Libertinus Serif" font-size="18" text-anchor="middle">1</text>
+<text x="114.018" y="209.865" fill="#00645F" font-family="Libertinus Serif" font-size="17" text-anchor="middle">cos β</text>
+<text x="192.775" y="143.215" fill="#A24423" font-family="Libertinus Serif" font-size="17" text-anchor="middle">sin β</text>
+<circle cx="31" cy="187" r="3.8" stroke="none" stroke-width="1.5" fill="#192D36" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="17.604" y="203.676" fill="#192D36" font-family="Libertinus Serif" font-size="18" text-anchor="middle" font-style="italic">O</text>
+<text x="162.775" y="78.911" fill="#192D36" font-family="Libertinus Serif" font-size="18" text-anchor="middle" font-style="italic">P</text>
+<path d="M 288,187 L 407.429,131.31 L 365.463,41.314 Z" stroke="none" stroke-width="0" fill="#EDF5F3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 288,187 L 468,187" stroke="#486069" stroke-width="1.6" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="4 4"/>
+<path d="M 324,187 A 36 36 0 0 0 320.627,171.786" stroke="#486069" stroke-width="2.2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="341.696" y="180.961" fill="#486069" font-family="Libertinus Serif" font-size="17" text-anchor="middle" font-style="italic">α</text>
+<path d="M 317.002,173.476 A 32 32 0 0 0 303.023,158.746" stroke="#00645F" stroke-width="2.2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="322.093" y="160.512" fill="#00645F" font-family="Libertinus Serif" font-size="17" text-anchor="middle" font-style="italic">β</text>
+<path d="M 396.553,136.381 L 391.481,125.505 L 402.357,120.434" stroke="#486069" stroke-width="1.9" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 288,187 L 403.441,133.169" stroke="#00645F" stroke-width="2.6" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 407.429,131.31 L 400.225,139.523 L 396.506,131.548 Z" stroke="none" stroke-width="0" fill="#00645F" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 407.429,131.31 L 367.322,45.301" stroke="#A24423" stroke-width="2.6" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 365.463,41.314 L 373.677,48.517 L 365.701,52.236 Z" stroke="none" stroke-width="0" fill="#A24423" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 288,187 L 363.397,45.199" stroke="#192D36" stroke-width="2.4" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 365.463,41.314 L 364.653,52.209 L 356.883,48.077 Z" stroke="none" stroke-width="0" fill="#192D36" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="313.487" y="113.325" fill="#192D36" font-family="Libertinus Serif" font-size="18" text-anchor="middle">1</text>
+<text x="388.425" y="164.793" fill="#00645F" font-family="Libertinus Serif" font-size="17" text-anchor="middle" transform="rotate(-25 388.425 158.928)">cos β</text>
+<text x="402.759" y="84.569" fill="#A24423" font-family="Libertinus Serif" font-size="17" text-anchor="middle" transform="rotate(65 402.759 78.704)">sin β</text>
+<circle cx="288" cy="187" r="3.8" stroke="none" stroke-width="1.5" fill="#192D36" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="274.604" y="203.676" fill="#192D36" font-family="Libertinus Serif" font-size="18" text-anchor="middle" font-style="italic">O</text>
+<text x="364.678" y="32.544" fill="#192D36" font-family="Libertinus Serif" font-size="18" text-anchor="middle" font-style="italic">R</text>
+</svg>

@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 578 167" stroke-linecap="round" stroke-linejoin="round">
+<title>Both points fixed and both points swapped give two different operations on the same set of two points.</title>
+<circle cx="65" cy="83" r="24" fill="#DBF0EC" stroke="#00645F" stroke-width="2"/>
+<text x="65" y="90.93" fill="#00645F" font-family="Libertinus Serif" font-size="26" text-anchor="middle">a</text>
+<path d="M49 62C11 0 119 0 81 62" stroke="#00645F" fill="none" stroke-width="2.8"/>
+<path d="M88 49L84.3187 55.8367" stroke="#00645F" fill="none" stroke-width="2.5"/>
+<path d="M81 62L89.439 55.1865L82.043 51.2041Z" stroke="#00645F" fill="#00645F" stroke-width="1"/>
+<circle cx="213" cy="83" r="24" fill="#DBF0EC" stroke="#00645F" stroke-width="2"/>
+<text x="213" y="90.93" fill="#00645F" font-family="Libertinus Serif" font-size="26" text-anchor="middle">b</text>
+<path d="M197 62C159 0 267 0 229 62" stroke="#00645F" fill="none" stroke-width="2.8"/>
+<path d="M236 49L232.319 55.8367" stroke="#00645F" fill="none" stroke-width="2.5"/>
+<path d="M229 62L237.439 55.1865L230.043 51.2041Z" stroke="#00645F" fill="#00645F" stroke-width="1"/>
+<text x="139" y="149" fill="#1A3540" font-family="Libertinus Serif" font-size="24" text-anchor="middle">Two fixed points</text>
+<circle cx="364" cy="83" r="24" fill="#FDF0DA" stroke="#A6401D" stroke-width="2"/>
+<text x="364" y="90.93" fill="#A6401D" font-family="Libertinus Serif" font-size="26" text-anchor="middle">a</text>
+<circle cx="512" cy="83" r="24" fill="#FDF0DA" stroke="#A6401D" stroke-width="2"/>
+<text x="512" y="90.93" fill="#A6401D" font-family="Libertinus Serif" font-size="26" text-anchor="middle">b</text>
+<path d="M390 74L477 74" stroke="#A6401D" fill="none" stroke-width="2.6"/>
+<path d="M485 74L474 69.38L474 78.62Z" stroke="#A6401D" fill="#A6401D" stroke-width="1"/>
+<path d="M485 92L398 92" stroke="#A6401D" fill="none" stroke-width="2.6"/>
+<path d="M390 92L401 96.62L401 87.38Z" stroke="#A6401D" fill="#A6401D" stroke-width="1"/>
+<text x="438" y="149" fill="#1A3540" font-family="Libertinus Serif" font-size="24" text-anchor="middle">No fixed points</text>
+<path d="M289 15L289 152" stroke="#A7C7C5" fill="none" stroke-width="1.5"/>
+</svg>

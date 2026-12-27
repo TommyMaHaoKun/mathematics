@@ -1,0 +1,131 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 246" font-family="Arial, sans-serif" font-size="20" stroke-linecap="round" stroke-linejoin="round">
+<g transform="translate(15 18)" >
+
+<path d="M0 59 L55 59" stroke="#526873" stroke-width="2.8" fill="none" />
+<path d="M55 59 L110 59" stroke="#526873" stroke-width="2.8" fill="none" />
+<path d="M110 59 L165 59" stroke="#526873" stroke-width="2.8" fill="none" />
+<path d="M0 59 L0 0" stroke="#526873" stroke-width="2.8" fill="none" />
+<path d="M55 59 L55 0" stroke="#526873" stroke-width="2.8" fill="none" />
+<path d="M110 59 L110 0" stroke="#526873" stroke-width="2.8" fill="none" />
+<path d="M165 59 L165 0" stroke="#526873" stroke-width="2.8" fill="none" />
+<ellipse cx="0" cy="59" rx="3.7" ry="3.7" stroke="#ffffff" stroke-width="1.5" fill="#193640" />
+<ellipse cx="55" cy="59" rx="3.7" ry="3.7" stroke="#ffffff" stroke-width="1.5" fill="#193640" />
+<ellipse cx="110" cy="59" rx="3.7" ry="3.7" stroke="#ffffff" stroke-width="1.5" fill="#193640" />
+<ellipse cx="165" cy="59" rx="3.7" ry="3.7" stroke="#ffffff" stroke-width="1.5" fill="#193640" />
+<ellipse cx="0" cy="0" rx="3.7" ry="3.7" stroke="#ffffff" stroke-width="1.5" fill="#193640" />
+<ellipse cx="55" cy="0" rx="3.7" ry="3.7" stroke="#ffffff" stroke-width="1.5" fill="#193640" />
+<ellipse cx="110" cy="0" rx="3.7" ry="3.7" stroke="#ffffff" stroke-width="1.5" fill="#193640" />
+<ellipse cx="165" cy="0" rx="3.7" ry="3.7" stroke="#ffffff" stroke-width="1.5" fill="#193640" />
+<text x="27.5" y="34.22" text-anchor="middle" fill="#193640" font-size="15" >A</text><text x="82.5" y="34.22" text-anchor="middle" fill="#193640" font-size="15" >B</text><text x="137.5" y="34.22" text-anchor="middle" fill="#193640" font-size="15" >C</text>
+<text x="82.5" y="91" text-anchor="middle" fill="#526873" font-size="19" >t = 0</text>
+</g>
+<g transform="translate(216 18)" >
+
+<path d="M0 59 L55 59" stroke="#526873" stroke-width="2.8" fill="none" />
+<path d="M55 59 L110 59" stroke="#526873" stroke-width="2.8" fill="none" />
+<path d="M110 59 L165 59" stroke="#526873" stroke-width="2.8" fill="none" />
+<path d="M0 59 L0 0" stroke="#526873" stroke-width="2.8" fill="none" />
+<path d="M55 59 L55 0" stroke="#526873" stroke-width="2.8" fill="none" />
+<path d="M110 59 L110 0" stroke="#526873" stroke-width="2.8" fill="none" />
+<path d="M165 59 L165 0" stroke="#526873" stroke-width="2.8" fill="none" />
+<path d="M0 0 L55 0" stroke="#ab4727" stroke-width="2.8" fill="none" />
+<path d="M55 0 L110 0" stroke="#ab4727" stroke-width="2.8" fill="none" />
+<ellipse cx="0" cy="59" rx="3.7" ry="3.7" stroke="#ffffff" stroke-width="1.5" fill="#193640" />
+<ellipse cx="55" cy="59" rx="3.7" ry="3.7" stroke="#ffffff" stroke-width="1.5" fill="#193640" />
+<ellipse cx="110" cy="59" rx="3.7" ry="3.7" stroke="#ffffff" stroke-width="1.5" fill="#193640" />
+<ellipse cx="165" cy="59" rx="3.7" ry="3.7" stroke="#ffffff" stroke-width="1.5" fill="#193640" />
+<ellipse cx="0" cy="0" rx="3.7" ry="3.7" stroke="#ffffff" stroke-width="1.5" fill="#193640" />
+<ellipse cx="55" cy="0" rx="3.7" ry="3.7" stroke="#ffffff" stroke-width="1.5" fill="#193640" />
+<ellipse cx="110" cy="0" rx="3.7" ry="3.7" stroke="#ffffff" stroke-width="1.5" fill="#193640" />
+<ellipse cx="165" cy="0" rx="3.7" ry="3.7" stroke="#ffffff" stroke-width="1.5" fill="#193640" />
+<text x="27.5" y="34.22" text-anchor="middle" fill="#193640" font-size="15" >A</text><text x="82.5" y="34.22" text-anchor="middle" fill="#193640" font-size="15" >B</text><text x="137.5" y="34.22" text-anchor="middle" fill="#193640" font-size="15" >C</text>
+<text x="82.5" y="91" text-anchor="middle" fill="#526873" font-size="19" >t = 1</text>
+</g>
+<g transform="translate(417 18)" >
+<path d="M0 59 L55 59 L55 0 Z" stroke="none" stroke-width="0" fill="#d9efeb" />
+<path d="M0 59 L55 0 L0 0 Z" stroke="none" stroke-width="0" fill="#d9efeb" />
+
+<path d="M0 59 L55 59" stroke="#526873" stroke-width="2.8" fill="none" />
+<path d="M55 59 L110 59" stroke="#526873" stroke-width="2.8" fill="none" />
+<path d="M110 59 L165 59" stroke="#526873" stroke-width="2.8" fill="none" />
+<path d="M0 59 L0 0" stroke="#526873" stroke-width="2.8" fill="none" />
+<path d="M55 59 L55 0" stroke="#526873" stroke-width="2.8" fill="none" />
+<path d="M110 59 L110 0" stroke="#526873" stroke-width="2.8" fill="none" />
+<path d="M165 59 L165 0" stroke="#526873" stroke-width="2.8" fill="none" />
+<path d="M0 0 L55 0" stroke="#ab4727" stroke-width="2.8" fill="none" />
+<path d="M55 0 L110 0" stroke="#ab4727" stroke-width="2.8" fill="none" />
+<path d="M110 0 L165 0" stroke="#ab4727" stroke-width="2.8" fill="none" />
+<path d="M0 59 L55 0" stroke="#38538a" stroke-width="2.8" fill="none" />
+<ellipse cx="0" cy="59" rx="3.7" ry="3.7" stroke="#ffffff" stroke-width="1.5" fill="#193640" />
+<ellipse cx="55" cy="59" rx="3.7" ry="3.7" stroke="#ffffff" stroke-width="1.5" fill="#193640" />
+<ellipse cx="110" cy="59" rx="3.7" ry="3.7" stroke="#ffffff" stroke-width="1.5" fill="#193640" />
+<ellipse cx="165" cy="59" rx="3.7" ry="3.7" stroke="#ffffff" stroke-width="1.5" fill="#193640" />
+<ellipse cx="0" cy="0" rx="3.7" ry="3.7" stroke="#ffffff" stroke-width="1.5" fill="#193640" />
+<ellipse cx="55" cy="0" rx="3.7" ry="3.7" stroke="#ffffff" stroke-width="1.5" fill="#193640" />
+<ellipse cx="110" cy="0" rx="3.7" ry="3.7" stroke="#ffffff" stroke-width="1.5" fill="#193640" />
+<ellipse cx="165" cy="0" rx="3.7" ry="3.7" stroke="#ffffff" stroke-width="1.5" fill="#193640" />
+<text x="37.95" y="46.61" text-anchor="middle" fill="#526873" font-size="15" >A</text><text x="82.5" y="34.22" text-anchor="middle" fill="#193640" font-size="15" >B</text><text x="137.5" y="34.22" text-anchor="middle" fill="#193640" font-size="15" >C</text>
+<text x="82.5" y="91" text-anchor="middle" fill="#526873" font-size="19" >t = 2</text>
+</g>
+<g transform="translate(115 139)" >
+<path d="M0 59 L55 59 L55 0 Z" stroke="none" stroke-width="0" fill="#d9efeb" />
+<path d="M0 59 L55 0 L0 0 Z" stroke="none" stroke-width="0" fill="#d9efeb" />
+<path d="M55 59 L110 59 L110 0 Z" stroke="none" stroke-width="0" fill="#e4ebf8" />
+<path d="M55 59 L110 0 L55 0 Z" stroke="none" stroke-width="0" fill="#e4ebf8" />
+
+<path d="M0 59 L55 59" stroke="#526873" stroke-width="2.8" fill="none" />
+<path d="M55 59 L110 59" stroke="#526873" stroke-width="2.8" fill="none" />
+<path d="M110 59 L165 59" stroke="#526873" stroke-width="2.8" fill="none" />
+<path d="M0 59 L0 0" stroke="#526873" stroke-width="2.8" fill="none" />
+<path d="M55 59 L55 0" stroke="#526873" stroke-width="2.8" fill="none" />
+<path d="M110 59 L110 0" stroke="#526873" stroke-width="2.8" fill="none" />
+<path d="M165 59 L165 0" stroke="#526873" stroke-width="2.8" fill="none" />
+<path d="M0 0 L55 0" stroke="#ab4727" stroke-width="2.8" fill="none" />
+<path d="M55 0 L110 0" stroke="#ab4727" stroke-width="2.8" fill="none" />
+<path d="M110 0 L165 0" stroke="#ab4727" stroke-width="2.8" fill="none" />
+<path d="M0 59 L55 0" stroke="#38538a" stroke-width="2.8" fill="none" />
+<path d="M55 59 L110 0" stroke="#38538a" stroke-width="2.8" fill="none" />
+<ellipse cx="0" cy="59" rx="3.7" ry="3.7" stroke="#ffffff" stroke-width="1.5" fill="#193640" />
+<ellipse cx="55" cy="59" rx="3.7" ry="3.7" stroke="#ffffff" stroke-width="1.5" fill="#193640" />
+<ellipse cx="110" cy="59" rx="3.7" ry="3.7" stroke="#ffffff" stroke-width="1.5" fill="#193640" />
+<ellipse cx="165" cy="59" rx="3.7" ry="3.7" stroke="#ffffff" stroke-width="1.5" fill="#193640" />
+<ellipse cx="0" cy="0" rx="3.7" ry="3.7" stroke="#ffffff" stroke-width="1.5" fill="#193640" />
+<ellipse cx="55" cy="0" rx="3.7" ry="3.7" stroke="#ffffff" stroke-width="1.5" fill="#193640" />
+<ellipse cx="110" cy="0" rx="3.7" ry="3.7" stroke="#ffffff" stroke-width="1.5" fill="#193640" />
+<ellipse cx="165" cy="0" rx="3.7" ry="3.7" stroke="#ffffff" stroke-width="1.5" fill="#193640" />
+<text x="37.95" y="46.61" text-anchor="middle" fill="#526873" font-size="15" >A</text><text x="92.95" y="46.61" text-anchor="middle" fill="#526873" font-size="15" >B</text><text x="137.5" y="34.22" text-anchor="middle" fill="#193640" font-size="15" >C</text>
+<text x="82.5" y="91" text-anchor="middle" fill="#526873" font-size="19" >t = 3</text>
+</g>
+<g transform="translate(316 139)" >
+<path d="M0 59 L55 59 L55 0 Z" stroke="none" stroke-width="0" fill="#d9efeb" />
+<path d="M0 59 L55 0 L0 0 Z" stroke="none" stroke-width="0" fill="#d9efeb" />
+<path d="M55 59 L110 59 L110 0 Z" stroke="none" stroke-width="0" fill="#e4ebf8" />
+<path d="M55 59 L110 0 L55 0 Z" stroke="none" stroke-width="0" fill="#e4ebf8" />
+<path d="M110 59 L165 59 L165 0 Z" stroke="none" stroke-width="0" fill="#fae6d7" />
+<path d="M110 59 L165 0 L110 0 Z" stroke="none" stroke-width="0" fill="#fae6d7" />
+
+<path d="M0 59 L55 59" stroke="#526873" stroke-width="2.8" fill="none" />
+<path d="M55 59 L110 59" stroke="#526873" stroke-width="2.8" fill="none" />
+<path d="M110 59 L165 59" stroke="#526873" stroke-width="2.8" fill="none" />
+<path d="M0 59 L0 0" stroke="#526873" stroke-width="2.8" fill="none" />
+<path d="M55 59 L55 0" stroke="#526873" stroke-width="2.8" fill="none" />
+<path d="M110 59 L110 0" stroke="#526873" stroke-width="2.8" fill="none" />
+<path d="M165 59 L165 0" stroke="#526873" stroke-width="2.8" fill="none" />
+<path d="M0 0 L55 0" stroke="#ab4727" stroke-width="2.8" fill="none" />
+<path d="M55 0 L110 0" stroke="#ab4727" stroke-width="2.8" fill="none" />
+<path d="M110 0 L165 0" stroke="#ab4727" stroke-width="2.8" fill="none" />
+<path d="M0 59 L55 0" stroke="#38538a" stroke-width="2.8" fill="none" />
+<path d="M55 59 L110 0" stroke="#38538a" stroke-width="2.8" fill="none" />
+<path d="M110 59 L165 0" stroke="#38538a" stroke-width="2.8" fill="none" />
+<ellipse cx="0" cy="59" rx="3.7" ry="3.7" stroke="#ffffff" stroke-width="1.5" fill="#193640" />
+<ellipse cx="55" cy="59" rx="3.7" ry="3.7" stroke="#ffffff" stroke-width="1.5" fill="#193640" />
+<ellipse cx="110" cy="59" rx="3.7" ry="3.7" stroke="#ffffff" stroke-width="1.5" fill="#193640" />
+<ellipse cx="165" cy="59" rx="3.7" ry="3.7" stroke="#ffffff" stroke-width="1.5" fill="#193640" />
+<ellipse cx="0" cy="0" rx="3.7" ry="3.7" stroke="#ffffff" stroke-width="1.5" fill="#193640" />
+<ellipse cx="55" cy="0" rx="3.7" ry="3.7" stroke="#ffffff" stroke-width="1.5" fill="#193640" />
+<ellipse cx="110" cy="0" rx="3.7" ry="3.7" stroke="#ffffff" stroke-width="1.5" fill="#193640" />
+<ellipse cx="165" cy="0" rx="3.7" ry="3.7" stroke="#ffffff" stroke-width="1.5" fill="#193640" />
+<text x="37.95" y="46.61" text-anchor="middle" fill="#526873" font-size="15" >A</text><text x="92.95" y="46.61" text-anchor="middle" fill="#526873" font-size="15" >B</text><text x="147.95" y="46.61" text-anchor="middle" fill="#526873" font-size="15" >C</text>
+<text x="82.5" y="91" text-anchor="middle" fill="#526873" font-size="19" >t = 4</text>
+</g>
+</svg>

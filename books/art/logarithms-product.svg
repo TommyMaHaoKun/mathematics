@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="555" height="185" viewBox="0 0 555 185">
+<g stroke-linejoin="round" stroke-linecap="round" font-family="Arial, sans-serif" font-size="21" fill="#16343e">
+<text x="17" y="31" font-size="20" fill="#627980" text-anchor="start" >multiply</text>
+<text x="17" y="154" font-size="20" fill="#627980" text-anchor="start" >add</text>
+<rect x="129" y="14" width="60" height="44" rx="5" fill="#e1f3ef" stroke="#00675f" stroke-width="1.8"/>
+<text x="159" y="44" font-size="22" fill="#00675f" text-anchor="middle" >1</text>
+<line x1="159" y1="66" x2="159" y2="112" stroke="#627980" stroke-width="1.7" />
+<path d="M156.02,105.67 159,112 161.98,105.67" fill="none" stroke="#627980" stroke-width="1.7" />
+<rect x="129" y="119" width="60" height="44" rx="5" fill="#fae9df" stroke="#b04a27" stroke-width="1.8"/>
+<text x="159" y="149" font-size="22" fill="#b04a27" text-anchor="middle" >0</text>
+<line x1="195" y1="45" x2="296" y2="45" stroke="#00675f" stroke-width="2" />
+<path d="M286.05,49.69 296,45 286.05,40.31" fill="none" stroke="#00675f" stroke-width="2" />
+<text x="246" y="33" font-size="21" fill="#00675f" text-anchor="middle" >× 8</text>
+<line x1="195" y1="150" x2="296" y2="150" stroke="#b04a27" stroke-width="2" />
+<path d="M286.05,154.69 296,150 286.05,145.31" fill="none" stroke="#b04a27" stroke-width="2" />
+<text x="246" y="138" font-size="21" fill="#b04a27" text-anchor="middle" >+ 3</text>
+<rect x="303" y="14" width="60" height="44" rx="5" fill="#e1f3ef" stroke="#00675f" stroke-width="1.8"/>
+<text x="333" y="44" font-size="22" fill="#00675f" text-anchor="middle" >8</text>
+<line x1="333" y1="66" x2="333" y2="112" stroke="#627980" stroke-width="1.7" />
+<path d="M330.02,105.67 333,112 335.98,105.67" fill="none" stroke="#627980" stroke-width="1.7" />
+<rect x="303" y="119" width="60" height="44" rx="5" fill="#fae9df" stroke="#b04a27" stroke-width="1.8"/>
+<text x="333" y="149" font-size="22" fill="#b04a27" text-anchor="middle" >3</text>
+<line x1="369" y1="45" x2="455" y2="45" stroke="#00675f" stroke-width="2" />
+<path d="M445.05,49.69 455,45 445.05,40.31" fill="none" stroke="#00675f" stroke-width="2" />
+<text x="412.5" y="33" font-size="21" fill="#00675f" text-anchor="middle" >× 4</text>
+<line x1="369" y1="150" x2="455" y2="150" stroke="#b04a27" stroke-width="2" />
+<path d="M445.05,154.69 455,150 445.05,145.31" fill="none" stroke="#b04a27" stroke-width="2" />
+<text x="412.5" y="138" font-size="21" fill="#b04a27" text-anchor="middle" >+ 2</text>
+<rect x="462" y="14" width="60" height="44" rx="5" fill="#e1f3ef" stroke="#00675f" stroke-width="1.8"/>
+<text x="492" y="44" font-size="22" fill="#00675f" text-anchor="middle" >32</text>
+<line x1="492" y1="66" x2="492" y2="112" stroke="#627980" stroke-width="1.7" />
+<path d="M489.02,105.67 492,112 494.98,105.67" fill="none" stroke="#627980" stroke-width="1.7" />
+<rect x="462" y="119" width="60" height="44" rx="5" fill="#fae9df" stroke="#b04a27" stroke-width="1.8"/>
+<text x="492" y="149" font-size="22" fill="#b04a27" text-anchor="middle" >5</text>
+<text x="250" y="95" font-size="19" fill="#627980" text-anchor="middle" >base 2</text>
+
+</g>
+</svg>

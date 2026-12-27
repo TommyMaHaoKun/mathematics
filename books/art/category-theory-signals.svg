@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="564" height="191" viewBox="0 0 564 191" font-family="Arial, sans-serif" text-anchor="middle" stroke-linecap="round" stroke-linejoin="round">
+<path d="M271 12 L271 179" fill="none" stroke="#B9CFCC" stroke-width="1.35"/>
+<text x="133" y="24" text-anchor="middle" fill="#486069" font-size="17">dependencies G</text>
+<text x="419" y="24" text-anchor="middle" fill="#486069" font-size="17">signal rules H</text>
+<circle cx="55" cy="121" r="18" fill="#FFFFFF" stroke="#192D36" stroke-width="2"/>
+<text x="55" y="128.04" text-anchor="middle" fill="#192D36" font-size="22" font-family="Times New Roman, serif" font-style="italic">a</text>
+<circle cx="211" cy="121" r="18" fill="#FFFFFF" stroke="#192D36" stroke-width="2"/>
+<text x="211" y="128.04" text-anchor="middle" fill="#192D36" font-size="22" font-family="Times New Roman, serif" font-style="italic">b</text>
+<path d="M46.3 101.85 C-1.55 52.55 111.55 52.55 63.7 101.85" fill="none" stroke="#00645F" stroke-width="2"/>
+<path d="M66.63 93.55 L63.7 101.85 L71.91 98.67 Z" fill="#00645F" stroke="#00645F" stroke-width="1"/>
+<path d="M202.3 101.85 C154.45 52.55 267.55 52.55 219.7 101.85" fill="none" stroke="#00645F" stroke-width="2"/>
+<path d="M222.63 93.55 L219.7 101.85 L227.91 98.67 Z" fill="#00645F" stroke="#00645F" stroke-width="1"/>
+<path d="M80 121 L 184.1 121" fill="none" stroke="#A24423" stroke-width="2"/>
+<path d="M177 125.14 L186 121 L177 116.86 Z" fill="#A24423" stroke="#A24423" stroke-width="1"/>
+<text x="55" y="169" text-anchor="middle" fill="#192D36" font-size="16">audio</text>
+<text x="211" y="169" text-anchor="middle" fill="#192D36" font-size="16">lights</text>
+<circle cx="339" cy="122" r="18" fill="#FFFFFF" stroke="#192D36" stroke-width="2"/>
+<text x="339" y="129.04" text-anchor="middle" fill="#192D36" font-size="22" font-family="Times New Roman, serif" font-style="italic">0</text>
+<circle cx="499" cy="122" r="18" fill="#FFFFFF" stroke="#192D36" stroke-width="2"/>
+<text x="499" y="129.04" text-anchor="middle" fill="#192D36" font-size="22" font-family="Times New Roman, serif" font-style="italic">1</text>
+<path d="M330.3 102.85 C282.45 53.55 395.55 53.55 347.7 102.85" fill="none" stroke="#00645F" stroke-width="2"/>
+<path d="M350.63 94.55 L347.7 102.85 L355.91 99.67 Z" fill="#00645F" stroke="#00645F" stroke-width="1"/>
+<path d="M490.3 102.85 C442.45 53.55 555.55 53.55 507.7 102.85" fill="none" stroke="#00645F" stroke-width="2"/>
+<path d="M510.63 94.55 L507.7 102.85 L515.91 99.67 Z" fill="#00645F" stroke="#00645F" stroke-width="1"/>
+<path d="M359 111 Q419 63 477.52 109.81" fill="none" stroke="#295D8F" stroke-width="2"/>
+<path d="M469.39 108.61 L479 111 L474.56 102.14 Z" fill="#295D8F" stroke="#295D8F" stroke-width="1"/>
+<path d="M359 133 Q419 181 477.52 134.19" fill="none" stroke="#A24423" stroke-width="2"/>
+<path d="M474.56 141.86 L479 133 L469.39 135.39 Z" fill="#A24423" stroke="#A24423" stroke-width="1"/>
+<text x="418" y="74" text-anchor="middle" fill="#295D8F" font-size="16">desk</text>
+<text x="418" y="183" text-anchor="middle" fill="#A24423" font-size="16">remote</text>
+</svg>

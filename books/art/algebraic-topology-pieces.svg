@@ -1,0 +1,77 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 249" font-family="Arial, sans-serif" font-size="20" stroke-linecap="round" stroke-linejoin="round">
+<g transform="translate(36 26)" >
+<path d="M0 113 L0 0 L128 10 Z" stroke="none" stroke-width="0" fill="#d9efeb" />
+<path d="M0 113 L128 123" stroke="#bed0d2" stroke-width="2.2" fill="none" stroke-dasharray="6 6"/>
+<path d="M128 123 L56 153" stroke="#bed0d2" stroke-width="2.2" fill="none" stroke-dasharray="6 6"/>
+<path d="M56 153 L0 113" stroke="#bed0d2" stroke-width="2.2" fill="none" stroke-dasharray="6 6"/>
+<path d="M0 0 L128 10" stroke="#bed0d2" stroke-width="2.2" fill="none" stroke-dasharray="6 6"/>
+<path d="M128 10 L56 40" stroke="#bed0d2" stroke-width="2.2" fill="none" stroke-dasharray="6 6"/>
+<path d="M56 40 L0 0" stroke="#bed0d2" stroke-width="2.2" fill="none" stroke-dasharray="6 6"/>
+<path d="M0 113 L0 0" stroke="#bed0d2" stroke-width="2.2" fill="none" stroke-dasharray="6 6"/>
+<path d="M128 123 L128 10" stroke="#bed0d2" stroke-width="2.2" fill="none" stroke-dasharray="6 6"/>
+<path d="M56 153 L56 40" stroke="#bed0d2" stroke-width="2.2" fill="none" stroke-dasharray="6 6"/>
+<path d="M0 113 L0 0" stroke="#076b68" stroke-width="3" fill="none" />
+<path d="M0 113 L128 10" stroke="#076b68" stroke-width="3" fill="none" />
+<path d="M0 113 L56 40" stroke="#076b68" stroke-width="3" fill="none" />
+<path d="M0 0 L128 10" stroke="#076b68" stroke-width="3" fill="none" />
+<path d="M0 0 L56 40" stroke="#076b68" stroke-width="3" fill="none" />
+<path d="M128 10 L56 40" stroke="#076b68" stroke-width="3" fill="none" />
+<ellipse cx="0" cy="113" rx="5" ry="5" stroke="#ffffff" stroke-width="1.5" fill="#193640" /><text x="-16" y="119" text-anchor="middle" fill="#193640" font-size="17" >a₀</text>
+<ellipse cx="128" cy="123" rx="3.5" ry="3.5" stroke="#ffffff" stroke-width="1.5" fill="#bed0d2" />
+<ellipse cx="56" cy="153" rx="3.5" ry="3.5" stroke="#ffffff" stroke-width="1.5" fill="#bed0d2" />
+<ellipse cx="0" cy="0" rx="5" ry="5" stroke="#ffffff" stroke-width="1.5" fill="#193640" /><text x="-17" y="4" text-anchor="middle" fill="#193640" font-size="17" >b₀</text>
+<ellipse cx="128" cy="10" rx="5" ry="5" stroke="#ffffff" stroke-width="1.5" fill="#193640" /><text x="144" y="16" text-anchor="middle" fill="#193640" font-size="17" >b₁</text>
+<ellipse cx="56" cy="40" rx="5" ry="5" stroke="#ffffff" stroke-width="1.5" fill="#193640" /><text x="57" y="27" text-anchor="middle" fill="#193640" font-size="17" >b₂</text>
+<text x="65" y="208" text-anchor="middle" fill="#193640" font-size="20" >+ T₀</text>
+</g>
+<g transform="translate(236 26)" >
+<path d="M0 113 L56 40 L128 10 L128 123 Z" stroke="none" stroke-width="0" fill="#fae6d7" />
+<path d="M0 113 L128 123" stroke="#bed0d2" stroke-width="2.2" fill="none" stroke-dasharray="6 6"/>
+<path d="M128 123 L56 153" stroke="#bed0d2" stroke-width="2.2" fill="none" stroke-dasharray="6 6"/>
+<path d="M56 153 L0 113" stroke="#bed0d2" stroke-width="2.2" fill="none" stroke-dasharray="6 6"/>
+<path d="M0 0 L128 10" stroke="#bed0d2" stroke-width="2.2" fill="none" stroke-dasharray="6 6"/>
+<path d="M128 10 L56 40" stroke="#bed0d2" stroke-width="2.2" fill="none" stroke-dasharray="6 6"/>
+<path d="M56 40 L0 0" stroke="#bed0d2" stroke-width="2.2" fill="none" stroke-dasharray="6 6"/>
+<path d="M0 113 L0 0" stroke="#bed0d2" stroke-width="2.2" fill="none" stroke-dasharray="6 6"/>
+<path d="M128 123 L128 10" stroke="#bed0d2" stroke-width="2.2" fill="none" stroke-dasharray="6 6"/>
+<path d="M56 153 L56 40" stroke="#bed0d2" stroke-width="2.2" fill="none" stroke-dasharray="6 6"/>
+<path d="M0 113 L128 123" stroke="#ab4727" stroke-width="3" fill="none" />
+<path d="M0 113 L128 10" stroke="#ab4727" stroke-width="3" fill="none" />
+<path d="M0 113 L56 40" stroke="#ab4727" stroke-width="3" fill="none" />
+<path d="M128 123 L128 10" stroke="#ab4727" stroke-width="3" fill="none" />
+<path d="M128 123 L56 40" stroke="#ab4727" stroke-width="3" fill="none" />
+<path d="M128 10 L56 40" stroke="#ab4727" stroke-width="3" fill="none" />
+<ellipse cx="0" cy="113" rx="5" ry="5" stroke="#ffffff" stroke-width="1.5" fill="#193640" /><text x="-16" y="119" text-anchor="middle" fill="#193640" font-size="17" >a₀</text>
+<ellipse cx="128" cy="123" rx="5" ry="5" stroke="#ffffff" stroke-width="1.5" fill="#193640" /><text x="146" y="131" text-anchor="middle" fill="#193640" font-size="17" >a₁</text>
+<ellipse cx="56" cy="153" rx="3.5" ry="3.5" stroke="#ffffff" stroke-width="1.5" fill="#bed0d2" />
+<ellipse cx="0" cy="0" rx="3.5" ry="3.5" stroke="#ffffff" stroke-width="1.5" fill="#bed0d2" />
+<ellipse cx="128" cy="10" rx="5" ry="5" stroke="#ffffff" stroke-width="1.5" fill="#193640" /><text x="144" y="16" text-anchor="middle" fill="#193640" font-size="17" >b₁</text>
+<ellipse cx="56" cy="40" rx="5" ry="5" stroke="#ffffff" stroke-width="1.5" fill="#193640" /><text x="57" y="27" text-anchor="middle" fill="#193640" font-size="17" >b₂</text>
+<text x="65" y="208" text-anchor="middle" fill="#193640" font-size="20" >− T₁</text>
+</g>
+<g transform="translate(436 26)" >
+<path d="M0 113 L56 40 L128 123 L56 153 Z" stroke="none" stroke-width="0" fill="#d9efeb" />
+<path d="M0 113 L128 123" stroke="#bed0d2" stroke-width="2.2" fill="none" stroke-dasharray="6 6"/>
+<path d="M128 123 L56 153" stroke="#bed0d2" stroke-width="2.2" fill="none" stroke-dasharray="6 6"/>
+<path d="M56 153 L0 113" stroke="#bed0d2" stroke-width="2.2" fill="none" stroke-dasharray="6 6"/>
+<path d="M0 0 L128 10" stroke="#bed0d2" stroke-width="2.2" fill="none" stroke-dasharray="6 6"/>
+<path d="M128 10 L56 40" stroke="#bed0d2" stroke-width="2.2" fill="none" stroke-dasharray="6 6"/>
+<path d="M56 40 L0 0" stroke="#bed0d2" stroke-width="2.2" fill="none" stroke-dasharray="6 6"/>
+<path d="M0 113 L0 0" stroke="#bed0d2" stroke-width="2.2" fill="none" stroke-dasharray="6 6"/>
+<path d="M128 123 L128 10" stroke="#bed0d2" stroke-width="2.2" fill="none" stroke-dasharray="6 6"/>
+<path d="M56 153 L56 40" stroke="#bed0d2" stroke-width="2.2" fill="none" stroke-dasharray="6 6"/>
+<path d="M0 113 L128 123" stroke="#076b68" stroke-width="3" fill="none" />
+<path d="M0 113 L56 153" stroke="#076b68" stroke-width="3" fill="none" />
+<path d="M0 113 L56 40" stroke="#076b68" stroke-width="3" fill="none" />
+<path d="M128 123 L56 153" stroke="#076b68" stroke-width="3" fill="none" />
+<path d="M128 123 L56 40" stroke="#076b68" stroke-width="3" fill="none" />
+<path d="M56 153 L56 40" stroke="#076b68" stroke-width="3" fill="none" />
+<ellipse cx="0" cy="113" rx="5" ry="5" stroke="#ffffff" stroke-width="1.5" fill="#193640" /><text x="-16" y="119" text-anchor="middle" fill="#193640" font-size="17" >a₀</text>
+<ellipse cx="128" cy="123" rx="5" ry="5" stroke="#ffffff" stroke-width="1.5" fill="#193640" /><text x="146" y="131" text-anchor="middle" fill="#193640" font-size="17" >a₁</text>
+<ellipse cx="56" cy="153" rx="5" ry="5" stroke="#ffffff" stroke-width="1.5" fill="#193640" /><text x="56" y="177" text-anchor="middle" fill="#193640" font-size="17" >a₂</text>
+<ellipse cx="0" cy="0" rx="3.5" ry="3.5" stroke="#ffffff" stroke-width="1.5" fill="#bed0d2" />
+<ellipse cx="128" cy="10" rx="3.5" ry="3.5" stroke="#ffffff" stroke-width="1.5" fill="#bed0d2" />
+<ellipse cx="56" cy="40" rx="5" ry="5" stroke="#ffffff" stroke-width="1.5" fill="#193640" /><text x="57" y="27" text-anchor="middle" fill="#193640" font-size="17" >b₂</text>
+<text x="65" y="208" text-anchor="middle" fill="#193640" font-size="20" >+ T₂</text>
+</g>
+</svg>

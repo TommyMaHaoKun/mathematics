@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 712 461">
+ <defs>
+  <g id="tree">
+   <ellipse cx="4" cy="5" rx="27" ry="22" fill="#18362f" opacity=".2"/>
+   <circle cx="0" cy="0" r="24" fill="#518b66" stroke="#24463a" stroke-width="3"/>
+   <circle cx="-6" cy="-6" r="15" fill="#8fb97c"/>
+  </g>
+  <g id="seat" stroke="#884924" stroke-width="3">
+   <rect x="-26" y="-7" width="52" height="14" fill="#f6c58f"/>
+   <path d="M-16 -12V12M16 -12V12"/>
+  </g>
+ </defs>
+ <rect x="35" y="28" width="640" height="400" fill="#dee9d3"/>
+ <g fill="#fef1d3" stroke="#b4895b" stroke-width="2">
+  <path d="M35 334H501V28H529V334H675V362H529V428H501V362H35Z"/>
+  <rect x="228" y="95" width="191" height="181" rx="60"/>
+ </g>
+ <rect x="255" y="117" width="136" height="137" rx="57" fill="#7dc2cd" stroke="#226472" stroke-width="3"/>
+ <path d="M287 197q13-10 26 0t26 0t26 0M299 217q13-10 26 0t26 0" fill="none" stroke="white" stroke-width="4" stroke-linecap="round"/>
+ <use href="#tree" x="80" y="67"/><use href="#tree" x="157" y="67"/>
+ <use href="#tree" x="80" y="151"/><use href="#tree" x="157" y="151"/>
+ <use href="#tree" x="80" y="232"/><use href="#tree" x="157" y="232"/>
+ <use href="#tree" x="639" y="146"/><use href="#tree" x="639" y="231"/>
+ <use href="#seat" x="303" y="68"/><use href="#seat" x="303" y="309"/>
+ <use href="#seat" x="575" y="301"/>
+ <g stroke="#37494d" stroke-width="1.5" fill="none" opacity=".55">
+  <path d="M115 28V428M195 28V428M275 28V428M355 28V428M435 28V428M515 28V428M595 28V428"/>
+  <path d="M35 108H675M35 188H675M35 268H675M35 348H675"/>
+ </g>
+ <rect x="35" y="28" width="640" height="400" fill="none" stroke="#233943" stroke-width="3"/>
+ <path d="M115 348H515V108" fill="none" stroke="#a83520" stroke-width="8" stroke-dasharray="13 9"/>
+ <g fill="#fffaf0" stroke="#173c48" stroke-width="4">
+  <circle cx="115" cy="348" r="13"/><circle cx="515" cy="348" r="13"/><circle cx="515" cy="108" r="13"/>
+ </g>
+ <g stroke="#192d36" fill="none" stroke-width="5.5" stroke-linejoin="round" stroke-linecap="round">
+  <path d="M73 330l12-32 12 32M77 320h16"/>
+  <path d="M550 382V350h12c16 0 16 16 0 16h-12 13c18 0 18 16 0 16Z"/>
+  <path d="M567 101c-25-15-30 35 0 23"/>
+ </g>
+</svg>

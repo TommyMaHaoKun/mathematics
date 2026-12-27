@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 243" font-family="Arial, sans-serif" font-size="20" stroke-linecap="round" stroke-linejoin="round">
+<g transform="translate(131 120)" >
+<ellipse cx="0" cy="0" rx="89" ry="89" stroke="#076b68" stroke-width="3.2" fill="none" />
+<path d="M84.64 -27.5 L-84.64 27.5" stroke="#bed0d2" stroke-width="2" fill="none" stroke-dasharray="6 6"/>
+<path d="M0 0 L84.64 -27.5" stroke="#193640" stroke-width="2.1" fill="none" />
+<path d="M0 0 L-27.5 -84.64" stroke="#193640" stroke-width="2.1" fill="none" />
+<path d="M38.04 -12.36 L37.82 -13.02 L37.59 -13.68 L37.34 -14.33 L37.09 -14.98 L36.82 -15.63 L36.54 -16.27 L36.25 -16.9 L35.95 -17.53 L35.64 -18.16 L35.32 -18.78 L34.98 -19.39 L34.64 -20 L34.29 -20.6 L33.92 -21.2 L33.55 -21.79 L33.16 -22.37 L32.77 -22.94 L32.36 -23.51 L31.95 -24.07 L31.52 -24.63 L31.09 -25.17 L30.64 -25.71 L30.19 -26.24 L29.73 -26.77 L29.25 -27.28 L28.77 -27.79 L28.28 -28.28 L27.79 -28.77 L27.28 -29.25 L26.77 -29.73 L26.24 -30.19 L25.71 -30.64 L25.17 -31.09 L24.63 -31.52 L24.07 -31.95 L23.51 -32.36 L22.94 -32.77 L22.37 -33.16 L21.79 -33.55 L21.2 -33.92 L20.6 -34.29 L20 -34.64 L19.39 -34.98 L18.78 -35.32 L18.16 -35.64 L17.53 -35.95 L16.9 -36.25 L16.27 -36.54 L15.63 -36.82 L14.98 -37.09 L14.33 -37.34 L13.68 -37.59 L13.02 -37.82 L12.36 -38.04 L11.69 -38.25 L11.03 -38.45 L10.35 -38.64 L9.68 -38.81 L9 -38.97 L8.32 -39.13 L7.63 -39.27 L6.95 -39.39 L6.26 -39.51 L5.57 -39.61 L4.87 -39.7 L4.18 -39.78 L3.49 -39.85 L2.79 -39.9 L2.09 -39.95 L1.4 -39.98 L0.7 -39.99 L0 -40 L-0.7 -39.99 L-1.4 -39.98 L-2.09 -39.95 L-2.79 -39.9 L-3.49 -39.85 L-4.18 -39.78 L-4.87 -39.7 L-5.57 -39.61 L-6.26 -39.51 L-6.95 -39.39 L-7.63 -39.27 L-8.32 -39.13 L-9 -38.97 L-9.68 -38.81 L-10.35 -38.64 L-11.03 -38.45 L-11.69 -38.25 L-12.36 -38.04" stroke="#ab4727" stroke-width="3.2" fill="none" /><path d="M-5.01 -39.68 L8.63 -35.38 L5.05 -40.96 L7.13 -47.25 Z" stroke="#ab4727" stroke-width="1" fill="#ab4727" />
+<ellipse cx="84.64" cy="-27.5" rx="5" ry="5" stroke="#ffffff" stroke-width="1.5" fill="#193640" /><text x="99.64" y="-21.5" text-anchor="middle" fill="#193640" font-size="19" >a</text>
+<ellipse cx="-27.5" cy="-84.64" rx="5" ry="5" stroke="#ffffff" stroke-width="1.5" fill="#193640" /><text x="-27.5" y="-96.64" text-anchor="middle" fill="#193640" font-size="19" >b</text>
+<ellipse cx="-84.64" cy="27.5" rx="5" ry="5" stroke="#ffffff" stroke-width="1.5" fill="#526873" /><text x="-104.64" y="34.5" text-anchor="middle" fill="#526873" font-size="19" >−a</text>
+<text x="39" y="-53" text-anchor="middle" fill="#ab4727" font-size="20" >Δ</text>
+</g>
+<g transform="translate(314 35)" >
+<rect x="10" y="18" width="234" height="154" rx="0" stroke="#526873" stroke-width="2.3" fill="none" />
+<path d="M10 172 L10 18" stroke="#bed0d2" stroke-width="1.8" fill="none" />
+<path d="M39.25 172 L39.25 18" stroke="#bed0d2" stroke-width="1.8" fill="none" />
+<path d="M68.5 172 L68.5 18" stroke="#bed0d2" stroke-width="1.8" fill="none" />
+<path d="M97.75 172 L97.75 18" stroke="#bed0d2" stroke-width="1.8" fill="none" />
+<path d="M127 172 L127 18" stroke="#bed0d2" stroke-width="1.8" fill="none" />
+<path d="M156.25 172 L156.25 18" stroke="#bed0d2" stroke-width="1.8" fill="none" />
+<path d="M185.5 172 L185.5 18" stroke="#bed0d2" stroke-width="1.8" fill="none" />
+<path d="M214.75 172 L214.75 18" stroke="#bed0d2" stroke-width="1.8" fill="none" />
+<rect x="97.75" y="18" width="29.25" height="154" rx="0" stroke="#076b68" stroke-width="2.1" fill="#d9efeb" />
+<path d="M10 102.7 L244 102.7" stroke="#ab4727" stroke-width="3.5" fill="none" /><path d="M208.9 102.7 L195.9 96.85 L198.76 102.7 L195.9 108.55 Z" stroke="#ab4727" stroke-width="1" fill="#ab4727" />
+<ellipse cx="97.75" cy="102.7" rx="5" ry="5" stroke="#ffffff" stroke-width="1.5" fill="#ab4727" />
+<ellipse cx="127" cy="102.7" rx="5" ry="5" stroke="#ffffff" stroke-width="1.5" fill="#ab4727" />
+<text x="-5" y="96" text-anchor="middle" fill="#193640" font-size="19" >t</text>
+<text x="130" y="197" text-anchor="middle" fill="#193640" font-size="19" >s</text>
+<text x="108" y="2" text-anchor="middle" fill="#076b68" font-size="18" >one step</text>
+</g>
+</svg>

@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="610" height="406" viewBox="0 0 610 406">
+<g stroke-linejoin="round" stroke-linecap="round" font-family="Arial, sans-serif" font-size="21" fill="#16343e">
+<circle cx="205" cy="204" r="178" fill="none" stroke="#c4d4d6" stroke-width="1.7"/>
+<path d="M383,204 370.98,139.7 336.54,84.08 284.34,44.66 221.42,26.76 156.29,32.8 97.73,61.95 53.66,110.3 30.03,171.29 30.03,236.71 53.66,297.7 97.73,346.05 156.29,375.2 221.42,381.24 284.34,363.34 336.54,323.92 370.98,268.3 383,204" fill="#e1f3ef" stroke="#00675f" stroke-width="2.4" />
+<circle cx="383" cy="204" r="3.3" fill="#00675f" stroke="#00675f" stroke-width="2"/>
+<circle cx="370.98005683397537" cy="139.6989834186868" r="3.3" fill="#00675f" stroke="#00675f" stroke-width="2"/>
+<circle cx="336.5435872652773" cy="84.08217543091281" r="3.3" fill="#00675f" stroke="#00675f" stroke-width="2"/>
+<circle cx="284.3414273282238" cy="44.66093413879889" r="3.3" fill="#00675f" stroke="#00675f" stroke-width="2"/>
+<circle cx="221.42376798446776" cy="26.759316619483855" r="3.3" fill="#00675f" stroke="#00675f" stroke-width="2"/>
+<circle cx="156.28798776716926" cy="32.7950355152382" r="3.3" fill="#00675f" stroke="#00675f" stroke-width="2"/>
+<circle cx="97.73103472449237" cy="61.95293354411734" r="3.3" fill="#00675f" stroke="#00675f" stroke-width="2"/>
+<circle cx="53.66134984012871" cy="110.29507500783062" r="3.3" fill="#00675f" stroke="#00675f" stroke-width="2"/>
+<circle cx="30.03078825626548" cy="171.2925858286505" r="3.3" fill="#00675f" stroke="#00675f" stroke-width="2"/>
+<circle cx="30.03078825626548" cy="236.70741417134948" r="3.3" fill="#00675f" stroke="#00675f" stroke-width="2"/>
+<circle cx="53.66134984012868" cy="297.70492499216937" r="3.3" fill="#00675f" stroke="#00675f" stroke-width="2"/>
+<circle cx="97.73103472449222" cy="346.04706645588254" r="3.3" fill="#00675f" stroke="#00675f" stroke-width="2"/>
+<circle cx="156.2879877671692" cy="375.20496448476183" r="3.3" fill="#00675f" stroke="#00675f" stroke-width="2"/>
+<circle cx="221.42376798446784" cy="381.24068338051615" r="3.3" fill="#00675f" stroke="#00675f" stroke-width="2"/>
+<circle cx="284.34142732822374" cy="363.3390658612011" r="3.3" fill="#00675f" stroke="#00675f" stroke-width="2"/>
+<circle cx="336.5435872652772" cy="323.9178245690873" r="3.3" fill="#00675f" stroke="#00675f" stroke-width="2"/>
+<circle cx="370.98005683397537" cy="268.3010165813132" r="3.3" fill="#00675f" stroke="#00675f" stroke-width="2"/>
+<line x1="205" y1="204" x2="383" y2="204" stroke="#627980" stroke-width="1.8" />
+<line x1="205" y1="204" x2="370.98005683397537" y2="139.6989834186868" stroke="#00675f" stroke-width="2.1" />
+<line x1="370.98005683397537" y1="204" x2="370.98005683397537" y2="139.6989834186868" stroke="#b04a27" stroke-width="2" stroke-dasharray="7 6"/>
+<path d="M383,204 370.98,139.7 336.54,84.08" fill="none" stroke="#b04a27" stroke-width="3.6" />
+<circle cx="383" cy="204" r="4.3" fill="#b04a27" stroke="#b04a27" stroke-width="2"/>
+<circle cx="370.98005683397537" cy="139.6989834186868" r="4.3" fill="#b04a27" stroke="#b04a27" stroke-width="2"/>
+<circle cx="336.5435872652773" cy="84.08217543091281" r="4.3" fill="#b04a27" stroke="#b04a27" stroke-width="2"/>
+<circle cx="370.98005683397537" cy="204" r="3.4" fill="#205b84" stroke="#205b84" stroke-width="2"/>
+<circle cx="205" cy="204" r="3" fill="#16343e" stroke="#16343e" stroke-width="2"/>
+<text x="194" y="225" font-size="19" fill="#16343e" text-anchor="middle" >O</text>
+<text x="405" y="221" font-size="19" fill="#b04a27" text-anchor="middle" >V₀</text>
+<text x="395" y="136" font-size="19" fill="#b04a27" text-anchor="middle" >V₁</text>
+<text x="354.5435872652773" y="70.08217543091281" font-size="19" fill="#b04a27" text-anchor="middle" >V₂</text>
+<text x="358.98005683397537" y="225" font-size="19" fill="#205b84" text-anchor="middle" >P</text>
+<text x="146" y="147" font-size="20" fill="#205b84" text-anchor="start" >OP = c₁ / 2</text>
+<text x="142" y="280" font-size="20" fill="#b04a27" text-anchor="start" >V₀V₁ = V₁V₂</text>
+<line x1="425" y1="29" x2="425" y2="381" stroke="#c4d4d6" stroke-width="1.3" stroke-dasharray="7 6"/>
+<text x="517" y="40" font-size="19" fill="#627980" text-anchor="middle" >enlarged detail</text>
+<path d="M496,89 496,303 536,303 496,89" fill="#e5f1fa" stroke="#205b84" stroke-width="1.9" />
+<line x1="496" y1="89" x2="536.003532981107" y2="303" stroke="#b04a27" stroke-width="3.3" />
+<path d="M496,291 508,291 508,303" fill="none" stroke="#205b84" stroke-width="2" />
+<text x="496" y="77" font-size="20" fill="#b04a27" text-anchor="middle" >V₁</text>
+<text x="545.003532981107" y="327" font-size="20" fill="#b04a27" text-anchor="middle" >V₀</text>
+<text x="488" y="327" font-size="20" fill="#205b84" text-anchor="middle" >P</text>
+<text x="515" y="376" font-size="19" fill="#b04a27" text-anchor="middle" >V₀V₁ ≈ 0.3675</text>
+
+</g>
+</svg>

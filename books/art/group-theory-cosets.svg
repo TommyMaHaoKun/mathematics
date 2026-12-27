@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="562" height="239" viewBox="0 0 562 239">
+<g stroke-linejoin="round" stroke-linecap="round" font-family="Arial, sans-serif" font-size="21" fill="#16343e">
+<text x="132" y="24" font-size="20" fill="#16343e" text-anchor="middle" >left cosets</text>
+<line x1="38" y1="70" x2="38" y2="200" stroke="#00675f" stroke-width="2.8" />
+<line x1="100" y1="70" x2="100" y2="200" stroke="#b04a27" stroke-width="2.8" />
+<line x1="162" y1="70" x2="162" y2="200" stroke="#627980" stroke-width="2.8" />
+<line x1="224" y1="70" x2="224" y2="200" stroke="#205b84" stroke-width="2.8" />
+<circle cx="38" cy="70" r="23" fill="#ffffff" stroke="#00675f" stroke-width="1.9"/>
+<text x="38" y="77" font-size="20" fill="#00675f" text-anchor="middle" >e</text>
+<circle cx="100" cy="70" r="23" fill="#ffffff" stroke="#b04a27" stroke-width="1.9"/>
+<text x="100" y="77" font-size="20" fill="#b04a27" text-anchor="middle" >r</text>
+<circle cx="162" cy="70" r="23" fill="#ffffff" stroke="#627980" stroke-width="1.9"/>
+<text x="162" y="77" font-size="20" fill="#627980" text-anchor="middle" >r²</text>
+<circle cx="224" cy="70" r="23" fill="#ffffff" stroke="#205b84" stroke-width="1.9"/>
+<text x="224" y="77" font-size="20" fill="#205b84" text-anchor="middle" >r³</text>
+<circle cx="38" cy="200" r="23" fill="#ffffff" stroke="#00675f" stroke-width="1.9"/>
+<text x="38" y="207" font-size="20" fill="#00675f" text-anchor="middle" >s</text>
+<circle cx="100" cy="200" r="23" fill="#ffffff" stroke="#b04a27" stroke-width="1.9"/>
+<text x="100" y="207" font-size="20" fill="#b04a27" text-anchor="middle" >rs</text>
+<circle cx="162" cy="200" r="23" fill="#ffffff" stroke="#627980" stroke-width="1.9"/>
+<text x="162" y="207" font-size="20" fill="#627980" text-anchor="middle" >r²s</text>
+<circle cx="224" cy="200" r="23" fill="#ffffff" stroke="#205b84" stroke-width="1.9"/>
+<text x="224" y="207" font-size="20" fill="#205b84" text-anchor="middle" >r³s</text>
+<text x="427" y="24" font-size="20" fill="#16343e" text-anchor="middle" >right cosets</text>
+<line x1="333" y1="70" x2="333" y2="200" stroke="#00675f" stroke-width="2.8" />
+<line x1="395" y1="70" x2="519" y2="200" stroke="#b04a27" stroke-width="2.8" />
+<line x1="457" y1="70" x2="457" y2="200" stroke="#627980" stroke-width="2.8" />
+<line x1="519" y1="70" x2="395" y2="200" stroke="#205b84" stroke-width="2.8" />
+<circle cx="333" cy="70" r="23" fill="#ffffff" stroke="#00675f" stroke-width="1.9"/>
+<text x="333" y="77" font-size="20" fill="#00675f" text-anchor="middle" >e</text>
+<circle cx="395" cy="70" r="23" fill="#ffffff" stroke="#b04a27" stroke-width="1.9"/>
+<text x="395" y="77" font-size="20" fill="#b04a27" text-anchor="middle" >r</text>
+<circle cx="457" cy="70" r="23" fill="#ffffff" stroke="#627980" stroke-width="1.9"/>
+<text x="457" y="77" font-size="20" fill="#627980" text-anchor="middle" >r²</text>
+<circle cx="519" cy="70" r="23" fill="#ffffff" stroke="#205b84" stroke-width="1.9"/>
+<text x="519" y="77" font-size="20" fill="#205b84" text-anchor="middle" >r³</text>
+<circle cx="333" cy="200" r="23" fill="#ffffff" stroke="#00675f" stroke-width="1.9"/>
+<text x="333" y="207" font-size="20" fill="#00675f" text-anchor="middle" >s</text>
+<circle cx="395" cy="200" r="23" fill="#ffffff" stroke="#205b84" stroke-width="1.9"/>
+<text x="395" y="207" font-size="20" fill="#205b84" text-anchor="middle" >rs</text>
+<circle cx="457" cy="200" r="23" fill="#ffffff" stroke="#627980" stroke-width="1.9"/>
+<text x="457" y="207" font-size="20" fill="#627980" text-anchor="middle" >r²s</text>
+<circle cx="519" cy="200" r="23" fill="#ffffff" stroke="#b04a27" stroke-width="1.9"/>
+<text x="519" y="207" font-size="20" fill="#b04a27" text-anchor="middle" >r³s</text>
+<line x1="281" y1="32" x2="281" y2="217" stroke="#c4d4d6" stroke-width="1.4" />
+
+</g>
+</svg>

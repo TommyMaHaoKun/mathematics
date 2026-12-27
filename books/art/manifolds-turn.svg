@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 251" font-family="Arial, sans-serif" font-size="20" stroke-linecap="round" stroke-linejoin="round">
+<g transform="translate(147 117)" >
+<ellipse cx="0" cy="0" rx="87" ry="87" stroke="#bed0d2" stroke-width="2.5" fill="#d9efeb" />
+<path d="M87 0 A87 87 0 0 0 -87 0" stroke="#076b68" stroke-width="4.1" fill="none" />
+<path d="M-45 -74.5 L-31.64 -75.68 L-37.03 -79.41 L-37.92 -85.9 Z" stroke="#076b68" stroke-width="1" fill="#076b68" />
+<path d="M-87 0 L87 0" stroke="#526873" stroke-width="1.8" fill="none" />
+<path d="M0 0 L39.6 -68.59" stroke="#076b68" stroke-width="2.7" fill="none" /><path d="M43.5 -75.34 L31.8 -67.08 L38.43 -66.56 L42.2 -61.08 Z" stroke="#076b68" stroke-width="1" fill="#076b68" />
+<ellipse cx="87" cy="0" rx="6" ry="6" stroke="#ffffff" stroke-width="1.5" fill="#193640" />
+<ellipse cx="-87" cy="0" rx="6" ry="6" stroke="#ffffff" stroke-width="1.5" fill="#193640" />
+<ellipse cx="43.5" cy="-75.34" rx="5.5" ry="5.5" stroke="#ffffff" stroke-width="1.5" fill="#ab4727" />
+<path d="M87 0 L87 -61.2" stroke="#ab4727" stroke-width="3.3" fill="none" /><path d="M87 -69 L81 -56 L87 -58.86 L93 -56 Z" stroke="#ab4727" stroke-width="1" fill="#ab4727" />
+<text x="107" y="7" text-anchor="middle" fill="#193640" font-size="20" >p</text>
+<text x="-111" y="7" text-anchor="middle" fill="#193640" font-size="19" >−p</text>
+<text x="102" y="-75" text-anchor="middle" fill="#ab4727" font-size="18" >V(p)</text>
+<text x="36" y="-92" text-anchor="middle" fill="#ab4727" font-size="19" >H</text>
+<text x="0" y="116" text-anchor="middle" fill="#193640" font-size="18" >one point follows an arc</text>
+</g>
+<g transform="translate(448 117)" >
+<ellipse cx="0" cy="0" rx="87" ry="87" stroke="#076b68" stroke-width="2.5" fill="#d9efeb" />
+<ellipse cx="0" cy="0" rx="87" ry="29" stroke="#526873" stroke-width="1.7" fill="none" stroke-dasharray="6 6"/>
+<path d="M-87 0 A87 29 0 0 0 87 0" stroke="#076b68" stroke-width="2.3" fill="none" />
+<path d="M0 -80 L0 80" stroke="#526873" stroke-width="1.4" fill="none" stroke-dasharray="6 6"/>
+<path d="M0 -82 L53.2 -82" stroke="#38538a" stroke-width="3.1" fill="none" /><path d="M61 -82 L48 -88 L50.86 -82 L48 -76 Z" stroke="#38538a" stroke-width="1" fill="#38538a" />
+<path d="M0 -82 L-41.08 -60.6" stroke="#ab4727" stroke-width="3.1" fill="none" /><path d="M-48 -57 L-33.7 -57.68 L-39.01 -61.68 L-39.24 -68.33 Z" stroke="#ab4727" stroke-width="1" fill="#ab4727" />
+<path d="M0 82 L-53.2 82" stroke="#38538a" stroke-width="3.1" fill="none" /><path d="M-61 82 L-48 88 L-50.86 82 L-48 76 Z" stroke="#38538a" stroke-width="1" fill="#38538a" />
+<path d="M0 82 L41.08 60.6" stroke="#ab4727" stroke-width="3.1" fill="none" /><path d="M48 57 L33.7 57.68 L39.01 61.68 L39.24 68.33 Z" stroke="#ab4727" stroke-width="1" fill="#ab4727" />
+<ellipse cx="0" cy="-82" rx="5.5" ry="5.5" stroke="#ffffff" stroke-width="1.5" fill="#193640" />
+<ellipse cx="0" cy="82" rx="5.5" ry="5.5" stroke="#ffffff" stroke-width="1.5" fill="#193640" />
+<text x="-13" y="-95" text-anchor="middle" fill="#193640" font-size="20" >p</text>
+<text x="12" y="112" text-anchor="middle" fill="#193640" font-size="19" >−p</text>
+</g>
+</svg>

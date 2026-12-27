@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 548 161" stroke-linecap="round" stroke-linejoin="round">
+<title>A function swaps a pair of type A times B to get a pair of type B times A.</title>
+<circle cx="122" cy="39" r="25" fill="#DBF0EC" stroke="#00645F" stroke-width="2"/>
+<text x="122" y="46.625" fill="#00645F" font-family="Libertinus Serif" font-size="25" text-anchor="middle">a</text>
+<text x="66" y="47" fill="#00645F" font-family="Libertinus Serif" font-size="23" text-anchor="middle" font-style="italic">A</text>
+<circle cx="122" cy="122" r="25" fill="#FDF0DA" stroke="#A6401D" stroke-width="2"/>
+<text x="122" y="129.625" fill="#A6401D" font-family="Libertinus Serif" font-size="25" text-anchor="middle">b</text>
+<text x="66" y="130" fill="#A6401D" font-family="Libertinus Serif" font-size="23" text-anchor="middle" font-style="italic">B</text>
+<circle cx="426" cy="39" r="25" fill="#FDF0DA" stroke="#A6401D" stroke-width="2"/>
+<text x="426" y="46.625" fill="#A6401D" font-family="Libertinus Serif" font-size="25" text-anchor="middle">b</text>
+<text x="482" y="47" fill="#A6401D" font-family="Libertinus Serif" font-size="23" text-anchor="middle" font-style="italic">B</text>
+<circle cx="426" cy="122" r="25" fill="#DBF0EC" stroke="#00645F" stroke-width="2"/>
+<text x="426" y="129.625" fill="#00645F" font-family="Libertinus Serif" font-size="25" text-anchor="middle">a</text>
+<text x="482" y="130" fill="#00645F" font-family="Libertinus Serif" font-size="23" text-anchor="middle" font-style="italic">A</text>
+<path d="M155 39L386.39 119.695" stroke="#00645F" fill="none" stroke-width="3"/>
+<path d="M393 122L384.941 114.741L382.175 122.673Z" stroke="#00645F" fill="#00645F" stroke-width="1"/>
+<path d="M155 122L386.39 41.305" stroke="#FFFFFF" fill="none" stroke-width="10"/>
+<path d="M393 39L382.175 38.3271L384.941 46.2587Z" stroke="#FFFFFF" fill="#FFFFFF" stroke-width="1"/>
+<path d="M155 122L386.39 41.305" stroke="#A6401D" fill="none" stroke-width="3"/>
+<path d="M393 39L382.175 38.3271L384.941 46.2587Z" stroke="#A6401D" fill="#A6401D" stroke-width="1"/>
+<path d="M51 4H32V157H51 M497 4H516V157H497" stroke="#1A3540" fill="none" stroke-width="2.4"/>
+</svg>

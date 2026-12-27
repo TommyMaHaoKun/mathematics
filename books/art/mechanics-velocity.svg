@@ -1,0 +1,31 @@
+<svg viewBox="0 0 550 229" xmlns="http://www.w3.org/2000/svg" font-family="Arial, sans-serif" font-size="19" fill="#152e36">
+<defs><marker id="at" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto"><path d="M0,0L7,3.5L0,7L1.8,3.5Z" fill="#08655f"/></marker><marker id="ar" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto"><path d="M0,0L7,3.5L0,7L1.8,3.5Z" fill="#a04429"/></marker><marker id="am" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto"><path d="M0,0L7,3.5L0,7L1.8,3.5Z" fill="#607179"/></marker><marker id="ai" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto"><path d="M0,0L7,3.5L0,7L1.8,3.5Z" fill="#152e36"/></marker></defs>
+<path d="M70,27L288,113L70,113Z" fill="#e1f1ef" stroke="#e1f1ef" stroke-width="1"></path>
+<path d="M288,113L506,199L506,113Z" fill="#f7eadc" stroke="#f7eadc" stroke-width="1"></path>
+<line x1="179" y1="27" x2="179" y2="199" stroke="#cfdcde" stroke-width="1"></line>
+<text x="179" y="135" text-anchor="middle" font-size="19" fill="#152e36">1</text>
+<line x1="288" y1="27" x2="288" y2="199" stroke="#cfdcde" stroke-width="1"></line>
+<text x="288" y="135" text-anchor="middle" font-size="19" fill="#152e36">2</text>
+<line x1="397" y1="27" x2="397" y2="199" stroke="#cfdcde" stroke-width="1"></line>
+<text x="397" y="135" text-anchor="middle" font-size="19" fill="#152e36">3</text>
+<line x1="506" y1="27" x2="506" y2="199" stroke="#cfdcde" stroke-width="1"></line>
+<text x="506" y="135" text-anchor="middle" font-size="19" fill="#152e36">4</text>
+<line x1="70" y1="199" x2="506" y2="199" stroke="#cfdcde" stroke-width="1"></line>
+<text x="57" y="205" text-anchor="end" font-size="19" fill="#152e36">-4</text>
+<line x1="70" y1="156" x2="506" y2="156" stroke="#cfdcde" stroke-width="1"></line>
+<text x="57" y="162" text-anchor="end" font-size="19" fill="#152e36">-2</text>
+<text x="57" y="119" text-anchor="end" font-size="19" fill="#152e36">0</text>
+<line x1="70" y1="70" x2="506" y2="70" stroke="#cfdcde" stroke-width="1"></line>
+<text x="57" y="76" text-anchor="end" font-size="19" fill="#152e36">2</text>
+<line x1="70" y1="27" x2="506" y2="27" stroke="#cfdcde" stroke-width="1"></line>
+<text x="57" y="33" text-anchor="end" font-size="19" fill="#152e36">4</text>
+<line x1="70" y1="213" x2="70" y2="7" stroke="#607179" stroke-width="1.7" marker-end="url(#am)"></line>
+<line x1="69" y1="113" x2="534" y2="113" stroke="#607179" stroke-width="1.7" marker-end="url(#am)"></line>
+<line x1="70" y1="27" x2="288" y2="113" stroke="#08655f" stroke-width="3.1"></line>
+<line x1="288" y1="113" x2="506" y2="199" stroke="#a04429" stroke-width="3.1"></line>
+<circle cx="288" cy="113" r="4" fill="#152e36"></circle>
+<text x="126" y="23" text-anchor="middle" font-size="19" fill="#152e36">v (m/s)</text>
+<text x="504" y="98" text-anchor="middle" font-size="19" fill="#152e36">t (s)</text>
+<text x="138" y="94" text-anchor="middle" font-size="19" fill="#08655f">+4 m</text>
+<text x="441" y="148" text-anchor="middle" font-size="19" fill="#a04429">−4 m</text>
+</svg>

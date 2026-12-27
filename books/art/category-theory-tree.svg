@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="554" height="187" viewBox="0 0 554 187" font-family="Arial, sans-serif" text-anchor="middle" stroke-linecap="round" stroke-linejoin="round">
+<circle cx="53" cy="115" r="14" fill="#FFFFFF" stroke="#192D36" stroke-width="2"/>
+<text x="53" y="120.76" text-anchor="middle" fill="#192D36" font-size="18" font-family="Times New Roman, serif" font-style="italic">a</text>
+<circle cx="138" cy="36" r="14" fill="#FFFFFF" stroke="#192D36" stroke-width="2"/>
+<text x="138" y="41.76" text-anchor="middle" fill="#192D36" font-size="18" font-family="Times New Roman, serif" font-style="italic">b</text>
+<circle cx="223" cy="115" r="14" fill="#FFFFFF" stroke="#192D36" stroke-width="2"/>
+<text x="223" y="120.76" text-anchor="middle" fill="#192D36" font-size="18" font-family="Times New Roman, serif" font-style="italic">c</text>
+<circle cx="138" cy="115" r="14" fill="#FFFFFF" stroke="#192D36" stroke-width="2"/>
+<text x="138" y="120.76" text-anchor="middle" fill="#192D36" font-size="18" font-family="Times New Roman, serif" font-style="italic">d</text>
+<path d="M67 101 L 122.58 51.27" fill="none" stroke="#00645F" stroke-width="2"/>
+<path d="M120.05 59.09 L124 50 L114.53 52.92 Z" fill="#00645F" stroke="#00645F" stroke-width="1"/>
+<path d="M152 50 L 207.58 99.73" fill="none" stroke="#00645F" stroke-width="2"/>
+<path d="M199.53 98.08 L209 101 L205.05 91.91 Z" fill="#00645F" stroke="#00645F" stroke-width="1"/>
+<path d="M117 115 L 75.9 115" fill="none" stroke="#00645F" stroke-width="2"/>
+<path d="M83 110.86 L74 115 L83 119.14 Z" fill="#00645F" stroke="#00645F" stroke-width="1"/>
+<text x="138" y="171" text-anchor="middle" fill="#486069" font-size="17">three independent edges</text>
+<circle cx="330" cy="115" r="14" fill="#FFFFFF" stroke="#192D36" stroke-width="2"/>
+<text x="330" y="120.76" text-anchor="middle" fill="#192D36" font-size="18" font-family="Times New Roman, serif" font-style="italic">a</text>
+<circle cx="415" cy="36" r="14" fill="#FFFFFF" stroke="#192D36" stroke-width="2"/>
+<text x="415" y="41.76" text-anchor="middle" fill="#192D36" font-size="18" font-family="Times New Roman, serif" font-style="italic">b</text>
+<circle cx="500" cy="115" r="14" fill="#FFFFFF" stroke="#192D36" stroke-width="2"/>
+<text x="500" y="120.76" text-anchor="middle" fill="#192D36" font-size="18" font-family="Times New Roman, serif" font-style="italic">c</text>
+<circle cx="415" cy="115" r="14" fill="#FFFFFF" stroke="#192D36" stroke-width="2"/>
+<text x="415" y="120.76" text-anchor="middle" fill="#192D36" font-size="18" font-family="Times New Roman, serif" font-style="italic">d</text>
+<path d="M344 101 L 399.58 51.27" fill="none" stroke="#00645F" stroke-width="2"/>
+<path d="M397.05 59.09 L401 50 L391.53 52.92 Z" fill="#00645F" stroke="#00645F" stroke-width="1"/>
+<path d="M429 50 L 484.58 99.73" fill="none" stroke="#00645F" stroke-width="2"/>
+<path d="M476.53 98.08 L486 101 L482.05 91.91 Z" fill="#00645F" stroke="#00645F" stroke-width="1"/>
+<path d="M394 115 L 352.9 115" fill="none" stroke="#00645F" stroke-width="2"/>
+<path d="M360 110.86 L351 115 L360 119.14 Z" fill="#00645F" stroke="#00645F" stroke-width="1"/>
+<path d="M479 115 L 437.9 115" fill="none" stroke="#A24423" stroke-width="2" stroke-dasharray="6 5"/>
+<path d="M445 110.86 L436 115 L445 119.14 Z" fill="#A24423" stroke="#A24423" stroke-width="1"/>
+<path d="M415 56 L 415 93.1" fill="none" stroke="#A24423" stroke-width="2" stroke-dasharray="6 5"/>
+<path d="M410.86 86 L415 95 L419.14 86 Z" fill="#A24423" stroke="#A24423" stroke-width="1"/>
+<text x="415" y="171" text-anchor="middle" fill="#486069" font-size="17">two more edges</text>
+<path d="M277 12 L277 175" fill="none" stroke="#B9CFCC" stroke-width="1.35"/>
+</svg>

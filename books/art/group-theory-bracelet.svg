@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="597" height="248" viewBox="0 0 597 248">
+<g stroke-linejoin="round" stroke-linecap="round" font-family="Arial, sans-serif" font-size="21" fill="#16343e">
+<circle cx="101" cy="110" r="76" fill="none" stroke="#627980" stroke-width="2.5"/>
+<circle cx="101" cy="34" r="15" fill="#b04a27" stroke="#b04a27" stroke-width="2.1"/>
+<circle cx="166.81793068761732" cy="72" r="15" fill="#b04a27" stroke="#b04a27" stroke-width="2.1"/>
+<circle cx="166.81793068761735" cy="148" r="15" fill="#b04a27" stroke="#b04a27" stroke-width="2.1"/>
+<circle cx="101.00000000000001" cy="186" r="15" fill="#e1f3ef" stroke="#00675f" stroke-width="2.1"/>
+<circle cx="35.18206931238268" cy="148.00000000000003" r="15" fill="#e1f3ef" stroke="#00675f" stroke-width="2.1"/>
+<circle cx="35.182069312382666" cy="72" r="15" fill="#e1f3ef" stroke="#00675f" stroke-width="2.1"/>
+<text x="101" y="232" font-size="20" fill="#16343e" text-anchor="middle" >one run</text>
+<circle cx="299" cy="110" r="76" fill="none" stroke="#627980" stroke-width="2.5"/>
+<circle cx="299" cy="34" r="15" fill="#b04a27" stroke="#b04a27" stroke-width="2.1"/>
+<circle cx="364.8179306876173" cy="72" r="15" fill="#b04a27" stroke="#b04a27" stroke-width="2.1"/>
+<circle cx="364.8179306876174" cy="148" r="15" fill="#e1f3ef" stroke="#00675f" stroke-width="2.1"/>
+<circle cx="299" cy="186" r="15" fill="#b04a27" stroke="#b04a27" stroke-width="2.1"/>
+<circle cx="233.18206931238268" cy="148.00000000000003" r="15" fill="#e1f3ef" stroke="#00675f" stroke-width="2.1"/>
+<circle cx="233.18206931238268" cy="72" r="15" fill="#e1f3ef" stroke="#00675f" stroke-width="2.1"/>
+<text x="299" y="232" font-size="20" fill="#16343e" text-anchor="middle" >two runs</text>
+<circle cx="497" cy="110" r="76" fill="none" stroke="#627980" stroke-width="2.5"/>
+<circle cx="497" cy="34" r="15" fill="#b04a27" stroke="#b04a27" stroke-width="2.1"/>
+<circle cx="562.8179306876174" cy="72" r="15" fill="#e1f3ef" stroke="#00675f" stroke-width="2.1"/>
+<circle cx="562.8179306876174" cy="148" r="15" fill="#b04a27" stroke="#b04a27" stroke-width="2.1"/>
+<circle cx="497" cy="186" r="15" fill="#e1f3ef" stroke="#00675f" stroke-width="2.1"/>
+<circle cx="431.1820693123827" cy="148.00000000000003" r="15" fill="#b04a27" stroke="#b04a27" stroke-width="2.1"/>
+<circle cx="431.1820693123827" cy="72" r="15" fill="#e1f3ef" stroke="#00675f" stroke-width="2.1"/>
+<text x="497" y="232" font-size="20" fill="#16343e" text-anchor="middle" >three runs</text>
+
+</g>
+</svg>

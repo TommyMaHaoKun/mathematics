@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 243" font-family="Arial, sans-serif" font-size="20" stroke-linecap="round" stroke-linejoin="round">
+<g transform="translate(0 0)" >
+<path d="M16 184 L274.2 184" stroke="#526873" stroke-width="1.7" fill="none" /><path d="M282 184 L269 178 L271.86 184 L269 190 Z" stroke="#526873" stroke-width="1" fill="#526873" />
+<path d="M42 212 L42 19.8" stroke="#526873" stroke-width="1.7" fill="none" /><path d="M42 12 L36 25 L42 22.14 L48 25 Z" stroke="#526873" stroke-width="1" fill="#526873" />
+<text x="269" y="211" text-anchor="middle" fill="#526873" font-size="20" >X</text>
+<text x="23" y="29" text-anchor="middle" fill="#526873" font-size="20" >Y</text>
+<rect x="94" y="51" width="128" height="81" rx="0" stroke="#076b68" stroke-width="3" fill="#d9efeb" stroke-dasharray="6 6"/>
+<path d="M94 184 L222 184" stroke="#076b68" stroke-width="5" fill="none" />
+<path d="M42 51 L42 132" stroke="#076b68" stroke-width="5" fill="none" />
+<ellipse cx="94" cy="184" rx="5" ry="5" stroke="#076b68" stroke-width="2.5" fill="#ffffff" />
+<ellipse cx="222" cy="184" rx="5" ry="5" stroke="#076b68" stroke-width="2.5" fill="#ffffff" />
+<ellipse cx="42" cy="51" rx="5" ry="5" stroke="#076b68" stroke-width="2.5" fill="#ffffff" />
+<ellipse cx="42" cy="132" rx="5" ry="5" stroke="#076b68" stroke-width="2.5" fill="#ffffff" />
+<text x="158" y="214" text-anchor="middle" fill="#076b68" font-size="20" >U</text>
+<text x="20" y="96" text-anchor="middle" fill="#076b68" font-size="20" >V</text>
+<path d="M150 184 L150 90" stroke="#ab4727" stroke-width="1.7" fill="none" stroke-dasharray="3 4"/>
+<path d="M42 90 L150 90" stroke="#ab4727" stroke-width="1.7" fill="none" stroke-dasharray="3 4"/>
+<ellipse cx="150" cy="90" rx="6" ry="6" stroke="#ffffff" stroke-width="1.5" fill="#ab4727" />
+<ellipse cx="42" cy="90" rx="5" ry="5" stroke="#ffffff" stroke-width="1.5" fill="#ab4727" />
+<ellipse cx="150" cy="184" rx="5" ry="5" stroke="#ffffff" stroke-width="1.5" fill="#ab4727" />
+<text x="167" y="79" text-anchor="middle" fill="#193640" font-size="18" >(x, y)</text>
+<text x="155" y="28" text-anchor="middle" fill="#076b68" font-size="20" >U × V</text>
+</g>
+<g transform="translate(310 0)" >
+<path d="M16 184 L274.2 184" stroke="#526873" stroke-width="1.7" fill="none" /><path d="M282 184 L269 178 L271.86 184 L269 190 Z" stroke="#526873" stroke-width="1" fill="#526873" />
+<path d="M42 212 L42 19.8" stroke="#526873" stroke-width="1.7" fill="none" /><path d="M42 12 L36 25 L42 22.14 L48 25 Z" stroke="#526873" stroke-width="1" fill="#526873" />
+<text x="269" y="211" text-anchor="middle" fill="#526873" font-size="20" >X</text>
+<text x="23" y="29" text-anchor="middle" fill="#526873" font-size="20" >Y</text>
+<ellipse cx="156" cy="102" rx="71" ry="71" stroke="#076b68" stroke-width="3" fill="#d9efeb" stroke-dasharray="6 6"/>
+<rect x="113" y="67" width="75" height="59" rx="0" stroke="#ab4727" stroke-width="2.5" fill="#fae6d7" stroke-dasharray="6 6"/>
+<ellipse cx="150" cy="90" rx="6" ry="6" stroke="#ffffff" stroke-width="1.5" fill="#ab4727" />
+<path d="M150 184 L150 99" stroke="#ab4727" stroke-width="1.7" fill="none" stroke-dasharray="3 4"/>
+<path d="M42 90 L141 90" stroke="#ab4727" stroke-width="1.7" fill="none" stroke-dasharray="3 4"/>
+<ellipse cx="42" cy="90" rx="5" ry="5" stroke="#ffffff" stroke-width="1.5" fill="#ab4727" />
+<ellipse cx="150" cy="184" rx="5" ry="5" stroke="#ffffff" stroke-width="1.5" fill="#ab4727" />
+<text x="149" y="216" text-anchor="middle" fill="#193640" font-size="18" >room on each axis</text>
+</g>
+</svg>

@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 590 252" fill="none" stroke-linejoin="round" stroke-linecap="round" font-family="sans-serif">
+<g transform="translate(146 104)"><polygon points="0,-91 78.81,-45.5 78.81,45.5 0,91 -78.81,45.5 -78.81,-45.5" fill="#f3f7f6" stroke="#aac6c5" stroke-width="2.5"/>
+<line x1="0" y1="-103" x2="0" y2="103" stroke="#0b6763" stroke-width="2.6"/>
+<line x1="89.2" y1="-51.5" x2="-89.2" y2="51.5" stroke="#0b6763" stroke-width="2.6"/>
+<line x1="89.2" y1="51.5" x2="-89.2" y2="-51.5" stroke="#0b6763" stroke-width="2.6"/>
+<circle cx="0" cy="-91" r="11" fill="#18363b" stroke="#18363b" stroke-width="2.5"/>
+<circle cx="78.81" cy="-45.5" r="11" fill="#ffffff" stroke="#18363b" stroke-width="2.5"/>
+<circle cx="78.81" cy="45.5" r="11" fill="#18363b" stroke="#18363b" stroke-width="2.5"/>
+<circle cx="0" cy="91" r="11" fill="#ffffff" stroke="#18363b" stroke-width="2.5"/>
+<circle cx="-78.81" cy="45.5" r="11" fill="#18363b" stroke="#18363b" stroke-width="2.5"/>
+<circle cx="-78.81" cy="-45.5" r="11" fill="#ffffff" stroke="#18363b" stroke-width="2.5"/>
+<text x="0" y="138" text-anchor="middle" font-size="18" font-weight="700" fill="#0b6763">Preserve colors</text></g>
+<g transform="translate(440 104)"><polygon points="0,-91 78.81,-45.5 78.81,45.5 0,91 -78.81,45.5 -78.81,-45.5" fill="#f3f7f6" stroke="#aac6c5" stroke-width="2.5"/>
+<line x1="51.5" y1="-89.2" x2="-51.5" y2="89.2" stroke="#a94527" stroke-width="2.6" stroke-dasharray="6 6"/>
+<line x1="103" y1="0" x2="-103" y2="0" stroke="#a94527" stroke-width="2.6" stroke-dasharray="6 6"/>
+<line x1="51.5" y1="89.2" x2="-51.5" y2="-89.2" stroke="#a94527" stroke-width="2.6" stroke-dasharray="6 6"/>
+<circle cx="0" cy="-91" r="11" fill="#18363b" stroke="#18363b" stroke-width="2.5"/>
+<circle cx="78.81" cy="-45.5" r="11" fill="#ffffff" stroke="#18363b" stroke-width="2.5"/>
+<circle cx="78.81" cy="45.5" r="11" fill="#18363b" stroke="#18363b" stroke-width="2.5"/>
+<circle cx="0" cy="91" r="11" fill="#ffffff" stroke="#18363b" stroke-width="2.5"/>
+<circle cx="-78.81" cy="45.5" r="11" fill="#18363b" stroke="#18363b" stroke-width="2.5"/>
+<circle cx="-78.81" cy="-45.5" r="11" fill="#ffffff" stroke="#18363b" stroke-width="2.5"/>
+<text x="0" y="138" text-anchor="middle" font-size="18" font-weight="700" fill="#a94527">Exchange colors</text></g>
+</svg>

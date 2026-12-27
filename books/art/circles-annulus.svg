@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="475" height="213" viewBox="0 0 475 213">
+<circle cx="105" cy="99" r="86" stroke="#00645F" stroke-width="2.1" fill="#EDF5F3" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="105" cy="99" r="53.75" stroke="#192D36" stroke-width="1.8" fill="#FFFFFF" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 105,99 L 179.478,56" stroke="#192D36" stroke-width="1.7" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="105" cy="99" r="3.8" stroke="none" stroke-width="1.5" fill="#192D36" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="133.774" y="101.299" fill="#192D36" font-family="Libertinus Serif" font-size="18" text-anchor="middle" font-style="italic">5</text>
+<text x="170.514" y="78.933" fill="#00645F" font-family="Libertinus Serif" font-size="18" text-anchor="middle" font-style="italic">3</text>
+<circle cx="339" cy="99" r="86" stroke="#00645F" stroke-width="2.1" fill="#EDF5F3" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="339" cy="99" r="53.75" stroke="#192D36" stroke-width="1.8" fill="#FFFFFF" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 339,99 L 413.478,56" stroke="#00645F" stroke-width="2.3" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 339,99 L 292.451,125.875" stroke="#192D36" stroke-width="2.3" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="310.226" y="109.121" fill="#192D36" font-family="Libertinus Serif" font-size="18" text-anchor="middle" font-style="italic">5</text>
+<text x="371.239" y="75.05" fill="#00645F" font-family="Libertinus Serif" font-size="18" text-anchor="middle" font-style="italic">8</text>
+<circle cx="339" cy="99" r="3.8" stroke="none" stroke-width="1.5" fill="#192D36" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="108" y="205.21" fill="#192D36" font-family="Libertinus Serif" font-size="18" text-anchor="middle">width of ring</text>
+<text x="339" y="205.21" fill="#192D36" font-family="Libertinus Serif" font-size="18" text-anchor="middle">two radii</text>
+</svg>

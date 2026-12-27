@@ -1,0 +1,18 @@
+<svg viewBox="0 0 540 196" xmlns="http://www.w3.org/2000/svg" font-family="Arial, sans-serif" font-size="19" fill="#152e36">
+<defs><marker id="at" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto"><path d="M0,0L7,3.5L0,7L1.8,3.5Z" fill="#08655f"/></marker><marker id="ar" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto"><path d="M0,0L7,3.5L0,7L1.8,3.5Z" fill="#a04429"/></marker><marker id="am" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto"><path d="M0,0L7,3.5L0,7L1.8,3.5Z" fill="#607179"/></marker><marker id="ai" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto"><path d="M0,0L7,3.5L0,7L1.8,3.5Z" fill="#152e36"/></marker></defs>
+<rect x="67.5" y="99" width="35" height="35" stroke="#08655f" fill="#e1f1ef" stroke-width="2"></rect>
+<text x="85" y="164" text-anchor="middle" font-size="19" fill="#152e36">1 tile</text>
+<text x="85" y="187" text-anchor="middle" font-size="19" fill="#607179">Side 1</text>
+<rect x="208" y="64" width="70" height="70" stroke="#08655f" fill="#e1f1ef" stroke-width="2"></rect>
+<line x1="208" y1="99" x2="278" y2="99" stroke="#08655f" stroke-width="1.7"></line>
+<line x1="243" y1="134" x2="243" y2="64" stroke="#08655f" stroke-width="1.7"></line>
+<text x="243" y="164" text-anchor="middle" font-size="19" fill="#152e36">4 tiles</text>
+<text x="243" y="187" text-anchor="middle" font-size="19" fill="#607179">Side 2</text>
+<rect x="383.5" y="29" width="105" height="105" stroke="#08655f" fill="#e1f1ef" stroke-width="2"></rect>
+<line x1="383.5" y1="99" x2="488.5" y2="99" stroke="#08655f" stroke-width="1.7"></line>
+<line x1="418.5" y1="134" x2="418.5" y2="29" stroke="#08655f" stroke-width="1.7"></line>
+<line x1="383.5" y1="64" x2="488.5" y2="64" stroke="#08655f" stroke-width="1.7"></line>
+<line x1="453.5" y1="134" x2="453.5" y2="29" stroke="#08655f" stroke-width="1.7"></line>
+<text x="436" y="164" text-anchor="middle" font-size="19" fill="#152e36">9 tiles</text>
+<text x="436" y="187" text-anchor="middle" font-size="19" fill="#607179">Side 3</text>
+</svg>

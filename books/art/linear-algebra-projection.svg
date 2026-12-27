@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="557" height="286" viewBox="0 0 557 286">
+<g stroke-linejoin="round" stroke-linecap="round" font-family="Arial, sans-serif" font-size="21" fill="#16343e">
+<path d="M42,237 400,237 400,59 42,237" fill="#e1f3ef" stroke="#00675f" stroke-width="1.6" />
+<line x1="15" y1="237" x2="513" y2="237" stroke="#627980" stroke-width="2.1" />
+<path d="M382,237 382,219 400,219" fill="none" stroke="#627980" stroke-width="2" />
+<line x1="42" y1="237" x2="400" y2="59" stroke="#16343e" stroke-width="3" />
+<path d="M393.17,67.63 400,59 389,59.24" fill="none" stroke="#16343e" stroke-width="3" />
+<line x1="42" y1="237" x2="400" y2="237" stroke="#00675f" stroke-width="4" />
+<path d="M390.05,241.69 400,237 390.05,232.31" fill="none" stroke="#00675f" stroke-width="4" />
+<line x1="400" y1="237" x2="400" y2="59" stroke="#b04a27" stroke-width="3" />
+<path d="M404.69,68.95 400,59 395.31,68.95" fill="none" stroke="#b04a27" stroke-width="3" />
+<path d="M112 237 A70 70 0 0 0 104.62 205.84" fill="none" stroke="#627980" stroke-width="2" />
+<text x="130" y="224" font-size="22" fill="#627980" text-anchor="middle" >θ</text>
+<text x="216" y="265" font-size="22" fill="#00675f" text-anchor="middle" >p = tu</text>
+<text x="420" y="154" font-size="22" fill="#b04a27" text-anchor="start" >r = v − p</text>
+<text x="215" y="125" font-size="23" fill="#16343e" text-anchor="middle" >v</text>
+<text x="42" y="264" font-size="21" fill="#627980" text-anchor="middle" >0</text>
+<text x="506" y="264" font-size="19" fill="#627980" text-anchor="middle" >span(u)</text>
+
+</g>
+</svg>

@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 241" font-family="Arial, sans-serif" font-size="20" stroke-linecap="round" stroke-linejoin="round">
+<path d="M74 201 L554 201" stroke="#193640" stroke-width="3" fill="none" />
+<path d="M74 196 L74 207" stroke="#193640" stroke-width="1.6" fill="none" />
+<text x="74" y="230" text-anchor="middle" fill="#193640" font-size="18" >0</text>
+<path d="M122 196 L122 207" stroke="#193640" stroke-width="1.6" fill="none" />
+
+<path d="M170 196 L170 207" stroke="#193640" stroke-width="1.6" fill="none" />
+<text x="170" y="230" text-anchor="middle" fill="#193640" font-size="18" >0.2</text>
+<path d="M218 196 L218 207" stroke="#193640" stroke-width="1.6" fill="none" />
+
+<path d="M266 196 L266 207" stroke="#193640" stroke-width="1.6" fill="none" />
+<text x="266" y="230" text-anchor="middle" fill="#193640" font-size="18" >0.4</text>
+<path d="M314 196 L314 207" stroke="#193640" stroke-width="1.6" fill="none" />
+
+<path d="M362 196 L362 207" stroke="#193640" stroke-width="1.6" fill="none" />
+<text x="362" y="230" text-anchor="middle" fill="#193640" font-size="18" >0.6</text>
+<path d="M410 196 L410 207" stroke="#193640" stroke-width="1.6" fill="none" />
+
+<path d="M458 196 L458 207" stroke="#193640" stroke-width="1.6" fill="none" />
+<text x="458" y="230" text-anchor="middle" fill="#193640" font-size="18" >0.8</text>
+<path d="M506 196 L506 207" stroke="#193640" stroke-width="1.6" fill="none" />
+
+<path d="M554 196 L554 207" stroke="#193640" stroke-width="1.6" fill="none" />
+<text x="554" y="230" text-anchor="middle" fill="#193640" font-size="18" >1</text>
+<text x="28" y="30" text-anchor="middle" fill="#076b68" font-size="20" >A</text>
+<path d="M74 24 L74 198" stroke="#bed0d2" stroke-width="1.5" fill="none" stroke-dasharray="3 4"/>
+<path d="M218 24 L218 198" stroke="#bed0d2" stroke-width="1.5" fill="none" stroke-dasharray="3 4"/>
+<path d="M74 24 L218 24" stroke="#076b68" stroke-width="5" fill="none" />
+<ellipse cx="74" cy="24" rx="5.5" ry="5.5" stroke="#076b68" stroke-width="2.5" fill="#076b68" />
+<ellipse cx="218" cy="24" rx="5.5" ry="5.5" stroke="#076b68" stroke-width="2.5" fill="#ffffff" />
+<text x="28" y="65" text-anchor="middle" fill="#076b68" font-size="20" >B</text>
+<path d="M170 59 L170 198" stroke="#bed0d2" stroke-width="1.5" fill="none" stroke-dasharray="3 4"/>
+<path d="M400.4 59 L400.4 198" stroke="#bed0d2" stroke-width="1.5" fill="none" stroke-dasharray="3 4"/>
+<path d="M170 59 L400.4 59" stroke="#076b68" stroke-width="5" fill="none" />
+<ellipse cx="170" cy="59" rx="5.5" ry="5.5" stroke="#076b68" stroke-width="2.5" fill="#ffffff" />
+<ellipse cx="400.4" cy="59" rx="5.5" ry="5.5" stroke="#076b68" stroke-width="2.5" fill="#ffffff" />
+<text x="28" y="100" text-anchor="middle" fill="#526873" font-size="20" >C</text>
+<path d="M246.8 94 L246.8 198" stroke="#bed0d2" stroke-width="1.5" fill="none" stroke-dasharray="3 4"/>
+<path d="M333.2 94 L333.2 198" stroke="#bed0d2" stroke-width="1.5" fill="none" stroke-dasharray="3 4"/>
+<path d="M246.8 94 L333.2 94" stroke="#526873" stroke-width="5" fill="none" />
+<ellipse cx="246.8" cy="94" rx="5.5" ry="5.5" stroke="#526873" stroke-width="2.5" fill="#ffffff" />
+<ellipse cx="333.2" cy="94" rx="5.5" ry="5.5" stroke="#526873" stroke-width="2.5" fill="#ffffff" />
+<text x="28" y="135" text-anchor="middle" fill="#076b68" font-size="20" >D</text>
+<path d="M362 129 L362 198" stroke="#bed0d2" stroke-width="1.5" fill="none" stroke-dasharray="3 4"/>
+<path d="M554 129 L554 198" stroke="#bed0d2" stroke-width="1.5" fill="none" stroke-dasharray="3 4"/>
+<path d="M362 129 L554 129" stroke="#076b68" stroke-width="5" fill="none" />
+<ellipse cx="362" cy="129" rx="5.5" ry="5.5" stroke="#076b68" stroke-width="2.5" fill="#ffffff" />
+<ellipse cx="554" cy="129" rx="5.5" ry="5.5" stroke="#076b68" stroke-width="2.5" fill="#076b68" />
+<text x="28" y="170" text-anchor="middle" fill="#526873" font-size="20" >E</text>
+<path d="M448.4 164 L448.4 198" stroke="#bed0d2" stroke-width="1.5" fill="none" stroke-dasharray="3 4"/>
+<path d="M539.6 164 L539.6 198" stroke="#bed0d2" stroke-width="1.5" fill="none" stroke-dasharray="3 4"/>
+<path d="M448.4 164 L539.6 164" stroke="#526873" stroke-width="5" fill="none" />
+<ellipse cx="448.4" cy="164" rx="5.5" ry="5.5" stroke="#526873" stroke-width="2.5" fill="#ffffff" />
+<ellipse cx="539.6" cy="164" rx="5.5" ry="5.5" stroke="#526873" stroke-width="2.5" fill="#ffffff" />
+</svg>

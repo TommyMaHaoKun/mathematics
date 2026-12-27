@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 244" font-family="Arial, sans-serif" font-size="20" stroke-linecap="round" stroke-linejoin="round">
+<g transform="translate(139 122)" >
+<ellipse cx="0" cy="0" rx="81" ry="81" stroke="#076b68" stroke-width="3.7" fill="#d9efeb" />
+<path d="M0 -81 L-14 -87 L-10.92 -81 L-14 -75 Z" stroke="#076b68" stroke-width="1" fill="#076b68" />
+<path d="M0 81 L14 87 L10.92 81 L14 75 Z" stroke="#076b68" stroke-width="1" fill="#076b68" />
+<ellipse cx="-81" cy="0" rx="5.7" ry="5.7" stroke="#ffffff" stroke-width="1.5" fill="#193640" />
+<ellipse cx="81" cy="0" rx="5.7" ry="5.7" stroke="#ffffff" stroke-width="1.5" fill="#193640" />
+<text x="0" y="-94" text-anchor="middle" fill="#076b68" font-size="20" >a</text>
+<text x="0" y="105" text-anchor="middle" fill="#076b68" font-size="20" >a</text>
+<text x="0" y="8" text-anchor="middle" fill="#193640" font-size="23" >F</text>
+</g>
+<path d="M256 122 L327.2 122" stroke="#526873" stroke-width="2.4" fill="none" /><path d="M335 122 L322 116 L324.86 122 L322 128 Z" stroke="#526873" stroke-width="1" fill="#526873" />
+<text x="295" y="103" text-anchor="middle" fill="#193640" font-size="21" >∂</text>
+<g transform="translate(463 122)" >
+<ellipse cx="0" cy="0" rx="69" ry="69" stroke="#076b68" stroke-width="3.5" fill="none" />
+<ellipse cx="0" cy="0" rx="54" ry="54" stroke="#ab4727" stroke-width="3.5" fill="none" />
+<path d="M0 -69 L-14 -75 L-10.92 -69 L-14 -63 Z" stroke="#076b68" stroke-width="1" fill="#076b68" />
+<path d="M0 -54 L-14 -60 L-10.92 -54 L-14 -48 Z" stroke="#ab4727" stroke-width="1" fill="#ab4727" />
+<text x="0" y="7" text-anchor="middle" fill="#193640" font-size="22" >2a</text>
+<text x="0" y="105" text-anchor="middle" fill="#526873" font-size="19" >two trips</text>
+</g>
+</svg>

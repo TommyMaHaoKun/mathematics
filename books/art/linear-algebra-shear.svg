@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="587" height="216" viewBox="0 0 587 216">
+<g stroke-linejoin="round" stroke-linecap="round" font-family="Arial, sans-serif" font-size="21" fill="#16343e">
+<path d="M40,168 187,168 187,70 40,70 40,168" fill="#e1f3ef" stroke="#00675f" stroke-width="2.2" />
+<line x1="40" y1="168" x2="187" y2="168" stroke="#16343e" stroke-width="3" />
+<path d="M177.05,172.69 187,168 177.05,163.31" fill="none" stroke="#16343e" stroke-width="3" />
+<line x1="40" y1="168" x2="40" y2="70" stroke="#b04a27" stroke-width="3" />
+<path d="M44.69,79.95 40,70 35.31,79.95" fill="none" stroke="#b04a27" stroke-width="3" />
+<text x="113.5" y="196" font-size="20" fill="#16343e" text-anchor="middle" >3</text>
+<text x="25" y="123" font-size="20" fill="#627980" text-anchor="middle" >2</text>
+<text x="113.5" y="125" font-size="20" fill="#00675f" text-anchor="middle" >area 6</text>
+<path d="M313,168 460,168 558,70 411,70 313,168" fill="#e1f3ef" stroke="#00675f" stroke-width="2.2" />
+<path d="M313,168 460,168 460,70 313,70 313,168" fill="none" stroke="#627980" stroke-width="1.8" stroke-dasharray="7 6"/>
+<line x1="313" y1="168" x2="460" y2="168" stroke="#16343e" stroke-width="3" />
+<path d="M450.05,172.69 460,168 450.05,163.31" fill="none" stroke="#16343e" stroke-width="3" />
+<line x1="313" y1="168" x2="411" y2="70" stroke="#b04a27" stroke-width="3" />
+<path d="M407.28,80.35 411,70 400.65,73.72" fill="none" stroke="#b04a27" stroke-width="3" />
+<text x="386.5" y="196" font-size="20" fill="#16343e" text-anchor="middle" >3</text>
+<text x="298" y="123" font-size="20" fill="#627980" text-anchor="middle" >2</text>
+<text x="420" y="125" font-size="20" fill="#00675f" text-anchor="middle" >area 6</text>
+<line x1="211" y1="120" x2="274" y2="120" stroke="#627980" stroke-width="2.2" />
+<path d="M265.86,123.83 274,120 265.86,116.17" fill="none" stroke="#627980" stroke-width="2.2" />
+<text x="242" y="102" font-size="18" fill="#627980" text-anchor="middle" >shear</text>
+<text x="40" y="43" font-size="20" fill="#b04a27" text-anchor="middle" >(0, 2)</text>
+<text x="411" y="43" font-size="20" fill="#b04a27" text-anchor="middle" >(2, 2)</text>
+
+</g>
+</svg>

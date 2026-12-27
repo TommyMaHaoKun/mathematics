@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="453" height="256" viewBox="0 0 453 256">
+<path d="M 54.8,161 L 409.68,161" stroke="#192D36" stroke-width="1.6" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 413.2,161 L 405.2,164.52 L 405.2,157.48 Z" stroke="none" stroke-width="0" fill="#192D36" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 202,241 L 202,16.68" stroke="#192D36" stroke-width="1.6" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 202,13.16 L 205.52,21.16 L 198.48,21.16 Z" stroke="none" stroke-width="0" fill="#192D36" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="425.2" y="166.865" fill="#192D36" font-family="Libertinus Serif" font-size="17" text-anchor="middle" font-style="italic">x</text>
+<text x="214" y="19.025" fill="#192D36" font-family="Libertinus Serif" font-size="17" text-anchor="middle" font-style="italic">y</text>
+<circle cx="266" cy="161" r="64" stroke="#00645F" stroke-width="2.5" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="202" cy="97" r="64" stroke="#A24423" stroke-width="2.5" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 202,161 L 266,97" stroke="#486069" stroke-width="1.9" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="5 4"/>
+<circle cx="202" cy="161" r="3.8" stroke="none" stroke-width="1.5" fill="#192D36" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="188.836" y="179.486" fill="#192D36" font-family="Libertinus Serif" font-size="18" text-anchor="middle" font-style="italic">O</text>
+<circle cx="266" cy="97" r="3.8" stroke="none" stroke-width="1.5" fill="#192D36" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="278.276" y="90.046" fill="#192D36" font-family="Libertinus Serif" font-size="18" text-anchor="middle" font-style="italic">P</text>
+<text x="346" y="212.65" fill="#00645F" font-family="Libertinus Serif" font-size="18" text-anchor="middle">2 cos θ</text>
+<text x="102.8" y="78.89" fill="#A24423" font-family="Libertinus Serif" font-size="18" text-anchor="middle">2 sin θ</text>
+</svg>

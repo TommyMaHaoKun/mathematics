@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 595 242" font-family="Arial, sans-serif" stroke-linejoin="round" stroke-linecap="round">
+<text x="50" y="35" font-size="18" fill="#4d636c" text-anchor="start">Mass at x</text>
+<text x="40" y="192.95" font-size="17" fill="#4d636c" text-anchor="end">0</text>
+<line x1="50" y1="161.29" x2="266" y2="161.29" stroke="#bdcfce" stroke-width="1.2"/>
+<text x="40" y="167.24" font-size="17" fill="#4d636c" text-anchor="end">0.2</text>
+<line x1="50" y1="122.71" x2="266" y2="122.71" stroke="#bdcfce" stroke-width="1.2"/>
+<text x="40" y="128.66" font-size="17" fill="#4d636c" text-anchor="end">0.5</text>
+<line x1="50" y1="97" x2="266" y2="97" stroke="#bdcfce" stroke-width="1.2"/>
+<text x="40" y="102.95" font-size="17" fill="#4d636c" text-anchor="end">0.7</text>
+<line x1="50" y1="58.43" x2="266" y2="58.43" stroke="#bdcfce" stroke-width="1.2"/>
+<text x="40" y="64.38" font-size="17" fill="#4d636c" text-anchor="end">1</text>
+<line x1="50" y1="52" x2="50" y2="187" stroke="#4d636c" stroke-width="1.6"/>
+<line x1="50" y1="187" x2="266" y2="187" stroke="#4d636c" stroke-width="1.6"/>
+<line x1="84.36" y1="187" x2="84.36" y2="192" stroke="#4d636c" stroke-width="1.7"/>
+<text x="84.36" y="212" font-size="17" fill="#4d636c" text-anchor="middle">0</text>
+<line x1="133.45" y1="187" x2="133.45" y2="192" stroke="#4d636c" stroke-width="1.7"/>
+<text x="133.45" y="212" font-size="17" fill="#4d636c" text-anchor="middle">1</text>
+<line x1="182.55" y1="187" x2="182.55" y2="192" stroke="#4d636c" stroke-width="1.7"/>
+<text x="182.55" y="212" font-size="17" fill="#4d636c" text-anchor="middle">2</text>
+<line x1="231.64" y1="187" x2="231.64" y2="192" stroke="#4d636c" stroke-width="1.7"/>
+<text x="231.64" y="212" font-size="17" fill="#4d636c" text-anchor="middle">3</text>
+<text x="158" y="239" font-size="18" fill="#4d636c" text-anchor="middle">Demand x</text>
+<line x1="84.36" y1="187" x2="84.36" y2="161.29" stroke="#a04429" stroke-width="4"/>
+<circle cx="84.36" cy="161.29" r="6" fill="#a04429" stroke="none" stroke-width="1.5"/>
+<line x1="133.45" y1="187" x2="133.45" y2="122.71" stroke="#a04429" stroke-width="4"/>
+<circle cx="133.45" cy="122.71" r="6" fill="#a04429" stroke="none" stroke-width="1.5"/>
+<line x1="231.64" y1="187" x2="231.64" y2="148.43" stroke="#a04429" stroke-width="4"/>
+<circle cx="231.64" cy="148.43" r="6" fill="#a04429" stroke="none" stroke-width="1.5"/>
+<text x="352" y="35" font-size="18" fill="#4d636c" text-anchor="start">Cumulative through x</text>
+<text x="342" y="192.95" font-size="17" fill="#4d636c" text-anchor="end">0</text>
+<line x1="352" y1="161.29" x2="568" y2="161.29" stroke="#bdcfce" stroke-width="1.2"/>
+<text x="342" y="167.24" font-size="17" fill="#4d636c" text-anchor="end">0.2</text>
+<line x1="352" y1="122.71" x2="568" y2="122.71" stroke="#bdcfce" stroke-width="1.2"/>
+<text x="342" y="128.66" font-size="17" fill="#4d636c" text-anchor="end">0.5</text>
+<line x1="352" y1="97" x2="568" y2="97" stroke="#bdcfce" stroke-width="1.2"/>
+<text x="342" y="102.95" font-size="17" fill="#4d636c" text-anchor="end">0.7</text>
+<line x1="352" y1="58.43" x2="568" y2="58.43" stroke="#bdcfce" stroke-width="1.2"/>
+<text x="342" y="64.38" font-size="17" fill="#4d636c" text-anchor="end">1</text>
+<line x1="352" y1="52" x2="352" y2="187" stroke="#4d636c" stroke-width="1.6"/>
+<line x1="352" y1="187" x2="568" y2="187" stroke="#4d636c" stroke-width="1.6"/>
+<line x1="386.36" y1="187" x2="386.36" y2="192" stroke="#4d636c" stroke-width="1.7"/>
+<text x="386.36" y="212" font-size="17" fill="#4d636c" text-anchor="middle">0</text>
+<line x1="435.45" y1="187" x2="435.45" y2="192" stroke="#4d636c" stroke-width="1.7"/>
+<text x="435.45" y="212" font-size="17" fill="#4d636c" text-anchor="middle">1</text>
+<line x1="484.55" y1="187" x2="484.55" y2="192" stroke="#4d636c" stroke-width="1.7"/>
+<text x="484.55" y="212" font-size="17" fill="#4d636c" text-anchor="middle">2</text>
+<line x1="533.64" y1="187" x2="533.64" y2="192" stroke="#4d636c" stroke-width="1.7"/>
+<text x="533.64" y="212" font-size="17" fill="#4d636c" text-anchor="middle">3</text>
+<text x="460" y="239" font-size="18" fill="#4d636c" text-anchor="middle">Demand x</text>
+<line x1="352" y1="187" x2="386.36" y2="187" stroke="#07645f" stroke-width="3"/>
+<circle cx="386.36" cy="187" r="5" fill="#ffffff" stroke="#07645f" stroke-width="2.1"/>
+<circle cx="386.36" cy="161.29" r="5.5" fill="#07645f" stroke="none" stroke-width="1.5"/>
+<line x1="386.36" y1="161.29" x2="435.45" y2="161.29" stroke="#07645f" stroke-width="3"/>
+<circle cx="435.45" cy="161.29" r="5" fill="#ffffff" stroke="#07645f" stroke-width="2.1"/>
+<circle cx="435.45" cy="97" r="5.5" fill="#07645f" stroke="none" stroke-width="1.5"/>
+<line x1="435.45" y1="97" x2="533.64" y2="97" stroke="#07645f" stroke-width="3"/>
+<circle cx="533.64" cy="97" r="5" fill="#ffffff" stroke="#07645f" stroke-width="2.1"/>
+<circle cx="533.64" cy="58.43" r="5.5" fill="#07645f" stroke="none" stroke-width="1.5"/>
+<line x1="533.64" y1="58.43" x2="568" y2="58.43" stroke="#07645f" stroke-width="3"/>
+</svg>

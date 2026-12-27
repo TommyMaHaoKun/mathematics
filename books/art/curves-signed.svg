@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="470" height="256" viewBox="0 0 470 256">
+<path d="M 33.25,121 L 427.98,121" stroke="#192D36" stroke-width="1.6" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 431.5,121 L 423.5,124.52 L 423.5,117.48 Z" stroke="none" stroke-width="0" fill="#192D36" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 229,238.9 L 229,20.12" stroke="#192D36" stroke-width="1.6" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 229,16.6 L 232.52,24.6 L 225.48,24.6 Z" stroke="none" stroke-width="0" fill="#192D36" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="443.5" y="126.865" fill="#192D36" font-family="Libertinus Serif" font-size="17" text-anchor="middle" font-style="italic">x</text>
+<text x="241" y="22.465" fill="#192D36" font-family="Libertinus Serif" font-size="17" text-anchor="middle" font-style="italic">y</text>
+<path d="M 369.296,40 L 88.704,202" stroke="#B9CFCC" stroke-width="1.7" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="5 4"/>
+<path d="M 229,121 L 342.103,55.7" stroke="#00645F" stroke-width="2.5" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 345.913,53.5 L 339.453,62.311 L 335.053,54.689 Z" stroke="none" stroke-width="0" fill="#00645F" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 229,121 L 115.897,186.3" stroke="#A24423" stroke-width="2.5" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 112.087,188.5 L 118.547,179.689 L 122.947,187.311 Z" stroke="none" stroke-width="0" fill="#A24423" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 270,121 A 41 41 0 0 0 264.507,100.5" stroke="#00645F" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="294.683" y="109.265" fill="#00645F" font-family="Libertinus Serif" font-size="17" text-anchor="middle">π/6</text>
+<text x="217.43" y="113.421" fill="#192D36" font-family="Libertinus Serif" font-size="18" text-anchor="middle" font-style="italic">O</text>
+<circle cx="229" cy="121" r="3.8" stroke="none" stroke-width="1.5" fill="#192D36" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="337.913" y="39.71" fill="#00645F" font-family="Libertinus Serif" font-size="18" text-anchor="middle">(3, π/6)</text>
+<text x="124.087" y="217.71" fill="#A24423" font-family="Libertinus Serif" font-size="18" text-anchor="middle">(−3, π/6)</text>
+</svg>

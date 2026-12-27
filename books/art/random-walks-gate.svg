@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 594 207" font-family="Arial, sans-serif" stroke-linejoin="round" stroke-linecap="round">
+<line x1="47" y1="116" x2="547" y2="116" stroke="#4d636c" stroke-width="3.2"/>
+<circle cx="47" cy="116" r="22" fill="#a04429" stroke="#a04429" stroke-width="1.9"/>
+<text x="47" y="123" font-size="19" fill="#ffffff" text-anchor="middle" font-weight="bold">0</text>
+<circle cx="147" cy="116" r="22" fill="#dcefeb" stroke="#172f38" stroke-width="1.9"/>
+<text x="147" y="123" font-size="19" fill="#172f38" text-anchor="middle" font-weight="bold">1</text>
+<circle cx="247" cy="116" r="22" fill="#172f38" stroke="#172f38" stroke-width="1.9"/>
+<text x="247" y="123" font-size="19" fill="#ffffff" text-anchor="middle" font-weight="bold">2</text>
+<circle cx="347" cy="116" r="22" fill="#dcefeb" stroke="#172f38" stroke-width="1.9"/>
+<text x="347" y="123" font-size="19" fill="#172f38" text-anchor="middle" font-weight="bold">3</text>
+<circle cx="447" cy="116" r="22" fill="#dcefeb" stroke="#172f38" stroke-width="1.9"/>
+<text x="447" y="123" font-size="19" fill="#172f38" text-anchor="middle" font-weight="bold">4</text>
+<circle cx="547" cy="116" r="22" fill="#07645f" stroke="#07645f" stroke-width="1.9"/>
+<text x="547" y="123" font-size="19" fill="#ffffff" text-anchor="middle" font-weight="bold">5</text>
+<text x="47" y="170" font-size="18" fill="#a04429" text-anchor="middle">Stop</text>
+<text x="547" y="170" font-size="18" fill="#07645f" text-anchor="middle">Dock</text>
+<line x1="223" y1="83" x2="160" y2="83" stroke="#a04429" stroke-width="2.5"/>
+<path d="M160,83L170,87.4L170,78.6L160,83" stroke="#a04429" stroke-width="1.6" fill="#a04429"/>
+<line x1="271" y1="83" x2="334" y2="83" stroke="#07645f" stroke-width="2.5"/>
+<path d="M334,83L324,78.6L324,87.4L334,83" stroke="#07645f" stroke-width="1.6" fill="#07645f"/>
+<text x="185" y="67" font-size="18" fill="#a04429" text-anchor="middle">1/4</text>
+<text x="309" y="67" font-size="18" fill="#07645f" text-anchor="middle">1/2</text>
+<path d="M233,96 C175,13 319,13 261,96" stroke="#4d636c" stroke-width="2.3" fill="none"/>
+<line x1="268" y1="85" x2="261" y2="96" stroke="#4d636c" stroke-width="2.1"/>
+<path d="M261,96L267.36,91.75L262.16,88.44L261,96" stroke="#4d636c" stroke-width="1.6" fill="#4d636c"/>
+<text x="247" y="24" font-size="18" fill="#4d636c" text-anchor="middle">Wait 1/4</text>
+<text x="247" y="170" font-size="18" fill="#4d636c" text-anchor="middle">Start</text>
+</svg>

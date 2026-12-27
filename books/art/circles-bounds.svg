@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="461" height="205" viewBox="0 0 461 205">
+<circle cx="109" cy="97" r="73" stroke="#00645F" stroke-width="1.8" fill="#EDF5F3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 182,97 L 145.5,33.78 L 72.5,33.78 L 36,97 L 72.5,160.22 L 145.5,160.22 Z" stroke="#A24423" stroke-width="2.6" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 145.5,33.78 L 109,97 L 72.5,33.78" stroke="#192D36" stroke-width="1.8" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 131.147,67.64 L 123.353,63.14" stroke="#192D36" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 86.853,67.64 L 94.647,63.14" stroke="#192D36" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 109,29.28 L 109,38.28" stroke="#192D36" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 118.5,80.546 A 19 19 0 0 0 99.5,80.546" stroke="#00645F" stroke-width="2.2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="109" y="68.52" fill="#00645F" font-family="Libertinus Serif" font-size="16" text-anchor="middle">60°</text>
+<path d="M 277,24 L 423,24 L 423,170 L 277,170 Z" stroke="#A24423" stroke-width="2.6" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="350" cy="97" r="73" stroke="#00645F" stroke-width="2.1" fill="#EDF5F3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 423,97 L 277,97" stroke="#192D36" stroke-width="1.9" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="350" y="87.21" fill="#192D36" font-family="Libertinus Serif" font-size="18" text-anchor="middle">2r</text>
+<text x="109" y="197.21" fill="#A24423" font-family="Libertinus Serif" font-size="18" text-anchor="middle">perimeter 6r</text>
+<text x="350" y="197.21" fill="#A24423" font-family="Libertinus Serif" font-size="18" text-anchor="middle">perimeter 8r</text>
+</svg>

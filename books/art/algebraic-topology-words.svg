@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 252" font-family="Arial, sans-serif" font-size="20" stroke-linecap="round" stroke-linejoin="round">
+<g transform="translate(37 39)" >
+<rect x="0" y="0" width="126" height="126" rx="0" stroke="#bed0d2" stroke-width="1.5" fill="#f1f7f4" />
+
+<path d="M0 126 L126 126" stroke="#076b68" stroke-width="3.5" fill="none" />
+<path d="M70 126 L55 119 L58.3 126 L55 133 Z" stroke="#076b68" stroke-width="1" fill="#076b68" />
+<text x="63" y="150" text-anchor="middle" fill="#076b68" font-size="21" >a</text>
+<path d="M126 126 L126 0" stroke="#ab4727" stroke-width="3.5" fill="none" />
+<path d="M126 56 L119 71 L126 67.7 L133 71 Z" stroke="#ab4727" stroke-width="1" fill="#ab4727" />
+<text x="145" y="69" text-anchor="middle" fill="#ab4727" font-size="21" >b</text>
+<path d="M126 0 L0 0" stroke="#076b68" stroke-width="3.5" fill="none" />
+<path d="M70 0 L55 -7 L58.3 0 L55 7 Z" stroke="#076b68" stroke-width="1" fill="#076b68" />
+<text x="63" y="-10" text-anchor="middle" fill="#076b68" font-size="21" >a</text>
+<path d="M0 0 L0 126" stroke="#ab4727" stroke-width="3.5" fill="none" />
+<path d="M0 56 L-7 71 L0 67.7 L7 71 Z" stroke="#ab4727" stroke-width="1" fill="#ab4727" />
+<text x="-19" y="69" text-anchor="middle" fill="#ab4727" font-size="21" >b</text>
+<text x="63" y="196" text-anchor="middle" fill="#193640" font-size="19" >torus</text>
+</g>
+<g transform="translate(237 39)" >
+<rect x="0" y="0" width="126" height="126" rx="0" stroke="#bed0d2" stroke-width="1.5" fill="#f1f7f4" />
+
+<path d="M0 126 L126 126" stroke="#076b68" stroke-width="3.5" fill="none" />
+<path d="M70 126 L55 119 L58.3 126 L55 133 Z" stroke="#076b68" stroke-width="1" fill="#076b68" />
+<text x="63" y="150" text-anchor="middle" fill="#076b68" font-size="21" >a</text>
+<path d="M126 126 L126 0" stroke="#ab4727" stroke-width="3.5" fill="none" />
+<path d="M126 56 L119 71 L126 67.7 L133 71 Z" stroke="#ab4727" stroke-width="1" fill="#ab4727" />
+<text x="145" y="69" text-anchor="middle" fill="#ab4727" font-size="21" >b</text>
+<path d="M126 0 L0 0" stroke="#076b68" stroke-width="3.5" fill="none" />
+<path d="M70 0 L55 -7 L58.3 0 L55 7 Z" stroke="#076b68" stroke-width="1" fill="#076b68" />
+<text x="63" y="-10" text-anchor="middle" fill="#076b68" font-size="21" >a</text>
+<path d="M0 0 L0 126" stroke="#ab4727" stroke-width="3.5" fill="none" />
+<path d="M0 70 L7 55 L0 58.3 L-7 55 Z" stroke="#ab4727" stroke-width="1" fill="#ab4727" />
+<text x="-19" y="69" text-anchor="middle" fill="#ab4727" font-size="21" >b</text>
+<text x="63" y="196" text-anchor="middle" fill="#193640" font-size="19" >Klein bottle</text>
+</g>
+<g transform="translate(501 102)" >
+<ellipse cx="0" cy="0" rx="65" ry="65" stroke="#076b68" stroke-width="3.6" fill="#d9efeb" />
+<path d="M0 -65 L-14 -71 L-10.92 -65 L-14 -59 Z" stroke="#076b68" stroke-width="1" fill="#076b68" />
+<path d="M0 65 L14 71 L10.92 65 L14 59 Z" stroke="#076b68" stroke-width="1" fill="#076b68" />
+<text x="0" y="-76" text-anchor="middle" fill="#076b68" font-size="20" >a</text>
+<text x="0" y="89" text-anchor="middle" fill="#076b68" font-size="20" >a</text>
+<ellipse cx="-65" cy="0" rx="5" ry="5" stroke="#ffffff" stroke-width="1.5" fill="#193640" />
+<ellipse cx="65" cy="0" rx="5" ry="5" stroke="#ffffff" stroke-width="1.5" fill="#193640" />
+<text x="0" y="133" text-anchor="middle" fill="#193640" font-size="19" >projective plane</text>
+</g>
+</svg>

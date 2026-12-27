@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="560" height="205" viewBox="0 0 560 205" font-family="Arial, sans-serif" text-anchor="middle" stroke-linecap="round" stroke-linejoin="round">
+<text x="49" y="50" text-anchor="middle" fill="#192D36" font-size="23" font-family="Times New Roman, serif" font-style="italic">L X′</text>
+<text x="279" y="50" text-anchor="middle" fill="#192D36" font-size="23" font-family="Times New Roman, serif" font-style="italic">L X</text>
+<text x="509" y="50" text-anchor="middle" fill="#192D36" font-size="23" font-family="Times New Roman, serif" font-style="italic">Y</text>
+<path d="M87 43 L 239.1 43" fill="none" stroke="#A24423" stroke-width="2"/>
+<path d="M232 47.14 L241 43 L232 38.86 Z" fill="#A24423" stroke="#A24423" stroke-width="1"/>
+<path d="M317 43 L 469.1 43" fill="none" stroke="#00645F" stroke-width="2"/>
+<path d="M462 47.14 L471 43 L462 38.86 Z" fill="#00645F" stroke="#00645F" stroke-width="1"/>
+<text x="164" y="34" text-anchor="middle" fill="#A24423" font-size="21" font-family="Times New Roman, serif" font-style="italic">L a</text>
+<text x="395" y="34" text-anchor="middle" fill="#00645F" font-size="21" font-family="Times New Roman, serif" font-style="italic">f</text>
+<text x="49" y="166" text-anchor="middle" fill="#192D36" font-size="23" font-family="Times New Roman, serif" font-style="italic">X′</text>
+<text x="279" y="166" text-anchor="middle" fill="#192D36" font-size="23" font-family="Times New Roman, serif" font-style="italic">X</text>
+<text x="509" y="166" text-anchor="middle" fill="#192D36" font-size="23" font-family="Times New Roman, serif" font-style="italic">R Y</text>
+<path d="M87 159 L 239.1 159" fill="none" stroke="#A24423" stroke-width="2"/>
+<path d="M232 163.14 L241 159 L232 154.86 Z" fill="#A24423" stroke="#A24423" stroke-width="1"/>
+<path d="M317 159 L 469.1 159" fill="none" stroke="#00645F" stroke-width="2"/>
+<path d="M462 163.14 L471 159 L462 154.86 Z" fill="#00645F" stroke="#00645F" stroke-width="1"/>
+<text x="164" y="150" text-anchor="middle" fill="#A24423" font-size="21" font-family="Times New Roman, serif" font-style="italic">a</text>
+<text x="395" y="150" text-anchor="middle" fill="#00645F" font-size="21" font-family="Times New Roman, serif" font-style="italic">Φ(f)</text>
+<path d="M27 100 L529 100" fill="none" stroke="#B9CFCC" stroke-width="1.4" stroke-dasharray="6 5"/>
+<text x="282" y="83" text-anchor="middle" fill="#486069" font-size="16">in D</text>
+<text x="282" y="131" text-anchor="middle" fill="#486069" font-size="16">in C</text>
+</svg>

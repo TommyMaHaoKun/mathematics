@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="530" height="245" viewBox="0 0 530 245">
+<g stroke-linejoin="round" stroke-linecap="round" font-family="Arial, sans-serif" font-size="21" fill="#16343e">
+<rect x="16" y="40.5" width="118" height="49" rx="5" fill="#e1f3ef" stroke="#00675f" stroke-width="1.6"/>
+<text x="75" y="72" font-size="20" fill="#00675f" text-anchor="middle" >x² + x</text>
+<rect x="16" y="170.5" width="118" height="49" rx="5" fill="#e1f3ef" stroke="#00675f" stroke-width="1.6"/>
+<text x="75" y="202" font-size="20" fill="#00675f" text-anchor="middle" >x + 2</text>
+<rect x="396" y="40.5" width="118" height="49" rx="5" fill="#fae9df" stroke="#b04a27" stroke-width="1.6"/>
+<text x="455" y="72" font-size="20" fill="#b04a27" text-anchor="middle" >2 + √2</text>
+<rect x="396" y="170.5" width="118" height="49" rx="5" fill="#fae9df" stroke="#b04a27" stroke-width="1.6"/>
+<text x="455" y="202" font-size="20" fill="#b04a27" text-anchor="middle" >√2 + 2</text>
+<line x1="149" y1="65" x2="381" y2="65" stroke="#00675f" stroke-width="2" />
+<path d="M371.95,69.26 381,65 371.95,60.74" fill="none" stroke="#00675f" stroke-width="2" />
+<text x="265" y="55" font-size="20" fill="#00675f" text-anchor="middle" >evaluate at √2</text>
+<line x1="149" y1="195" x2="381" y2="195" stroke="#00675f" stroke-width="2" />
+<path d="M371.95,199.26 381,195 371.95,190.74" fill="none" stroke="#00675f" stroke-width="2" />
+<text x="265" y="185" font-size="20" fill="#00675f" text-anchor="middle" >evaluate at √2</text>
+<line x1="75" y1="99" x2="75" y2="161" stroke="#627980" stroke-width="2" />
+<path d="M70.74,151.95 75,161 79.26,151.95" fill="none" stroke="#627980" stroke-width="2" />
+<text x="95" y="133" font-size="18" fill="#627980" text-anchor="start" >subtract x² − 2</text>
+<text x="455" y="139" font-size="31" fill="#627980" text-anchor="middle" >=</text>
+
+</g>
+</svg>

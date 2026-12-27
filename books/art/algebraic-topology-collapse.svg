@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 242" font-family="Arial, sans-serif" font-size="20" stroke-linecap="round" stroke-linejoin="round">
+<g transform="translate(52 39)" >
+
+<path d="M0 133 L159 133" stroke="#526873" stroke-width="6" fill="none" />
+<path d="M159 133 L159 0" stroke="#526873" stroke-width="6" fill="none" />
+<path d="M159 0 L0 0" stroke="#526873" stroke-width="6" fill="none" />
+<path d="M0 0 L0 133" stroke="#076b68" stroke-width="3.5" fill="none" /><path d="M0 75.81 L5.4 63.81 L0 66.45 L-5.4 63.81 Z" stroke="#076b68" stroke-width="1" fill="#076b68" />
+<text x="-18" y="72.5" text-anchor="middle" fill="#076b68" font-size="18" >a</text>
+<path d="M0 133 L159 0" stroke="#ab4727" stroke-width="3.5" fill="none" /><path d="M90.63 57.19 L77.96 60.75 L83.45 63.2 L84.89 69.03 Z" stroke="#ab4727" stroke-width="1" fill="#ab4727" />
+<text x="66.5" y="54.5" text-anchor="middle" fill="#ab4727" font-size="18" >b</text>
+<ellipse cx="0" cy="133" rx="6" ry="6" stroke="#ffffff" stroke-width="1.5" fill="#193640" /><text x="-15" y="143" text-anchor="middle" fill="#193640" font-size="18" >P</text>
+<ellipse cx="159" cy="133" rx="6" ry="6" stroke="#ffffff" stroke-width="1.5" fill="#193640" /><text x="174" y="143" text-anchor="middle" fill="#193640" font-size="18" >Q</text>
+<ellipse cx="159" cy="0" rx="6" ry="6" stroke="#ffffff" stroke-width="1.5" fill="#193640" /><text x="174" y="-4" text-anchor="middle" fill="#193640" font-size="18" >R</text>
+<ellipse cx="0" cy="0" rx="6" ry="6" stroke="#ffffff" stroke-width="1.5" fill="#193640" /><text x="-15" y="-4" text-anchor="middle" fill="#193640" font-size="18" >S</text>
+
+<text x="81" y="186" text-anchor="middle" fill="#526873" font-size="19" >tree in gray</text>
+</g>
+<path d="M254 106 L330.2 106" stroke="#526873" stroke-width="2.4" fill="none" /><path d="M338 106 L325 100 L327.86 106 L325 112 Z" stroke="#526873" stroke-width="1" fill="#526873" />
+<text x="296" y="90" text-anchor="middle" fill="#193640" font-size="20" >r</text>
+<g transform="translate(466 106)" >
+<ellipse cx="-52" cy="0" rx="52" ry="52" stroke="#076b68" stroke-width="4" fill="none" />
+<ellipse cx="52" cy="0" rx="52" ry="52" stroke="#ab4727" stroke-width="4" fill="none" />
+<path d="M-52 -52 L-37 -46 L-40.3 -52 L-37 -58 Z" stroke="#076b68" stroke-width="1" fill="#076b68" />
+<path d="M52 -52 L67 -46 L63.7 -52 L67 -58 Z" stroke="#ab4727" stroke-width="1" fill="#ab4727" />
+<ellipse cx="0" cy="0" rx="6" ry="6" stroke="#ffffff" stroke-width="1.5" fill="#193640" />
+<text x="-52" y="7" text-anchor="middle" fill="#076b68" font-size="21" >a</text>
+<text x="52" y="7" text-anchor="middle" fill="#ab4727" font-size="21" >b</text>
+<text x="0" y="119" text-anchor="middle" fill="#526873" font-size="19" >two loops</text>
+</g>
+</svg>

@@ -1,0 +1,16 @@
+<svg width="555" height="265" viewBox="0 0 555 265" xmlns="http://www.w3.org/2000/svg" font-family="Arial, sans-serif" font-size="19" fill="#152e36">
+<defs><marker id="at" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto"><path d="M0,0L7,3.5L0,7L1.8,3.5Z" fill="#08655f"/></marker><marker id="ar" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto"><path d="M0,0L7,3.5L0,7L1.8,3.5Z" fill="#a04429"/></marker><marker id="am" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto"><path d="M0,0L7,3.5L0,7L1.8,3.5Z" fill="#607179"/></marker><marker id="ai" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto"><path d="M0,0L7,3.5L0,7L1.8,3.5Z" fill="#152e36"/></marker></defs>
+<path d="M29.44,225.59L294.44,72.59L294.44,225.59Z" fill="#e1f1ef" stroke="#607179" stroke-width="1.7"></path>
+<path d="M140.29,161.59L195.71,129.59L177.71,98.41L122.29,130.41Z" fill="#f7eadc" stroke="#08655f" stroke-width="2.2"></path>
+<path d="M86.44,225.59 A57,57 0 0,0 78.8,197.09" fill="none" stroke="#607179" stroke-width="1.6"></path>
+<text x="111" y="211" text-anchor="middle" font-size="19" fill="#152e36">30°</text>
+<text x="174" y="254" text-anchor="middle" font-size="19" fill="#152e36">Rough slope</text>
+<line x1="312.67" y1="177" x2="509.25" y2="63.5" stroke="#cfdcde" stroke-width="1.6" stroke-dasharray="5 4"></line>
+<line x1="401" y1="126" x2="401" y2="226" stroke="#a04429" stroke-width="3" marker-end="url(#ar)"></line>
+<line x1="401" y1="126" x2="357.7" y2="51" stroke="#08655f" stroke-width="3" marker-end="url(#at)"></line>
+<line x1="401" y1="126" x2="444.3" y2="101" stroke="#08655f" stroke-width="3" marker-end="url(#at)"></line>
+<circle cx="401" cy="126" r="4" fill="#152e36"></circle>
+<text x="360" y="39" text-anchor="middle" font-size="19" fill="#08655f">Normal</text>
+<text x="450" y="95" text-anchor="start" font-size="19" fill="#08655f">Friction</text>
+<text x="416" y="224" text-anchor="start" font-size="19" fill="#a04429">Weight</text>
+</svg>

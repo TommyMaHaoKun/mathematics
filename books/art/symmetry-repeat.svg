@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 590 158" fill="none" stroke-linejoin="round" stroke-linecap="round" font-family="sans-serif">
+<line x1="7" y1="86" x2="583" y2="86" stroke="#aac6c5" stroke-width="2.5" stroke-dasharray="5 6"/>
+<polygon points="45,65 63.19,96.5 26.81,96.5" fill="#e5f3f0" stroke="#0b6763" stroke-width="3"/>
+<text x="45" y="137" text-anchor="middle" font-size="17" font-weight="700" fill="#47676d">0</text>
+<circle cx="95" cy="86" r="17" fill="#fcecdf" stroke="#a94527" stroke-width="3"/>
+<text x="95" y="137" text-anchor="middle" font-size="17" font-weight="700" fill="#47676d">1</text>
+<polygon points="145,65 163.19,96.5 126.81,96.5" fill="#e5f3f0" stroke="#0b6763" stroke-width="3"/>
+<text x="145" y="137" text-anchor="middle" font-size="17" font-weight="700" fill="#47676d">2</text>
+<polygon points="195,65 213.19,96.5 176.81,96.5" fill="#e5f3f0" stroke="#0b6763" stroke-width="3"/>
+<text x="195" y="137" text-anchor="middle" font-size="17" font-weight="700" fill="#47676d">3</text>
+<circle cx="245" cy="86" r="17" fill="#fcecdf" stroke="#a94527" stroke-width="3"/>
+<text x="245" y="137" text-anchor="middle" font-size="17" font-weight="700" fill="#47676d">4</text>
+<polygon points="295,65 313.19,96.5 276.81,96.5" fill="#e5f3f0" stroke="#0b6763" stroke-width="3"/>
+<text x="295" y="137" text-anchor="middle" font-size="17" font-weight="700" fill="#47676d">5</text>
+<polygon points="345,65 363.19,96.5 326.81,96.5" fill="#e5f3f0" stroke="#0b6763" stroke-width="3"/>
+<text x="345" y="137" text-anchor="middle" font-size="17" font-weight="700" fill="#47676d">6</text>
+<circle cx="395" cy="86" r="17" fill="#fcecdf" stroke="#a94527" stroke-width="3"/>
+<text x="395" y="137" text-anchor="middle" font-size="17" font-weight="700" fill="#47676d">7</text>
+<polygon points="445,65 463.19,96.5 426.81,96.5" fill="#e5f3f0" stroke="#0b6763" stroke-width="3"/>
+<text x="445" y="137" text-anchor="middle" font-size="17" font-weight="700" fill="#47676d">8</text>
+<polygon points="495,65 513.19,96.5 476.81,96.5" fill="#e5f3f0" stroke="#0b6763" stroke-width="3"/>
+<text x="495" y="137" text-anchor="middle" font-size="17" font-weight="700" fill="#47676d">9</text>
+<circle cx="545" cy="86" r="17" fill="#fcecdf" stroke="#a94527" stroke-width="3"/>
+<text x="545" y="137" text-anchor="middle" font-size="17" font-weight="700" fill="#47676d">10</text>
+<line x1="95" y1="38" x2="245" y2="38" stroke="#0b6763" stroke-width="2.5"/>
+<polygon points="245,38 236.2725549235425,42.88177246882908 236.2725549235425,33.11822753117092" fill="#0b6763" stroke="#0b6763" stroke-width="1"/>
+<line x1="95" y1="49" x2="95" y2="33" stroke="#0b6763" stroke-width="2"/>
+<line x1="245" y1="49" x2="245" y2="33" stroke="#0b6763" stroke-width="2"/>
+<text x="170" y="22" text-anchor="middle" font-size="19" font-weight="700" fill="#0b6763">3 units</text>
+</svg>

@@ -1,0 +1,23 @@
+<svg viewBox="0 0 566 212" xmlns="http://www.w3.org/2000/svg" font-family="Arial, sans-serif" font-size="19" fill="#152e36">
+<defs><marker id="at" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto"><path d="M0,0L7,3.5L0,7L1.8,3.5Z" fill="#08655f"/></marker><marker id="ar" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto"><path d="M0,0L7,3.5L0,7L1.8,3.5Z" fill="#a04429"/></marker><marker id="am" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto"><path d="M0,0L7,3.5L0,7L1.8,3.5Z" fill="#607179"/></marker><marker id="ai" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto"><path d="M0,0L7,3.5L0,7L1.8,3.5Z" fill="#152e36"/></marker></defs>
+<line x1="26" y1="113" x2="258" y2="113" stroke="#607179" stroke-width="1.4"></line>
+<line x1="26" y1="87" x2="258" y2="87" stroke="#607179" stroke-width="1.2" stroke-dasharray="5 5"></line>
+<line x1="33" y1="180.2" x2="145" y2="23.4" stroke="#08655f" stroke-width="2.8"></line>
+<circle cx="81" cy="113" r="4.7" fill="#08655f"></circle>
+<line x1="81" y1="113" x2="81" y2="155" stroke="#cfdcde" stroke-width="1.5"></line>
+<circle cx="99.57" cy="87" r="4.7" fill="#a04429"></circle>
+<line x1="99.57" y1="87" x2="99.57" y2="155" stroke="#cfdcde" stroke-width="1.5"></line>
+<line x1="81" y1="155" x2="99.57" y2="155" stroke="#a04429" stroke-width="2.5"></line>
+<text x="146" y="201" text-anchor="middle" font-size="19" fill="#152e36">Large slope</text>
+<text x="226" y="76" text-anchor="middle" font-size="19" fill="#607179">δ</text>
+<line x1="304" y1="113" x2="536" y2="113" stroke="#607179" stroke-width="1.4"></line>
+<line x1="304" y1="87" x2="536" y2="87" stroke="#607179" stroke-width="1.2" stroke-dasharray="5 5"></line>
+<line x1="311" y1="124.52" x2="525" y2="73.16" stroke="#08655f" stroke-width="2.8"></line>
+<circle cx="359" cy="113" r="4.7" fill="#08655f"></circle>
+<line x1="359" y1="113" x2="359" y2="155" stroke="#cfdcde" stroke-width="1.5"></line>
+<circle cx="467.33" cy="87" r="4.7" fill="#a04429"></circle>
+<line x1="467.33" y1="87" x2="467.33" y2="155" stroke="#cfdcde" stroke-width="1.5"></line>
+<line x1="359" y1="155" x2="467.33" y2="155" stroke="#a04429" stroke-width="2.5"></line>
+<text x="424" y="201" text-anchor="middle" font-size="19" fill="#152e36">Small slope</text>
+<text x="520" y="57" text-anchor="middle" font-size="19" fill="#607179">δ</text>
+</svg>
