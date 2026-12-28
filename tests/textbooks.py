@@ -125,7 +125,7 @@ def audit_volume(slug, pdf, metadata):
         assert f'Ages {ages[0]}–{ages[1]}' in doc[0].get_text(), 'Cover ages'
         assert any(link.get('uri') == ORIGIN + '/read/' + slug for link in doc[0].get_links()), 'Article link'
         assert 'Before you begin' in doc[1].get_text() and 'What you will learn' in doc[1].get_text()
-        assert 'LicenseRef-MITNCNH-1.0' in doc[-1].get_text(), 'License'
+        assert 'LicenseRef-MIT-X-1.0' in doc[-1].get_text(), 'License'
         links, questions, solutions = {}, [], []
         numbering, current = [], None
         for number, page in enumerate(doc, 1):
