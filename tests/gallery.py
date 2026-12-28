@@ -180,11 +180,19 @@ def test_desktop():
 def test_touch():
     phone=browser.new_page(viewport={'width':390,'height':844},is_mobile=True,has_touch=True,reduced_motion='reduce')
     phone.on('pageerror',lambda e:errors.append(str(e)))
+    phone.on('console',lambda m:errors.append(m.text) if m.type=='error' else None)
+    phone.on('requestfailed',lambda r:errors.append((r.url,r.failure)) if '/studio/' in r.url else None)
+    pending=[]
+    phone.route('**/data/atlas.bin',lambda route:pending.append(route))
     phone.goto(base+'/')
     phone.evaluate(observe)
     phone.locator('[data-mode=gallery]').tap()
     frame(phone)
     walk(phone)
+    assert len(pending)==1 and not phone.locator('body.ready').count()
+    pending.pop().continue_()
+    phone.locator('body.ready').wait_for()
+    assert phone.locator('.gallery.inside').is_visible()
     box=phone.locator('.g-pad').bounding_box()
     assert box
     x,y=box['x']+box['width']/2,box['y']+box['height']/2
@@ -214,7 +222,7 @@ def test_touch():
     phone.locator('.g-leave').tap()
     phone.locator('.g-enter').wait_for()
     phone.close()
-    print('Mobile joystick, simultaneous look, rotation and elevation passed')
+    print('Early entry, late atlas, mobile joystick, simultaneous look, rotation and elevation passed')
 
 
 def test_software():

@@ -33,7 +33,7 @@ function load(key){
  return cache.get(key)
 }
 let groups,items,data,msc=[],subjects,byWord,focusId=home,view='tree',revision=0,preserve=null
-const get=id=>data.get(id)
+const get=id=>data?.get(id)
 const entry=k=>get(k)?.name||k
 const family=k=>get(k)?.parent||k
 const prose=async k=>(await load('p'+(get(k).part??0)))[k]
@@ -65,7 +65,7 @@ async function boot(){
  }
  searchList=items.slice().sort((a,b)=>a.name.localeCompare(b.name,'en'))
  document.body.classList.add('ready')
- await render()
+ if(view==='gallery')header()
 }
 function related(k){
  const x=get(k)
@@ -142,6 +142,12 @@ function routeError(error){
 async function render(){
  const token=++revision
  const parts=location.pathname.split('/').filter(Boolean)
+ // Models load independently. A late response for the tree must not replace a walk in progress.
+ if(parts[0]!=='gallery'&&!data){
+  const error=await atlasReady
+  if(token!==revision)return
+  if(error)throw error
+ }
  view=parts[0]||'tree'
  if(parts[1]&&get(parts[1])&&!['research','gallery'].includes(view))focusId=parts[1]
  else if(!parts.length)focusId=home
@@ -156,10 +162,10 @@ async function render(){
  }
  document.body.dataset.view=view
  header()
- document.title=parts.length?({recent:'Recent work',index:'All topics',research:'Research fields',credits:'Sources'}[view]||entry(focusId))+' — mathematics':'mathematics'
+ document.title=parts.length?({gallery:'Gallery',recent:'Recent work',index:'All topics',research:'Research fields',credits:'Sources'}[view]||entry(focusId))+' — mathematics':'mathematics'
  if(['path','tree','read','network','topics'].includes(view)&&parts[1]&&!get(parts[1]))return noMatch()
  const item=get(focusId)
- if(!item)return noMatch()
+ if(!item&&view!=='gallery')return noMatch()
  if(view==='tree')showTree(item)
  else if(view==='gallery'){
   if(!gallery){
@@ -682,7 +688,8 @@ document.addEventListener('keydown',e=>{
   else links[Math.min(links.length-1,i+(e.key==='ArrowDown'?1:-1))]?.focus()
  }
 })
-boot().catch(routeError)
+const atlasReady=boot().catch(error=>error)
+render().catch(routeError)
 
 
 
