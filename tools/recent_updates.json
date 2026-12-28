@@ -1,0 +1,832 @@
+[
+  {
+    "id": "openai-387",
+    "date": "2026-12-27",
+    "labs": [
+      "OpenAI"
+    ],
+    "name": "The Birch and Swinnerton-Dyer conjecture for abelian varieties over number fields",
+    "desc": "Eight manuscripts propose the full Birch and Swinnerton-Dyer formula, including the rank and exact leading Taylor coefficient of the Hasse–Weil L-function, for every abelian variety over a number field.",
+    "kind": "Research",
+    "refs": [
+      [
+        "OpenAI mathematics collection",
+        "https://github.com/openai/math/blob/main/CONTENTS.md#family-387"
+      ],
+      [
+        "Release history (manuscripts dated 25 December)",
+        "https://github.com/openai/math/blob/main/history.md#december-25-2026"
+      ],
+      [
+        "GitHub release commit",
+        "https://github.com/openai/math/commit/0364b3e06d1c3b91010358658966a9ae79491f15"
+      ],
+      [
+        "Lean formalization scope",
+        "https://github.com/openai/math/blob/main/lean/docs/387.md"
+      ],
+      [
+        "OpenAI Lean catalogue",
+        "https://github.com/openai/math/blob/main/lean/formalization.yaml"
+      ],
+      [
+        "Andrew Sutherland: independent Lean checks",
+        "https://math.mit.edu/~drew/full-bsd/"
+      ],
+      [
+        "Clay Mathematics Institute: prior update",
+        "https://www.claymath.org/news/millennium-prize-problems-update-2/"
+      ]
+    ],
+    "sections": [
+      [
+        "Scope",
+        "The release extends the 19 December rank claim to the strong formula over number fields, using a proposed synthetic arithmetic cohomology framework. Companion manuscripts treat Artin holomorphy, comparison with Galois cohomology, periods and regulators, and twisted L-functions."
+      ],
+      [
+        "Formalization",
+        "OpenAI published eleven comparator challenges, including the full formula for abelian varieties and for elliptic curves over the rationals. The Artin-twist comparator covers the order of vanishing, not the twisted leading coefficient. The general phase formula and integral equivariant Tamagawa number conjecture remain open in the manuscripts; the identification of certain zeta classes with Kato’s original classes is outside Lean."
+      ],
+      [
+        "Human contribution",
+        "The repository credits an unnamed internal model for the manuscripts and Lean development; the eight papers are signed by OpenAI. The dated manuscript collection was merged publicly on 27 December 2026."
+      ],
+      [
+        "Verification",
+        "At the last posted independent update (27 December 2026, 17:27 UTC), Andrew Sutherland reported 11 exported challenges and 70 of 88 checks passing, with full BSD challenges still running. This checks the stated formal targets, not their mathematical interpretation or the papers themselves. No peer review or Clay prize determination has been established."
+      ]
+    ],
+    "topic": "algebraic-number-theory",
+    "link": "birch-and-swinnerton-dyer-conjecture",
+    "origin": "OpenAI mathematics collection",
+    "papers": [
+      [
+        "Artin holomorphy and positive interpolation",
+        "https://github.com/openai/math/blob/main/preprints/Artin-holomorphy-and-positive-interpolation-December-25-2026/paper.pdf",
+        true
+      ],
+      [
+        "Synthetic arithmetic cohomology I. Construction and Riemann–Roch",
+        "https://github.com/openai/math/blob/main/preprints/Synthetic-arithmetic-cohomology-I-Construction-and-Riemann-Roch-December-25-2026/paper.pdf",
+        true
+      ],
+      [
+        "Synthetic arithmetic cohomology II. Comparison to Galois cohomology",
+        "https://github.com/openai/math/blob/main/preprints/Synthetic-arithmetic-cohomology-II-Comparison-to-Galois-cohomology-December-25-2026/paper.pdf",
+        true
+      ],
+      [
+        "Synthetic arithmetic cohomology III. Periods, heights and regulators",
+        "https://github.com/openai/math/blob/main/preprints/Synthetic-arithmetic-cohomology-III-Periods-heights-and-regulators-December-25-2026/paper.pdf",
+        true
+      ],
+      [
+        "The strong Birch and Swinnerton-Dyer conjecture for elliptic curves over ℚ",
+        "https://github.com/openai/math/blob/main/preprints/The-strong-Birch-and-Swinnerton-Dyer-conjecture-for-elliptic-curves-over-Q-December-25-2026/paper.pdf",
+        true
+      ],
+      [
+        "Synthetic arithmetic cohomology IV. L-functions of abelian varieties",
+        "https://github.com/openai/math/blob/main/preprints/Synthetic-arithmetic-cohomology-IV-L-functions-of-abelian-varieties-December-25-2026/paper.pdf",
+        true
+      ],
+      [
+        "The Birch and Swinnerton-Dyer conjecture for abelian varieties over number fields",
+        "https://github.com/openai/math/blob/main/preprints/The-Birch-and-Swinnerton-Dyer-conjecture-for-abelian-varieties-over-number-fields-December-25-2026/paper.pdf",
+        true
+      ],
+      [
+        "Artin twists and the equivariant Birch and Swinnerton-Dyer conjecture",
+        "https://github.com/openai/math/blob/main/preprints/Artin-twists-and-the-equivariant-Birch-and-Swinnerton-Dyer-conjecture-December-25-2026/paper.pdf",
+        true
+      ]
+    ],
+    "lean": true,
+    "hasLean": true,
+    "source": "OpenAI",
+    "state": "pending",
+    "system": "Unnamed internal OpenAI model",
+    "pc": "https://postcutoff.com/e/2026-12-27-openai-full-birch-swinnerton-dyer-formula-abelian-varieties-lean/",
+    "since": "1965"
+  },
+  {
+    "id": "2026-12-27-alon-jaeger-tarsi-conjecture-nowhere-zero-vectors-guoqing-wang",
+    "date": "2026-12-27",
+    "labs": [
+      "Other systems"
+    ],
+    "name": "The Alon–Jaeger–Tarsi conjecture",
+    "desc": "Guoqing Wang and Wenkai Yang propose the remaining case over the field with five elements, together with an affine generalization for every finite field of order at least four.",
+    "kind": "Research",
+    "refs": [
+      [
+        "Primary source",
+        "https://hexagonmath.org/abs/2612.08926"
+      ]
+    ],
+    "sections": [
+      [
+        "Human contribution",
+        "The authors report assistance from an unnamed language model and indicate that they checked the mathematics themselves."
+      ],
+      [
+        "Verification",
+        "Unrefereed Hexagon preprint, version 2; no independent formal proof reported. Earlier cases for small fields also rely on preprints."
+      ]
+    ],
+    "topic": "combinatorics",
+    "system": "language model, not named",
+    "state": "pending",
+    "pc": "https://postcutoff.com/e/2026-12-27-alon-jaeger-tarsi-conjecture-nowhere-zero-vectors-guoqing-wang/",
+    "hasLean": false,
+    "since": "1981"
+  },
+  {
+    "id": "2026-12-27-martin-conjecture-part-one-borel-functions-srinivasan-gpt-6-3-astra-lean",
+    "date": "2026-12-27",
+    "labs": [
+      "OpenAI"
+    ],
+    "name": "Martin’s conjecture, Part I, for Borel functions",
+    "desc": "Keshav Srinivasan proposes that every Borel function preserving Turing equivalence either has constant degree on a Turing cone or dominates the identity there.",
+    "kind": "Research",
+    "refs": [
+      [
+        "Primary source",
+        "https://hexagonmath.org/abs/2612.09069"
+      ],
+      [
+        "Lean repository",
+        "https://github.com/Keshav-Srinivasan-mathematician/borel-martin"
+      ]
+    ],
+    "sections": [
+      [
+        "Human contribution",
+        "Srinivasan selected and directed the problem. GPT-6.3 Astra developed the proof, exposition and Lean files."
+      ],
+      [
+        "Verification",
+        "The author reports a Lean formalization of syntactic derivability from first-order ZFC, including the Borel determinacy argument. No independent assessment of the encoding or peer review is established."
+      ]
+    ],
+    "topic": "computability-theory",
+    "system": "GPT-6.3 Astra; Codex",
+    "state": "pending",
+    "pc": "https://postcutoff.com/e/2026-12-27-martin-conjecture-part-one-borel-functions-srinivasan-gpt-6-3-astra-lean/",
+    "hasLean": true,
+    "since": "1978"
+  },
+  {
+    "id": "2026-12-27-squares-one-to-n-tile-a-rectangle-morikawa-gpt-6-3-astra-lean",
+    "date": "2026-12-27",
+    "labs": [
+      "OpenAI"
+    ],
+    "name": "A rectangle tiled by consecutive-sized squares",
+    "desc": "Nao Morikawa proposes an explicit integer-coordinate tiling of one rectangle using exactly one square of each side length from 1 to n, for n = 3 × 2^2000000.",
+    "kind": "Research",
+    "refs": [
+      [
+        "Primary source",
+        "https://hexagonmath.org/abs/2612.09192"
+      ]
+    ],
+    "sections": [
+      [
+        "Human contribution",
+        "Morikawa specified the construction approach and requested checks; AI assistants developed the construction, wrote the proof and produced the Lean development."
+      ],
+      [
+        "Verification",
+        "The author reports a Lean 4.37.1 existence proof. Its formal theorem covers all square sizes, containment, disjoint interiors and full coverage; the entire written proof has not been independently assessed."
+      ]
+    ],
+    "topic": "combinatorics",
+    "system": "GPT-6.3 Astra; Codex",
+    "state": "pending",
+    "pc": "https://postcutoff.com/e/2026-12-27-squares-one-to-n-tile-a-rectangle-morikawa-gpt-6-3-astra-lean/",
+    "hasLean": true,
+    "since": "2006"
+  },
+  {
+    "id": "2026-12-27-turan-density-complete-4-graph-five-vertices-11-16-richard-wang",
+    "date": "2026-12-27",
+    "labs": [
+      "OpenAI",
+      "Anthropic",
+      "DeepSeek"
+    ],
+    "name": "Turán density of the complete four-uniform hypergraph on five vertices",
+    "desc": "Richard Wang proposes that the extremal density is 11/16, equivalently that the asymptotic density of the smallest four-set cover of all five-sets is 5/16.",
+    "kind": "Research",
+    "refs": [
+      [
+        "Primary source",
+        "https://hexagonmath.org/abs/2612.09073"
+      ]
+    ],
+    "sections": [
+      [
+        "Human contribution",
+        "Wang chose flag algebra computations and directed the search. GPT-6.3 Astra developed the argument; Claude helped review it."
+      ],
+      [
+        "Verification",
+        "An unrefereed preprint claims an exhaustive integer-arithmetic verification of a finite inequality. No independent replay or Lean formalization was established."
+      ]
+    ],
+    "topic": "extremal-graph-theory",
+    "system": "GPT-6.3 Astra; Codex; Claude Opus 5.6; DeepSeek V4.1 Flash",
+    "state": "pending",
+    "pc": "https://postcutoff.com/e/2026-12-27-turan-density-complete-4-graph-five-vertices-11-16-richard-wang/",
+    "hasLean": false,
+    "since": "1990"
+  },
+  {
+    "id": "2026-12-23-planar-graph-chromatic-roots-dense-thomassen-conjecture-krushkal-graham",
+    "date": "2026-12-23",
+    "labs": [
+      "OpenAI",
+      "Anthropic"
+    ],
+    "name": "Thomassen’s conjecture on planar chromatic roots",
+    "desc": "Vyacheslav Krushkal proposes that simple real roots of the chromatic polynomials of four-connected planar triangulations are dense between 3 and 4. A separate construction is reported by Peter Graham.",
+    "kind": "Research",
+    "refs": [
+      [
+        "Primary source",
+        "https://hexagonmath.org/abs/2612.06741"
+      ]
+    ],
+    "sections": [
+      [
+        "Human contribution",
+        "Krushkal directed his investigation using Astra 6; Graham directed another AI-assisted proof and its Lean development."
+      ],
+      [
+        "Verification",
+        "Post-Cutoff reports two separate constructions and a Mathlib-based Lean check of the second. The statement has not been independently assessed in full and neither preprint is refereed."
+      ]
+    ],
+    "topic": "graph-theory",
+    "system": "GPT-6.3 Astra; Codex; Claude Fable 5.2",
+    "state": "confirmed",
+    "pc": "https://postcutoff.com/e/2026-12-23-planar-graph-chromatic-roots-dense-thomassen-conjecture-krushkal-graham/",
+    "hasLean": true,
+    "since": "1997"
+  },
+  {
+    "id": "2026-12-21-aperiodic-set-two-convex-polygons-pentagon-heptagon-bayly-claude",
+    "date": "2026-12-21",
+    "labs": [
+      "Anthropic"
+    ],
+    "name": "An aperiodic set of two convex polygons",
+    "desc": "Andrew Bayly gives a proposed aperiodic tile set consisting of a convex pentagon and a convex heptagon, without matching rules; the proof reduces tilings to a known aperiodic monotile.",
+    "kind": "Research",
+    "refs": [
+      [
+        "Primary source",
+        "https://arxiv.org/abs/2612.35182"
+      ]
+    ],
+    "sections": [
+      [
+        "Human contribution",
+        "Bayly states that Claude suggested the argument and drafted the text and figures; Bayly checked and takes responsibility for the proof."
+      ],
+      [
+        "Verification",
+        "Unrefereed arXiv version; the author cites an earlier computer-assisted version of the work. No independent specialist review was established."
+      ]
+    ],
+    "topic": "aperiodic-tiling",
+    "system": "Claude",
+    "state": "pending",
+    "pc": "https://postcutoff.com/e/2026-12-21-aperiodic-set-two-convex-polygons-pentagon-heptagon-bayly-claude/",
+    "hasLean": false,
+    "since": "1991"
+  },
+  {
+    "id": "2026-12-21-fermats-last-theorem-shortest-lean-proof-contest-sutherland",
+    "date": "2026-12-21",
+    "labs": [
+      "OpenAI",
+      "Anthropic"
+    ],
+    "name": "Shortening the formal proof of Fermat’s Last Theorem",
+    "desc": "A public contest seeks smaller kernel-checked Lean proofs of the existing theorem. Entry 76 on 27 December uses 13,772,481 canonical bytes above Mathlib, an 80.34% reduction from the baseline.",
+    "kind": "Formalization",
+    "refs": [
+      [
+        "Primary source",
+        "https://andrewvsutherland2.github.io/FLTspeedrun/"
+      ]
+    ],
+    "sections": [
+      [
+        "Human contribution",
+        "Andrew Sutherland designed the benchmark. Participants direct AI systems to optimize proof representations; the cited record credits Deicyde and GPT-6 (Codex)."
+      ],
+      [
+        "Verification",
+        "The leaderboard measures proofs of Mathlib’s fixed statement, checked by Lean and another kernel. This is a formalization benchmark, not a new proof of an open conjecture."
+      ]
+    ],
+    "topic": "number-theory",
+    "system": "GPT-6 (Codex); GPT-6.3 Astra; Claude Opus 5.6",
+    "state": "confirmed",
+    "pc": "https://postcutoff.com/e/2026-12-21-fermats-last-theorem-shortest-lean-proof-contest-sutherland/",
+    "hasLean": true,
+    "since": "1637",
+    "link": "fermats-last-theorem"
+  },
+  {
+    "id": "2026-12-11-waring-problem-2k-plus-1-hypothesis-k-star-davidson-wooley",
+    "date": "2026-12-11",
+    "labs": [
+      "OpenAI",
+      "Anthropic"
+    ],
+    "name": "Waring’s problem and Hypothesis K*",
+    "desc": "Morley Davidson and Trevor Wooley derive Hypothesis K* and bounds on Waring’s number G(k) using the weak Bombieri–Lang conjecture over the rationals.",
+    "kind": "Research",
+    "refs": [
+      [
+        "Primary source",
+        "https://hexagonmath.org/abs/2612.01182"
+      ]
+    ],
+    "sections": [
+      [
+        "Human contribution",
+        "The number theorists developed the deduction with AI assistance; the input conjecture has separately reported AI-assisted Lean proofs."
+      ],
+      [
+        "Verification",
+        "Post-Cutoff reports a formalization of the deduction and independent machine checks of related Bombieri–Lang statements. The deduction relies on that input and is not an unconditional referee verdict."
+      ]
+    ],
+    "topic": "number-theory",
+    "system": "GPT-6.2 Astra; Claude Fable 5.2; unnamed internal OpenAI model",
+    "state": "confirmed",
+    "pc": "https://postcutoff.com/e/2026-12-11-waring-problem-2k-plus-1-hypothesis-k-star-davidson-wooley/",
+    "hasLean": true,
+    "since": "1770",
+    "link": "warings-problem"
+  },
+  {
+    "id": "2026-12-07-equational-theories-project-last-question-677-255-counterexample-simons-astra-opus",
+    "date": "2026-12-07",
+    "labs": [
+      "OpenAI",
+      "Anthropic"
+    ],
+    "name": "A finite counterexample to equation 677 implying equation 255",
+    "desc": "The last unresolved finite implication in the Equational Theories Project is refuted by an explicit finite magma; the project subsequently published smaller examples.",
+    "kind": "Research",
+    "refs": [
+      [
+        "Primary source",
+        "https://teorth.github.io/equational_theories/"
+      ],
+      [
+        "Merged Lean counterexample",
+        "https://github.com/teorth/equational_theories/commit/b70970c4f5496a27981c5b57c06ffde162c57af7"
+      ],
+      [
+        "Original discussion",
+        "https://github.com/teorth/equational_theories/issues/1538"
+      ]
+    ],
+    "sections": [
+      [
+        "Human contribution",
+        "Simons directed an AI-assisted counterexample search; other project contributors verified and reduced the construction."
+      ],
+      [
+        "Verification",
+        "The project’s merged 9 December commit includes a 197-element counterexample in Lean and cites the original counterexample. The finite table is directly testable; later smaller examples are catalogued."
+      ]
+    ],
+    "topic": "abstract-algebra",
+    "system": "GPT-6.2 Astra; Claude Opus 5.5",
+    "state": "confirmed",
+    "pc": "https://postcutoff.com/e/2026-12-07-equational-theories-project-last-question-677-255-counterexample-simons-astra-opus/",
+    "hasLean": true,
+    "since": "2024"
+  },
+  {
+    "id": "2026-08-21-van-der-waerden-numbers-lower-bound-erdos-campos-fox-schildkraut-chatgpt",
+    "date": "2026-08-21",
+    "labs": [
+      "OpenAI"
+    ],
+    "name": "A lower bound for two-colour van der Waerden numbers",
+    "desc": "Marcelo Campos, Jacob Fox and Carl Schildkraut obtain w(k) ≥ (1 − o(1)) k 2^(k−1), confirming the stated growth conjecture of Erdős.",
+    "kind": "Research",
+    "refs": [
+      [
+        "Primary source",
+        "https://arxiv.org/abs/2608.20824"
+      ]
+    ],
+    "sections": [
+      [
+        "Human contribution",
+        "The authors credit ChatGPT 5.6 Sol Pro with discovering the colouring, and wrote the mathematical proof themselves."
+      ],
+      [
+        "Verification",
+        "The arXiv manuscript is a short specialist-authored proof. Post-Cutoff classifies it as confirmed; no journal refereeing is established."
+      ]
+    ],
+    "topic": "combinatorics",
+    "system": "GPT-5.6 Sol",
+    "state": "confirmed",
+    "pc": "https://postcutoff.com/e/2026-08-21-van-der-waerden-numbers-lower-bound-erdos-campos-fox-schildkraut-chatgpt/",
+    "hasLean": false,
+    "since": "1968"
+  },
+  {
+    "id": "2026-08-17-chudnovsky-demailly-conjectures-points-projective-space-ha-sivakumar-chatgpt",
+    "date": "2026-08-17",
+    "labs": [
+      "OpenAI"
+    ],
+    "name": "Chudnovsky’s and Demailly’s conjectures",
+    "desc": "Tài Huy Hà and Aniketh Sivakumar propose the general inequalities on the Waldschmidt constants of finite point sets in projective space over algebraically closed fields of characteristic zero.",
+    "kind": "Research",
+    "refs": [
+      [
+        "Primary source",
+        "https://arxiv.org/abs/2608.16040"
+      ]
+    ],
+    "sections": [
+      [
+        "Human contribution",
+        "The authors credit ChatGPT 5.6 Sol for the positive-characteristic strategy and broad proof plan; they developed, wrote and verified the arguments."
+      ],
+      [
+        "Verification",
+        "Unrefereed arXiv manuscript; the authors report checking the proof, without independent verification."
+      ]
+    ],
+    "topic": "algebraic-geometry",
+    "system": "GPT-5.6 Sol",
+    "state": "pending",
+    "pc": "https://postcutoff.com/e/2026-08-17-chudnovsky-demailly-conjectures-points-projective-space-ha-sivakumar-chatgpt/",
+    "hasLean": false,
+    "since": "1981"
+  },
+  {
+    "id": "openai-386",
+    "date": "2026-12-19",
+    "labs": [
+      "OpenAI"
+    ],
+    "name": "The Birch and Swinnerton-Dyer rank conjecture and Tate–Shafarevich groups",
+    "desc": "OpenAI’s 19 December release proposes the rank equality for elliptic curves over the rationals, along with related finiteness and function-field results. Its 27 December successor separately claims the full leading coefficient formula over number fields.",
+    "kind": "Research",
+    "topic": "algebraic-number-theory",
+    "link": "birch-and-swinnerton-dyer-conjecture",
+    "origin": "OpenAI mathematics collection",
+    "lean": true,
+    "state": "confirmed",
+    "system": "Unnamed internal OpenAI model",
+    "hasLean": true,
+    "source": "OpenAI",
+    "refs": [
+      [
+        "Primary source",
+        "https://github.com/openai/math/blob/main/history.md#december-19-2026"
+      ],
+      [
+        "OpenAI Lean catalogue",
+        "https://github.com/openai/math/blob/main/lean/formalization.yaml"
+      ],
+      [
+        "OpenAI mathematics collection",
+        "https://github.com/openai/math/blob/main/CONTENTS.md#family-386"
+      ],
+      [
+        "Release history",
+        "https://github.com/openai/math/blob/main/history.md"
+      ],
+      [
+        "Clay Mathematics Institute",
+        "https://www.claymath.org/news/millennium-prize-problems-update-2/"
+      ],
+      [
+        "MIT independent check",
+        "https://math.mit.edu/~drew/openai-bsd/"
+      ],
+      [
+        "Finiteness paper correction",
+        "https://github.com/openai/math/blob/main/preprints/Finiteness-of-Tate-Shafarevich-groups-of-abelian-varieties-over-number-fields-December-19-2026/README.md#correction-december-25-2026"
+      ],
+      [
+        "Full BSD follow-up",
+        "https://github.com/openai/math/blob/main/CONTENTS.md#family-387"
+      ]
+    ],
+    "sections": [
+      [
+        "Human contribution",
+        "Manuscripts and Lean attributed to an unnamed internal model; OpenAI researchers released them; independent Lean re-check by Andrew Sutherland (MIT) with Claude Code"
+      ],
+      [
+        "Verification",
+        "Andrew Sutherland reported all 48 checks passing for six formal challenges, including an independently extracted elliptic-curve Riemann hypothesis statement, on 24 December. The checked targets do not cover symmetric-power RH or the higher-dimensional Tate conjecture; the papers are not peer-reviewed."
+      ],
+      [
+        "Correction",
+        "On 27 December the repository added a correction dated 25 December to the generator count in Proposition 18.3 of the Tate–Shafarevich finiteness manuscript; the theorem statement is unchanged."
+      ]
+    ],
+    "papers": [
+      [
+        "On the Birch and Swinnerton-Dyer Conjecture for elliptic curves over ℚ",
+        "https://github.com/openai/math/blob/main/preprints/On-the-Birch-and-Swinnerton-Dyer-Conjecture-for-elliptic-curves-over-Q-December-19-2026/paper.pdf",
+        true
+      ],
+      [
+        "Finiteness of Tate–Shafarevich groups of abelian varieties over number fields",
+        "https://github.com/openai/math/blob/main/preprints/Finiteness-of-Tate-Shafarevich-groups-of-abelian-varieties-over-number-fields-December-19-2026/paper.pdf",
+        true
+      ],
+      [
+        "The Riemann hypothesis for elliptic curves over ℚ and their symmetric powers",
+        "https://github.com/openai/math/blob/main/preprints/The-Riemann-hypothesis-for-elliptic-curves-over-Q-and-their-symmetric-powers-December-19-2026/paper.pdf",
+        false
+      ],
+      [
+        "The Tate conjecture for divisors in positive characteristic",
+        "https://github.com/openai/math/blob/main/preprints/The-Tate-conjecture-for-divisors-in-positive-characteristic-December-19-2026/paper.pdf",
+        true
+      ]
+    ],
+    "pc": "https://postcutoff.com/e/2026-12-19-openai-birch-swinnerton-dyer-rank-conjecture-lean/",
+    "since": "1965"
+  },
+  {
+    "id": "openai-385",
+    "date": "2026-12-14",
+    "labs": [
+      "OpenAI"
+    ],
+    "name": "Beal’s conjecture and powerful progressions",
+    "desc": "Claimed proofs in four AI-written manuscripts; Lean formalization claims Beal's conjecture and Fermat's Last Theorem by a route different from the paper; the other results are not formalized",
+    "kind": "Research",
+    "origin": "OpenAI mathematics collection",
+    "lean": true,
+    "state": "confirmed",
+    "system": "unnamed internal OpenAI model",
+    "hasLean": true,
+    "source": "OpenAI",
+    "refs": [
+      [
+        "Primary source",
+        "https://github.com/openai/math/commit/b114a055eff859a44125453ac48797b1e16702db"
+      ],
+      [
+        "OpenAI Lean catalogue",
+        "https://github.com/openai/math/blob/main/lean/formalization.yaml"
+      ],
+      [
+        "OpenAI mathematics collection",
+        "https://github.com/openai/math/blob/main/CONTENTS.md#family-385"
+      ],
+      [
+        "Release history",
+        "https://github.com/openai/math/blob/main/history.md"
+      ]
+    ],
+    "sections": [
+      [
+        "Human contribution",
+        "OpenAI says an unnamed internal model produced the manuscripts and Lean proofs; human roles in selection and checking are not described"
+      ],
+      [
+        "Verification",
+        "Post-Cutoff reports that Andrew Sutherland independently checked the Lean Beal and Fermat comparator proofs, and that Bhavik Mehta later shortened the formal proof. The Erdős–Mollin–Walsh and companion manuscript claims are not covered by those formal checks; no referee verdict."
+      ]
+    ],
+    "papers": [
+      [
+        "Beal’s conjecture and primes of order three",
+        "https://github.com/openai/math/blob/main/preprints/Beals-conjecture-and-primes-of-order-three-December-14-2026/paper.pdf",
+        true
+      ],
+      [
+        "The Erdős–Mollin–Walsh conjecture and gaps in powerful progressions",
+        "https://github.com/openai/math/blob/main/preprints/The-Erdos-Mollin-Walsh-conjecture-and-gaps-in-powerful-progressions-December-14-2026/paper.pdf",
+        false
+      ],
+      [
+        "Simultaneous adelic comparison and arithmetic tensor geometry",
+        "https://github.com/openai/math/blob/main/preprints/Simultaneous-adelic-comparison-and-arithmetic-tensor-geometry-December-14-2026/paper.pdf",
+        false
+      ],
+      [
+        "Absolute spectral height inequalities on the projective line",
+        "https://github.com/openai/math/blob/main/preprints/Absolute-spectral-height-inequalities-on-the-projective-line-December-14-2026/paper.pdf",
+        false
+      ]
+    ],
+    "pc": "https://postcutoff.com/e/2026-12-15-openai-beal-conjecture-fermat-erdos-mollin-walsh-claim/",
+    "since": "1993"
+  },
+  {
+    "id": "2026-12-19-langton-ant-highway-conjecture-disproved-gundersen-codex-claude-lean",
+    "date": "2026-12-19",
+    "labs": [
+      "OpenAI",
+      "Anthropic"
+    ],
+    "name": "Highway conjecture for Langton's ant: from every finite initial configuration the ant eventually builds the 104-step periodic highway",
+    "desc": "Counterexample: from an explicit 741-black-square board the ant traces an expanding square spiral whose turn sequence is never eventually periodic; argument and finite computations formalized in Lean 4",
+    "kind": "Research",
+    "state": "confirmed",
+    "system": "Codex; GPT-6.3 Astra; GPT-6.2 Astra; GPT-6 Astra; Claude Fable 5.2; Claude Fable 5.1; Claude Opus 5.5",
+    "hasLean": true,
+    "refs": [
+      [
+        "Primary source",
+        "https://hexagonmath.org/abs/2612.04270"
+      ]
+    ],
+    "sections": [
+      [
+        "Human contribution",
+        "Gundersen directed the investigation and checked the counterexample, the spiral structure and the induction; AI agents ran the search that found the board, developed the proof, formalized it in Lean and drafted most of the text"
+      ],
+      [
+        "Verification",
+        "Post-Cutoff now reports the author’s Lean proof and independent smaller configurations with formal or finite certificates by other researchers. The paper remains unrefereed."
+      ]
+    ],
+    "pc": "https://postcutoff.com/e/2026-12-19-langton-ant-highway-conjecture-disproved-gundersen-codex-claude-lean/"
+  },
+  {
+    "id": "2026-12-13-bang-plank-conjecture-proof-krachun-balitskiy-gpt-6-3-astra",
+    "date": "2026-12-13",
+    "labs": [
+      "OpenAI",
+      "Anthropic"
+    ],
+    "name": "Bang's affine plank conjecture (1951): planks covering a convex body have relative widths summing to at least 1",
+    "desc": "Proof for every compact convex body in every dimension, by an integration argument with log-concave densities over 3^n sign words",
+    "kind": "Research",
+    "topic": "euclidean-geometry",
+    "state": "confirmed",
+    "system": "GPT-6.3 Astra; Claude Fable 5.2",
+    "refs": [
+      [
+        "Primary source",
+        "https://hexagonmath.org/abs/2612.01526"
+      ]
+    ],
+    "sections": [
+      [
+        "Human contribution",
+        "Krachun and Balitskiy posed the problem to the model and checked the proof; they state GPT-6.3 Astra found it, Claude Fable 5.2 wrote the exposition, and they claim no credit"
+      ],
+      [
+        "Verification",
+        "Post-Cutoff reports a Palomar-registered Mathlib-only formulation checked by several kernels and read by two specialists; the preprint has not been refereed."
+      ]
+    ],
+    "pc": "https://postcutoff.com/e/2026-12-13-bang-plank-conjecture-proof-krachun-balitskiy-gpt-6-3-astra/",
+    "since": "1951",
+    "hasLean": true
+  },
+  {
+    "id": "2026-12-11-jacobson-conjecture-noetherian-rings-counterexample-fang-bell-claude-fable",
+    "date": "2026-12-11",
+    "labs": [
+      "OpenAI",
+      "Anthropic"
+    ],
+    "name": "Jacobson's conjecture (Jacobson 1956; two-sided form after Herstein 1965): in a left and right noetherian ring the intersection of the powers of the Jacobson radical is zero",
+    "desc": "Disproved (claimed): an explicit left and right noetherian complex algebra with ∩ J(R)ⁿ ≠ 0",
+    "kind": "Research",
+    "state": "confirmed",
+    "system": "Claude Fable 5.2; ChatGPT-6 Astra",
+    "refs": [
+      [
+        "Primary source",
+        "https://arxiv.org/abs/2612.17947"
+      ]
+    ],
+    "sections": [
+      [
+        "Human contribution",
+        "AI-led discovery: Fang ran a months-long AI-assisted investigation (ChatGPT notes, then about ten days with Claude); Claude found the construction and proof; Bell wrote exposition and literature context"
+      ],
+      [
+        "Verification",
+        "Post-Cutoff reports a Palomar-registered Lean counterexample and a separate ring-theoretic check by Jason Bell, who was not involved in discovering it. The paper remains unrefereed."
+      ]
+    ],
+    "pc": "https://postcutoff.com/e/2026-12-11-jacobson-conjecture-noetherian-rings-counterexample-fang-bell-claude-fable/",
+    "since": "1956",
+    "hasLean": true
+  },
+  {
+    "id": "2026-12-10-exotic-s2xs2-and-cp2-kronheimer-szabo-alpoge-claude-gluing",
+    "date": "2026-12-10",
+    "labs": [
+      "OpenAI",
+      "Anthropic"
+    ],
+    "name": "Exotic smooth structures on S²×S² and on CP²#(−CP²) (the smallest closed simply connected 4-manifolds after S⁴ and CP²); smooth 4D Poincaré conjecture",
+    "desc": "Claimed exotic symplectic S²×S² with infinitely many exotic fillings, and an exotic minimal symplectic CP²#(−CP²) with infinitely many exotic siblings, both from the Alpöge–Claude cornered-folded gluing; a second, Claude-made Lean disproof of the smooth 4D Poincaré conjecture",
+    "kind": "Research",
+    "topic": "topology",
+    "state": "confirmed",
+    "system": "Claude (internal; Anthropic); ChatGPT-6.2 Astra; Claude Fable 5.2",
+    "hasLean": true,
+    "refs": [
+      [
+        "Primary source",
+        "https://hexagonmath.org/abs/2612.00992"
+      ]
+    ],
+    "sections": [
+      [
+        "Human contribution",
+        "Alpöge produced the Lean code with an internal Claude; Kronheimer posed questions while ChatGPT proposed arguments, wrote code and drafted his paper; Szabó's computations were carried out by ChatGPT and he reports understanding all of it"
+      ],
+      [
+        "Verification",
+        "Post-Cutoff cites separate specialist constructions by Akhmedov and by Baykur and Hamada in December. They are unrefereed preprints and these examples have not been formalized there."
+      ]
+    ],
+    "pc": "https://postcutoff.com/e/2026-12-10-exotic-s2xs2-and-cp2-kronheimer-szabo-alpoge-claude-gluing/"
+  },
+  {
+    "id": "2026-12-10-polynomial-inverse-theorem-u4-norm-green-peluse-chatgpt-6-2-astra",
+    "date": "2026-12-10",
+    "labs": [
+      "OpenAI",
+      "Google DeepMind"
+    ],
+    "name": "Polynomial bounds in the inverse theorem for the Gowers U⁴ norm over finite fields",
+    "desc": "Correlation δ^{C(p)} with a cubic polynomial phase whenever ‖f‖_{U⁴(F_p^n)} ≥ δ, for every prime p",
+    "kind": "Research",
+    "state": "confirmed",
+    "system": "GPT-6.2 Astra; Gemini (internal; parallel work)",
+    "refs": [
+      [
+        "Primary source",
+        "https://arxiv.org/abs/2612.13906"
+      ]
+    ],
+    "sections": [
+      [
+        "Human contribution",
+        "ChatGPT-6.2 Astra generated the initial proof from the authors' prompt; the authors reorganised and rewrote it (manuscript fully human-written)"
+      ],
+      [
+        "Verification",
+        "Post-Cutoff reports a hand-written proof of the inverse theorem and a similar result from another team; the four-prime-squares application also has simultaneous approaches. No formal check or refereeing is reported."
+      ]
+    ],
+    "pc": "https://postcutoff.com/e/2026-12-10-polynomial-inverse-theorem-u4-norm-green-peluse-chatgpt-6-2-astra/"
+  },
+  {
+    "id": "2026-09-11-medvedev-logic-undecidable",
+    "date": "2026-09-11",
+    "labs": [
+      "OpenAI",
+      "Anthropic"
+    ],
+    "name": "Decidability of Medvedev's logic of finite problems",
+    "desc": "Medvedev's logic (and Skvortsov's logic) is undecidable.",
+    "kind": "Research",
+    "state": "confirmed",
+    "system": "GPT-5.6 Sol (ChatGPT); Claude Opus 5",
+    "hasLean": true,
+    "refs": [
+      [
+        "Primary source",
+        "https://arxiv.org/abs/2609.13359"
+      ]
+    ],
+    "sections": [
+      [
+        "Human contribution",
+        "Humans chose the problem and wrote structured prompts; ChatGPT found the core construction; the humans checked and rewrote it"
+      ],
+      [
+        "Verification",
+        "Post-Cutoff reports two independent papers and author-run Lean checks of parts of their arguments, plus subsequent work by another logician. No full referee verdict is reported."
+      ]
+    ],
+    "pc": "https://postcutoff.com/e/2026-09-11-medvedev-logic-undecidable/",
+    "since": "1962"
+  }
+]

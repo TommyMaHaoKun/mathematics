@@ -586,7 +586,7 @@ function showRecord(x){
  const links=x.labs.filter(v=>v!=='Other systems').map(lab=>link('/recent?org='+encodeURIComponent(lab),esc(lab)+' '+arrow(),'backlink')).join('')
  const dates=x.repo?'<p class="desc">The date is the creation date of the public repository.</p>':''
  const status=x.origin==='OpenAI mathematics collection'&&x.lean?'<p class="desc">OpenAI groups related manuscripts by result. A Lean label marks a paper in its formalization catalogue.</p>':''
- const notes=x.pc&&x.kind!=='Reading list'?'<p class="desc">Review status follows Post-Cutoff’s December 26 catalogue.</p>':''
+ const notes=x.pc&&x.kind!=='Reading list'?'<p class="desc">Review status follows the cited Post-Cutoff record; verification notes describe the scope of reported checks.</p>':''
  const body='<article class="story work-text"><div class="prose">'+summary+(x.origin==='Erdős Problems'&&x.sections.length===1?'':sections)+'</div>'+paperList+refs+credit+'</article>'
  shell(title+'<p class="work-meta">'+meta+'</p>'+authors+'<div class="reading"><div class="reader">'+body+'</div><aside class="sidebar">'+reading+dates+status+notes+links+'</aside></div>','paper record')
 }

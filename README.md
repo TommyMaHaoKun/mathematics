@@ -71,7 +71,11 @@ python tests/archive_audit.py
 python tests/recent.py
 ```
 
-For a new release, refresh the catalogues and the corresponding preprint tree together. Check new, corrected and withdrawn records against the source archives. Review the cross-references, attribution, dates, company aliases and date window in the builder and tests. The source snapshot is updated manually.
+The original June–December 2026 release snapshot is frozen; its historical cutoff remains December 27. For subsequent releases, keep complete, independently reviewed records in `tools/recent_updates.json` (a JSON array keyed by stable record IDs). Reuse an ID for a correction or substantial revision; check primary manuscript URLs, author and organization attribution, dates, and proof status before editing. An existing ID in the updates is a deliberate replacement. Review the current archive before applying changes.
+
+Apply incremental records without the source cache using `python tools/recent_updates.py`. Use `--data-dir` and `--updates` to work on a staging copy. The full builder also merges these editorial records before emitting the archive, so rebuilding the historical snapshot preserves later work. Both indexes must agree and an identical update must be a no-op. The source audit uses the current Shanghai date; when adding OpenAI manuscript paths, refresh the corresponding preprint tree together with the verified records so the source audit can still check those paths.
+
+On the editorial workstation, run `python tests/recent_updates.py` to exercise a future date, a revision, a full rebuild, the list, search, and detail in a temporary local copy. The synthetic test is never added to the published archive.
 
 ## Publish and check Vercel
 

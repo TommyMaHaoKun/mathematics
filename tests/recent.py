@@ -12,6 +12,15 @@ def fits():
     assert p.evaluate('document.documentElement.scrollWidth-innerWidth')<=1, p.url
 goto('/recent')
 assert count()==36
+goto('/recent?org=OpenAI&type=company')
+q('.work-tools input').fill('Synthetic arithmetic cohomology')
+assert q('a[href^="/recent/openai-387"]').count()==1
+click('a[href^="/recent/openai-387"]')
+assert q('.work-text .sources').first.locator('a').count()==8
+assert q('.work-text a[href="https://math.mit.edu/~drew/full-bsd/"]').count()==1
+assert 'Birch and Swinnerton-Dyer' in p.title()
+fits()
+goto('/recent')
 choose('All organizations','OpenAI')
 choose('All months','2026-12')
 choose('All types','company')

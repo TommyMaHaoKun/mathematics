@@ -1,10 +1,13 @@
 """Verify the generated records and manuscript paths against the local release snapshot."""
-import json, gzip, re
+import json, gzip, re, sys
 from collections import Counter
 from pathlib import Path
 from urllib.parse import urlsplit, unquote
 from datetime import date
 root=Path(__file__).resolve().parents[1]
+sys.path.insert(0,str(root/'tools'))
+from recent_updates import today
+AS_OF=today()
 def data(name):
     return json.load(gzip.open(root/'public/data'/(name+'.bin')))
 works=data('work')
@@ -21,7 +24,7 @@ for x in works:
     key=x['id']
     record=refs[key]
     assert re.fullmatch('[a-z0-9-]+',key)
-    assert date(2026,6,1)<=date.fromisoformat(x['date'])<=date(2026,12,27)
+    assert date(2026,6,1)<=date.fromisoformat(x['date'])<=AS_OF
     for k in ('topic','link'):
         if x.get(k):assert x[k] in topics
     assert x['name'].strip() and record['refs']

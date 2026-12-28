@@ -351,13 +351,18 @@ for item in rows.values():
  if item.get('pc') and item['kind']!='Reading list' and not item['labs']:raise ValueError(item)
  if item.get('papers'):assert all(p[0] for p in item['papers'])
 records=sorted(rows.values(),key=lambda x:(x['date'],x['kind']!='Reading list',bool(x.get('link')),bool(x.get('origin')),bool(x.get('papers'))),reverse=True)
-print('Records',len(records),'Erdős',len(eprows),'By type',Counter(r['kind']for r in records))
+print('Snapshot records',len(records),'Erdős',len(eprows),'By type',Counter(r['kind']for r in records))
 print('Organization tags',Counter(x for r in records for x in r['labs']))
 print('Months',Counter(r['date'][:7]for r in records))
 print('Links',len(set(a[1]for r in records for a in r['refs']+r.get('papers',[]))))
 def encode(o):return json.dumps(o,separators=(',',':'),ensure_ascii=False).encode()
 def emit(k,o):Path('public/data/'+k+'.bin').write_bytes(gzip.compress(encode(o),compresslevel=8,mtime=0))
 # Two independent requests keep the home page and normal encyclopedia articles lightweight.
-emit('work',[{k:v for k,v in r.items() if v and k not in ('refs','papers','sections','pc','since')} for r in records])
-emit('references',{r['id']:{k:v for k,v in r.items() if k in ('refs','papers','sections','pc','since')}for r in records})
-
+work = [{k:v for k,v in r.items() if v and k not in ('refs','papers','sections','pc','since')} for r in records]
+references = {r['id']:{k:v for k,v in r.items() if k in ('refs','papers','sections','pc','since')} for r in records}
+# Merge reviewed post-snapshot entries before writing either output.
+from recent_updates import merge, load_updates, today
+work, references = merge(work, references, load_updates(), topics, today())
+print('Final records',len(work))
+emit('work',work)
+emit('references',references)
