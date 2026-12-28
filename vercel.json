@@ -9,7 +9,7 @@
   },
   "rewrites": [
     {
-      "source": "/((?:tree|path|network|read|topics|index|recent|research|credits)(?:/.*)?)",
+      "source": "/((?:tree|path|network|gallery|read|topics|index|recent|research|credits)(?:/.*)?)",
       "destination": "/index.html"
     }
   ],

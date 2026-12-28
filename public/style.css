@@ -6,6 +6,7 @@
 *{box-sizing:border-box}
 body{--paper:#f8f6f0;--ink:#26251e;--quiet:#646157;--line:#bbb7aa;--accent:#af421e;--faint:color-mix(in srgb,var(--ink) 16%,transparent);margin:0;background:var(--paper);color:var(--ink);font:400 16px/1.48 var(--sans);-webkit-font-smoothing:antialiased;transition:background-color .25s,color .22s}
 body[data-view=network]{--paper:#101d24;--ink:#f6efdd;--quiet:#bfcdcd;--line:#70888c;--accent:#f0c793}
+body[data-view=gallery]{--paper:#f4efe5;--ink:#211f1f;--quiet:#564f45;--accent:#a33719;--head:clamp(73px,6.4vw,96px)}
 body[data-view=read]{--paper:#f7f8fb;--ink:#161d2c;--quiet:#505867;--accent:#233ea4}
 a{color:inherit;text-decoration:none;cursor:pointer;transition:color .16s}
 button,input{border:0;color:inherit;background:none;font:inherit;border-radius:0;padding:0}
@@ -164,7 +165,7 @@ dialog input::-webkit-search-cancel-button{display:none}
 .dir{display:flex}
 @media(min-width:761px) and (max-width:1040px){
  header{grid-template-columns:auto 1fr auto;gap:16px}
- header nav{justify-content:center;gap:18px}
+ header nav{justify-content:center;gap:clamp(11px,1.7vw,18px)}
  .fields{font-size:clamp(17px,2.2vw,23px)}
  .subjects{font-size:clamp(17px,2vw,20px)}
  .atlas{grid-template-columns:29% 28% 35%;column-gap:4%}
@@ -182,7 +183,8 @@ dialog input::-webkit-search-cancel-button{display:none}
  .brand{font-size:29px;gap:7px}
  .actions{grid-area:1/2;gap:13px;font-size:14px}
  .actions svg{width:19px}
- header nav{grid-row:2;grid-column:1/-1;justify-content:center;gap:clamp(19px,7vw,50px);font-size:15px}
+ header nav{grid-row:2;grid-column:1/-1;justify-content:center;gap:clamp(12px,calc(12vw - 26px),45px);font-size:clamp(13px,3.65vw,15px)}
+ body[data-view=gallery]{--head:109px}
  .map-shell{padding:0 4vw}
  .atlas{grid-template-columns:44% 46%;column-gap:10%;padding:0 0 0 6.4%;height:auto;margin:25px auto 4px}
  .fields{height:auto;grid-auto-rows:minmax(39px,auto);font-size:clamp(16px,4.6vw,22px)}
@@ -226,7 +228,7 @@ dialog input::-webkit-search-cancel-button{display:none}
  .matches .row>span{font-size:20px}
  .matches .row small{max-width:27%}
 }
-@media(max-width:380px){.brand{font-size:24px}.actions{font-size:13px;gap:7px}.twig{font-size:16px}header nav{font-size:14px}.feature-links{column-gap:17px}.map-shell{padding:0 3vw}.atlas{padding-left:5.3%}.feature{margin-left:-5.3%}}
+@media(max-width:380px){.brand{font-size:24px}.actions{font-size:13px;gap:7px}.twig{font-size:16px}.feature-links{column-gap:17px}.map-shell{padding:0 3vw}.atlas{padding-left:5.3%}.feature{margin-left:-5.3%}}
 @media(prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}
 
 .summary{max-height:8em;overflow:hidden}

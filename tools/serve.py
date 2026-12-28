@@ -10,7 +10,7 @@ class Static(SimpleHTTPRequestHandler):
   if path=='/api/sections':
    from api.sections import respond
    return respond(self)
-  if path.split('/')[1] in ['tree','path','network','read','topics','index','research','credits','recent']:
+  if path.split('/')[1] in ['tree','path','network','gallery','read','topics','index','research','credits','recent']:
    self.path='/index.html'
   super().do_GET()
  def log_message(self,*args):pass

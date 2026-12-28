@@ -75,11 +75,12 @@ function wikiAttribution(x){
  const name=x.wiki||x.name
  return '<div class="credit">'+out(wiki(name),'Wikipedia contributors · '+name)+'<span>Edited excerpts, '+out('https://creativecommons.org/licenses/by-sa/4.0/','CC BY-SA 4.0')+'</span></div>'
 }
+let gallery=null
 function header(){
- const current=['tree','network','path'].includes(view)?view:''
+ const current=['tree','network','path','gallery'].includes(view)?view:''
  for(let a of all('header nav a')){
   const id=a.dataset.mode
-  a.href=route(id,id==='tree'?family(focusId):focusId)
+  a.href=id==='gallery'?'/gallery':route(id,id==='tree'?family(focusId):focusId)
   if(id===current)a.setAttribute('aria-current','page');else a.removeAttribute('aria-current')
  }
  $('.recent').classList.toggle('current',view==='recent')
@@ -142,9 +143,10 @@ async function render(){
  const token=++revision
  const parts=location.pathname.split('/').filter(Boolean)
  view=parts[0]||'tree'
- if(parts[1]&&get(parts[1])&&view!=='research')focusId=parts[1]
+ if(parts[1]&&get(parts[1])&&!['research','gallery'].includes(view))focusId=parts[1]
  else if(!parts.length)focusId=home
  if(graph&&(view!=='network'||!get(parts[1]))){graph.destroy();graph=null}
+ if(gallery&&view!=='gallery'){gallery.destroy();gallery=null}
  const treeChild=view==='tree'&&get(focusId)?.parent&&(!parts[1]||get(parts[1]))
  const oldDirectory=view==='topics'&&get(parts[1])&&!new URLSearchParams(location.search).has('show')
  if(treeChild||oldDirectory){
@@ -159,6 +161,15 @@ async function render(){
  const item=get(focusId)
  if(!item)return noMatch()
  if(view==='tree')showTree(item)
+ else if(view==='gallery'){
+  if(!gallery){
+   page.innerHTML='<div class="loader" role="status" aria-label="Opening gallery"></div>'
+   const {mountGallery}=await import('./studio/gallery.js')
+   if(token!==revision)return
+   gallery=mountGallery(page)
+  }
+  gallery.select(parts[1],history.state?.gallery)
+ }
  else if(view==='path')showPath(item)
  else if(view==='network')showNetwork(item)
  else if(view==='read')await showArticle(item,token)
@@ -177,7 +188,7 @@ function go(path,keep=false){
  if(dialog.open)dialog.close()
  const same=location.pathname+location.search===path
  if(same&&graph){graph.select(focusId);return}
- history.replaceState({top:y,filter:$('.directory .filter')?.value,listTop:$('.topic-list')?.scrollTop,camera:graph?.camera()},'',location.href)
+ history.replaceState({top:y,filter:$('.directory .filter')?.value,listTop:$('.topic-list')?.scrollTop,camera:graph?.camera(),gallery:gallery?.snapshot()},'',location.href)
  if(!same)history.pushState({top:0},'',path)
  preserve=keep?y:0
  render().catch(routeError)

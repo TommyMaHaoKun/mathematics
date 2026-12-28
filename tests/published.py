@@ -8,6 +8,7 @@ public = Path(__file__).resolve().parent.parent / 'public'
 routes = ['/', '/tree/counting', '/path/addition', '/network/fourier-analysis',
           '/read/pythagorean-theorem', '/recent', '/research/42A38', '/index?letter=B', '/credits']
 routes += ['/recent/openai-386','/recent/google-formal-papers','/recent?org=Anthropic','/recent?type=company']
+routes += ['/gallery'] + ['/gallery/' + p.stem[:-6] for p in (public/'studio/plates').glob('*-thumb.webp')]
 assets = {'/' + p.relative_to(public).as_posix(): p for p in public.rglob('*') if p.is_file()}
 checks = [(k, f) for k,f in assets.items() if k != '/index.html']
 checks += [(k,public/'index.html') for k in routes]

@@ -11,6 +11,7 @@ source/*
 !source/thm.json
 !source/package.json
 !source/package-lock.json
+!source/studio.mjs
 tests/shots/
 *.zip
 

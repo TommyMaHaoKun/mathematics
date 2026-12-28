@@ -8,6 +8,7 @@
 | Subjects | Browse the current topic by discipline. |
 | Prerequisites | Find earlier and later concepts in the same learning path. |
 | Network | Move across fields through relationships with the selected subject. |
+| Gallery | Explore mathematics inside a three-dimensional interpretation of a painting. |
 | Recent work | Find dated research developments and follow their sources. |
 | Search icon | Search all articles and classifications, or locate nodes in the network. |
 | Highlight and underline | Identify the active view without relying on color alone. |
@@ -19,6 +20,50 @@
 | Outward arrow | Warn that a reference opens separately. |
 | Loading indicator | Show that a requested view or article is being retrieved. |
 | This atlas requires JavaScript to draw the connections between topics. | Explain how to display the site if scripting is disabled. |
+
+## Gallery
+
+| Element or text | Reader purpose |
+| --- | --- |
+| Opening gallery | Announce the change of view while the 3D renderer loads. |
+| Circles in a Circle | Identify the ring of spheres and crossed bands. |
+| Transverse Line | Identify the diagonal crossing the circular chamber. |
+| Orange | Identify the suspended checkerboard and orange ribbon. |
+| Yellow–Red–Blue | Identify the composition with the curling black stroke. |
+| Delicate Tension | Identify the sloping mast and its fan of lines. |
+| Upward | Identify the two-tone semicircle and stepped base. |
+| Wassily Kandinsky, 1923 / 1925 / 1929 and the outward arrow | Credit the artist, give the year and open the museum record. |
+| Movable model | See which objects align from one angle but separate from another. |
+| Six painting thumbnails | Select a composition by its shapes and colors. |
+| Line under a thumbnail | Locate the selected painting in the row. |
+| 2D | Face the picture directly with parallel projection. |
+| Depth slider | Move continuously between the picture plane and the spatial view. |
+| 3D | Restore the angled perspective. |
+| Reset view | Return to the entry position, framing or original experiment value. |
+| Full screen and Exit full screen | Use the whole display, then return to the website. |
+| Enter painting and arrow | Step inside the selected composition. |
+| Back arrow and nearest title | Return to the painting closest to the visitor. |
+| Mouse look | Turn continuously without having to hold the mouse button. |
+| W A S D and Move | Identify the four movement keys. |
+| Q E and Down / up | Identify the two keys that change eye height. |
+| Shift and Faster | Move quickly between distant works. |
+| Drag to look | Turn the view without capturing the mouse. |
+| Esc and Exit | Leave the walk from the keyboard. |
+| Esc and Release mouse | Return the pointer to the browser when mouse look is active. |
+| Touch joystick | Move through space while the other hand steers. |
+| Move up and Move down arrows | Change height on touchscreens. |
+| Question and forward arrow | Open an experiment based on an object in the painting. |
+| Close icon, Back to painting | Return to the same angle and zoom after an experiment. |
+| Experiment question and problem statement | Identify which relationship to investigate and which quantities stay fixed. |
+| Parameter slider and numeric value | Set an exact value and see its effect on the construction. |
+| Computed result and interpretation | Connect the visible change to the equation, count or special case. |
+| When do the spheres touch? / Depth gap / Pythagorean theorem | Relate separation in depth to the distance between sphere centers. |
+| How long is the chord? / Distance from center / Chords | Compare the chord, tangent and disjoint cases. |
+| Which squares outnumber the others? / Squares per side / Parity | Pair colors and count leftover squares. |
+| How does a curve take shape? / Position t / Bézier curves | Follow repeated interpolation along a single brushstroke. |
+| How steep is the line? / Inclination / Slope | Compare positive, negative, horizontal and vertical directions. |
+| How much of a circle? / Central angle / Area of a circle | Relate the turn of a radius to the area it sweeps out. |
+| Topic name and forward arrow | Read the associated article and access its textbook. |
 
 ## Textbooks
 
