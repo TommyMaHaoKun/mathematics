@@ -105,8 +105,8 @@
 
 #let colophon() = {
   pagebreak(weak: true)
-  set text(font: serif, size: 8.7pt, fill: ink)
-  set par(leading: .39em, spacing: .7em)
+  set text(font: serif, size: 8.25pt, fill: ink)
+  set par(leading: .33em, spacing: .53em)
   let lines = read("/LICENSE").trim().split("\n\n")
   for (i, part) in lines.enumerate() {
     let plain = part.trim().replace(regex("\s+"), " ")
