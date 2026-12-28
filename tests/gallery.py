@@ -1,6 +1,8 @@
 """Exercise the live 3D gallery with a browser, keyboard, mouse and two touches."""
 from math import dist
+from time import monotonic
 from urllib.parse import urlparse
+from playwright.sync_api import expect
 from preview import p, q, browser, base, goto, end, wait, size, errors
 
 cases = [
@@ -32,6 +34,15 @@ def view(page=p):
     return page.evaluate('window.views.at(-1)')
 
 
+def until(page, predicate, timeout=12):
+    # Poll through Playwright without evaluating a string inside the page's CSP.
+    deadline = monotonic() + timeout
+    while not predicate():
+        if monotonic() > deadline:
+            raise AssertionError(('Timed out in gallery', page.url, page.viewport_size))
+        page.wait_for_timeout(50)
+
+
 def ok(page=p):
     result = page.evaluate("""()=>{
       const rect=e=>e.getBoundingClientRect(), failures=[]
@@ -56,12 +67,13 @@ def ok(page=p):
 
 
 def frame(page=p):
-    page.wait_for_function("document.querySelector('.g-ready canvas')?.width>0 && window.views?.length>0")
+    page.locator('.g-ready canvas').wait_for()
+    until(page, lambda: view(page))
 
 
 def walk(page=p):
     page.locator('.g-enter').click()
-    page.wait_for_function('window.views.at(-1)?.fov>=68')
+    until(page, lambda: view(page)['fov'] >= 68)
     assert page.locator('.inside').is_visible()
     ok(page)
 
@@ -80,7 +92,7 @@ def test_desktop():
     q('a[data-mode="gallery"]').click()
     frame()
     assert q('.g-works a').count() == len(cases)
-    p.wait_for_function("[...document.querySelectorAll('.g-works img')].every(img=>img.naturalWidth>0)")
+    until(p, lambda: q('.g-works img').evaluate_all("imgs=>imgs.every(img=>img.naturalWidth>0)"))
     assert q('header [aria-current]').inner_text() == 'Gallery'
     ok()
     first = view()
@@ -98,9 +110,9 @@ def test_desktop():
     p.keyboard.press('Escape')
     q('.g-experiment').wait_for(state='hidden')
     q('[data-depth="0"]').click()
-    p.wait_for_function("window.views.at(-1).ortho")
+    until(p, lambda: view()['ortho'])
     q('[data-depth="1"]').click()
-    p.wait_for_function("!window.views.at(-1).ortho")
+    until(p, lambda: not view()['ortho'])
     p.mouse.move(680, 455)
     p.mouse.down()
     p.mouse.move(881, 481, steps=4)
@@ -108,14 +120,14 @@ def test_desktop():
     assert dist(view()['q'], first['q']) > .12
     before = view()
     p.mouse.wheel(0, -316)
-    p.wait_for_function('(r)=>Math.hypot(...window.views.at(-1).p)<r', arg=dist(before['p'], [0,0,0])*.9)
+    until(p, lambda: dist(view()['p'], [0,0,0]) < dist(before['p'], [0,0,0])*.9)
     q('.g-reset').click()
     p.wait_for_timeout(220)
     assert dist(view()['q'], first['q']) < .01
     q('.g-full').click()
-    p.wait_for_function("document.fullscreenElement || document.querySelector('.expanded')")
+    until(p, lambda: p.evaluate("!!(document.fullscreenElement || document.querySelector('.expanded'))"))
     q('.g-full').click()
-    p.wait_for_function("!document.fullscreenElement&&!document.querySelector('.expanded')")
+    until(p, lambda: p.evaluate("!document.fullscreenElement&&!document.querySelector('.expanded')"))
     for i, (slug, article, checks) in enumerate(cases):
         q('.g-works a').nth(i).click()
         q(f'.g-works [href="/gallery/{slug}"][aria-current]').wait_for()
@@ -126,7 +138,7 @@ def test_desktop():
         assert q('.g-reading').get_attribute('href') == '/read/'+article
         for value, expected in checks:
             q('#g-param').fill(str(value))
-            p.wait_for_function("s=>document.querySelector('.g-result').innerText.includes(s)",arg=expected)
+            expect(q('.g-result')).to_contain_text(expected)
             ok()
         q('.g-close').click()
         walk()
@@ -233,7 +245,7 @@ def test_software():
     before=signature()
     page.keyboard.down('Shift')
     page.keyboard.down('w')
-    page.wait_for_function("document.querySelector('.g-leave span').textContent!=='Circles in a Circle'",timeout=9000)
+    expect(page.locator('.g-leave span')).not_to_have_text('Circles in a Circle',timeout=9000)
     page.keyboard.up('w')
     page.keyboard.up('Shift')
     page.wait_for_timeout(300)
