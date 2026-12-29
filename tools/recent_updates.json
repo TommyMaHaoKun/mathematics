@@ -8,6 +8,14 @@
     "name": "The Birch and Swinnerton-Dyer conjecture for abelian varieties over number fields",
     "desc": "Eight manuscripts propose the full Birch and Swinnerton-Dyer formula, including the rank and exact leading Taylor coefficient of the Hasse–Weil L-function, for every abelian variety over a number field.",
     "kind": "Research",
+    "topic": "algebraic-number-theory",
+    "link": "birch-and-swinnerton-dyer-conjecture",
+    "origin": "OpenAI mathematics collection",
+    "lean": true,
+    "hasLean": true,
+    "source": "OpenAI",
+    "state": "pending",
+    "system": "Unnamed internal OpenAI model",
     "refs": [
       [
         "OpenAI mathematics collection",
@@ -36,6 +44,10 @@
       [
         "Clay Mathematics Institute: prior update",
         "https://www.claymath.org/news/millennium-prize-problems-update-2/"
+      ],
+      [
+        "Michael Rubinstein: independent Waterloo checks",
+        "https://mrubinst.github.io/openai-bsd-lean-check/"
       ]
     ],
     "sections": [
@@ -53,12 +65,9 @@
       ],
       [
         "Verification",
-        "At the last posted independent update (27 December 2026, 17:27 UTC), Andrew Sutherland reported 11 exported challenges and 70 of 88 checks passing, with full BSD challenges still running. This checks the stated formal targets, not their mathematical interpretation or the papers themselves. No peer review or Clay prize determination has been established."
+        "Sutherland’s MIT page (27 Dec, 17:27 UTC) still reports 70/88 checks passed, full BSD comparators running. On 29 Dec at 00:15 UTC, Michael Rubinstein’s Waterloo check reported all 18,108 modules compiled, both independent compare tools passed all 11 challenge pairs, 18,085/18,108 modules replayed, official Comparator 2/11 (monodromy and elliptic-curve RH), and 3/6 export kernels accepted. The remaining checks are in progress. Matching the challenge statements to the ordinary mathematical conjectures and peer review are separate tasks; no prize determination."
       ]
     ],
-    "topic": "algebraic-number-theory",
-    "link": "birch-and-swinnerton-dyer-conjecture",
-    "origin": "OpenAI mathematics collection",
     "papers": [
       [
         "Artin holomorphy and positive interpolation",
@@ -101,11 +110,6 @@
         true
       ]
     ],
-    "lean": true,
-    "hasLean": true,
-    "source": "OpenAI",
-    "state": "pending",
-    "system": "Unnamed internal OpenAI model",
     "pc": "https://postcutoff.com/e/2026-12-27-openai-full-birch-swinnerton-dyer-formula-abelian-varieties-lean/",
     "since": "1965"
   },
@@ -828,5 +832,815 @@
     ],
     "pc": "https://postcutoff.com/e/2026-09-11-medvedev-logic-undecidable/",
     "since": "1962"
+  },
+  {
+    "id": "2026-12-28-erdos-lovasz-double-critical-graph-conjecture-false-okechukwu-lean",
+    "date": "2026-12-28",
+    "labs": [
+      "Other systems"
+    ],
+    "name": "Counterexamples to the double-critical graph conjecture",
+    "desc": "Obinna Okechukwu proposes connected, noncomplete k-chromatic double-critical graphs for every k at least 10 × 2^100 × 3^95 + 1, which would also refute the Erdős–Lovász Tihany conjecture in a specific case.",
+    "kind": "Research",
+    "topic": "graph-theory",
+    "system": "AI tools (not named)",
+    "state": "pending",
+    "pc": "https://postcutoff.com/e/2026-12-28-erdos-lovasz-double-critical-graph-conjecture-false-okechukwu-lean/",
+    "refs": [
+      [
+        "Primary source",
+        "https://hexagonmath.org/abs/2612.10134"
+      ]
+    ],
+    "sections": [
+      [
+        "Human contribution",
+        "Okechukwu reports a mix of human and AI text and full understanding; no named model is established."
+      ],
+      [
+        "Verification",
+        "The preprint reports Lean checks of its two main theorems. No outside expert review or independent rebuild established."
+      ]
+    ],
+    "hasLean": true,
+    "since": "1966"
+  },
+  {
+    "id": "2026-12-28-increasing-paths-edge-ordered-complete-graphs-chvatal-komlos-peter-graham-lean",
+    "date": "2026-12-28",
+    "labs": [
+      "OpenAI",
+      "Anthropic",
+      "Google DeepMind"
+    ],
+    "name": "Increasing paths in edge-ordered complete graphs",
+    "desc": "Peter Graham proposes edge orderings of K_n with no increasing path longer than 128 n log log n / log n for n ≥ 16, ruling out a uniform linear lower bound.",
+    "kind": "Research",
+    "topic": "graph-theory",
+    "system": "models of OpenAI, Anthropic and Google (not named)",
+    "state": "pending",
+    "pc": "https://postcutoff.com/e/2026-12-28-increasing-paths-edge-ordered-complete-graphs-chvatal-komlos-peter-graham-lean/",
+    "refs": [
+      [
+        "Primary source",
+        "https://hexagonmath.org/abs/2612.09999"
+      ],
+      [
+        "Zenodo",
+        "https://doi.org/10.5281/zenodo.25726848"
+      ]
+    ],
+    "sections": [
+      [
+        "Human contribution",
+        "Graham directed AI models from OpenAI, Anthropic and Google to produce the argument, text and formalization."
+      ],
+      [
+        "Verification",
+        "The author reports a Lean check; the preprint explicitly states that experts have not yet reviewed the work."
+      ]
+    ],
+    "hasLean": true,
+    "since": "1971"
+  },
+  {
+    "id": "2026-12-27-erdos-hajnal-conjecture-false-dai-ma-wang-zhao-gpt-6-3-astra-lean",
+    "date": "2026-12-27",
+    "labs": [
+      "OpenAI"
+    ],
+    "name": "Proposed counterexamples to the Erdős–Hajnal conjecture",
+    "desc": "Dai, Ma, Wang and Zhao propose counterexamples for induced cycles of length at least seven and for almost all trees. This does not undo positive results for paths.",
+    "kind": "Research",
+    "topic": "graph-theory",
+    "system": "GPT-6.3 Astra",
+    "state": "pending",
+    "pc": "https://postcutoff.com/e/2026-12-27-erdos-hajnal-conjecture-false-dai-ma-wang-zhao-gpt-6-3-astra-lean/",
+    "refs": [
+      [
+        "Primary source",
+        "https://hexagonmath.org/abs/2612.09547"
+      ]
+    ],
+    "sections": [
+      [
+        "Human contribution",
+        "The four authors directed GPT-6.3 Astra and report verifying its mathematical argument; AI tools assisted with Lean and manuscript preparation."
+      ],
+      [
+        "Verification",
+        "Author-reported Lean 4.35 formalization; no outside specialist assessment or peer review established."
+      ]
+    ],
+    "hasLean": true,
+    "since": "1977"
+  },
+  {
+    "id": "2026-12-19-frame-stewart-conjecture-tower-of-hanoi-all-pegs-proved-lean-ai",
+    "date": "2026-12-19",
+    "labs": [
+      "Other systems"
+    ],
+    "name": "Frame–Stewart optimality for the multi-peg Tower of Hanoi",
+    "desc": "The repository claims that the Frame–Stewart number is the minimum legal transfer length for every disk count and every number of pegs ≥ 3.",
+    "kind": "Research",
+    "topic": "combinatorics",
+    "system": "not named by the author",
+    "state": "pending",
+    "pc": "https://postcutoff.com/e/2026-12-19-frame-stewart-conjecture-tower-of-hanoi-all-pegs-proved-lean-ai/",
+    "refs": [
+      [
+        "Primary source",
+        "https://github.com/agolkjaoi/frame-stewart-lean"
+      ],
+      [
+        "Registry",
+        "https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-19-000099&version=1"
+      ]
+    ],
+    "sections": [
+      [
+        "Human contribution",
+        "The project author directed unnamed AI tools."
+      ],
+      [
+        "Verification",
+        "The repository supplies Lean 4.36 proof files and comparison target; Formal Conjectures records the problem as solved and cites the earlier Palomar entry. This is not a refereed publication."
+      ]
+    ],
+    "hasLean": true,
+    "since": "1941"
+  },
+  {
+    "id": "2026-12-16-post-correspondence-problem-three-pairs-undecidable-cao-xiao-lean",
+    "date": "2026-12-16",
+    "labs": [
+      "Other systems"
+    ],
+    "name": "Post correspondence problem for three pairs",
+    "desc": "Xu Cao and Wenxuan Xiao propose undecidability for three distinct pairs of nonempty binary words, matching the lower limit imposed by decidability for two pairs.",
+    "kind": "Research",
+    "topic": "computability-theory",
+    "system": "not named by the authors",
+    "state": "pending",
+    "pc": "https://postcutoff.com/e/2026-12-16-post-correspondence-problem-three-pairs-undecidable-cao-xiao-lean/",
+    "refs": [
+      [
+        "Primary source",
+        "https://zenodo.org/records/25297734"
+      ]
+    ],
+    "sections": [
+      [
+        "Human contribution",
+        "The authors disclose generative AI assistance for mathematical derivations, verification and writing."
+      ],
+      [
+        "Verification",
+        "The Zenodo preprint supplies a Lean formalization of a primitive-recursive reduction. The statement and paper remain unrefereed; no independent expert verdict established."
+      ]
+    ],
+    "hasLean": true,
+    "since": "1982"
+  },
+  {
+    "id": "2026-12-15-higman-porc-conjecture-false-nilradical-gpt-6-3-astra-lean",
+    "date": "2026-12-15",
+    "labs": [
+      "OpenAI"
+    ],
+    "name": "Proposed disproof of Higman’s PORC conjecture",
+    "desc": "Nilradical claims that counting groups of order p^n is not polynomial on residue classes of p for all sufficiently large n, without an explicit cutoff.",
+    "kind": "Research",
+    "topic": "group-theory",
+    "system": "GPT-6.3 Astra; OpenAI Codex",
+    "state": "pending",
+    "pc": "https://postcutoff.com/e/2026-12-15-higman-porc-conjecture-false-nilradical-gpt-6-3-astra-lean/",
+    "refs": [
+      [
+        "Primary source",
+        "https://github.com/alunik/higman-porc"
+      ]
+    ],
+    "sections": [
+      [
+        "Human contribution",
+        "AI agents working in Codex performed proof search, writing and formalization; the project owner approved the statement."
+      ],
+      [
+        "Verification",
+        "The project reports a clean Lean build and exported proofs. Its internal statement-acceptance gate is not independent specialist review or journal refereeing."
+      ]
+    ],
+    "hasLean": true,
+    "since": "1960"
+  },
+  {
+    "id": "2026-12-13-erdos-132-rare-distances-jiacheng-shi-chatgpt-codex-lean",
+    "date": "2026-12-13",
+    "labs": [
+      "OpenAI"
+    ],
+    "name": "Rare distances in finite planar point sets",
+    "desc": "Jiacheng Shi proposes that any set of n ≥ 5 planar points contains at least two distances each realized at most n times, with the minimum number tending to infinity.",
+    "kind": "Research",
+    "topic": "combinatorics",
+    "system": "ChatGPT; Codex",
+    "state": "pending",
+    "pc": "https://postcutoff.com/e/2026-12-13-erdos-132-rare-distances-jiacheng-shi-chatgpt-codex-lean/",
+    "refs": [
+      [
+        "Primary source",
+        "https://github.com/shijc25/erdos-132"
+      ]
+    ],
+    "sections": [
+      [
+        "Human contribution",
+        "Shi directed ChatGPT and Codex and takes responsibility for the work."
+      ],
+      [
+        "Verification",
+        "The source publishes Lean 4 proofs of both assertions. Post-Cutoff reports a Palomar check and an independent Lean proof of the second assertion; no referee verdict."
+      ]
+    ],
+    "hasLean": true,
+    "since": "1984"
+  },
+  {
+    "id": "2026-12-13-erdos-ulam-problem-rational-distances-no-dense-set-lean",
+    "date": "2026-12-13",
+    "labs": [
+      "OpenAI",
+      "Anthropic"
+    ],
+    "name": "Erdős–Ulam: no dense planar rational-distance set",
+    "desc": "The documented Lean proof rules out a dense planar set with all pairwise distances rational, using the implication from strong Bombieri–Lang.",
+    "kind": "Research",
+    "topic": "combinatorics",
+    "system": "unnamed internal OpenAI model; Claude",
+    "state": "confirmed",
+    "pc": "https://postcutoff.com/e/2026-12-13-erdos-ulam-problem-rational-distances-no-dense-set-lean/",
+    "refs": [
+      [
+        "Primary source",
+        "https://github.com/dawncx0825/jsp-000196-erdos-212-lean"
+      ],
+      [
+        "Problem statement",
+        "https://www.erdosproblems.com/212"
+      ]
+    ],
+    "sections": [
+      [
+        "Human contribution",
+        "Tao and Shaffaf established earlier reductions; Peilin Liu and Xiru An developed the consequence, with AI-assisted Lean code."
+      ],
+      [
+        "Verification",
+        "The repository explicitly imports OpenAI’s strong Bombieri–Lang Lean theorem, rather than reproving it. Post-Cutoff reports a Palomar check and registry acceptance; the dependency and formal statement must be distinguished from peer review."
+      ]
+    ],
+    "hasLean": true,
+    "since": "1946"
+  },
+  {
+    "id": "2026-11-27-durers-conjecture-false-barish-convex-polyhedra-without-nets-claude-gpt-lean",
+    "date": "2026-11-27",
+    "labs": [
+      "Anthropic",
+      "OpenAI"
+    ],
+    "name": "Convex polyhedra without edge unfoldings",
+    "desc": "Robert Barish constructs explicit convex polyhedra that cannot be unfolded along edges into a nonoverlapping planar net.",
+    "kind": "Research",
+    "topic": "combinatorics",
+    "system": "Claude Fable 5.2; GPT-6.2 Astra; Claude Opus 5.5",
+    "state": "confirmed",
+    "pc": "https://postcutoff.com/e/2026-11-27-durers-conjecture-false-barish-convex-polyhedra-without-nets-claude-gpt-lean/",
+    "refs": [
+      [
+        "Primary source",
+        "https://github.com/RBarish-UTokyo/Durer-Counterexample-Lean4"
+      ]
+    ],
+    "sections": [
+      [
+        "Human contribution",
+        "Barish directed AI-assisted candidate search and formalization."
+      ],
+      [
+        "Verification",
+        "The public Mathlib development includes explicit triangulated examples and proofs. Post-Cutoff reports independent derivation of central search and specialist use; no refereed article established."
+      ]
+    ],
+    "hasLean": true,
+    "since": "1975"
+  },
+  {
+    "id": "2026-09-05-gromov-convex-hull-three-points-hadamard-space-goodwin-chatgpt",
+    "date": "2026-09-05",
+    "labs": [
+      "OpenAI"
+    ],
+    "name": "Noncompact convex hull of three points in a Hadamard space",
+    "desc": "Ariel Goodwin constructs a Hadamard space where the closed convex hull of a three-point set is not compact.",
+    "kind": "Research",
+    "topic": "topology",
+    "system": "GPT-5.6 Sol; GPT-6 Astra",
+    "state": "pending",
+    "pc": "https://postcutoff.com/e/2026-09-05-gromov-convex-hull-three-points-hadamard-space-goodwin-chatgpt/",
+    "refs": [
+      [
+        "Primary source",
+        "https://arxiv.org/abs/2609.06455"
+      ]
+    ],
+    "sections": [
+      [
+        "Human contribution",
+        "Goodwin posed the problem, worked with the model to verify and simplify the construction, and wrote the article."
+      ],
+      [
+        "Verification",
+        "The arXiv v2 abstract explicitly credits an AI-generated construction and the improvement to three points. Unrefereed; no independent formal proof established."
+      ]
+    ],
+    "hasLean": false
+  },
+  {
+    "id": "2026-06-22-swap-chain-fixed-margins-kannan-tetali-vempala-gpt-5-5-pro",
+    "date": "2026-06-22",
+    "labs": [
+      "OpenAI"
+    ],
+    "name": "Spectral gap of the binary fixed-margin swap chain",
+    "desc": "Weibo Fu, Qian Qin and Guanyang Wang propose a worst-case tight spectral-gap lower bound of 1/(binom(m,2) binom(n,2)) for every feasible set of margins, giving the claimed KTV and fixed-margin Mihail–Vazirani consequences.",
+    "kind": "Research",
+    "topic": "probability",
+    "system": "GPT-5.5 Pro",
+    "state": "pending",
+    "pc": "https://postcutoff.com/e/2026-06-22-swap-chain-fixed-margins-kannan-tetali-vempala-gpt-5-5-pro/",
+    "refs": [
+      [
+        "Primary source",
+        "https://arxiv.org/abs/2606.22636"
+      ]
+    ],
+    "sections": [
+      [
+        "Human contribution",
+        "The authors credit ChatGPT 5.5 Pro for the proof and report assessing and rewriting the argument."
+      ],
+      [
+        "Verification",
+        "ArXiv v2 states the main theorem has been formalized in Lean; this is an author report, not an independent check. No refereed version established."
+      ]
+    ],
+    "hasLean": true,
+    "since": "1997"
+  },
+  {
+    "id": "axiom-2026-12-critical-zeros",
+    "date": "2026-12-27",
+    "labs": [
+      "Axiom Math"
+    ],
+    "name": "Simple and odd-order critical zeros of automorphic L-functions",
+    "desc": "Three Axiom Math manuscripts claim positive proportions of simple critical-line zeros: for a fixed GL₂ representation over Q, more than 2.240743011%; for level-one Hecke–Maass families of degrees 2 and 3, more than 86.688% and 81.530%, respectively; and explicit positive lower bounds in every fixed degree ≥ 4.",
+    "kind": "Research",
+    "topic": "number-theory",
+    "system": "AxiomProver",
+    "refs": [
+      [
+        "Fixed GL₂ representation",
+        "https://hexagonmath.org/abs/2612.09714"
+      ],
+      [
+        "Degree 2 and 3 families",
+        "https://hexagonmath.org/abs/2612.09715"
+      ],
+      [
+        "Higher-degree families",
+        "https://hexagonmath.org/abs/2612.09718"
+      ]
+    ],
+    "sections": [
+      [
+        "Human contribution",
+        "The submissions credit Axiom Math and describe human–AI collaboration using AxiomProver."
+      ],
+      [
+        "Verification",
+        "All three are publicly deposited preprints, labeled as partly understood by humans. No independent verification or full Riemann hypothesis result established."
+      ]
+    ],
+    "origin": "Axiom Math",
+    "source": "Axiom Math"
+  },
+  {
+    "id": "axiom-2026-12-twisted-adjoint",
+    "date": "2026-12-28",
+    "labs": [
+      "Axiom Math"
+    ],
+    "name": "Twisted adjoint L-functions and Ramanujan bounds",
+    "desc": "Axiom Math proposes holomorphy of twisted adjoint L-functions apart from a specified self-twist exception, and improved bounds on local inducing exponents for cuspidal GL_n representations when n ≥ 5.",
+    "kind": "Research",
+    "topic": "number-theory",
+    "system": "AxiomProver",
+    "refs": [
+      [
+        "Hexagon preprint",
+        "https://hexagonmath.org/abs/2612.09728"
+      ]
+    ],
+    "sections": [
+      [
+        "Human contribution",
+        "Submitted by Jesse Thorner, credited to Axiom Math and attributed to human–AI collaboration."
+      ],
+      [
+        "Verification",
+        "The paper is an unrefereed preprint; it cites earlier AI-enabled L-function results and claims bounds toward, not a proof of, the generalized Ramanujan conjecture."
+      ]
+    ],
+    "origin": "Axiom Math",
+    "source": "Axiom Math"
+  },
+  {
+    "id": "axiom-2026-12-sha-moments",
+    "date": "2026-12-28",
+    "labs": [
+      "Axiom Math"
+    ],
+    "name": "Moments of elliptic-curve L-values and Tate–Shafarevich groups",
+    "desc": "Axiom Math proposes bounds on moments and one-sided central limit theorems for normalized Tate–Shafarevich orders and positive central L-values over height-bounded rational elliptic curves.",
+    "kind": "Research",
+    "topic": "algebraic-number-theory",
+    "system": "AxiomProver",
+    "refs": [
+      [
+        "Hexagon preprint",
+        "https://hexagonmath.org/abs/2612.10077"
+      ]
+    ],
+    "sections": [
+      [
+        "Human contribution",
+        "Submitted by Jesse Thorner and credited to human–AI collaboration with AxiomProver."
+      ],
+      [
+        "Verification",
+        "The argument explicitly uses strong BSD, GRH for Hasse–Weil L-functions, and GRH for Dirichlet L-functions for lower moments. These dependencies must not be treated as independently settled; preprint unrefereed."
+      ]
+    ],
+    "origin": "Axiom Math",
+    "source": "Axiom Math"
+  },
+  {
+    "id": "2026-12-28-martin-conjecture-part-two-borel-slutsky",
+    "date": "2026-12-28",
+    "labs": [
+      "OpenAI",
+      "Anthropic",
+      "Google DeepMind"
+    ],
+    "name": "Martin’s conjecture, Part II, for Borel functions",
+    "desc": "Konstantin Slutsky proposes that a Turing-invariant Borel function computing its input on a cone is equivalent there to a unique countable iterate of the Turing jump.",
+    "kind": "Research",
+    "topic": "computability-theory",
+    "system": "Codex; Claude Opus 5.6; Gemini",
+    "refs": [
+      [
+        "Hexagon preprint",
+        "https://hexagonmath.org/abs/2612.10115"
+      ]
+    ],
+    "sections": [
+      [
+        "Human contribution",
+        "The submission discloses primarily AI-generated text and reports no human understanding of the contribution."
+      ],
+      [
+        "Verification",
+        "Unrefereed claim. No independent assessment or formal proof was established. Part I is a separate earlier claim."
+      ]
+    ]
+  },
+  {
+    "id": "openai-150",
+    "date": "2026-10-06",
+    "labs": [
+      "OpenAI"
+    ],
+    "name": "Weak mixing of triangular billiards with an irrational angle",
+    "desc": "The model proposes a proof that the billiard flow in every nondegenerate Euclidean triangle with at least one angle irrational relative to π is weakly mixing for normalized area times uniform direction. This strengthens ergodicity on the entire irrational-angle class, with no genericity or Diophantine restrictions. (Lean)",
+    "kind": "Research",
+    "topic": "number-theory",
+    "origin": "OpenAI mathematics collection",
+    "source": "OpenAI",
+    "refs": [
+      [
+        "OpenAI mathematics collection",
+        "https://github.com/openai/math/blob/main/CONTENTS.md"
+      ],
+      [
+        "Release history",
+        "https://github.com/openai/math/blob/main/history.md"
+      ],
+      [
+        "Hu: polygonal billiards",
+        "https://hexagonmath.org/2612.05241v2"
+      ]
+    ],
+    "sections": [
+      [
+        "Verification",
+        "Post-Cutoff now classifies this result family as confirmed. OpenAI published a Lean ergodicity argument; Xiyu Hu reports a human-understood expository rewrite of the weak-mixing argument and extension to simple polygons. The new paper is unrefereed."
+      ]
+    ],
+    "papers": [
+      [
+        "Weak mixing of triangular billiards with an irrational angle",
+        "https://github.com/openai/math/blob/main/preprints/Weak-mixing-of-triangular-billiards-with-an-irrational-angle-October-5-2026/weak-mixing-triangular-billiards.pdf",
+        false
+      ],
+      [
+        "Ergodicity of triangular billiards with an irrational angle",
+        "https://github.com/openai/math/blob/main/preprints/Ergodicity-of-triangular-billiards-with-an-irrational-angle-September-25-2026/Ergodicity-of-triangular-billiards-with-an-irrational-angle-September-25-2026.pdf",
+        false
+      ]
+    ],
+    "hasLean": true,
+    "pc": "https://postcutoff.com/e/2026-10-06-openai-triangular-billiards-irrational-angle-ergodic-weak-mixing/",
+    "state": "confirmed"
+  },
+  {
+    "id": "openai-143",
+    "date": "2026-10-06",
+    "labs": [
+      "OpenAI"
+    ],
+    "name": "Hilbert's sixteenth problem: uniform bounds for limit cycles",
+    "desc": "Claimed existence of a finite, non-effective bound B(d) for every degree d; companion theorem (in Lean): quintic classical Liénard systems have at most two limit cycles, and two are attained",
+    "kind": "Research",
+    "origin": "OpenAI mathematics collection",
+    "lean": true,
+    "state": "confirmed",
+    "system": "OpenAI internal model (math release)",
+    "hasLean": true,
+    "source": "OpenAI",
+    "refs": [
+      [
+        "Primary source",
+        "https://github.com/agerko1729/hilbert-16-uniform"
+      ],
+      [
+        "OpenAI Lean catalogue",
+        "https://github.com/openai/math/blob/main/lean/formalization.yaml"
+      ],
+      [
+        "OpenAI mathematics collection",
+        "https://github.com/openai/math/blob/main/CONTENTS.md"
+      ],
+      [
+        "Release history",
+        "https://github.com/openai/math/blob/main/history.md"
+      ],
+      [
+        "Gulkanov preprint",
+        "https://arxiv.org/abs/2612.11525"
+      ]
+    ],
+    "sections": [
+      [
+        "Human contribution",
+        "Released as model output under OpenAI's fixed procedure, with no human author named; Aleksandr Gulkanov (Rice) has studied it and considers it correct; no human-written exposition known to us"
+      ],
+      [
+        "Verification",
+        "Post-Cutoff reports that Aleksandr Gulkanov uses the result and considers it correct, and Alex Gerko’s separate Lean proof was checked by Palomar on 18 December. The original OpenAI Lean proof covers the quintic Liénard companion. No peer review or public specialist review of the new Lean statement."
+      ]
+    ],
+    "papers": [
+      [
+        "Uniform bounds for planar polynomial limit cycles",
+        "https://github.com/openai/math/blob/main/preprints/uniform-bounds-for-planar-polynomial-limit-cycles-September-24-2026/uniform-bounds-for-planar-polynomial-limit-cycles-September-24-2026.pdf",
+        false
+      ],
+      [
+        "Two limit cycles for quintic Liénard systems",
+        "https://github.com/openai/math/blob/main/preprints/two-limit-cycles-for-quintic-lienard-systems-September-24-2026/two-limit-cycles-for-quintic-lienard-systems-September-24-2026.pdf",
+        true
+      ]
+    ],
+    "pc": "https://postcutoff.com/e/2026-10-06-openai-hilbert-sixteenth-uniform-limit-cycle-bound-claim/",
+    "since": "1900"
+  },
+  {
+    "id": "2026-12-14-vaught-conjecture-false-first-order-conant-freitag-harrison-trainor-terry-chatgpt",
+    "date": "2026-12-14",
+    "labs": [
+      "OpenAI"
+    ],
+    "name": "Vaught's conjecture (1961): a complete first-order theory in a countable language has either countably many or perfectly many (2^ℵ0) countable models up to isomorphism",
+    "desc": "Disproved (claimed): a complete first-order theory in a countable language with exactly ℵ1 countable models and no perfect set of pairwise non-isomorphic countable models, obtained by transferring the Ackerman–Freer–Knight L_ω1,ω counterexample",
+    "kind": "Research",
+    "state": "confirmed",
+    "system": "GPT-6.3 Astra; ChatGPT",
+    "hasLean": true,
+    "refs": [
+      [
+        "Primary source",
+        "https://hexagonmath.org/abs/2612.01919"
+      ]
+    ],
+    "sections": [
+      [
+        "Human contribution",
+        "Baldwin, Conant, Freitag, Harrison-Trainor and Terry directed and assessed the AI-assisted mathematics; version 2 rewrites the argument after they understood it."
+      ],
+      [
+        "Verification",
+        "The five coauthors report understanding the proof and began a new human-readable exposition in v2, with routine AI-generated details marked separately. Post-Cutoff reports an additional direct counterexample by Ackerman, Freer and Knight. Lean formalization of the transfer is published; no peer review."
+      ]
+    ],
+    "pc": "https://postcutoff.com/e/2026-12-14-vaught-conjecture-false-first-order-conant-freitag-harrison-trainor-terry-chatgpt/",
+    "since": "1961"
+  },
+  {
+    "id": "2026-12-14-one-third-two-thirds-conjecture-heilman-chan-gpt-6-3-astra",
+    "date": "2026-12-14",
+    "labs": [
+      "OpenAI"
+    ],
+    "name": "1/3–2/3 conjecture on balanced pairs in finite posets (Kislitsyn 1968; Fredman 1976; Linial 1984)",
+    "desc": "Claimed computer-assisted proof for all finite non-chain posets (inclusive interval [1/3, 2/3])",
+    "kind": "Research",
+    "state": "confirmed",
+    "system": "GPT-6.3 Astra",
+    "refs": [
+      [
+        "Primary source",
+        "https://hexagonmath.org/abs/2612.02085"
+      ],
+      [
+        "Formal verification preprint",
+        "https://hexagonmath.org/2612.03278v1"
+      ]
+    ],
+    "sections": [
+      [
+        "Human contribution",
+        "Chan suggested the strategy; GPT-6.3 Astra generated the initial argument. The subsequent four-author formal verification includes human review of the strategy and statement."
+      ],
+      [
+        "Verification",
+        "Aires, Bai, Chan and Heilman published the Lean verification of the 1/3–2/3 and Brightwell–Sah statements. Post-Cutoff reports an independent check of the formal statement by coauthor Bai and strategy review by Chan; the outside Palomar replay timed out on 28 December. No refereed paper yet."
+      ]
+    ],
+    "pc": "https://postcutoff.com/e/2026-12-14-one-third-two-thirds-conjecture-heilman-chan-gpt-6-3-astra/",
+    "since": "1968",
+    "hasLean": true
+  },
+  {
+    "id": "2026-12-14-planar-first-passage-percolation-kpz-fluctuations-armstrong-astra-lean",
+    "date": "2026-12-14",
+    "labs": [
+      "OpenAI"
+    ],
+    "name": "KPZ fluctuation exponents (variance n^{2/3}) and curvature of the limit shape for lattice first-passage percolation",
+    "desc": "Claimed: Var T(0,z) ≍ |z|^{2/3} in every direction with stretched-exponential tails on scale |z|^{1/3}; limit shape uniformly convex with C^{2,γ} boundary; separately, convergence to the directed landscape (Lean in progress)",
+    "kind": "Research",
+    "state": "pending",
+    "system": "GPT-6.3 Astra",
+    "hasLean": true,
+    "refs": [
+      [
+        "Primary source",
+        "https://hexagonmath.org/abs/2612.02098"
+      ],
+      [
+        "Palomar registry",
+        "https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-18-000065"
+      ]
+    ],
+    "sections": [
+      [
+        "Human contribution",
+        "Scott Armstrong prompted the session; he states there was no human input in the mathematical ideas and that he has only a cursory understanding of the proof"
+      ],
+      [
+        "Verification",
+        "Post-Cutoff reports Palomar verification of the main Lean theorems on 18 December (PALOMAR-2026-12-18-000065). The precise statement has not been assessed by an outside specialist and the preprint is unrefereed."
+      ]
+    ],
+    "pc": "https://postcutoff.com/e/2026-12-14-planar-first-passage-percolation-kpz-fluctuations-armstrong-astra-lean/"
+  },
+  {
+    "id": "2026-12-06-post-correspondence-problem-four-pairs-undecidable-halava-salo-chatgpt",
+    "date": "2026-12-06",
+    "labs": [
+      "OpenAI"
+    ],
+    "name": "For how many pairs of words is the Post correspondence problem undecidable?",
+    "desc": "Undecidability for four word pairs; Cao and Xiao subsequently proposed a proof for three pairs, recorded separately.",
+    "kind": "Research",
+    "state": "pending",
+    "system": "ChatGPT",
+    "hasLean": true,
+    "refs": [
+      [
+        "Primary source",
+        "https://arxiv.org/abs/2612.09469"
+      ],
+      [
+        "Three-pair follow-up",
+        "https://zenodo.org/records/25297734"
+      ]
+    ],
+    "sections": [
+      [
+        "Human contribution",
+        "The authors work on the problem and reviewed and revised everything; ChatGPT found the construction and drafted much of the text and the Lean code"
+      ],
+      [
+        "Verification",
+        "The authors report Lean 4.35 formalization and no peer review. A separate 16 December preprint proposes the three-pair threshold; it is not a verified determination by the earlier paper."
+      ]
+    ],
+    "pc": "https://postcutoff.com/e/2026-12-06-post-correspondence-problem-four-pairs-undecidable-halava-salo-chatgpt/"
+  },
+  {
+    "id": "2026-08-30-bounded-prime-gaps-186",
+    "date": "2026-08-30",
+    "labs": [
+      "OpenAI"
+    ],
+    "name": "Bounded gaps between primes (toward the twin prime conjecture)",
+    "desc": "OpenAI claimed prime gaps at most 186 in August. Song and Yue now propose a bound of 152 and a three-consecutive-prime span of 16,158.",
+    "kind": "Research",
+    "topic": "number-theory",
+    "state": "pending",
+    "system": "GPT-6 Astra",
+    "hasLean": true,
+    "refs": [
+      [
+        "Primary source",
+        "https://cdn.openai.com/pdf/51126fac-1b68-4128-9666-c908bcc16033/short_gaps.pdf"
+      ],
+      [
+        "Song and Yue: gap 152",
+        "https://hexagonmath.org/abs/2612.08873"
+      ],
+      [
+        "Song and Yue: triple span 16,158",
+        "https://hexagonmath.org/abs/2612.09623"
+      ]
+    ],
+    "sections": [
+      [
+        "Human contribution",
+        "Largely AI-generated per OpenAI"
+      ],
+      [
+        "Verification",
+        "The original OpenAI proof is reported in Lean. Song and Yue’s 27 December preprints propose improved bounds of 152 for pairs and 16,158 for the span of three consecutive primes. The new claimed bounds have not been independently peer-reviewed; twin primes remain open."
+      ]
+    ],
+    "pc": "https://postcutoff.com/e/2026-08-30-bounded-prime-gaps-186/",
+    "since": "2014"
+  },
+  {
+    "id": "2026-07-27-feige-conjecture-small-deviations-chatgpt-5-6-pro-lean",
+    "date": "2026-07-27",
+    "labs": [
+      "OpenAI"
+    ],
+    "name": "Feige's conjecture (2004): P(X₁+…+X_n < E+1) ≥ 1/e for independent nonnegative variables with means at most 1",
+    "desc": "Proved with the optimal constant 1/e, as part of a sharp bound for all δ ≥ 1",
+    "kind": "Research",
+    "state": "confirmed",
+    "system": "ChatGPT 5.6 Pro; Codex",
+    "hasLean": true,
+    "refs": [
+      [
+        "Primary source",
+        "https://arxiv.org/abs/2607.23980"
+      ]
+    ],
+    "sections": [
+      [
+        "Human contribution",
+        "Proof found by ChatGPT 5.6 Pro; six authors checked and rewrote it; Lean formalization developed with Codex"
+      ],
+      [
+        "Verification",
+        "The authors’ end-to-end Lean proof is available. Post-Cutoff reports additional proofs by other mathematicians, including an expository proof by Milojević and Sudakov and a subsequent result for all positive δ following Ling’s Samuels conjecture proof. These are preprints, not refereed publications."
+      ]
+    ],
+    "pc": "https://postcutoff.com/e/2026-07-27-feige-conjecture-small-deviations-chatgpt-5-6-pro-lean/",
+    "since": "2004"
   }
 ]
