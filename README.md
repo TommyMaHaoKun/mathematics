@@ -4,7 +4,7 @@
 
 ## License
 
-The original code, illustrations and original writing in this project use the [MIT with Exclusions License, MIT-X-1.2](LICENSE) (`LicenseRef-MIT-X-1.2`). The [published license](https://mathematics-henna.vercel.app/LICENSE.txt) is included with the site.
+The original code, illustrations and original writing in this project use the [MIT with Exclusions License, MIT-X-1.3](LICENSE) (`LicenseRef-MIT-X-1.3`). The [published license](https://mathematics-henna.vercel.app/LICENSE.txt) is included with the site.
 
 Third-party materials retain their own licenses. These include the Wikipedia adaptations under CC BY-SA 4.0, MSC2020 classifications under CC BY-NC-SA 4.0, Post-Cutoff records under CC BY 4.0, manuscript metadata and research materials under their applicable source licenses, and fonts under the SIL Open Font License. See [Sources](https://mathematics-henna.vercel.app/credits) and the credits on each article for details.
 
