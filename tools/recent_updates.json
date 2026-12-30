@@ -65,7 +65,7 @@
       ],
       [
         "Verification",
-        "Sutherland’s MIT page (27 Dec, 17:27 UTC) still reports 70/88 checks passed, full BSD comparators running. On 29 Dec at 00:15 UTC, Michael Rubinstein’s Waterloo check reported all 18,108 modules compiled, both independent compare tools passed all 11 challenge pairs, 18,085/18,108 modules replayed, official Comparator 2/11 (monodromy and elliptic-curve RH), and 3/6 export kernels accepted. The remaining checks are in progress. Matching the challenge statements to the ordinary mathematical conjectures and peer review are separate tasks; no prize determination."
+        "Andrew Sutherland (MIT, December 29 06:46 UTC) reports all 88/88 checks passed across eleven challenges; two on published commit 0364b3e, nine with two author-supplied memory/opacity patches. All use the three standard axioms. The original kernel could not finish nine exports due to memory. Michael Rubinstein (Waterloo, December 30 00:01 UTC): original tree all modules compiled; 18,085/18,108 replayed, 11/11 compare pairs, 2/11 Comparator, 3/6 kernels. Separately, two-patch tree replay 18,108/18,108, 10/10 compare and nanoda checks, 9/10 Comparator and 5/6 combined kernels, remaining checks running. No rejections reported. The semantic audit of challenge definitions, referee acceptance and Clay prize determination remain separate."
       ]
     ],
     "papers": [
@@ -154,6 +154,10 @@
     "name": "Martin’s conjecture, Part I, for Borel functions",
     "desc": "Keshav Srinivasan proposes that every Borel function preserving Turing equivalence either has constant degree on a Turing cone or dominates the identity there.",
     "kind": "Research",
+    "topic": "computability-theory",
+    "system": "GPT-6.3 Astra; Codex",
+    "state": "pending",
+    "hasLean": true,
     "refs": [
       [
         "Primary source",
@@ -162,6 +166,10 @@
       [
         "Lean repository",
         "https://github.com/Keshav-Srinivasan-mathematician/borel-martin"
+      ],
+      [
+        "Wang’s combined Parts I and II claim",
+        "https://hexagonmath.org/2612.10924v1"
       ]
     ],
     "sections": [
@@ -171,14 +179,10 @@
       ],
       [
         "Verification",
-        "The author reports a Lean formalization of syntactic derivability from first-order ZFC, including the Borel determinacy argument. No independent assessment of the encoding or peer review is established."
+        "The author reports a Lean formalization of syntactic derivability from first-order ZFC, including the Borel determinacy argument. No independent assessment of the encoding or peer review is established. A separate December 29 preprint by Ruijun Wang claims both parts in ZFC and reports a Lean formalization; the author reviewed statements but declares no understanding of the proof. Independent replay and mathematical review are not established."
       ]
     ],
-    "topic": "computability-theory",
-    "system": "GPT-6.3 Astra; Codex",
-    "state": "pending",
     "pc": "https://postcutoff.com/e/2026-12-27-martin-conjecture-part-one-borel-functions-srinivasan-gpt-6-3-astra-lean/",
-    "hasLean": true,
     "since": "1978"
   },
   {
@@ -1315,6 +1319,10 @@
       [
         "Hexagon preprint",
         "https://hexagonmath.org/abs/2612.10115"
+      ],
+      [
+        "Wang’s combined Parts I and II claim",
+        "https://hexagonmath.org/2612.10924v1"
       ]
     ],
     "sections": [
@@ -1324,7 +1332,7 @@
       ],
       [
         "Verification",
-        "Unrefereed claim. No independent assessment or formal proof was established. Part I is a separate earlier claim."
+        "Unrefereed claim. No independent assessment or formal proof was established. Part I is a separate earlier claim. A separate December 29 preprint by Ruijun Wang claims both parts in ZFC and reports a Lean formalization; the author reviewed statements but declares no understanding of the proof. Independent replay and mathematical review are not established."
       ]
     ]
   },
@@ -1642,5 +1650,796 @@
     ],
     "pc": "https://postcutoff.com/e/2026-07-27-feige-conjecture-small-deviations-chatgpt-5-6-pro-lean/",
     "since": "2004"
+  },
+  {
+    "id": "2026-12-29-anonymous-lean-langlands-reciprocity-gln-grand-riemann-hypothesis",
+    "date": "2026-12-29",
+    "labs": [
+      "Other systems"
+    ],
+    "name": "Anonymous GL(n) reciprocity and Grand Riemann hypothesis claims",
+    "desc": "An anonymous Lean library claims global reciprocity in both directions, functoriality, automorphic Riemann hypotheses, Ramanujan–Selberg bounds and other arithmetic geometry results for general linear groups over number fields. AI involvement is not disclosed.",
+    "kind": "Research",
+    "topic": "algebraic-number-theory",
+    "system": "Not disclosed",
+    "refs": [
+      [
+        "Anonymous Lean library",
+        "https://github.com/constantterm/gln"
+      ],
+      [
+        "Independent verification by Andrew Sutherland",
+        "https://math.mit.edu/~drew/gln/"
+      ],
+      [
+        "Grand RH expository note",
+        "https://hexagonmath.org/2612.11294v1"
+      ],
+      [
+        "Modularity expository deduction",
+        "https://hexagonmath.org/2612.11276v1"
+      ]
+    ],
+    "sections": [
+      [
+        "Human contribution",
+        "The proof author is anonymous; neither model nor human/AI contribution to the original library has been established. Separate AI-assisted expositions credit the original anonymous authors."
+      ],
+      [
+        "Verification",
+        "At 15:31 UTC on December 29 Sutherland reported five of eight checks passed for commit 2e2c0bfdd88e; one comparator still running and two no verdict because the export exceeds con-ron limits, no rejection. The 37,779-line challenge contains the author’s definitions and 3,858 theorem obligations including 29 principal results. Verifying that these statements faithfully encode the classical conjectures is a separate task. No journal review or accepted resolution."
+      ]
+    ],
+    "hasLean": true,
+    "pc": "https://postcutoff.com/e/2026-12-29-anonymous-lean-langlands-reciprocity-gln-grand-riemann-hypothesis/",
+    "state": "pending",
+    "since": "1967"
+  },
+  {
+    "id": "2026-12-29-bollobas-eldridge-catlin-conjecture-large-n-kang-kim-wu-peng-ai-lean",
+    "date": "2026-12-29",
+    "labs": [
+      "OpenAI",
+      "Anthropic",
+      "Google DeepMind"
+    ],
+    "name": "Bollobás–Eldridge–Catlin graph packing conjecture for large orders",
+    "desc": "Two separate papers claim that n-vertex graphs pack when (Δ(H)+1)(Δ(F)+1) ≤ n+1, for all sufficiently large n. Kang and Kim also obtain a sharp stability result.",
+    "kind": "Research",
+    "topic": "graph-theory",
+    "system": "ChatGPT; Claude Fable; Codex; Antigravity",
+    "refs": [
+      [
+        "Kang and Kim",
+        "https://hexagonmath.org/2612.10988v1"
+      ],
+      [
+        "Kang–Kim Lean formalization",
+        "https://github.com/dykang-math/BEC-lean"
+      ],
+      [
+        "Wu and Peng",
+        "https://hexagonmath.org/2612.08993v1"
+      ],
+      [
+        "Wu–Peng Lean and scripts",
+        "https://github.com/zxcipo753/bollobas-eldridge-catlin-large-degrees"
+      ]
+    ],
+    "sections": [
+      [
+        "Human contribution",
+        "Both author teams describe their own mathematical strategies and extensive AI assistance. Kang and Kim used Codex for Lean; Wu and Peng used Antigravity and Codex."
+      ],
+      [
+        "Verification",
+        "Kang and Kim report Lean verification of all 23 numbered results; Wu and Peng report Lean for structural lemmas but the full theorem is analytical. Independent papers, not independent kernel replays or refereed publications."
+      ]
+    ],
+    "hasLean": true,
+    "pc": "https://postcutoff.com/e/2026-12-29-bollobas-eldridge-catlin-conjecture-large-n-kang-kim-wu-peng-ai-lean/",
+    "state": "pending",
+    "since": "1976"
+  },
+  {
+    "id": "2026-12-28-conjugacy-mixing-shifts-of-finite-type-decidable-bilich-brix-bruce-dor-on-ai",
+    "date": "2026-12-28",
+    "labs": [
+      "OpenAI",
+      "Anthropic"
+    ],
+    "name": "Decidability of conjugacy for mixing shifts of finite type",
+    "desc": "Bilich, Brix, Bruce and Dor-On propose a decision algorithm and claim Williams’ conjecture for primitive matrices of size ≤3, with a counterexample of size 4.",
+    "kind": "Research",
+    "topic": "dynamical-systems",
+    "system": "GPT-6.2/6.3 Astra; Claude Opus 5.5/5.6; Fable 5.2",
+    "refs": [
+      [
+        "arXiv preprint",
+        "https://arxiv.org/abs/2612.45226"
+      ],
+      [
+        "Full manuscript and AI disclosure",
+        "https://arxiv.org/html/2612.45226v1"
+      ]
+    ],
+    "sections": [
+      [
+        "Human contribution",
+        "The authors credit GPT-6.2 Astra with the initial proof; they checked and rewrote subsequent arguments with help from OpenAI and Anthropic models."
+      ],
+      [
+        "Verification",
+        "Preliminary unrefereed manuscript; no independent formal check established."
+      ]
+    ],
+    "pc": "https://postcutoff.com/e/2026-12-28-conjugacy-mixing-shifts-of-finite-type-decidable-bilich-brix-bruce-dor-on-ai/",
+    "state": "pending",
+    "since": "1973"
+  },
+  {
+    "id": "2026-12-28-f-conjecture-false-alexeev-gpt-6-3-astra",
+    "date": "2026-12-28",
+    "labs": [
+      "OpenAI",
+      "Anthropic"
+    ],
+    "name": "Counterexamples to the F-conjecture",
+    "desc": "Valery Alexeev claims failure of the F-conjecture on the moduli space of pointed rational curves for sufficiently large n in characteristic zero, plus explicit counterexamples in every positive characteristic.",
+    "kind": "Research",
+    "topic": "algebraic-geometry",
+    "system": "GPT-6.3 Astra; Claude Fable 5.2",
+    "refs": [
+      [
+        "Characteristic zero",
+        "https://arxiv.org/abs/2612.44920"
+      ],
+      [
+        "Positive characteristic",
+        "https://arxiv.org/abs/2612.44928"
+      ],
+      [
+        "Lean project",
+        "https://github.com/valery-uga/F-conjecture-in-char-0"
+      ]
+    ],
+    "sections": [
+      [
+        "Human contribution",
+        "Alexeev guided GPT-6.3 Astra to the proof and examples, and used GPT and Claude in writing the papers."
+      ],
+      [
+        "Verification",
+        "Author-reported Lean checks of the main argument under standard geometric inputs and numerical counterexamples; not independently checked or refereed."
+      ]
+    ],
+    "hasLean": true,
+    "pc": "https://postcutoff.com/e/2026-12-28-f-conjecture-false-alexeev-gpt-6-3-astra/",
+    "state": "pending",
+    "since": "1996"
+  },
+  {
+    "id": "2026-12-28-groups-intermediate-growth-exp-n-three-quarters-bartholdi-nekrashevych-zheng-chatgpt",
+    "date": "2026-12-28",
+    "labs": [
+      "OpenAI"
+    ],
+    "name": "Groups of intermediate growth below exp(n^(3/4+ε))",
+    "desc": "Bartholdi, Ionin, Kuzminskiy, Mikhailov, Nekrashevych and Zheng construct a three-generated group with superpolynomial growth bounded by exp(n^(3/4+ε)) for every ε>0.",
+    "kind": "Research",
+    "topic": "group-theory",
+    "system": "GPT-6.3 Astra",
+    "refs": [
+      [
+        "arXiv preprint",
+        "https://arxiv.org/abs/2612.45076"
+      ],
+      [
+        "Full manuscript",
+        "https://arxiv.org/html/2612.45076v1"
+      ]
+    ],
+    "sections": [
+      [
+        "Human contribution",
+        "The six group theorists state that the result and construction came from Astra under extensive prompting; they wrote the text themselves and take responsibility."
+      ],
+      [
+        "Verification",
+        "Unrefereed manuscript, no Lean formalization or independent verification established."
+      ]
+    ],
+    "pc": "https://postcutoff.com/e/2026-12-28-groups-intermediate-growth-exp-n-three-quarters-bartholdi-nekrashevych-zheng-chatgpt/",
+    "state": "pending",
+    "since": "1984"
+  },
+  {
+    "id": "2026-12-28-relative-andrews-curtis-conjecture-counterexamples-sadofschi-costa-claude",
+    "date": "2026-12-28",
+    "labs": [
+      "Anthropic"
+    ],
+    "name": "Counterexamples to generalized Andrews–Curtis conjectures",
+    "desc": "Sadofschi Costa proposes contractible 2-complexes equivalent by a 4-deformation but not a 3-deformation relative to a common subcomplex; the free product of two figure-eight knot groups fails a generalized conjecture.",
+    "kind": "Research",
+    "topic": "algebraic-topology",
+    "system": "Claude Opus 5.6",
+    "refs": [
+      [
+        "arXiv preprint",
+        "https://arxiv.org/abs/2612.45227"
+      ],
+      [
+        "Full manuscript",
+        "https://arxiv.org/html/2612.45227v1"
+      ]
+    ],
+    "sections": [
+      [
+        "Human contribution",
+        "Claude found the invariant, examples and proofs in an author-directed project and produced the Lean formalization."
+      ],
+      [
+        "Verification",
+        "Main results formalized with author-reported checks; unrefereed. The original Andrews–Curtis conjecture remains open."
+      ]
+    ],
+    "hasLean": true,
+    "pc": "https://postcutoff.com/e/2026-12-28-relative-andrews-curtis-conjecture-counterexamples-sadofschi-costa-claude/",
+    "state": "pending"
+  },
+  {
+    "id": "2026-12-27-seymour-edge-coloring-conjecture-planar-r-graphs-jiang-ma-shi-ai",
+    "date": "2026-12-27",
+    "labs": [
+      "Other systems"
+    ],
+    "name": "Seymour’s edge-coloring conjecture for planar r-graphs",
+    "desc": "Jiang, Ma and Shi claim every planar r-graph is properly r-edge-colorable, implying the Sturmfels–Sullivant characterization of normal cut polytopes.",
+    "kind": "Research",
+    "topic": "graph-theory",
+    "system": "Undisclosed generative AI",
+    "refs": [
+      [
+        "arXiv preprint",
+        "https://arxiv.org/abs/2612.43924"
+      ],
+      [
+        "Full manuscript",
+        "https://arxiv.org/html/2612.43924v1"
+      ]
+    ],
+    "sections": [
+      [
+        "Human contribution",
+        "The authors disclose AI help with strategy, derivation and checking; they take responsibility for all arguments."
+      ],
+      [
+        "Verification",
+        "Unrefereed written proof; no Lean or independent verification established."
+      ]
+    ],
+    "pc": "https://postcutoff.com/e/2026-12-27-seymour-edge-coloring-conjecture-planar-r-graphs-jiang-ma-shi-ai/",
+    "state": "pending",
+    "since": "1973"
+  },
+  {
+    "id": "2026-12-27-weak-epsilon-nets-plane-three-halves-bound-gpt-claude-lean",
+    "date": "2026-12-27",
+    "labs": [
+      "OpenAI",
+      "Anthropic"
+    ],
+    "name": "Weak ε-nets in the plane",
+    "desc": "Wenkun He proposes O(ε^-3/2) points suffice and a lower bound Ω(ε^-1 log⁴(1/ε)/(log log(1/ε))³), strengthening the previously known bounds.",
+    "kind": "Research",
+    "topic": "discrete-geometry",
+    "system": "GPT-6.3 Astra; Claude Opus 5.6",
+    "refs": [
+      [
+        "arXiv preprint",
+        "https://arxiv.org/abs/2612.43878"
+      ],
+      [
+        "Full manuscript and verification scope",
+        "https://arxiv.org/html/2612.43878v1"
+      ]
+    ],
+    "sections": [
+      [
+        "Human contribution",
+        "He supervised model proof searches; GPT found the main proof, Claude developed other results and helped formalize and write them."
+      ],
+      [
+        "Verification",
+        "The author reports Lean formalization of Theorems 1 and 4 and threshold claims, among other components; independent review and refereeing are not established."
+      ]
+    ],
+    "hasLean": true,
+    "pc": "https://postcutoff.com/e/2026-12-27-weak-epsilon-nets-plane-three-halves-bound-gpt-claude-lean/",
+    "state": "pending",
+    "since": "1992"
+  },
+  {
+    "id": "2026-12-25-busemann-petty-fifth-eighth-problems-shihao-shao-gpt-astra",
+    "date": "2026-12-25",
+    "labs": [
+      "OpenAI"
+    ],
+    "name": "Busemann–Petty fifth and eighth problems",
+    "desc": "Shihao Shao claims characterizations of ellipsoids by central sections, answering both questions affirmatively for dimensions at least three.",
+    "kind": "Research",
+    "topic": "convex-geometry",
+    "system": "GPT-6.3 Astra",
+    "refs": [
+      [
+        "Fifth problem",
+        "https://arxiv.org/abs/2612.41854"
+      ],
+      [
+        "Eighth problem",
+        "https://arxiv.org/abs/2612.41857"
+      ],
+      [
+        "Verification data for fifth problem",
+        "https://doi.org/10.5281/zenodo.25622421"
+      ]
+    ],
+    "sections": [
+      [
+        "Human contribution",
+        "Shao credits GPT Astra for mathematical derivations and quantitative estimates."
+      ],
+      [
+        "Verification",
+        "Preprints; the fifth uses rigorous interval arithmetic for certain inequalities. Not independently verified, no Lean formalization or peer review established."
+      ]
+    ],
+    "pc": "https://postcutoff.com/e/2026-12-25-busemann-petty-fifth-eighth-problems-shihao-shao-gpt-astra/",
+    "state": "pending",
+    "since": "1956"
+  },
+  {
+    "id": "2026-12-22-skolem-problem-decidable-linear-recurrences-ouaknine-worrell-alpoge-claude",
+    "date": "2026-12-22",
+    "labs": [
+      "OpenAI",
+      "Anthropic"
+    ],
+    "name": "Skolem problem: decidability and complexity",
+    "desc": "Bacik, Karimov, Majumdar, Ouaknine and Worrell build on the Alpöge–Anonymous–Claude decidability claim to compute all zeros of an integer linear recurrence in deterministic polynomial time at each fixed order.",
+    "kind": "Research",
+    "topic": "number-theory",
+    "system": "Claude; Codex GPT-6",
+    "refs": [
+      [
+        "Complexity preprint",
+        "https://hexagonmath.org/2612.05994v1"
+      ],
+      [
+        "Complexity Lean project",
+        "https://github.com/toghrul-karimov/skolem-complexity"
+      ],
+      [
+        "Sutherland’s decidability verification",
+        "https://math.mit.edu/~drew/alpoge-anon-claude/projects/03-effective-mordell-skolem-ridout/"
+      ]
+    ],
+    "sections": [
+      [
+        "Human contribution",
+        "The complexity authors declare understanding all parts and credit Codex for formalization; the prior decidability work credits Alpöge, an anonymous collaborator and Claude."
+      ],
+      [
+        "Verification",
+        "Sutherland independently rechecked the original project containing SkolemProblem. The complexity authors formally verified the mathematical core and accept the prior result, a substantive specialist follow-up. None of this asserts journal publication."
+      ]
+    ],
+    "hasLean": true,
+    "pc": "https://postcutoff.com/e/2026-12-22-skolem-problem-decidable-linear-recurrences-ouaknine-worrell-alpoge-claude/",
+    "state": "confirmed",
+    "since": "1933"
+  },
+  {
+    "id": "2026-12-14-sphere-packing-dimension-four-d4-optimal-kevin-li-jaswal-ai-lean",
+    "date": "2026-12-14",
+    "labs": [
+      "OpenAI",
+      "Anthropic",
+      "Google DeepMind"
+    ],
+    "name": "Four-dimensional sphere packing: D4 optimality",
+    "desc": "Li and Jaswal propose that density π²/16 is optimal among all four-dimensional congruent sphere packings and uniquely attained among periodic packings by D4 up to similarity.",
+    "kind": "Research",
+    "topic": "sphere-packing",
+    "system": "GPT-6.3 Astra; Claude Fable 5.2; Gemini 4 Neon",
+    "refs": [
+      [
+        "Kevin Li preprint v2",
+        "https://hexagonmath.org/2612.02146v2"
+      ],
+      [
+        "Manvir Jaswal independent paper",
+        "https://manvirjaswal.github.io/papers/sphere-packing-dimension-4/"
+      ],
+      [
+        "Lean project",
+        "https://github.com/Felpix-Studios/sphere-packing"
+      ]
+    ],
+    "sections": [
+      [
+        "Human contribution",
+        "Li describes the model-generated ideas and human proofreading; Jaswal has a separately authored computer-assisted argument."
+      ],
+      [
+        "Verification",
+        "Both papers claim mathematical proofs with computer-assisted finite checks; Lean work is author-reported. Post-Cutoff lists the result as confirmed and cites Henry Cohn’s density table, but we have not independently replayed the certificates or established peer review."
+      ]
+    ],
+    "hasLean": true,
+    "pc": "https://postcutoff.com/e/2026-12-14-sphere-packing-dimension-four-d4-optimal-kevin-li-jaswal-ai-lean/",
+    "state": "confirmed",
+    "since": "1872"
+  },
+  {
+    "id": "2026-12-28-hartshorne-intersection-wan",
+    "date": "2026-12-28",
+    "labs": [
+      "OpenAI"
+    ],
+    "name": "Hartshorne’s intersection conjecture",
+    "desc": "Xueyuan Wan proposes that two smooth subvarieties of a smooth complex projective variety must meet when their dimensions sum to at least the ambient dimension, one normal bundle is ample and the other nef.",
+    "kind": "Research",
+    "topic": "algebraic-geometry",
+    "system": "Codex 6.3 Astra",
+    "refs": [
+      [
+        "Hexagon preprint",
+        "https://hexagonmath.org/2612.10360v1"
+      ]
+    ],
+    "sections": [
+      [
+        "Human contribution",
+        "The submission credits Codex and declares full human understanding."
+      ],
+      [
+        "Verification",
+        "Unrefereed preprint without independent formal verification established."
+      ]
+    ]
+  },
+  {
+    "id": "2026-12-28-endpoint-local-smoothing-goel",
+    "date": "2026-12-28",
+    "labs": [
+      "OpenAI",
+      "Anthropic",
+      "Google DeepMind"
+    ],
+    "name": "Endpoint zero-loss local smoothing in dimensions ≥3",
+    "desc": "Dave Goel claims the Heo–Nazarov–Seeger zero-derivative-loss estimate for the half-wave propagator for q>2d/(d−1), extending the earlier ε-loss result.",
+    "kind": "Research",
+    "topic": "harmonic-analysis",
+    "system": "Claude; ChatGPT; Gemini",
+    "refs": [
+      [
+        "Hexagon preprint",
+        "https://hexagonmath.org/2612.09746v1"
+      ],
+      [
+        "Earlier deposit",
+        "https://doi.org/10.5281/zenodo.25643897"
+      ],
+      [
+        "Repository",
+        "https://github.com/david44hello/paper_zero_loss_local_smoothing_d3"
+      ]
+    ],
+    "sections": [
+      [
+        "Human contribution",
+        "The author supervised model work and takes responsibility, but reports no human understanding."
+      ],
+      [
+        "Verification",
+        "The preprint cites a prior Zenodo deposit dated December 26. Author aims to produce Lean; no formal or independent verification is established."
+      ]
+    ]
+  },
+  {
+    "id": "2026-12-29-weighted-bochner-riesz-goel",
+    "date": "2026-12-29",
+    "labs": [
+      "OpenAI",
+      "Anthropic",
+      "Google DeepMind"
+    ],
+    "name": "Stein’s weighted Bochner–Riesz conjecture for small orders",
+    "desc": "Dave Goel proposes counterexamples to Stein’s weighted L² inequality at sufficiently small nonnegative Bochner–Riesz orders in every dimension at least two.",
+    "kind": "Research",
+    "topic": "harmonic-analysis",
+    "system": "Claude; ChatGPT; Gemini",
+    "refs": [
+      [
+        "Hexagon preprint",
+        "https://hexagonmath.org/2612.10962v1"
+      ],
+      [
+        "Deposit",
+        "https://doi.org/10.5281/zenodo.25736694"
+      ]
+    ],
+    "sections": [
+      [
+        "Human contribution",
+        "The author supervises model work; the submission declares no human understanding."
+      ],
+      [
+        "Verification",
+        "Unrefereed manuscript; no verified Lean proof or independent review established."
+      ]
+    ]
+  },
+  {
+    "id": "2026-12-29-defant-pop-stack-sorting-sato",
+    "date": "2026-12-29",
+    "labs": [
+      "OpenAI"
+    ],
+    "name": "Defant’s pop-stack sorting conjecture",
+    "desc": "Atsuki Sato claims random permutations require n−o(n) deterministic pop-stack passes in expectation, the asymptotically optimal bound.",
+    "kind": "Research",
+    "topic": "sorting-algorithm",
+    "system": "OpenAI Codex GPT-6",
+    "refs": [
+      [
+        "Hexagon preprint",
+        "https://hexagonmath.org/2612.10691v1"
+      ],
+      [
+        "Lean files",
+        "https://github.com/atsukisato/algorithm-proofs/tree/c4bca84f3f90a9d8e3c79898b518b57677fd28dd/03-Random-pop-stack-sorting"
+      ]
+    ],
+    "sections": [
+      [
+        "Human contribution",
+        "Sato selected the problem; Codex developed proof, text and formalization and ran checks."
+      ],
+      [
+        "Verification",
+        "The submission identifies Lean 4.36.0 theorem PopStack.defant_conjecture; author-run checks, no independent replay or peer review established."
+      ]
+    ],
+    "hasLean": true
+  },
+  {
+    "id": "2026-12-28-primitive-word-conjecture-hora",
+    "date": "2026-12-28",
+    "labs": [
+      "OpenAI"
+    ],
+    "name": "The primitive word conjecture",
+    "desc": "Ryuya Hora proposes that primitive words over any finite alphabet with at least two letters do not form a context-free language.",
+    "kind": "Research",
+    "topic": "computability-theory",
+    "system": "Codex GPT-6.3 Astra",
+    "refs": [
+      [
+        "Hexagon preprint",
+        "https://hexagonmath.org/2612.10507v1"
+      ]
+    ],
+    "sections": [
+      [
+        "Human contribution",
+        "Hora chose the problem and oversaw parallel Codex work; he checked the statement and significance, not the proof."
+      ],
+      [
+        "Verification",
+        "Lean proof is included in the ancillary files; no independent replay or refereeing established."
+      ]
+    ],
+    "hasLean": true
+  },
+  {
+    "id": "2026-12-29-conway-letter-reduction-hora",
+    "date": "2026-12-29",
+    "labs": [
+      "OpenAI"
+    ],
+    "name": "Counterexample to Conway’s letter reduction conjecture",
+    "desc": "Ryuya Hora constructs a finite semiring satisfying Conway’s proposed two-letter identities but failing a regular identity associated with two 3-cycles.",
+    "kind": "Research",
+    "topic": "computability-theory",
+    "system": "Codex GPT-6.3 Astra",
+    "refs": [
+      [
+        "Hexagon preprint",
+        "https://hexagonmath.org/2612.10958v1"
+      ]
+    ],
+    "sections": [
+      [
+        "Human contribution",
+        "Hora supplied formulation and references; Codex generated results, Lean and exposition."
+      ],
+      [
+        "Verification",
+        "Author-run verification and ancillary source provided; no human proof verification or peer review claimed."
+      ]
+    ],
+    "hasLean": true
+  },
+  {
+    "id": "2026-12-28-real-sum-product-sheffer",
+    "date": "2026-12-28",
+    "labs": [
+      "OpenAI"
+    ],
+    "name": "Improved real sum–product bound",
+    "desc": "Mika Sheffer proposes max(|A+A|, |AA|) ≥ n^1.3885 for sufficiently large n-element real sets, improving the previously cited exponent near 1.3366.",
+    "kind": "Research",
+    "topic": "combinatorics",
+    "system": "GPT-6.3 Astra",
+    "refs": [
+      [
+        "Hexagon preprint",
+        "https://hexagonmath.org/2612.10534v1"
+      ]
+    ],
+    "sections": [
+      [
+        "Human contribution",
+        "The submission credits ChatGPT and reports no human understanding."
+      ],
+      [
+        "Verification",
+        "Unrefereed claim; no independent verification or Lean formalization established."
+      ]
+    ]
+  },
+  {
+    "id": "2026-12-28-kalai-hansen-grenfell",
+    "date": "2026-12-28",
+    "labs": [
+      "OpenAI",
+      "Anthropic"
+    ],
+    "name": "Kalai’s 3^d conjecture for Hansen polytopes",
+    "desc": "Mack Grenfell proposes the 3^d face lower bound for all Hansen polytopes and an equality characterization using threshold graphs.",
+    "kind": "Research",
+    "topic": "convex-geometry",
+    "system": "GPT-6.3 Astra; Claude Opus 5.6",
+    "refs": [
+      [
+        "Hexagon preprint",
+        "https://hexagonmath.org/2612.10266v1"
+      ],
+      [
+        "Programs and data",
+        "https://github.com/macklpgr/twisted-prisms"
+      ]
+    ],
+    "sections": [
+      [
+        "Human contribution",
+        "The models developed and rewrote proofs and finite-check programs. No human proof checking claimed."
+      ],
+      [
+        "Verification",
+        "Two author-run integer-arithmetic programs for a finite check on 99 graphs are reported. No Lean or independent peer review; does not solve the general centrally symmetric polytope conjecture."
+      ]
+    ]
+  },
+  {
+    "id": "2026-12-15-erdos-matching-conjecture-large-n-kupavskii-chatgpt-astra",
+    "date": "2026-12-15",
+    "labs": [
+      "OpenAI"
+    ],
+    "name": "Erdős Matching Conjecture (1965)",
+    "desc": "Proved for all n ≥ n0 (absolute) and all s, k (Kupavskii et al.), and for all s ≥ s0 (absolute) (Wen–Lv), with the extremal families characterised",
+    "kind": "Research",
+    "topic": "graph-theory",
+    "state": "confirmed",
+    "system": "ChatGPT; GPT-6.3 Astra; GPT-6 Pro; GPT-6 Astra",
+    "refs": [
+      [
+        "Primary source",
+        "https://arxiv.org/abs/2612.23446"
+      ],
+      [
+        "Gil Kalai’s commentary",
+        "https://gilkalai.wordpress.com/2026/12/25/updates-december-9-december-23-2026/"
+      ],
+      [
+        "Full-range Lean submission",
+        "https://github.com/google-deepmind/formal-conjectures/issues/12727"
+      ]
+    ],
+    "sections": [
+      [
+        "Human contribution",
+        "Kupavskii's group supplied all their ideas; ChatGPT produced the large-s, k proofs in iterations, which the authors rewrote and simplified; Astra 6.3 helped complete small s. Wen and Lv used ChatGPT to test ideas, calculate and simplify"
+      ],
+      [
+        "Verification",
+        "Gil Kalai’s December 25 specialist commentary recognizes the large-n result, not the residual finite cases. The separate full-range Rasmus Hjulskov Lean submission reports a checked proof, with Palomar review pending in Formal Conjectures issue 12727; no independent assessment of the full conjecture established. The catalogue now labels the large-n result confirmed; the written papers are unrefereed."
+      ]
+    ],
+    "pc": "https://postcutoff.com/e/2026-12-15-erdos-matching-conjecture-large-n-kupavskii-chatgpt-astra/",
+    "since": "1965",
+    "hasLean": true
+  },
+  {
+    "id": "2026-08-03-schiffer-pompeiu-conjectures-disproved",
+    "date": "2026-08-03",
+    "labs": [
+      "OpenAI",
+      "Anthropic"
+    ],
+    "name": "Schiffer's conjecture (Yau Problem 80) and the planar Pompeiu problem",
+    "desc": "Non-circular bounded planar domains carrying a nonconstant Neumann eigenfunction that is constant on the boundary, which disproves both Schiffer's conjecture and the Pompeiu conjecture in the plane (one explicit domain, and an infinite family).",
+    "kind": "Research",
+    "state": "confirmed",
+    "system": "GPT-5.6; GPT-5.5; Claude Opus 4.8; Claude Fable 5; ChatGPT/Codex",
+    "hasLean": true,
+    "refs": [
+      [
+        "Primary source",
+        "https://arxiv.org/abs/2608.01579"
+      ],
+      [
+        "Accepted manuscript v2",
+        "https://arxiv.org/abs/2608.01579v2"
+      ]
+    ],
+    "sections": [
+      [
+        "Human contribution",
+        "Human-led. Colbrook–Stepaniants: AI only helped debug code. Cao-Labora–de Dios Pont: humans devised the bifurcation strategy; LLMs checked estimates numerically and drafted some lemma proofs, and GPT-5.6 wrote the Lean formalisation"
+      ],
+      [
+        "Verification",
+        "The Colbrook–Stepaniants interval-certificate paper’s December 21 arXiv revision explicitly reports acceptance by Inventiones Mathematicae; journal publication not yet established. Separate Cao-Labora–de Dios Pont proofs have author-reported Lean formalization. This is peer-review acceptance for the planar result, not all higher-dimensional extensions."
+      ]
+    ],
+    "pc": "https://postcutoff.com/e/2026-08-03-schiffer-pompeiu-conjectures-disproved/",
+    "since": "1929"
+  },
+  {
+    "id": "2026-08-19-caratheodory-loewner-smooth-counterexamples-alpoge-claude",
+    "date": "2026-08-19",
+    "labs": [
+      "OpenAI",
+      "Anthropic"
+    ],
+    "name": "Carathéodory's conjecture (every closed convex surface in ℝ³ has ≥ 2 umbilics) and Loewner's conjecture (umbilic index ≤ 1), in the C^∞ category",
+    "desc": "Explicit C^∞ counterexamples: umbilics of index 1 + k/2 for every positive integer k, and a strictly convex smooth closed surface with exactly one umbilic (index 2); simplified independently by Ando and Umehara",
+    "kind": "Research",
+    "topic": "euclidean-geometry",
+    "state": "confirmed",
+    "system": "Claude (Anthropic); ChatGPT (GPT-6.1)",
+    "refs": [
+      [
+        "Primary source",
+        "https://arxiv.org/abs/2610.34036"
+      ]
+    ],
+    "sections": [
+      [
+        "Human contribution",
+        "AI-assisted: Alpöge and John-Paul Smith worked on the problem with Claude, which also checked it; Ando and Umehara used GPT-6.1 to search for candidate seed functions"
+      ],
+      [
+        "Verification",
+        "Ando and Umehara’s independent construction is posted as arXiv:2610.34036; the catalogue now recognizes the specialist follow-up as confirming the smooth-category counterexample. No peer review or Lean proof established."
+      ]
+    ],
+    "pc": "https://postcutoff.com/e/2026-08-19-caratheodory-loewner-smooth-counterexamples-alpoge-claude/",
+    "since": "1924"
   }
 ]
