@@ -68,6 +68,14 @@ for w in (320,390,768,1024,1440):
     p.go_back()
     wait()
     assert q('select').first.input_value()=='Google'
+
+    goto('/recent/2026-12-29-anonymous-lean-langlands-reciprocity-gln-grand-riemann-hypothesis')
+    assert q('.work-meta .work-tag').all_inner_texts()==['Other systems','Research','Pending review','Not disclosed']
+    assert q('.work-tag').first.evaluate('(el)=>getComputedStyle(el).borderRadius')=='999px'
+    assert q('.work-tag').first.evaluate('(el)=>getComputedStyle(el).backgroundColor')=='rgb(228, 228, 225)'
+    assert 'Review status follows' not in q('main').inner_text()
+    assert q('.sidebar .desc').count()==0
+    fits()
     print('Archive passed',w)
 p.keyboard.press('Control+k')
 q('#query').fill('PaperLib')

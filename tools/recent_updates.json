@@ -65,7 +65,7 @@
       ],
       [
         "Verification",
-        "Andrew Sutherland (MIT, December 29 06:46 UTC) reports all 88/88 checks passed across eleven challenges; two on published commit 0364b3e, nine with two author-supplied memory/opacity patches. All use the three standard axioms. The original kernel could not finish nine exports due to memory. Michael Rubinstein (Waterloo, December 30 00:01 UTC): original tree all modules compiled; 18,085/18,108 replayed, 11/11 compare pairs, 2/11 Comparator, 3/6 kernels. Separately, two-patch tree replay 18,108/18,108, 10/10 compare and nanoda checks, 9/10 Comparator and 5/6 combined kernels, remaining checks running. No rejections reported. The semantic audit of challenge definitions, referee acceptance and Clay prize determination remain separate."
+        "Andrew Sutherland (MIT, December 29 06:46 UTC): 88/88 checks passed across eleven challenges; two on published commit 0364b3e, nine with two author-supplied memory/opacity patches. All use the three standard axioms. The original kernel ran out of memory on nine exports. Michael Rubinstein (Waterloo, December 30 00:01 UTC): original tree all modules compiled; 18,085/18,108 replayed, 11/11 compare pairs, 2/11 Comparator, 3/6 kernels. Two-patch tree: 18,108/18,108 replayed, 10/10 compare and nanoda, 9/10 Comparator, 5/6 kernels."
       ]
     ],
     "papers": [
@@ -132,10 +132,6 @@
       [
         "Human contribution",
         "The authors report assistance from an unnamed language model and indicate that they checked the mathematics themselves."
-      ],
-      [
-        "Verification",
-        "Unrefereed Hexagon preprint, version 2; no independent formal proof reported. Earlier cases for small fields also rely on preprints."
       ]
     ],
     "topic": "combinatorics",
@@ -179,7 +175,7 @@
       ],
       [
         "Verification",
-        "The author reports a Lean formalization of syntactic derivability from first-order ZFC, including the Borel determinacy argument. No independent assessment of the encoding or peer review is established. A separate December 29 preprint by Ruijun Wang claims both parts in ZFC and reports a Lean formalization; the author reviewed statements but declares no understanding of the proof. Independent replay and mathematical review are not established."
+        "The author reports a Lean formalization of syntactic derivability from first-order ZFC, including the Borel determinacy argument. Ruijun Wang’s December 29 preprint reports Lean formalization of both parts in ZFC; Wang reviewed the formal statements."
       ]
     ],
     "pc": "https://postcutoff.com/e/2026-12-27-martin-conjecture-part-one-borel-functions-srinivasan-gpt-6-3-astra-lean/",
@@ -207,7 +203,7 @@
       ],
       [
         "Verification",
-        "The author reports a Lean 4.37.1 existence proof. Its formal theorem covers all square sizes, containment, disjoint interiors and full coverage; the entire written proof has not been independently assessed."
+        "The author reports a Lean 4.37.1 existence proof covering all square sizes, containment, disjoint interiors and full coverage."
       ]
     ],
     "topic": "combinatorics",
@@ -241,7 +237,7 @@
       ],
       [
         "Verification",
-        "An unrefereed preprint claims an exhaustive integer-arithmetic verification of a finite inequality. No independent replay or Lean formalization was established."
+        "The author reports an exhaustive integer-arithmetic verification of a finite inequality."
       ]
     ],
     "topic": "extremal-graph-theory",
@@ -274,7 +270,7 @@
       ],
       [
         "Verification",
-        "Post-Cutoff reports two separate constructions and a Mathlib-based Lean check of the second. The statement has not been independently assessed in full and neither preprint is refereed."
+        "Post-Cutoff reports two separate constructions and a Mathlib-based Lean check of the second."
       ]
     ],
     "topic": "graph-theory",
@@ -303,10 +299,6 @@
       [
         "Human contribution",
         "Bayly states that Claude suggested the argument and drafted the text and figures; Bayly checked and takes responsibility for the proof."
-      ],
-      [
-        "Verification",
-        "Unrefereed arXiv version; the author cites an earlier computer-assisted version of the work. No independent specialist review was established."
       ]
     ],
     "topic": "aperiodic-tiling",
@@ -339,7 +331,7 @@
       ],
       [
         "Verification",
-        "The leaderboard measures proofs of Mathlib’s fixed statement, checked by Lean and another kernel. This is a formalization benchmark, not a new proof of an open conjecture."
+        "The leaderboard measures proofs of Mathlib’s fixed statement, checked by Lean and another kernel."
       ]
     ],
     "topic": "number-theory",
@@ -373,7 +365,7 @@
       ],
       [
         "Verification",
-        "Post-Cutoff reports a formalization of the deduction and independent machine checks of related Bombieri–Lang statements. The deduction relies on that input and is not an unconditional referee verdict."
+        "Post-Cutoff reports a formalization of the deduction and independent machine checks of the related Bombieri–Lang statements used as hypotheses."
       ]
     ],
     "topic": "number-theory",
@@ -415,7 +407,7 @@
       ],
       [
         "Verification",
-        "The project’s merged 9 December commit includes a 197-element counterexample in Lean and cites the original counterexample. The finite table is directly testable; later smaller examples are catalogued."
+        "The project’s merged 9 December commit includes a 197-element counterexample in Lean and cites the original counterexample. Later smaller examples are catalogued."
       ]
     ],
     "topic": "abstract-algebra",
@@ -444,10 +436,6 @@
       [
         "Human contribution",
         "The authors credit ChatGPT 5.6 Sol Pro with discovering the colouring, and wrote the mathematical proof themselves."
-      ],
-      [
-        "Verification",
-        "The arXiv manuscript is a short specialist-authored proof. Post-Cutoff classifies it as confirmed; no journal refereeing is established."
       ]
     ],
     "topic": "combinatorics",
@@ -476,10 +464,6 @@
       [
         "Human contribution",
         "The authors credit ChatGPT 5.6 Sol for the positive-characteristic strategy and broad proof plan; they developed, wrote and verified the arguments."
-      ],
-      [
-        "Verification",
-        "Unrefereed arXiv manuscript; the authors report checking the proof, without independent verification."
       ]
     ],
     "topic": "algebraic-geometry",
@@ -547,7 +531,7 @@
       ],
       [
         "Verification",
-        "Andrew Sutherland reported all 48 checks passing for six formal challenges, including an independently extracted elliptic-curve Riemann hypothesis statement, on 24 December. The checked targets do not cover symmetric-power RH or the higher-dimensional Tate conjecture; the papers are not peer-reviewed."
+        "Andrew Sutherland reported all 48 checks passing for six formal challenges, including an independently extracted elliptic-curve Riemann hypothesis statement, on 24 December. The checked targets cover elliptic-curve RH and exclude symmetric-power RH and the higher-dimensional Tate conjecture."
       ],
       [
         "Correction",
@@ -619,7 +603,7 @@
       ],
       [
         "Verification",
-        "Post-Cutoff reports that Andrew Sutherland independently checked the Lean Beal and Fermat comparator proofs, and that Bhavik Mehta later shortened the formal proof. The Erdős–Mollin–Walsh and companion manuscript claims are not covered by those formal checks; no referee verdict."
+        "Andrew Sutherland independently checked the Lean Beal and Fermat comparator proofs; Bhavik Mehta subsequently shortened the formal proof."
       ]
     ],
     "papers": [
@@ -673,7 +657,7 @@
       ],
       [
         "Verification",
-        "Post-Cutoff now reports the author’s Lean proof and independent smaller configurations with formal or finite certificates by other researchers. The paper remains unrefereed."
+        "Post-Cutoff reports the author’s Lean proof and independent smaller configurations with formal or finite certificates by other researchers."
       ]
     ],
     "pc": "https://postcutoff.com/e/2026-12-19-langton-ant-highway-conjecture-disproved-gundersen-codex-claude-lean/"
@@ -704,7 +688,7 @@
       ],
       [
         "Verification",
-        "Post-Cutoff reports a Palomar-registered Mathlib-only formulation checked by several kernels and read by two specialists; the preprint has not been refereed."
+        "Post-Cutoff reports a Palomar-registered Mathlib-only formulation checked by several kernels and read by two specialists."
       ]
     ],
     "pc": "https://postcutoff.com/e/2026-12-13-bang-plank-conjecture-proof-krachun-balitskiy-gpt-6-3-astra/",
@@ -736,7 +720,7 @@
       ],
       [
         "Verification",
-        "Post-Cutoff reports a Palomar-registered Lean counterexample and a separate ring-theoretic check by Jason Bell, who was not involved in discovering it. The paper remains unrefereed."
+        "Post-Cutoff reports a Palomar-registered Lean counterexample and a separate ring-theoretic check by Jason Bell."
       ]
     ],
     "pc": "https://postcutoff.com/e/2026-12-11-jacobson-conjecture-noetherian-rings-counterexample-fang-bell-claude-fable/",
@@ -770,7 +754,7 @@
       ],
       [
         "Verification",
-        "Post-Cutoff cites separate specialist constructions by Akhmedov and by Baykur and Hamada in December. They are unrefereed preprints and these examples have not been formalized there."
+        "Post-Cutoff cites separate specialist constructions by Akhmedov and by Baykur and Hamada in December."
       ]
     ],
     "pc": "https://postcutoff.com/e/2026-12-10-exotic-s2xs2-and-cp2-kronheimer-szabo-alpoge-claude-gluing/"
@@ -800,7 +784,7 @@
       ],
       [
         "Verification",
-        "Post-Cutoff reports a hand-written proof of the inverse theorem and a similar result from another team; the four-prime-squares application also has simultaneous approaches. No formal check or refereeing is reported."
+        "Post-Cutoff reports a hand-written proof of the inverse theorem and a similar result from another team; the four-prime-squares application also has simultaneous approaches."
       ]
     ],
     "pc": "https://postcutoff.com/e/2026-12-10-polynomial-inverse-theorem-u4-norm-green-peluse-chatgpt-6-2-astra/"
@@ -831,7 +815,7 @@
       ],
       [
         "Verification",
-        "Post-Cutoff reports two independent papers and author-run Lean checks of parts of their arguments, plus subsequent work by another logician. No full referee verdict is reported."
+        "Post-Cutoff reports two independent papers and author-run Lean checks of parts of their arguments, plus subsequent work by another logician."
       ]
     ],
     "pc": "https://postcutoff.com/e/2026-09-11-medvedev-logic-undecidable/",
@@ -863,7 +847,7 @@
       ],
       [
         "Verification",
-        "The preprint reports Lean checks of its two main theorems. No outside expert review or independent rebuild established."
+        "The preprint reports Lean checks of its two main theorems."
       ]
     ],
     "hasLean": true,
@@ -901,7 +885,7 @@
       ],
       [
         "Verification",
-        "The author reports a Lean check; the preprint explicitly states that experts have not yet reviewed the work."
+        "The author reports a Lean check."
       ]
     ],
     "hasLean": true,
@@ -933,7 +917,7 @@
       ],
       [
         "Verification",
-        "Author-reported Lean 4.35 formalization; no outside specialist assessment or peer review established."
+        "The authors report formalization in Lean 4.35."
       ]
     ],
     "hasLean": true,
@@ -969,7 +953,7 @@
       ],
       [
         "Verification",
-        "The repository supplies Lean 4.36 proof files and comparison target; Formal Conjectures records the problem as solved and cites the earlier Palomar entry. This is not a refereed publication."
+        "The repository supplies Lean 4.36 proof files and a comparison target; Formal Conjectures records the problem as solved and cites the earlier Palomar entry."
       ]
     ],
     "hasLean": true,
@@ -1001,7 +985,7 @@
       ],
       [
         "Verification",
-        "The Zenodo preprint supplies a Lean formalization of a primitive-recursive reduction. The statement and paper remain unrefereed; no independent expert verdict established."
+        "The Zenodo preprint supplies a Lean formalization of a primitive-recursive reduction."
       ]
     ],
     "hasLean": true,
@@ -1033,7 +1017,7 @@
       ],
       [
         "Verification",
-        "The project reports a clean Lean build and exported proofs. Its internal statement-acceptance gate is not independent specialist review or journal refereeing."
+        "The project reports a clean Lean build and exported proofs."
       ]
     ],
     "hasLean": true,
@@ -1065,7 +1049,7 @@
       ],
       [
         "Verification",
-        "The source publishes Lean 4 proofs of both assertions. Post-Cutoff reports a Palomar check and an independent Lean proof of the second assertion; no referee verdict."
+        "The source publishes Lean 4 proofs of both assertions. Post-Cutoff reports a Palomar check and an independent Lean proof of the second assertion."
       ]
     ],
     "hasLean": true,
@@ -1102,7 +1086,7 @@
       ],
       [
         "Verification",
-        "The repository explicitly imports OpenAI’s strong Bombieri–Lang Lean theorem, rather than reproving it. Post-Cutoff reports a Palomar check and registry acceptance; the dependency and formal statement must be distinguished from peer review."
+        "The repository imports OpenAI’s strong Bombieri–Lang theorem in Lean. Post-Cutoff reports a Palomar check and registry acceptance."
       ]
     ],
     "hasLean": true,
@@ -1135,7 +1119,7 @@
       ],
       [
         "Verification",
-        "The public Mathlib development includes explicit triangulated examples and proofs. Post-Cutoff reports independent derivation of central search and specialist use; no refereed article established."
+        "The public Mathlib development includes explicit triangulated examples and proofs. Post-Cutoff reports independent derivation of the central search and specialist use."
       ]
     ],
     "hasLean": true,
@@ -1164,10 +1148,6 @@
       [
         "Human contribution",
         "Goodwin posed the problem, worked with the model to verify and simplify the construction, and wrote the article."
-      ],
-      [
-        "Verification",
-        "The arXiv v2 abstract explicitly credits an AI-generated construction and the improvement to three points. Unrefereed; no independent formal proof established."
       ]
     ],
     "hasLean": false
@@ -1198,7 +1178,7 @@
       ],
       [
         "Verification",
-        "ArXiv v2 states the main theorem has been formalized in Lean; this is an author report, not an independent check. No refereed version established."
+        "ArXiv v2 reports a Lean formalization of the main theorem."
       ]
     ],
     "hasLean": true,
@@ -1236,7 +1216,7 @@
       ],
       [
         "Verification",
-        "All three are publicly deposited preprints, labeled as partly understood by humans. No independent verification or full Riemann hypothesis result established."
+        "The authors label the three preprints as partly understood by humans."
       ]
     ],
     "origin": "Axiom Math",
@@ -1266,7 +1246,7 @@
       ],
       [
         "Verification",
-        "The paper is an unrefereed preprint; it cites earlier AI-enabled L-function results and claims bounds toward, not a proof of, the generalized Ramanujan conjecture."
+        "The preprint gives bounds toward the generalized Ramanujan conjecture."
       ]
     ],
     "origin": "Axiom Math",
@@ -1296,7 +1276,7 @@
       ],
       [
         "Verification",
-        "The argument explicitly uses strong BSD, GRH for Hasse–Weil L-functions, and GRH for Dirichlet L-functions for lower moments. These dependencies must not be treated as independently settled; preprint unrefereed."
+        "The argument assumes strong BSD, GRH for Hasse–Weil L-functions, and GRH for Dirichlet L-functions for lower moments."
       ]
     ],
     "origin": "Axiom Math",
@@ -1332,7 +1312,7 @@
       ],
       [
         "Verification",
-        "Unrefereed claim. No independent assessment or formal proof was established. Part I is a separate earlier claim. A separate December 29 preprint by Ruijun Wang claims both parts in ZFC and reports a Lean formalization; the author reviewed statements but declares no understanding of the proof. Independent replay and mathematical review are not established."
+        "Ruijun Wang’s December 29 preprint reports a Lean formalization of Parts I and II in ZFC; Wang reviewed the formal statements."
       ]
     ]
   },
@@ -1365,7 +1345,7 @@
     "sections": [
       [
         "Verification",
-        "Post-Cutoff now classifies this result family as confirmed. OpenAI published a Lean ergodicity argument; Xiyu Hu reports a human-understood expository rewrite of the weak-mixing argument and extension to simple polygons. The new paper is unrefereed."
+        "OpenAI published a Lean ergodicity argument; Xiyu Hu reports a human-understood expository rewrite of the weak-mixing argument and extension to simple polygons."
       ]
     ],
     "papers": [
@@ -1428,7 +1408,7 @@
       ],
       [
         "Verification",
-        "Post-Cutoff reports that Aleksandr Gulkanov uses the result and considers it correct, and Alex Gerko’s separate Lean proof was checked by Palomar on 18 December. The original OpenAI Lean proof covers the quintic Liénard companion. No peer review or public specialist review of the new Lean statement."
+        "Post-Cutoff reports that Aleksandr Gulkanov uses the result and considers it correct. Alex Gerko’s separate Lean proof was checked by Palomar on 18 December. The original OpenAI Lean proof covers the quintic Liénard companion."
       ]
     ],
     "papers": [
@@ -1471,7 +1451,7 @@
       ],
       [
         "Verification",
-        "The five coauthors report understanding the proof and began a new human-readable exposition in v2, with routine AI-generated details marked separately. Post-Cutoff reports an additional direct counterexample by Ackerman, Freer and Knight. Lean formalization of the transfer is published; no peer review."
+        "The five coauthors report understanding the proof and began a human-readable exposition in v2. Post-Cutoff reports an additional direct counterexample by Ackerman, Freer and Knight. A Lean formalization of the transfer is published."
       ]
     ],
     "pc": "https://postcutoff.com/e/2026-12-14-vaught-conjecture-false-first-order-conant-freitag-harrison-trainor-terry-chatgpt/",
@@ -1505,7 +1485,7 @@
       ],
       [
         "Verification",
-        "Aires, Bai, Chan and Heilman published the Lean verification of the 1/3–2/3 and Brightwell–Sah statements. Post-Cutoff reports an independent check of the formal statement by coauthor Bai and strategy review by Chan; the outside Palomar replay timed out on 28 December. No refereed paper yet."
+        "Aires, Bai, Chan and Heilman published Lean verification of the 1/3–2/3 and Brightwell–Sah statements. Post-Cutoff reports a statement check by coauthor Bai and strategy review by Chan; the Palomar replay timed out on 28 December."
       ]
     ],
     "pc": "https://postcutoff.com/e/2026-12-14-one-third-two-thirds-conjecture-heilman-chan-gpt-6-3-astra/",
@@ -1541,7 +1521,7 @@
       ],
       [
         "Verification",
-        "Post-Cutoff reports Palomar verification of the main Lean theorems on 18 December (PALOMAR-2026-12-18-000065). The precise statement has not been assessed by an outside specialist and the preprint is unrefereed."
+        "Post-Cutoff reports Palomar verification of the main Lean theorems on 18 December (PALOMAR-2026-12-18-000065)."
       ]
     ],
     "pc": "https://postcutoff.com/e/2026-12-14-planar-first-passage-percolation-kpz-fluctuations-armstrong-astra-lean/"
@@ -1575,7 +1555,7 @@
       ],
       [
         "Verification",
-        "The authors report Lean 4.35 formalization and no peer review. A separate 16 December preprint proposes the three-pair threshold; it is not a verified determination by the earlier paper."
+        "The authors report Lean 4.35 formalization. A separate 16 December preprint proposes the three-pair threshold."
       ]
     ],
     "pc": "https://postcutoff.com/e/2026-12-06-post-correspondence-problem-four-pairs-undecidable-halava-salo-chatgpt/"
@@ -1614,7 +1594,7 @@
       ],
       [
         "Verification",
-        "The original OpenAI proof is reported in Lean. Song and Yue’s 27 December preprints propose improved bounds of 152 for pairs and 16,158 for the span of three consecutive primes. The new claimed bounds have not been independently peer-reviewed; twin primes remain open."
+        "The original OpenAI proof is reported in Lean. Song and Yue’s 27 December preprints propose bounds of 152 for pairs and 16,158 for the span of three consecutive primes."
       ]
     ],
     "pc": "https://postcutoff.com/e/2026-08-30-bounded-prime-gaps-186/",
@@ -1645,7 +1625,7 @@
       ],
       [
         "Verification",
-        "The authors’ end-to-end Lean proof is available. Post-Cutoff reports additional proofs by other mathematicians, including an expository proof by Milojević and Sudakov and a subsequent result for all positive δ following Ling’s Samuels conjecture proof. These are preprints, not refereed publications."
+        "The authors’ end-to-end Lean proof is available. Post-Cutoff reports additional proofs, including an expository proof by Milojević and Sudakov and a subsequent result for all positive δ following Ling’s Samuels conjecture proof."
       ]
     ],
     "pc": "https://postcutoff.com/e/2026-07-27-feige-conjecture-small-deviations-chatgpt-5-6-pro-lean/",
@@ -1658,7 +1638,7 @@
       "Other systems"
     ],
     "name": "Anonymous GL(n) reciprocity and Grand Riemann hypothesis claims",
-    "desc": "An anonymous Lean library claims global reciprocity in both directions, functoriality, automorphic Riemann hypotheses, Ramanujan–Selberg bounds and other arithmetic geometry results for general linear groups over number fields. AI involvement is not disclosed.",
+    "desc": "An anonymous Lean library claims global reciprocity in both directions, functoriality, automorphic Riemann hypotheses, Ramanujan–Selberg bounds and other arithmetic geometry results for general linear groups over number fields.",
     "kind": "Research",
     "topic": "algebraic-number-theory",
     "system": "Not disclosed",
@@ -1687,7 +1667,7 @@
       ],
       [
         "Verification",
-        "At 15:31 UTC on December 29 Sutherland reported five of eight checks passed for commit 2e2c0bfdd88e; one comparator still running and two no verdict because the export exceeds con-ron limits, no rejection. The 37,779-line challenge contains the author’s definitions and 3,858 theorem obligations including 29 principal results. Verifying that these statements faithfully encode the classical conjectures is a separate task. No journal review or accepted resolution."
+        "At 15:31 UTC on December 29 Sutherland reported five of eight checks passed for commit 2e2c0bfdd88e; one comparator running and two exports exceeded con-ron limits. The 37,779-line challenge contains the author’s definitions and 3,858 theorem obligations including 29 principal results."
       ]
     ],
     "hasLean": true,
@@ -1733,7 +1713,7 @@
       ],
       [
         "Verification",
-        "Kang and Kim report Lean verification of all 23 numbered results; Wu and Peng report Lean for structural lemmas but the full theorem is analytical. Independent papers, not independent kernel replays or refereed publications."
+        "Kang and Kim report Lean verification of all 23 numbered results; Wu and Peng report Lean for structural lemmas and an analytical proof of the full theorem."
       ]
     ],
     "hasLean": true,
@@ -1767,10 +1747,6 @@
       [
         "Human contribution",
         "The authors credit GPT-6.2 Astra with the initial proof; they checked and rewrote subsequent arguments with help from OpenAI and Anthropic models."
-      ],
-      [
-        "Verification",
-        "Preliminary unrefereed manuscript; no independent formal check established."
       ]
     ],
     "pc": "https://postcutoff.com/e/2026-12-28-conjugacy-mixing-shifts-of-finite-type-decidable-bilich-brix-bruce-dor-on-ai/",
@@ -1810,7 +1786,7 @@
       ],
       [
         "Verification",
-        "Author-reported Lean checks of the main argument under standard geometric inputs and numerical counterexamples; not independently checked or refereed."
+        "Author-reported Lean checks of the main argument under standard geometric inputs and numerical counterexamples."
       ]
     ],
     "hasLean": true,
@@ -1843,10 +1819,6 @@
       [
         "Human contribution",
         "The six group theorists state that the result and construction came from Astra under extensive prompting; they wrote the text themselves and take responsibility."
-      ],
-      [
-        "Verification",
-        "Unrefereed manuscript, no Lean formalization or independent verification established."
       ]
     ],
     "pc": "https://postcutoff.com/e/2026-12-28-groups-intermediate-growth-exp-n-three-quarters-bartholdi-nekrashevych-zheng-chatgpt/",
@@ -1881,7 +1853,7 @@
       ],
       [
         "Verification",
-        "Main results formalized with author-reported checks; unrefereed. The original Andrews–Curtis conjecture remains open."
+        "The authors report Lean checks of the main results. The counterexamples address the relative conjecture."
       ]
     ],
     "hasLean": true,
@@ -1913,10 +1885,6 @@
       [
         "Human contribution",
         "The authors disclose AI help with strategy, derivation and checking; they take responsibility for all arguments."
-      ],
-      [
-        "Verification",
-        "Unrefereed written proof; no Lean or independent verification established."
       ]
     ],
     "pc": "https://postcutoff.com/e/2026-12-27-seymour-edge-coloring-conjecture-planar-r-graphs-jiang-ma-shi-ai/",
@@ -1952,7 +1920,7 @@
       ],
       [
         "Verification",
-        "The author reports Lean formalization of Theorems 1 and 4 and threshold claims, among other components; independent review and refereeing are not established."
+        "The author reports Lean formalization of Theorems 1 and 4, threshold claims and other components."
       ]
     ],
     "hasLean": true,
@@ -1992,7 +1960,7 @@
       ],
       [
         "Verification",
-        "Preprints; the fifth uses rigorous interval arithmetic for certain inequalities. Not independently verified, no Lean formalization or peer review established."
+        "The fifth problem uses rigorous interval arithmetic for certain inequalities."
       ]
     ],
     "pc": "https://postcutoff.com/e/2026-12-25-busemann-petty-fifth-eighth-problems-shihao-shao-gpt-astra/",
@@ -2032,7 +2000,7 @@
       ],
       [
         "Verification",
-        "Sutherland independently rechecked the original project containing SkolemProblem. The complexity authors formally verified the mathematical core and accept the prior result, a substantive specialist follow-up. None of this asserts journal publication."
+        "Sutherland independently rechecked the original project containing SkolemProblem. The complexity authors formally verified the mathematical core and use the prior result."
       ]
     ],
     "hasLean": true,
@@ -2074,7 +2042,7 @@
       ],
       [
         "Verification",
-        "Both papers claim mathematical proofs with computer-assisted finite checks; Lean work is author-reported. Post-Cutoff lists the result as confirmed and cites Henry Cohn’s density table, but we have not independently replayed the certificates or established peer review."
+        "Both papers report computer-assisted finite checks and author-run Lean work. Post-Cutoff cites Henry Cohn’s density table."
       ]
     ],
     "hasLean": true,
@@ -2103,10 +2071,6 @@
       [
         "Human contribution",
         "The submission credits Codex and declares full human understanding."
-      ],
-      [
-        "Verification",
-        "Unrefereed preprint without independent formal verification established."
       ]
     ]
   },
@@ -2144,7 +2108,7 @@
       ],
       [
         "Verification",
-        "The preprint cites a prior Zenodo deposit dated December 26. Author aims to produce Lean; no formal or independent verification is established."
+        "The preprint cites the December 26 Zenodo deposit."
       ]
     ]
   },
@@ -2175,10 +2139,6 @@
       [
         "Human contribution",
         "The author supervises model work; the submission declares no human understanding."
-      ],
-      [
-        "Verification",
-        "Unrefereed manuscript; no verified Lean proof or independent review established."
       ]
     ]
   },
@@ -2210,7 +2170,7 @@
       ],
       [
         "Verification",
-        "The submission identifies Lean 4.36.0 theorem PopStack.defant_conjecture; author-run checks, no independent replay or peer review established."
+        "The submission identifies the author-checked Lean 4.36.0 theorem PopStack.defant_conjecture."
       ]
     ],
     "hasLean": true
@@ -2239,7 +2199,7 @@
       ],
       [
         "Verification",
-        "Lean proof is included in the ancillary files; no independent replay or refereeing established."
+        "The ancillary files include the Lean proof."
       ]
     ],
     "hasLean": true
@@ -2268,7 +2228,7 @@
       ],
       [
         "Verification",
-        "Author-run verification and ancillary source provided; no human proof verification or peer review claimed."
+        "The author provides verification and ancillary source files."
       ]
     ],
     "hasLean": true
@@ -2294,10 +2254,6 @@
       [
         "Human contribution",
         "The submission credits ChatGPT and reports no human understanding."
-      ],
-      [
-        "Verification",
-        "Unrefereed claim; no independent verification or Lean formalization established."
       ]
     ]
   },
@@ -2330,7 +2286,7 @@
       ],
       [
         "Verification",
-        "Two author-run integer-arithmetic programs for a finite check on 99 graphs are reported. No Lean or independent peer review; does not solve the general centrally symmetric polytope conjecture."
+        "The author reports two integer-arithmetic programs for a finite check on 99 graphs."
       ]
     ]
   },
@@ -2367,7 +2323,7 @@
       ],
       [
         "Verification",
-        "Gil Kalai’s December 25 specialist commentary recognizes the large-n result, not the residual finite cases. The separate full-range Rasmus Hjulskov Lean submission reports a checked proof, with Palomar review pending in Formal Conjectures issue 12727; no independent assessment of the full conjecture established. The catalogue now labels the large-n result confirmed; the written papers are unrefereed."
+        "Gil Kalai’s December 25 specialist commentary recognizes the large-n result. Rasmus Hjulskov’s separate full-range Lean submission reports a checked proof; Formal Conjectures issue 12727 records pending Palomar review of that submission."
       ]
     ],
     "pc": "https://postcutoff.com/e/2026-12-15-erdos-matching-conjecture-large-n-kupavskii-chatgpt-astra/",
@@ -2404,7 +2360,7 @@
       ],
       [
         "Verification",
-        "The Colbrook–Stepaniants interval-certificate paper’s December 21 arXiv revision explicitly reports acceptance by Inventiones Mathematicae; journal publication not yet established. Separate Cao-Labora–de Dios Pont proofs have author-reported Lean formalization. This is peer-review acceptance for the planar result, not all higher-dimensional extensions."
+        "The Colbrook–Stepaniants interval-certificate paper’s December 21 arXiv revision reports acceptance by Inventiones Mathematicae for the planar result. Separate Cao-Labora–de Dios Pont proofs have author-reported Lean formalization."
       ]
     ],
     "pc": "https://postcutoff.com/e/2026-08-03-schiffer-pompeiu-conjectures-disproved/",
@@ -2436,7 +2392,7 @@
       ],
       [
         "Verification",
-        "Ando and Umehara’s independent construction is posted as arXiv:2610.34036; the catalogue now recognizes the specialist follow-up as confirming the smooth-category counterexample. No peer review or Lean proof established."
+        "Ando and Umehara’s independent construction (arXiv:2610.34036) confirms the smooth-category counterexample according to the catalogue."
       ]
     ],
     "pc": "https://postcutoff.com/e/2026-08-19-caratheodory-loewner-smooth-counterexamples-alpoge-claude/",

@@ -526,6 +526,7 @@ async function workIndex(){
 const workRoute=x=>'/recent/'+x.id
 const sourceName=x=>x.labs.join(', ')||x.origin||'Post-Cutoff'
 const evidence=x=>x.state==='disputed'?'Disputed':x.state==='retracted'?'Retracted':x.state==='confirmed'?'Confirmed by Post-Cutoff':x.state==='pending'?'Pending review':x.origin==='OpenAI mathematics collection'?'Research manuscript':''
+const workTag=value=>'<span class="work-tag">'+esc(value)+'</span>'
 const landingCredit=()=>'<div class="credit">'+out('https://github.com/icyklop/ai-math-catalogue','Post-Cutoff')+out('https://creativecommons.org/licenses/by/4.0/','Adapted research records · CC BY 4.0')+link('/credits','Sources '+arrow())+'</div>'
 function workOptions(title,opts,selected){
  return '<select aria-label="'+esc(title)+'"><option value="">'+esc(title)+'</option>'+opts.map(([value,label])=>'<option value="'+esc(value)+'"'+(value===selected?' selected':'')+'>'+esc(label)+'</option>').join('')+'</select>'
@@ -533,9 +534,9 @@ function workOptions(title,opts,selected){
 function reportRow(x,query){
  const text=x.desc||''
  const excerpt=text.length>218?text.slice(0,215).replace(/\s+\S*$/,'')+'…':text
- const state=x.state==='disputed'||x.state==='retracted'?evidence(x):x.kind==='Research'?(x.state==='pending'?'Pending review':x.origin==='OpenAI mathematics collection'?'Manuscript':''):x.kind
+ const state=evidence(x)||(x.kind==='Research'?'':x.kind)
  const org=sourceName(x)
- const date='<time datetime="'+x.date+'">'+month(x.date)+'<small>'+esc(org)+'</small>'+(state?'<small class="work-type">'+esc(state)+'</small>':'')+'</time>'
+ const date='<time datetime="'+x.date+'">'+month(x.date)+'<small>'+esc(org)+'</small>'+(state?'<small class="work-type">'+workTag(state)+'</small>':'')+'</time>'
  const copy='<div><h2>'+esc(x.name)+'</h2>'+(excerpt?inline(excerpt):'')+'</div>'
  return link(workRoute(x)+query,date+copy+arrow(),'report')
 }
@@ -589,10 +590,9 @@ function showRecord(x){
  document.title=x.name+' — mathematics'
  const backURL='/recent'+location.search
  const title=headline(x.name,link(backURL,arrow(true)+' Recent work','backlink'),'<time datetime="'+x.date+'">'+month(x.date)+'</time>')
- const meta=uniq([sourceName(x),x.kind,evidence(x)]).map(esc).join(' · ')
+ const meta=uniq([sourceName(x),x.kind,evidence(x),x.system&&x.system!==sourceName(x)?x.system:'']).map(workTag).join('')
  const summary=x.desc?inline(x.desc,'result-lead'):''
  const sections=x.sections.map(([name,text])=>'<section><h2>'+esc(name)+'</h2>'+inline(text,'paragraph')+'</section>').join('')
- const authors=x.system&&x.system!==sourceName(x)?'<p class="systems">'+esc(x.system)+'</p>':''
  const paperList=x.papers?.length?'<section class="sources"><h2>Manuscripts</h2>'+x.papers.map(([title,url,formal])=>out(url,title+(formal?' · Lean':''))).join('')+'</section>':''
  const related=uniq([x.link,x.topic]).filter(k=>get(k))
  const books=uniq(related.map(family)).map(id=>downloadBook(id,'named')).join('')
@@ -601,11 +601,8 @@ function showRecord(x){
  const refs='<div class="sources"><h2>References</h2>'+x.refs.map(([name,url])=>out(url,name)).join('')+extra+'</div>'
  const credit=x.pc?'<div class="credit">'+out('https://postcutoff.com/','Post-Cutoff')+out('https://creativecommons.org/licenses/by/4.0/','Adapted record · CC BY 4.0')+'</div>':''
  const links=x.labs.filter(v=>v!=='Other systems').map(lab=>link('/recent?org='+encodeURIComponent(lab),esc(lab)+' '+arrow(),'backlink')).join('')
- const dates=x.repo?'<p class="desc">The date is the creation date of the public repository.</p>':''
- const status=x.origin==='OpenAI mathematics collection'&&x.lean?'<p class="desc">OpenAI groups related manuscripts by result. A Lean label marks a paper in its formalization catalogue.</p>':''
- const notes=x.pc&&x.kind!=='Reading list'?'<p class="desc">Review status follows the cited Post-Cutoff record; verification notes describe the scope of reported checks.</p>':''
  const body='<article class="story work-text"><div class="prose">'+summary+(x.origin==='Erdős Problems'&&x.sections.length===1?'':sections)+'</div>'+paperList+refs+credit+'</article>'
- shell(title+'<p class="work-meta">'+meta+'</p>'+authors+'<div class="reading"><div class="reader">'+body+'</div><aside class="sidebar">'+reading+dates+status+notes+links+'</aside></div>','paper record')
+ shell(title+'<p class="work-meta">'+meta+'</p>'+'<div class="reading"><div class="reader">'+body+'</div><aside class="sidebar">'+reading+links+'</aside></div>','paper record')
 }
 async function catalog(){
  if(!msc.length)msc=await load('msc')

@@ -258,22 +258,22 @@ dialog input::-webkit-search-cancel-button{display:none}
 .work-tools select{max-width:23%;text-overflow:ellipsis}
 .archive .report{content-visibility:auto;contain-intrinsic-size:auto 211px}
 .archive .report time small{display:block;color:var(--quiet);font:400 15px/1.55 var(--sans);margin-top:.65em}
-.archive .report small.work-type{margin-top:.2em;font-style:italic}
+.archive .report small.work-type{margin-top:.25em}
 .archive .report div{min-width:0;overflow-wrap:anywhere}
 .archive .report h2{font-size:clamp(28px,2.65vw,39px);line-height:1.12}
 .archive .report h2:only-child{margin-bottom:0}
 .archive .work-all[hidden]{display:none}
 .archive>.credit{margin-top:3em}
 .record>h1{font-size:clamp(43px,4.5vw,72px);max-width:28ch;line-height:1.05;overflow-wrap:anywhere}
-.work-meta{font-size:17px;color:var(--accent);margin:0 0 1.4em}
-.systems{color:var(--quiet);margin:-.8em 0 1.7em;max-width:65ch}
+.work-meta{display:flex;flex-wrap:wrap;gap:7px;margin:0 0 1.4em}
+.work-tag{display:inline-block;max-width:100%;padding:4px 12px;border-radius:999px;background:#e4e4e1;color:#4b4b47;font:400 13px/1.45 var(--sans);overflow-wrap:anywhere;vertical-align:middle}
 .work-text .sources,.work-text .sources h2{margin-top:0}
 .work-text .sources h2{font-family:var(--serif);font-size:31px}
 .work-text .sources a{font-size:17px;line-height:1.5;margin-bottom:.33em}
 .work-text .prose{font-size:clamp(22px,1.8vw,26px)}
 .record .sidebar .desc{margin-bottom:20px;font-size:15px}
 .record .sidebar>.backlink{display:flex;width:fit-content;margin:15px 0;gap:12px;color:var(--accent)}
-.record .sources a,.record .sidebar .backlink,.record .paragraph,.record .systems{overflow-wrap:anywhere}
+.record .sources a,.record .sidebar .backlink,.record .paragraph{overflow-wrap:anywhere}
 @media(max-width:760px){
  .work-tools{display:grid;grid-template-columns:1.2fr 1fr 1fr;gap:4px 9px;padding-bottom:11px}
  .work-tools input{grid-column:1/-1}
@@ -282,7 +282,8 @@ dialog input::-webkit-search-cancel-button{display:none}
  .archive .report time{display:flex;gap:5px 16px;align-items:baseline;flex-wrap:wrap}
  .archive .report time small{font-size:14px;margin:0}
  .record>h1{font-size:clamp(35px,8vw,46px)}
- .record .work-meta,.record .systems{font-size:15px}
+ .record .work-meta{gap:5px}
+ .work-tag{font-size:12px;padding:3px 10px}
  .record .pageback{flex-wrap:wrap;gap:8px;font-size:14px}
  .work-text .sources a{font-size:16px}
  .record .reader{min-width:0;max-width:100%}
