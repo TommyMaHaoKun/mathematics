@@ -55,7 +55,9 @@ assert q('.before .step').count() == len(items['statistics']['pre'])
 assert q('.after .step').count()
 q('.directory .filter').fill('beta finance')
 click('.directory .topic-link:visible')
-assert q('.steps').count() == 0 and q('.path-empty').is_visible()
+assert q('.steps').count() == 0
+assert q('.paths .feature h1').inner_text() == items['beta-finance']['name']
+assert q('.paths .read-link').get_attribute('href') == '/read/beta-finance'
 click('.pageback a:first-child')
 assert p.url.endswith('/path/statistics')
 print('Article and prerequisite navigation passed')

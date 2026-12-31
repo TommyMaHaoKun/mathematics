@@ -174,7 +174,7 @@ plot('division','Groups',1,6,3,n=>art(repeat(n,i=>{
 plot('fractions percentages decimals ratios','Tenths',0,10,4,n=>art(repeat(10,i=>{
  const a=tau*i/10-pi/2,b=a+pi/5
  return '<path d="M0 -12 L'+72*cos(a)+' '+(-12+72*sin(a))+'A72 72 0 0 1 '+72*cos(b)+' '+(-12+72*sin(b))+'Z" fill="currentColor" fill-opacity="'+(i<n?.79:.08)+'" stroke="var(--paper)" stroke-width="1.5"/>'
-})+text(0,88,n+'/10 = '+(n/10).toFixed(1)+' = '+10*n+'%',18)))
+})+text(0,88,n+' ÷ 10 = '+(n/10).toFixed(1)+' = '+10*n+'%',18)))
 plot('number-line integers comparing-amounts zero','Value',-5,5,2,n=>art(seg(-110,0,110,0)+repeat(11,i=>seg((i-5)*20,-4,(i-5)*20,4)+text((i-5)*20,23,i-5,12))+dot(n*20,0,5)+text(0,-38,n+(n<0?' < ':n>0?' > ':' = ')+'0',23)))
 plot('patterns','Repeat',1,6,4,n=>art(repeat(n,i=>{
  const x=(i-(n-1)/2)*36

@@ -146,7 +146,7 @@ const sector={
     b.ball(end,.11,gold,'brass')
     if(a>0)b.loop([0,0,.16],.6,.027,ink,'wire',270,a)
     const area=Math.PI*a/40
-    return ['A = ('+a+'/360) × 9π'+relation(area)+nice(area),
+    return ['A = ('+a+' ÷ 360) × 9π'+relation(area)+nice(area),
       a===180?'A semicircle covers half the disk.':a===90?'A quarter turn covers one fourth of the disk.':
       'The sector covers '+nice(a/3.6)+'% of the disk.']
   }

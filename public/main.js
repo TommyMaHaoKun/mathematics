@@ -1,6 +1,8 @@
 import {buildNetwork,mountNetwork,networkStage} from './network.js'
 import {picture,control,diagram,valueText} from './figures.js'
 
+import {citation,excerpt,fieldName,resultText,sectionText,synopsis,systemName} from './reading.js'
+
 const $=(s,r=document)=>r.querySelector(s)
 const all=(s,r=document)=>[...r.querySelectorAll(s)]
 const page=$('#page'), dialog=$('#lookup'), input=$('#query'), matches=$('.matches')
@@ -36,7 +38,10 @@ let groups,items,data,msc=[],subjects,byWord,focusId=home,view='tree',revision=0
 const get=id=>data?.get(id)
 const entry=k=>get(k)?.name||k
 const family=k=>get(k)?.parent||k
-const prose=async k=>(await load('p'+(get(k).part??0)))[k]
+async function prose(k){
+ const item=(await load('p'+(get(k).part??0)))[k]
+ return {...item,intro:excerpt(item.intro||'')}
+}
 const pic=(k,small=false)=>picture(k,family(k),small)
 const glyph=(k,small=false)=>'<div class="engraving">'+pic(k,small)+'</div>'
 const where=k=>subjects.get(family(k))??0
@@ -73,7 +78,7 @@ function related(k){
 }
 function wikiAttribution(x){
  const name=x.wiki||x.name
- return '<div class="credit">'+out(wiki(name),'Wikipedia contributors · '+name)+'<span>Edited excerpts, '+out('https://creativecommons.org/licenses/by-sa/4.0/','CC BY-SA 4.0')+'</span></div>'
+ return '<div class="credit">'+out(wiki(name),'Wikipedia contributors, '+name)+'<span>Edited excerpts, '+out('https://creativecommons.org/licenses/by-sa/4.0/','CC BY-SA 4.0')+'</span></div>'
 }
 let gallery=null
 function header(){
@@ -107,8 +112,8 @@ async function loadBookDetails(){
  }
 }
 const ageBand=b=>'Ages '+b.ages.join('–')
-const bookFacts=b=>[ageBand(b),b.lessons+' lessons',b.pages+' pages'].join(' · ')
-const bookSize=b=>'<small>'+ageBand(b)+' · '+b.pages+' pages</small>'
+const bookFacts=b=>[ageBand(b),b.lessons+' lessons',b.pages+' pages'].join(', ')
+const bookSize=b=>'<small>'+ageBand(b)+', '+b.pages+' pages</small>'
 const bookTitle=(id,b)=>'Download '+entry(id)+' textbook (PDF)'+(b?', '+bookFacts(b):'')
 function downloadBook(k,style='inline'){
  const id=family(k),b=textbooks[id]
@@ -337,9 +342,8 @@ function showPath(x){
  const prev=x.pre.length?pathColumn('Builds on',x.pre,'before'):''
  const next=x.after.length?pathColumn('Leads to',x.after,'after'):''
  const nav='<div class="pageback">'+back(root,x.parent?entry(root):groups[where(root)][0],x.parent?'path':'tree')+link('/network/'+x.id,'Connections '+arrow(),'backlink')+'</div>'
- const context=!prev&&!next?'<p class="path-empty">No prerequisites or next topics listed.</p>':''
  const diagram='<div class="paths">'+svgWire+prev+cards(x.id)+next+'</div>'
- shell('<div class="study"><div class="journey">'+nav+diagram+context+'</div>'+directory(x,'path')+'</div>','learning')
+ shell('<div class="study"><div class="journey">'+nav+diagram+'</div>'+directory(x,'path')+'</div>','learning')
  connectDirectory()
  describe(x)
 }
@@ -400,10 +404,10 @@ const priority={
 }
 function corrections(x){
  const latest={
- 'riemann-hypothesis':['On 20 November 2026, Levent Alpöge announced a formally verified proof. In its December update, the Clay Mathematics Institute described the continuing work to understand the argument.','Clay Mathematics Institute · 23 December 2026','https://www.claymath.org/news/millennium-prize-problems-update-2/'],
- 'invariant-subspace-problem':['A counterexample on the Hilbert space ℓ² was announced in December 2026.','Terence Tao · December 2026','https://arxiv.org/abs/2612.21477']
+ 'riemann-hypothesis':['On 20 November 2026, Levent Alpöge announced a formally verified proof.','Clay Mathematics Institute, 23 December 2026','https://www.claymath.org/news/millennium-prize-problems-update-2/'],
+ 'invariant-subspace-problem':['A counterexample on the Hilbert space ℓ² was announced in December 2026.','Terence Tao, December 2026','https://arxiv.org/abs/2612.21477']
  }
- if(x.id==='birch-and-swinnerton-dyer-conjecture')return '<aside class="update">'+inline(releases[x.id].desc)+'<div class="credit">'+out('https://github.com/openai/math/blob/main/history.md','OpenAI · research archive, 19 December 2026')+out('https://www.claymath.org/news/millennium-prize-problems-update-2/','Clay Mathematics Institute · 23 December 2026')+'</div></aside>'
+ if(x.id==='birch-and-swinnerton-dyer-conjecture')return '<aside class="update">'+inline(releases[x.id].desc)+'<div class="credit">'+out('https://github.com/openai/math/blob/main/history.md','OpenAI research archive, 19 December 2026')+out('https://www.claymath.org/news/millennium-prize-problems-update-2/','Clay Mathematics Institute, 23 December 2026')+'</div></aside>'
  const a=latest[x.id]
  return a?'<aside class="update">'+inline(a[0])+out(a[2],a[1])+'</aside>':''
 }
@@ -416,9 +420,9 @@ function wireArticle(el){
  }
 }
 function essayMarkup(o){
- return o.sections.map(([title,...pars])=>'<section><h2>'+esc(title)+'</h2>'+pars.map(t=>inline(t,t.includes(' = ')&&t.length<60?'eq':'')).join('')+'</section>').join('')
+ return o.sections.map(([title,...pars])=>'<section><h2>'+esc(title)+'</h2>'+pars.map(t=>inline(t.replaceAll('/', ' ÷ '),t.includes(' = ')&&t.length<60?'eq':'')).join('')+'</section>').join('')
 }
-const sectionMarkup=parts=>parts.map(([head,body])=>'<details><summary>'+esc(head)+'</summary><div class="prose">'+body+'</div></details>').join('')
+const sectionMarkup=parts=>parts.map(([head,body])=>'<details><summary>'+esc(excerpt(head))+'</summary><div class="prose">'+excerpt(body)+'</div></details>').join('')
 async function additionalSections(x,obj,reader,token){
  const indicator=$('.sections-pending',reader)
  const controller=new AbortController()
@@ -432,9 +436,7 @@ async function additionalSections(x,obj,reader,token){
   if(token!==revision||!indicator.isConnected)return
   indicator.insertAdjacentHTML('beforebegin',sectionMarkup(parts))
   wireArticle(reader)
- }catch{
-  // The lead, attribution and original source are already visible.
- }finally{
+ }catch{}finally{
   clearTimeout(timeout)
   indicator.remove()
  }
@@ -467,13 +469,13 @@ async function showArticle(x,token){
  }
  const obj=await prose(x.id)
  if(x.supp!=null&&!obj.sections.length){
-  try{obj.sections=(await load('s'+x.supp))[x.id]||[]}catch{ /* The independently stored lead and source remain readable. */ }
+  try{obj.sections=(await load('s'+x.supp))[x.id]||[]}catch{}
  }
  if(token!==revision)return
  const reader=$('.reader')
  const titleClass=param?'story visual-story':'story'
  const attribution=obj.intro?wikiAttribution(x):''
- const citations=obj.original?'<div class="sources"><h2>References</h2>'+obj.original.refs.map(([name,url])=>out(url,name)).join('')+'</div>':''
+ const citations=obj.original?'<div class="sources"><h2>References</h2>'+obj.original.refs.map(([name,url])=>out(url,citation(name))).join('')+'</div>':''
  const extend=!obj.original&&!obj.sections.length&&x.supp==null&&!x.full
  const sections=extend?'<div class="loader sections-pending" role="status" aria-label="Loading article"></div>':sectionMarkup(obj.sections)
  const body=(obj.original?'<div class="essay prose">'+essayMarkup(obj.original)+'</div>':'')+corrections(x)+(obj.intro?'<div class="prose lead">'+obj.intro+'</div>':'')+sections+attribution+citations
@@ -518,16 +520,20 @@ async function workIndex(){
  const [records,refs]=await Promise.all([load('work'),load('references')])
  for(const w of records){
   w.labs=w.labs||[]
-  w.search=norm([w.name,w.desc,w.system,w.kind,w.origin,...w.labs,w.id,...(refs[w.id]?.papers||[]).map(p=>p[0]),w.labs.includes('Anthropic')?'Claude':'',w.labs.includes('OpenAI')?'OpenAI':'',w.labs.includes('Axiom Math')?'AxiomProver':'',w.topic?entry(w.topic):''].join(' '))
+  const rawName=w.name
+  const rawDesc=w.desc
+  w.name=resultText(w.name)
+  w.desc=synopsis(w)
+  w.search=norm([rawName,rawDesc,w.name,w.desc,w.system,w.kind,w.origin,...w.labs,w.id,...(refs[w.id]?.papers||[]).map(p=>p[0]),w.labs.includes('Anthropic')?'Claude':'',w.labs.includes('OpenAI')?'OpenAI':'',w.labs.includes('Axiom Math')?'AxiomProver':'',w.topic?entry(w.topic):''].join(' '))
  }
  archive=records
  return archive
 }
 const workRoute=x=>'/recent/'+x.id
-const sourceName=x=>x.labs.join(', ')||x.origin||'Post-Cutoff'
-const evidence=x=>x.state==='disputed'?'Disputed':x.state==='retracted'?'Retracted':x.state==='confirmed'?'Confirmed by Post-Cutoff':x.state==='pending'?'Pending review':x.origin==='OpenAI mathematics collection'?'Research manuscript':''
+const sourceName=x=>x.labs.filter(lab=>lab!=='Other systems').join(', ')||x.origin||''
+const evidence=x=>x.state==='disputed'?'Disputed':x.state==='retracted'?'Retracted':x.state==='confirmed'?'Confirmed by Post-Cutoff':x.state==='pending'?'Pending review':''
 const workTag=value=>'<span class="work-tag">'+esc(value)+'</span>'
-const landingCredit=()=>'<div class="credit">'+out('https://github.com/icyklop/ai-math-catalogue','Post-Cutoff')+out('https://creativecommons.org/licenses/by/4.0/','Adapted research records · CC BY 4.0')+link('/credits','Sources '+arrow())+'</div>'
+const landingCredit=()=>'<div class="credit">'+out('https://github.com/icyklop/ai-math-catalogue','Post-Cutoff')+out('https://creativecommons.org/licenses/by/4.0/','Adapted research records, CC BY 4.0')+link('/credits','Sources '+arrow())+'</div>'
 function workOptions(title,opts,selected){
  return '<select aria-label="'+esc(title)+'"><option value="">'+esc(title)+'</option>'+opts.map(([value,label])=>'<option value="'+esc(value)+'"'+(value===selected?' selected':'')+'>'+esc(label)+'</option>').join('')+'</select>'
 }
@@ -536,7 +542,7 @@ function reportRow(x,query){
  const excerpt=text.length>218?text.slice(0,215).replace(/\s+\S*$/,'')+'…':text
  const state=evidence(x)||(x.kind==='Research'?'':x.kind)
  const org=sourceName(x)
- const date='<time datetime="'+x.date+'">'+month(x.date)+'<small>'+esc(org)+'</small>'+(state?'<small class="work-type">'+workTag(state)+'</small>':'')+'</time>'
+ const date='<time datetime="'+x.date+'">'+month(x.date)+(org?'<small>'+esc(org)+'</small>':'')+(state?'<small class="work-type">'+workTag(state)+'</small>':'')+'</time>'
  const copy='<div><h2>'+esc(x.name)+'</h2>'+(excerpt?inline(excerpt):'')+'</div>'
  return link(workRoute(x)+query,date+copy+arrow(),'report')
 }
@@ -590,22 +596,33 @@ function showRecord(x){
  document.title=x.name+' — mathematics'
  const backURL='/recent'+location.search
  const title=headline(x.name,link(backURL,arrow(true)+' Recent work','backlink'),'<time datetime="'+x.date+'">'+month(x.date)+'</time>')
- const meta=uniq([sourceName(x),x.kind,evidence(x),x.system&&x.system!==sourceName(x)?x.system:'']).map(workTag).join('')
+ const meta=uniq([sourceName(x),x.kind,evidence(x),systemName(x.system)]).map(workTag).join('')
  const summary=x.desc?inline(x.desc,'result-lead'):''
- const sections=x.sections.map(([name,text])=>'<section><h2>'+esc(name)+'</h2>'+inline(text,'paragraph')+'</section>').join('')
- const paperList=x.papers?.length?'<section class="sources"><h2>Manuscripts</h2>'+x.papers.map(([title,url,formal])=>out(url,title+(formal?' · Lean':''))).join('')+'</section>':''
+ const sections=x.sections.map(([name,text])=>{
+  const copy=sectionText(name,text,x.state)
+  if(!copy||copy===x.desc)return ''
+  const heading=name.startsWith('How to ')?'':'<h2>'+esc(name)+'</h2>'
+  return '<section>'+heading+inline(copy,'paragraph')+'</section>'
+ }).join('')
+ const paperList=x.papers?.length?'<section class="sources"><h2>Manuscripts</h2>'+x.papers.map(([title,url,formal])=>out(url,resultText(citation(title))+(formal?' (Lean)':''))).join('')+'</section>':''
  const related=uniq([x.link,x.topic]).filter(k=>get(k))
  const books=uniq(related.map(family)).map(id=>downloadBook(id,'named')).join('')
  const reading=related.length?sectionList('Related reading',related)+books:''
- const extra=x.pc&&x.kind!=='Reading list'?out(x.pc,'Post-Cutoff · record and sources'):''
- const refs='<div class="sources"><h2>References</h2>'+x.refs.map(([name,url])=>out(url,name)).join('')+extra+'</div>'
- const credit=x.pc?'<div class="credit">'+out('https://postcutoff.com/','Post-Cutoff')+out('https://creativecommons.org/licenses/by/4.0/','Adapted record · CC BY 4.0')+'</div>':''
+ const linked=new Set((x.papers||[]).map(([,url])=>url))
+ const sources=[]
+ for(const [name,url] of x.refs){
+  if(!url||linked.has(url))continue
+  linked.add(url)
+  sources.push(out(url,resultText(citation(name))))
+ }
+ const refs=sources.length?'<div class="sources"><h2>References</h2>'+sources.join('')+'</div>':''
+ const credit=x.pc?'<div class="credit">'+(linked.has(x.pc)?'':out(x.pc,'Post-Cutoff'))+out('https://creativecommons.org/licenses/by/4.0/','Adapted record, CC BY 4.0')+'</div>':''
  const links=x.labs.filter(v=>v!=='Other systems').map(lab=>link('/recent?org='+encodeURIComponent(lab),esc(lab)+' '+arrow(),'backlink')).join('')
  const body='<article class="story work-text"><div class="prose">'+summary+(x.origin==='Erdős Problems'&&x.sections.length===1?'':sections)+'</div>'+paperList+refs+credit+'</article>'
  shell(title+'<p class="work-meta">'+meta+'</p>'+'<div class="reading"><div class="reader">'+body+'</div><aside class="sidebar">'+reading+links+'</aside></div>','paper record')
 }
 async function catalog(){
- if(!msc.length)msc=await load('msc')
+ if(!msc.length)msc=(await load('msc')).map(([code,name])=>[code,fieldName(name)])
  return msc
 }
 const fieldlink=([code,t])=>link('/research/'+code,'<small>'+code+'</small><span>'+esc(t)+'</span>'+arrow(),'row msc')
@@ -625,7 +642,7 @@ async function research(code,token){
  const terms=code?list.filter(([k])=>mscParent(k)===code):list.filter(([k])=>groupCode(k))
  const up=code?link('/research'+(parent?'/'+parent:''),arrow(true)+esc(above?above[1]:'Research fields'),'backlink'):back(focusId)
  const name=current?.[1]||'Research fields'
- const foot='<div class="credit">'+out('https://msc2020.org/','MSC2020 · Mathematical Reviews and zbMATH')+out('https://creativecommons.org/licenses/by-nc-sa/4.0/','Adapted classification · CC BY-NC-SA')+'</div>'
+ const foot='<div class="credit">'+out('https://msc2020.org/','MSC2020, Mathematical Reviews and zbMATH')+out('https://creativecommons.org/licenses/by-nc-sa/4.0/','Adapted classification, CC BY-NC-SA')+'</div>'
  let connections=''
  if(code){
   const tokens=norm(name).split(' ').filter(z=>z.length>3&&!['other','theory','general','topics','with','from','using','applications','related','various','special','mathematical','methods','their','involving'].includes(z)).map(t=>t.replace(/s$/,''))
@@ -644,7 +661,7 @@ async function research(code,token){
  shell(headline(name,up,code?'<span>'+esc(code)+'</span>':link('/index','All topics '+arrow(),'backlink'))+'<div class="list">'+terms.map(fieldlink).join('')+'</div>'+connections+foot,'paper research')
 }
 function credits(){
- shell(headline('Sources',back(focusId))+'<div class="prose"><h2>Articles</h2><p>English Wikipedia contributors provide the credited article excerpts. Each source link leads to the article and its contributor history. Excerpts have been selected, condensed, reformatted and linked across topics. Figures, tables and some citations have been omitted. The adapted text is available under '+out('https://creativecommons.org/licenses/by-sa/4.0/','Creative Commons Attribution–ShareAlike 4.0')+'. Follow the source for the full text, illustrations, revision history and bibliography.</p><p>The topic index draws on '+out(wiki('Lists of mathematics topics'),'Lists of mathematics topics')+' and '+out(wiki('List of theorems'),'List of theorems')+'. Research notes and individual proofs cite their sources directly.</p><h2>Research fields</h2><p>The research directory reproduces subject names and codes from '+out('https://msc2020.org/','Mathematics Subject Classification 2020')+' by Mathematical Reviews and zbMATH. Names are reformatted for display. The adapted classification retains its '+out('https://creativecommons.org/licenses/by-nc-sa/4.0/','CC BY-NC-SA license')+'.</p><h2>Recent work</h2><p>Dates refer to the release, competition or source record. The organization filter includes work by researchers using that organization’s models. Company releases are grouped separately. The list of manuscripts follows the '+out('https://github.com/openai/math','OpenAI mathematics collection')+'. Titles and summaries have been adapted. Formalization links refer to the '+out('https://github.com/openai/math/blob/main/lean/formalization.yaml','Lean catalogue')+'. The applicable '+out('/research-LICENSE.txt','Apache 2.0 license')+' accompanies the collection.</p><p>Additional research metadata, summaries, human contributions and verification notes are adapted from '+out('https://postcutoff.com/','Post-Cutoff')+' under '+out('https://creativecommons.org/licenses/by/4.0/','CC BY 4.0')+'. Its '+out('https://github.com/icyklop/ai-math-catalogue','catalogue')+' distinguishes announcements, independent checks and disputes. The June entries draw on '+out('https://github.com/teorth/erdosproblems/wiki/AI-contributions-to-Erd%C5%91s-problems','AI contributions to Erdős problems')+' and the '+out('https://github.com/teorth/erdosproblems','Erdős problems index')+'.</p><h2>Typography</h2><p>'+out('/eb-garamond-LICENSE.txt','EB Garamond')+' and '+out('/dm-sans-LICENSE.txt','DM Sans')+' are distributed under the SIL Open Font License.</p></div>')
+ shell(headline('Sources',back(focusId))+'<div class="prose"><h2>Articles</h2><p>English Wikipedia contributors provide the credited article excerpts. Excerpts have been selected, condensed, reformatted and linked across topics. The adapted text is available under '+out('https://creativecommons.org/licenses/by-sa/4.0/','Creative Commons Attribution–ShareAlike 4.0')+'.</p><p>The topic index draws on '+out(wiki('Lists of mathematics topics'),'Lists of mathematics topics')+' and '+out(wiki('List of theorems'),'List of theorems')+'.</p><h2>Research fields</h2><p>The research directory reproduces subject names and codes from '+out('https://msc2020.org/','Mathematics Subject Classification 2020')+' by Mathematical Reviews and zbMATH. The adapted classification retains its '+out('https://creativecommons.org/licenses/by-nc-sa/4.0/','CC BY-NC-SA license')+'.</p><h2>Recent work</h2><p>The list of manuscripts follows the '+out('https://github.com/openai/math','OpenAI mathematics collection')+'. Titles and summaries have been adapted. Formalization links refer to the '+out('https://github.com/openai/math/blob/main/lean/formalization.yaml','Lean catalogue')+'. The applicable '+out('/research-LICENSE.txt','Apache 2.0 license')+' accompanies the collection.</p><p>Research metadata and summaries are adapted from '+out('https://postcutoff.com/','Post-Cutoff')+' under '+out('https://creativecommons.org/licenses/by/4.0/','CC BY 4.0')+'. The June entries draw on '+out('https://github.com/teorth/erdosproblems/wiki/AI-contributions-to-Erd%C5%91s-problems','AI contributions to Erdős problems')+' and the '+out('https://github.com/teorth/erdosproblems','Erdős problems index')+'.</p><h2>Typography</h2><p>'+out('/eb-garamond-LICENSE.txt','EB Garamond')+' and '+out('/dm-sans-LICENSE.txt','DM Sans')+' are distributed under the SIL Open Font License.</p></div>')
 }
 function searchTopics(q){
  q=norm(q)

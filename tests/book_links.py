@@ -24,7 +24,7 @@ def check(path, volume, *, child='', save=False):
     assert anchor.get_attribute('aria-label') == title
     assert ages in title and f"{meta['lessons']} lessons" in title and f"{meta['pages']} pages" in title, path
     if path.startswith(('/read/', '/recent/', '/research/')):
-        assert anchor.locator('small').inner_text() == f"{ages} · {meta['pages']} pages", path
+        assert anchor.locator('small').inner_text() == f"{ages}, {meta['pages']} pages", path
         assert anchor.evaluate("""a => {
             const box = a.getBoundingClientRect()
             const text = a.querySelector('span').getBoundingClientRect()

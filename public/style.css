@@ -320,7 +320,6 @@ dialog input::-webkit-search-cancel-button{display:none}
 .paths .feature .summary{font-size:clamp(15px,1.07vw,18px)}
 .steps.after{grid-column:3}
 .steps a.step{font:400 clamp(21px,1.9vw,35px)/1.12 var(--serif);letter-spacing:-.025em;text-wrap:balance;max-width:100%}
-.path-empty{text-align:center;margin:0 auto;color:var(--quiet);font-size:15px}
 .paths:not(:has(.steps)){grid-template-columns:1fr 55% 1fr;gap:0;min-height:50svh}
 .paths:not(:has(.before)):has(.after){grid-template-columns:9% 38% 32%}
 .paths:not(:has(.after)):has(.before){grid-template-columns:32% 38% 9%}
@@ -344,7 +343,6 @@ dialog input::-webkit-search-cancel-button{display:none}
  .steps,.steps.before{align-items:center;justify-content:center;flex-flow:row wrap;gap:8px 20px;text-align:center}
  .steps h2{width:100%;margin:0}
  .steps a.step{font-size:21px;line-height:1.15;padding-block:4px}
- .path-empty{margin:12px auto 20px}
 }
 @media(max-width:760px){
  .study{display:flex;flex-direction:column}

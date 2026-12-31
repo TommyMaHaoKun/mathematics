@@ -54,7 +54,8 @@ const html=`
   <button class="g-leave">${icon('back')} <span></span></button>
   <div class="g-directions">
     <span><kbd>W</kbd><kbd>A</kbd><kbd>S</kbd><kbd>D</kbd> Move</span>
-    <span><kbd>Q</kbd><kbd>E</kbd> Down / up</span>
+    <span><kbd>Q</kbd> Down</span>
+    <span><kbd>E</kbd> Up</span>
     <span><kbd>Shift</kbd> Faster</span>
     <span class="g-drag">Drag to look</span>
     <span><kbd>Esc</kbd> <span class="g-escape">Exit</span></span>
