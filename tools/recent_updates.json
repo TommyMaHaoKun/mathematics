@@ -48,6 +48,10 @@
       [
         "Michael Rubinstein: independent Waterloo checks",
         "https://mrubinst.github.io/openai-bsd-lean-check/"
+      ],
+      [
+        "Release containing the two author patches",
+        "https://github.com/openai/math/commit/a2bbc6fd79ca59f967fa6599169d1e688ca75185"
       ]
     ],
     "sections": [
@@ -65,7 +69,7 @@
       ],
       [
         "Verification",
-        "Andrew Sutherland (MIT, December 29): every one of the 88 checks passed across eleven challenges, nine with two author-supplied opacity patches and two on the published commit. Michael Rubinstein (Waterloo, December 30 22:34 UTC): the separate 2-patch tree passed all 18,108 module replays, all eleven Comparator challenges, all six combined kernels and ten paranoid per-challenge checks. The original commit passed 11/11 compare pairs, 2/11 Comparator, 3/6 combined kernels and 18,085/18,108 module replays."
+        "Andrew Sutherland (MIT, December 29): every one of the 88 checks passed across eleven challenges, nine with two author-supplied opacity patches and two on the published commit. Michael Rubinstein (Waterloo, December 30 22:34 UTC): the separate 2-patch tree passed all 18,108 module replays, all eleven Comparator challenges, all six combined kernels and ten paranoid per-challenge checks. The original commit passed 11/11 compare pairs, 2/11 Comparator, 3/6 combined kernels and 18,085/18,108 module replays. Sutherland’s January 1 update confirms both author patches are now in the December 31 public commit."
       ]
     ],
     "papers": [
@@ -1667,6 +1671,14 @@
       [
         "Modularity expository deduction",
         "https://hexagonmath.org/2612.11276v1"
+      ],
+      [
+        "Shorter Mathlib statements and independent derivations",
+        "https://math.mit.edu/~drew/gln/bridges/index.html"
+      ],
+      [
+        "Michael Rubinstein: exposition of the Lean library",
+        "https://hexagonmath.org/abs/2701.00220"
       ]
     ],
     "sections": [
@@ -1676,7 +1688,7 @@
       ],
       [
         "Verification",
-        "Andrew Sutherland (MIT, December 30 15:40 UTC): six of eight checks passed at commit 2e2c0bfdd88e, including Comparator with a changed memory-allocator setting. Two exports exceeded con-ron size limits. The author’s challenge comprises 37,779 lines and 3,858 theorem obligations, including 29 principal results."
+        "Andrew Sutherland (MIT, January 1): six of eight checks passed for the original 29 principal results and 3,858 obligations at 2e2c0bfdd88e; two con-ron runs reached size limits. A new independent set of 52 Mathlib-only statements derived from gln has three challenge sets: 2 p-curvature statements passed 8/8 checks, 22 Langlands statements passed 6/8, and 28 further statements passed 6/8. The remaining four checks reached con-ron size limits. Independent statement reviews led to corrected descriptions and comments without changing the Lean propositions."
       ]
     ],
     "pc": "https://postcutoff.com/e/2026-12-29-anonymous-lean-langlands-reciprocity-gln-grand-riemann-hypothesis/",
@@ -3319,6 +3331,10 @@
       [
         "Bansal and Kook: simpler proof",
         "https://arxiv.org/abs/2609.16100"
+      ],
+      [
+        "Bansal: a simple walk",
+        "https://arxiv.org/abs/2612.50742"
       ]
     ],
     "sections": [
@@ -3329,6 +3345,10 @@
       [
         "Verification",
         "Nikhil Bansal and Yunbum Kook provide a shorter exposition of the Matrix Spencer theorem."
+      ],
+      [
+        "Subsequent result",
+        "Nikhil Bansal’s December 31 paper presents a GPT-6.3 Astra-discovered polynomial-time fractional-coloring walk giving discrepancy O(√(n log(2+d/n))) for n symmetric d-by-d matrices of norm at most one."
       ]
     ],
     "pc": "https://postcutoff.com/e/2026-08-28-matrix-spencer-conjecture-proved/"
@@ -3762,6 +3782,10 @@
       [
         "OpenAI Lean catalogue",
         "https://github.com/openai/math/blob/main/lean/formalization.yaml"
+      ],
+      [
+        "Independent AI-led Lean verification report",
+        "https://github.com/Millillion/lean-theorem-reports/blob/main/navier-stokes-unforced/navier-stokes-unforced.md"
       ]
     ],
     "papers": [
@@ -3799,8 +3823,14 @@
       [
         "Human contribution",
         "The manuscripts are published by OpenAI in the 31 December release."
+      ],
+      [
+        "Verification",
+        "On January 1, Jordan Last’s Claude Opus 5.6-led rebuild reported that Comparator and all six kernels accepted the two formal targets negating global smooth unforced flow on ℝ³ and the periodic domain. The rebuild used a published compatibility patch for Lean 4.35.0 and allowed only the three standard axioms."
       ]
-    ]
+    ],
+    "state": "pending",
+    "pc": "https://postcutoff.com/e/2026-12-31-openai-navier-stokes-unforced-stable-blowup-lean/"
   },
   {
     "id": "openai-389",
@@ -3846,6 +3876,10 @@
       [
         "Table of papers and sources",
         "https://github.com/openai/math/blob/main/preprints/The-arithmetic-tensor-curve-December-30-2026/guide/README.md"
+      ],
+      [
+        "Andrew Sutherland: independent verification",
+        "https://math.mit.edu/~drew/arithmetic-tensor-curve/"
       ]
     ],
     "papers": [
@@ -4053,8 +4087,14 @@
       [
         "Human contribution",
         "The manuscripts are published by OpenAI in the 31 December release."
+      ],
+      [
+        "Verification",
+        "Andrew Sutherland (MIT, January 1, 16:55 UTC) reports all 88 checks passed across eleven comparator challenges at the published commit a2bbc6fd79ca. Each challenge passed Comparator, both export comparison checks and the four additional kernels, using only the standard Lean axioms. The proofs import 53,886 modules."
       ]
-    ]
+    ],
+    "state": "pending",
+    "pc": "https://postcutoff.com/e/2026-12-31-openai-grand-riemann-hypothesis-arithmetic-tensor-curve-langlands/"
   },
   {
     "id": "openai-390",
@@ -4092,6 +4132,14 @@
       [
         "OpenAI Lean catalogue",
         "https://github.com/openai/math/blob/main/lean/formalization.yaml"
+      ],
+      [
+        "Independent AI-led Lean verification report",
+        "https://github.com/Millillion/lean-theorem-reports/blob/main/cosmic-censorship/cosmic-censorship.md"
+      ],
+      [
+        "Anthony Vargo: independent unmodified Comparator replay",
+        "https://github.com/DigitalMeatbag/cosmic-censorship-validation/blob/2e55039b569d39fcf49d1d991284b85c985dc023/reports/verification-report.md"
       ]
     ],
     "papers": [
@@ -4134,6 +4182,10 @@
       [
         "Human contribution",
         "The manuscripts are published by OpenAI in the 31 December release."
+      ],
+      [
+        "Verification",
+        "On January 1, Jordan Last’s Claude Opus 5.6-led rebuild reported acceptance of the headline cosmic-censorship comparator by all six checkers after toolchain compatibility patches. Separately, Anthony Vargo independently ran the unmodified challenge and solution at a2bbc6fd79ca on a disconnected machine using the pinned Lean 4.34.1 toolchain; both Lean and Nanoda accepted, Comparator exit 0."
       ]
     ]
   },
@@ -4173,6 +4225,10 @@
       [
         "OpenAI Lean catalogue",
         "https://github.com/openai/math/blob/main/lean/formalization.yaml"
+      ],
+      [
+        "Independent AI-led Lean verification report",
+        "https://github.com/Millillion/lean-theorem-reports/blob/main/newton-gravity/newton-gravity.md"
       ]
     ],
     "papers": [
@@ -4210,8 +4266,14 @@
       [
         "Human contribution",
         "The manuscripts are published by OpenAI in the 31 December release."
+      ],
+      [
+        "Verification",
+        "On January 1, Jordan Last’s Claude Opus 5.6-led rebuild reported acceptance by all six checkers of the two threshold theorems: almost-everywhere complete motion for two to five bodies and positive-volume finite-time escape from six bodies onward. The checked comparator statements were unchanged by the published Lean compatibility patch."
       ]
-    ]
+    ],
+    "state": "pending",
+    "pc": "https://postcutoff.com/e/2026-12-31-openai-six-bodies-escape-to-infinity-simon-conjecture-newton-gravity/"
   },
   {
     "id": "2026-12-30-john-nirenberg-inequality-dimension-free-xinyuan-xie-gpt-6",
@@ -4835,5 +4897,933 @@
     ],
     "sections": [],
     "hasLean": false
+  },
+  {
+    "id": "openai-158",
+    "date": "2026-12-31",
+    "labs": [
+      "OpenAI"
+    ],
+    "name": "The chromatic number of the Euclidean plane is seven",
+    "desc": "OpenAI claims every six-coloring of the Euclidean plane has a monochromatic unit-distance pair in ZFC. A Borel seven-coloring supplies the matching upper bound; the result would settle the Hadwiger–Nelson problem.",
+    "kind": "Research",
+    "topic": "euclidean-geometry",
+    "origin": "OpenAI mathematics collection",
+    "lean": true,
+    "state": "pending",
+    "system": "OpenAI internal model (math release)",
+    "hasLean": true,
+    "source": "OpenAI",
+    "refs": [
+      [
+        "Primary source",
+        "https://arxiv.org/abs/2610.15424"
+      ],
+      [
+        "OpenAI Lean catalogue",
+        "https://github.com/openai/math/blob/main/lean/formalization.yaml"
+      ],
+      [
+        "OpenAI mathematics collection",
+        "https://github.com/openai/math/blob/main/CONTENTS.md"
+      ],
+      [
+        "Release history",
+        "https://github.com/openai/math/blob/main/history.md"
+      ],
+      [
+        "Earlier five-color result and independent checks",
+        "https://postcutoff.com/e/2026-10-06-openai-plane-not-five-colourable-hadwiger-nelson-claim/"
+      ],
+      [
+        "Family 158 updated collection",
+        "https://github.com/openai/math/blob/main/CONTENTS.md#family-158"
+      ],
+      [
+        "Lean scope and certificate generation",
+        "https://github.com/openai/math/blob/main/lean/docs/158.md"
+      ],
+      [
+        "December 31 release commit",
+        "https://github.com/openai/math/commit/a2bbc6fd79ca59f967fa6599169d1e688ca75185"
+      ]
+    ],
+    "sections": [
+      [
+        "Human contribution",
+        "Released as model output under OpenAI's fixed procedure, with no human author named; no full human exposition yet; used as a tool by several groups of authors (with AI help)"
+      ],
+      [
+        "Verification",
+        "OpenAI’s Lean scope proves both bounds at seven, including the positive outer measure of monochromatic unit pairs in every six-coloring. Rust and Python generators produce certificates checked by Lean; the finite-tests manuscript is outside this Lean scope. The earlier five-color theorem, released October 6, passed independent Comparator and stricter definition-body checks and is used in several subsequent papers."
+      ],
+      [
+        "Scope",
+        "The two new manuscripts are dated December 9 and were made public in the December 31 commit. The first reduces arbitrary six-colorings to a measurable separation problem and uses a finite certificate classification, winding numbers and curvature. The second relates maximum upper Banach density for measurable distance colorings to finite-set colorable fractions."
+      ]
+    ],
+    "papers": [
+      [
+        "The chromatic number of the Euclidean plane is seven",
+        "https://github.com/openai/math/blob/main/preprints/The-chromatic-number-of-the-Euclidean-plane-is-seven-December-9-2026/paper.pdf",
+        true
+      ],
+      [
+        "Finite tests for Euclidean distance colorings",
+        "https://github.com/openai/math/blob/main/preprints/Finite-tests-for-Euclidean-distance-colorings-December-9-2026/paper.pdf",
+        false
+      ],
+      [
+        "The Euclidean plane is not five-colorable",
+        "https://github.com/openai/math/blob/main/preprints/The-Euclidean-plane-is-not-five-colorable-September-23-2026/paper.pdf",
+        true
+      ]
+    ],
+    "pc": "https://postcutoff.com/e/2026-12-31-chromatic-number-of-the-plane-seven-hadwiger-nelson-openai-lean/",
+    "since": "1950"
+  },
+  {
+    "id": "2027-01-01-sphere-packing-8-24-dimensions-elementary-proof-lark-song-gpt-6-3-astra",
+    "date": "2027-01-01",
+    "name": "An elementary proof of the sphere packing theorems in 8 and 24 dimensions",
+    "desc": "Lark Song gives an alternative argument for the established optimality results in dimensions eight and twenty-four, using a theta-function identity of Odlyzko and Sloane and the maximum principle.",
+    "kind": "Research",
+    "labs": [
+      "OpenAI"
+    ],
+    "system": "GPT-6.3 Astra",
+    "state": "pending",
+    "pc": "https://postcutoff.com/e/2027-01-01-sphere-packing-8-24-dimensions-elementary-proof-lark-song-gpt-6-3-astra/",
+    "refs": [
+      [
+        "Primary source",
+        "https://hexagonmath.org/abs/2701.00234"
+      ]
+    ],
+    "sections": [
+      [
+        "Human contribution",
+        "Song credits GPT-6.3 Astra for most of the proofs and declares full human understanding of the manuscript."
+      ]
+    ],
+    "topic": "euclidean-geometry",
+    "since": "2016"
+  },
+  {
+    "id": "2027-01-01-weiss-question-amenable-group-actions-hyperfinite-ruijun-wang-gpt-lean",
+    "date": "2027-01-01",
+    "name": "Weiss’s question on hyperfinite orbit equivalence relations",
+    "desc": "Ruijun Wang proposes that every Borel action of a countable amenable group on a standard Borel space has a hyperfinite orbit equivalence relation.",
+    "kind": "Research",
+    "labs": [
+      "OpenAI"
+    ],
+    "system": "GPT-6 through GPT-6.3",
+    "state": "pending",
+    "pc": "https://postcutoff.com/e/2027-01-01-weiss-question-amenable-group-actions-hyperfinite-ruijun-wang-gpt-lean/",
+    "refs": [
+      [
+        "Primary source",
+        "https://hexagonmath.org/abs/2701.00126"
+      ],
+      [
+        "Formalization record",
+        "https://prove2.me/missions/Amenable_Group_Actions_and_Hyperfinite_Equivalence_Relations"
+      ]
+    ],
+    "sections": [
+      [
+        "Formalization",
+        "Wang reports a Lean development and review of the main formal theorem statement."
+      ]
+    ],
+    "topic": "ergodic-theory",
+    "since": "1984",
+    "hasLean": true
+  },
+  {
+    "id": "2026-12-31-corona-problem-ball-polydisc-negative-pan-wang-yu-ai",
+    "date": "2026-12-31",
+    "name": "Two-generator counterexamples to the corona problem",
+    "desc": "Weiye Pan, Zhouzhe Wang and Jiayang Yu construct bounded holomorphic functions on products of bounded C² domains in complex dimension at least two, separated jointly from zero, with no bounded holomorphic Bézout solution. The claimed counterexamples include the unit ball and polydisc.",
+    "kind": "Research",
+    "labs": [
+      "Other systems"
+    ],
+    "system": "AI tools (model undisclosed)",
+    "state": "pending",
+    "pc": "https://postcutoff.com/e/2026-12-31-corona-problem-ball-polydisc-negative-pan-wang-yu-ai/",
+    "refs": [
+      [
+        "Primary source",
+        "https://arxiv.org/abs/2612.51175"
+      ]
+    ],
+    "sections": [
+      [
+        "Human contribution",
+        "The authors report extensive collaboration with AI tools in preparing their preliminary manuscript."
+      ]
+    ],
+    "since": "1962"
+  },
+  {
+    "id": "2026-12-31-earth-moon-problem-eleven-colours-jan-volec-chatgpt-lean",
+    "date": "2026-12-31",
+    "name": "Eleven colours for the Earth–Moon problem",
+    "desc": "Jan Volec proposes an eleven-colour bound for the union of two planar graphs on a common vertex set, improving the prior upper bound of twelve. His argument studies critical list-coloring instances.",
+    "kind": "Research",
+    "labs": [
+      "OpenAI"
+    ],
+    "system": "ChatGPT 6.3",
+    "state": "pending",
+    "pc": "https://postcutoff.com/e/2026-12-31-earth-moon-problem-eleven-colours-jan-volec-chatgpt-lean/",
+    "refs": [
+      [
+        "Primary source",
+        "https://hexagonmath.org/abs/2612.13496"
+      ],
+      [
+        "Lean formalization",
+        "https://doi.org/10.5281/zenodo.25842339"
+      ]
+    ],
+    "sections": [
+      [
+        "Formalization",
+        "The preprint links a Lean development archived on Zenodo."
+      ]
+    ],
+    "topic": "graph-theory",
+    "since": "1959",
+    "hasLean": true
+  },
+  {
+    "id": "2026-12-31-rubiks-cube-27-random-moves-to-scramble-mixing-time-yanlin-qu-gpt-6-3-astra",
+    "date": "2026-12-31",
+    "name": "Rubik’s Cube scrambling: relaxation time 9, mixing time 27",
+    "desc": "Yanlin Qu obtains a spectral gap of 1/9 for random half-turn moves and estimates the total-variation mixing time as 27 at threshold 1/4, with reported confidence at least 1−10⁻¹³.",
+    "kind": "Research",
+    "labs": [
+      "OpenAI"
+    ],
+    "system": "GPT-6.3 Astra",
+    "state": "pending",
+    "pc": "https://postcutoff.com/e/2026-12-31-rubiks-cube-27-random-moves-to-scramble-mixing-time-yanlin-qu-gpt-6-3-astra/",
+    "refs": [
+      [
+        "Primary source",
+        "https://arxiv.org/abs/2612.50472"
+      ]
+    ],
+    "sections": [
+      [
+        "Verification",
+        "Lean checks the spectral reduction and inequalities underlying the Monte Carlo estimates. The numerical mixing-time conclusion uses the simulations."
+      ]
+    ],
+    "topic": "probability",
+    "hasLean": true
+  },
+  {
+    "id": "2026-12-30-number-of-groups-of-order-2048-lean-proof-ai-anonymous",
+    "date": "2026-12-30",
+    "name": "Counting groups of order 2048",
+    "desc": "The anonymous project reports exactly 1,780,029,441,554,576 isomorphism classes of groups of order 2¹¹, with a Lean theorem expressed using Mathlib notions.",
+    "kind": "Research",
+    "labs": [
+      "Other systems"
+    ],
+    "system": "AI systems (models undisclosed)",
+    "state": "pending",
+    "pc": "https://postcutoff.com/e/2026-12-30-number-of-groups-of-order-2048-lean-proof-ai-anonymous/",
+    "refs": [
+      [
+        "Primary source",
+        "https://github.com/2048g1780029441554576/groups-of-order-2048"
+      ],
+      [
+        "Formal statement",
+        "https://github.com/2048g1780029441554576/groups-of-order-2048/blob/main/Challenge.lean"
+      ],
+      [
+        "Group counts sequence",
+        "https://oeis.org/A000001"
+      ]
+    ],
+    "sections": [
+      [
+        "Formalization",
+        "The project supplies Challenge.lean, Solution.lean and a detailed written proof. Its authors attribute the work almost entirely to AI under human direction."
+      ]
+    ],
+    "topic": "group-theory",
+    "since": "2008",
+    "hasLean": true
+  },
+  {
+    "id": "2026-12-30-pipe-flow-couette-flow-spectrally-stable-all-reynolds-numbers-colbrook-tretter",
+    "date": "2026-12-30",
+    "name": "Spectral stability of Couette and Poiseuille flow at all Reynolds numbers",
+    "desc": "Matthew Colbrook and Christiane Tretter obtain spectral stability for every Reynolds number R>0, with exact gap π²/(4R) for plane Couette flow and bounds of order 1/R for pipe Poiseuille flow.",
+    "kind": "Research",
+    "labs": [
+      "OpenAI"
+    ],
+    "system": "ChatGPT 5.6; ChatGPT 6.1–6.3",
+    "state": "pending",
+    "pc": "https://postcutoff.com/e/2026-12-30-pipe-flow-couette-flow-spectrally-stable-all-reynolds-numbers-colbrook-tretter/",
+    "refs": [
+      [
+        "Primary source",
+        "https://arxiv.org/abs/2612.49478"
+      ]
+    ],
+    "sections": [
+      [
+        "Methods",
+        "The channel proof is analytic; the pipe proof combines analysis and rigorous numerical estimates. Colbrook and Tretter disclose using ChatGPT in some arguments and computations, and report checking all mathematical arguments, code and computational results themselves."
+      ]
+    ],
+    "topic": "fluid-mechanics",
+    "since": "1883"
+  },
+  {
+    "id": "axiom-blockcounts-unit-equation",
+    "date": "2026-12-31",
+    "name": "A triple logarithm for block counts in unit equations",
+    "desc": "Axiom Math formalizes a lower bound on the smaller block count in a unit equation over a finite-dimensional division ring: only finitely many solutions can have this count at most c log log log n, where n is total word length.",
+    "labs": [
+      "Axiom Math"
+    ],
+    "kind": "Formalization",
+    "refs": [
+      [
+        "Repository",
+        "https://github.com/AxiomMath/BlockCounts"
+      ],
+      [
+        "Statement",
+        "https://github.com/AxiomMath/BlockCounts/blob/main/Challenge.lean"
+      ],
+      [
+        "Public release commit",
+        "https://github.com/AxiomMath/BlockCounts/commit/5d6488df697c1e372413921dc36e5ad60dc4458c"
+      ]
+    ],
+    "sections": [
+      [
+        "Formalization",
+        "The project provides a Mathlib-only challenge and a solution. Its Discharge module proves versions without the explicit Subspace Theorem and Hilbert irreducibility hypotheses."
+      ]
+    ],
+    "system": "Axiom Math",
+    "topic": "number-theory",
+    "hasLean": true,
+    "origin": "Axiom Math",
+    "source": "Axiom Math"
+  },
+  {
+    "id": "2027-01-01-erdos-324-polynomial-distinct-pair-sums-lean",
+    "date": "2026-12-12",
+    "name": "Erdős problem 324: a polynomial with distinct pair sums",
+    "desc": "CRX gives a Lean proof of existence of an integer polynomial f such that f(a)+f(b), 0≤a<b, are all distinct, using a large odd power of X+1 and OpenAI’s four-term equation bound.",
+    "labs": [
+      "OpenAI",
+      "Anthropic"
+    ],
+    "kind": "Formalization",
+    "refs": [
+      [
+        "Proof repository",
+        "https://github.com/max-otc/crx-erdos-324"
+      ],
+      [
+        "Erdős registry update",
+        "https://github.com/teorth/erdosproblems/pull/830"
+      ],
+      [
+        "Formalization registry",
+        "https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-09-000013&version=2"
+      ]
+    ],
+    "sections": [
+      [
+        "Verification",
+        "The unconditional source was published December 12; the registry added the Lean solution on January 1 and retains the informal-status field as open. The author reports three standard Lean axioms and credits earlier mathematical reductions."
+      ]
+    ],
+    "system": "Codex; Claude",
+    "topic": "number-theory",
+    "hasLean": true,
+    "origin": "Erdős Problems"
+  },
+  {
+    "id": "2027-01-01-oeis-a157237-counterexample-gcd-certificate",
+    "date": "2026-12-31",
+    "name": "A counterexample to the proposed zero set of OEIS A157237",
+    "desc": "An AI-assisted formalization disproves the proposed zero-set equivalence at n=333811606269876. One gcd certificate handles all 549 admissible differences.",
+    "labs": [
+      "Other systems"
+    ],
+    "kind": "Formalization",
+    "refs": [
+      [
+        "Formal Conjectures commit",
+        "https://github.com/google-deepmind/formal-conjectures/commit/f2cedd8d23c3b018e73ce9122110e2944ef74ecb"
+      ],
+      [
+        "Independent arithmetic checker",
+        "https://github.com/AItoBit/OEIS-enunciados-abiertos/blob/6095ea759f856e94dad15d024cb1c82eeab10cb3/certificates/verify_157237.py"
+      ],
+      [
+        "OEIS source",
+        "https://oeis.org/A157237"
+      ]
+    ],
+    "sections": [
+      [
+        "Verification",
+        "The merged commit reports a successful Lean build and three standard axioms for the negation. The counterexample is credited to TheWaler."
+      ]
+    ],
+    "system": "AI-assisted (model undisclosed)",
+    "topic": "number-theory",
+    "hasLean": true,
+    "origin": "Formal Conjectures"
+  },
+  {
+    "id": "2027-01-01-sharp-edge-ratio-tetrahedral-tilings-light",
+    "date": "2027-01-01",
+    "name": "The sharp edge ratio for tetrahedral tilings",
+    "desc": "Lan Light proposes the Conway–Torquato optimum 2/√3 for the least possible maximal long-to-short edge ratio in tetrahedral tilings of space. The optimum is attained by the body-centred cubic Delaunay tiling.",
+    "labs": [
+      "Other systems"
+    ],
+    "kind": "Research",
+    "refs": [
+      [
+        "Preprint",
+        "https://hexagonmath.org/abs/2701.00481"
+      ],
+      [
+        "Lean and certificates",
+        "https://github.com/LanyaLight/tetrahedral-tilings/tree/v1.0.0"
+      ]
+    ],
+    "sections": [
+      [
+        "Verification",
+        "The Lean development reduces the sharp inequality to finite numerical tests and reports staged kernel replay of 693 modules. Separate interval arithmetic checks the numerical hypotheses."
+      ]
+    ],
+    "system": "AI tools (see source disclosure)",
+    "topic": "euclidean-geometry",
+    "hasLean": true
+  },
+  {
+    "id": "2027-01-01-tihany-conjecture-arbitrarily-large-targets-lin-hu-zhao",
+    "date": "2027-01-01",
+    "name": "Counterexamples to the Erdős–Lovász Tihany conjecture for large targets",
+    "desc": "Jifu Lin, Xiaolan Hu and Xinghui Zhao construct graphs with clique number below chromatic number that refute the Tihany split conjecture for each fixed target s≥2 and all sufficiently large second targets t.",
+    "labs": [
+      "Other systems"
+    ],
+    "kind": "Research",
+    "refs": [
+      [
+        "Preprint",
+        "https://hexagonmath.org/abs/2701.00180"
+      ]
+    ],
+    "sections": [
+      [
+        "Scope",
+        "The construction also refutes the Longbrake–Tariq conjecture on clique-critical graphs for every fixed clique size at least three. The authors credit generative AI with proof exploration, simplification and drafting."
+      ]
+    ],
+    "system": "Generative AI tools (model undisclosed)",
+    "topic": "graph-theory"
+  },
+  {
+    "id": "2026-10-27-ramsey-r3333-upper-bound-61-ai-lean-sat",
+    "date": "2026-10-27",
+    "labs": [
+      "OpenAI",
+      "Anthropic"
+    ],
+    "name": "Upper bound for the four-colour triangle Ramsey number R(3,3,3,3) = R₄(3)",
+    "desc": "The October computer-assisted bound 61 is improved by a January 1 claimed upper bound of 59; the latter work also supplies a complete Lean proof of the upper bound 60.",
+    "kind": "Research",
+    "topic": "graph-theory",
+    "state": "pending",
+    "system": "GPT-5.6 (Codex); Fable 5 (Claude Code); GPT-6 Pro; GPT-6 Astra (Codex)",
+    "hasLean": true,
+    "refs": [
+      [
+        "Primary source",
+        "https://arxiv.org/abs/2610.36648"
+      ],
+      [
+        "Improved upper bound by Kobayakawa",
+        "https://hexagonmath.org/abs/2701.00488"
+      ],
+      [
+        "Code and Lean files",
+        "https://github.com/meeqinc/ramsey-3333-59"
+      ]
+    ],
+    "sections": [
+      [
+        "Human contribution",
+        "Human-led computer-assisted proof; AI coding agents and models contributed reductions, the C case, experiments, formalization and editing"
+      ],
+      [
+        "Verification",
+        "Lean 4 formalization of the reductions plus SAT refutations by two independent solvers (the SAT part is outside Lean); unrefereed preprint with a public reproduction package"
+      ],
+      [
+        "Subsequent result",
+        "Tomoaki Kobayakawa’s January 1 manuscript gives R(3,3,3,3)≤59 via a Lean-checked reduction to ten finite computations and reports a complete kernel proof of the weaker bound 60. The bound 59 uses separately written verification programs outside Lean."
+      ]
+    ],
+    "pc": "https://postcutoff.com/e/2026-10-27-ramsey-r3333-upper-bound-61-ai-lean-sat/"
+  },
+  {
+    "id": "2026-09-29-list-total-colouring-conjecture-false-astra",
+    "date": "2026-09-29",
+    "labs": [
+      "OpenAI"
+    ],
+    "name": "List Total Colouring Conjecture (Borodin–Kostochka–Woodall; Juvan–Mohar–Škrekovski; Hilton–Johnson)",
+    "desc": "Disproved: an explicit 20-vertex cubic graph with total chromatic number 4 and list total chromatic number 5.",
+    "kind": "Research",
+    "topic": "combinatorics",
+    "state": "confirmed",
+    "system": "GPT-6 Astra Ultra",
+    "refs": [
+      [
+        "Primary source",
+        "https://arxiv.org/abs/2609.38417"
+      ],
+      [
+        "General construction from regular graphs",
+        "https://arxiv.org/abs/2611.37707"
+      ]
+    ],
+    "sections": [
+      [
+        "Human contribution",
+        "AI-found counterexample: the author prompted the model to disprove the conjecture; he checked the proof and rewrote the drafts"
+      ],
+      [
+        "Verification",
+        "Unrefereed preprint; short explicit proof checked by the author"
+      ],
+      [
+        "Subsequent result",
+        "Cames van Batenburg, Goedgebeur, Mazzuoccolo and Negrini prove Noel’s twenty-vertex counterexample is a special case of a construction producing regular counterexamples of every degree at least three, including bipartite examples."
+      ]
+    ],
+    "pc": "https://postcutoff.com/e/2026-09-29-list-total-colouring-conjecture-false-astra/",
+    "since": "1997"
+  },
+  {
+    "id": "2026-09-27-erdos-993-forest-independence-polynomials-unimodal",
+    "date": "2026-09-27",
+    "labs": [
+      "OpenAI",
+      "Anthropic"
+    ],
+    "name": "Erdős Problem #993 (Alavi, Malde, Schwenk, Erdős 1987): is the independent set sequence of every tree or forest unimodal?",
+    "desc": "Claimed: yes for every finite forest. Two proofs: Zhang–Li (27 Sept 2026, computer-assisted, GPT-6 Astra for computations) and Li–Vallier–Zhang (6 Oct 2026, new arguments and Lean 4 proof attributed to AI agents).",
+    "kind": "Research",
+    "topic": "graph-theory",
+    "state": "confirmed",
+    "system": "Claude Opus 5.5; Claude Fable 5.1; GPT-6 Astra; GPT-5.6 Sol; GPT-6 Sol; GPT-6.1 Sol",
+    "hasLean": true,
+    "refs": [
+      [
+        "Primary source",
+        "https://arxiv.org/abs/2610.07943"
+      ],
+      [
+        "Vadim Levit: strict barrier log-concavity",
+        "https://arxiv.org/abs/2610.22098"
+      ]
+    ],
+    "sections": [
+      [
+        "Human contribution",
+        "First proof: human strategy with GPT-6 Astra for computations. Second proof: AI-generated per the paper (all new mathematics, the Lean proof and most of the prose), in a project directed by Kevin Vallier and built on Zhang and Li's reductions"
+      ],
+      [
+        "Verification",
+        "Lean 4 formal proof of the final statement (uses compiled evaluations, so the Lean compiler is trusted as well as the kernel); unrefereed provisional manuscript; no independent expert review found"
+      ],
+      [
+        "Subsequent result",
+        "Vadim Levit’s December 30 revision uses forest unimodality and proves strict log-concavity at each internal index where the next independent-set count does not decrease, with additional structural bounds."
+      ]
+    ],
+    "pc": "https://postcutoff.com/e/2026-09-27-erdos-993-forest-independence-polynomials-unimodal/",
+    "since": "1987"
+  },
+  {
+    "id": "2026-11-20-navier-stokes-unforced-blowup-alpoge-buckmaster-claude",
+    "date": "2026-11-20",
+    "labs": [
+      "OpenAI",
+      "Anthropic"
+    ],
+    "name": "Navier–Stokes existence and smoothness (Clay Millennium Prize problem, Fefferman's statements A–D), unforced case; also unforced 3D Euler blow-up",
+    "desc": "Claimed: smooth compactly supported data on R³ and smooth data on T³ whose unforced Navier–Stokes solutions blow up in finite time (disproving A and B); companion claim of finite-time blow-up for unforced 3D Euler on T³",
+    "kind": "Research",
+    "topic": "differential-equations",
+    "state": "pending",
+    "system": "Claude; Codex",
+    "hasLean": true,
+    "refs": [
+      [
+        "Primary source",
+        "https://github.com/tristanbuckmaster/navier-stokes"
+      ],
+      [
+        "Published numerical certificate",
+        "https://huggingface.co/datasets/tristanbuckmaster/navier-stokes-certificate"
+      ]
+    ],
+    "sections": [
+      [
+        "Human contribution",
+        "Alpöge and Buckmaster directed Claude agents with a curated dossier; drafts generated from Lean proofs then rewritten with Claude under their direction (Euler paper: Claude and Codex)"
+      ],
+      [
+        "Verification",
+        "Wildberger reported a December 21 Lean rebuild using the three standard axioms. The authors released the numerical certificate on December 31; its interval-arithmetic verification is carried out outside Lean."
+      ]
+    ],
+    "pc": "https://postcutoff.com/e/2026-11-20-navier-stokes-unforced-blowup-alpoge-buckmaster-claude/",
+    "since": "2000"
+  },
+  {
+    "id": "2026-12-20-mandelbrot-set-locally-connected-mlc-jaswal-claude-fable-gpt-6-3-astra",
+    "date": "2026-12-20",
+    "labs": [
+      "OpenAI",
+      "Anthropic"
+    ],
+    "name": "MLC conjecture (Douady, Hubbard): is the Mandelbrot set locally connected?",
+    "desc": "Claimed proof of MLC, zero area of the boundary and density of hyperbolicity for quadratic polynomials",
+    "kind": "Research",
+    "state": "pending",
+    "system": "Claude Fable 5.2; GPT-6.3 Astra",
+    "refs": [
+      [
+        "Primary source",
+        "https://hexagonmath.org/abs/2612.06189"
+      ],
+      [
+        "Dudko, Kahn and Lyubich: independent dynamical renormalization approach",
+        "https://arxiv.org/abs/2612.51121"
+      ]
+    ],
+    "sections": [
+      [
+        "Human contribution",
+        "Jaswal directed the work and takes responsibility; the text is labelled primarily AI-generated, with no part declared checked and understood by a human"
+      ],
+      [
+        "Verification",
+        "Unrefereed preprints; an AI-run audit published by Elliot Glazer (GitHub, 22 Dec) finds the route sound with its own corrections and claims no independent human endorsement; no Lean proof; no specialist review found (as of 24 Dec)"
+      ],
+      [
+        "Related work",
+        "A December 31 preprint on dynamical renormalization by Dudko and coauthors describes a separate approach to combinatorial rigidity of the Mandelbrot set through renormalization schemes; it discusses remaining subtleties of near-neutral behavior."
+      ]
+    ],
+    "pc": "https://postcutoff.com/e/2026-12-20-mandelbrot-set-locally-connected-mlc-jaswal-claude-fable-gpt-6-3-astra/",
+    "since": "1984"
+  },
+  {
+    "id": "2026-10-06-finite-index-over-treeable-jkl-problem",
+    "date": "2026-10-06",
+    "labs": [
+      "OpenAI"
+    ],
+    "name": "Jackson–Kechris–Louveau Open Problem 6.4(B): is a countable Borel equivalence relation with a finite-index treeable subrelation treeable?",
+    "desc": "Yes, in the purely Borel setting (hence also measurably); with consequences for strongly treeable groups.",
+    "kind": "Research",
+    "state": "confirmed",
+    "system": "ChatGPT 6 Astra Ultra",
+    "refs": [
+      [
+        "Primary source",
+        "https://arxiv.org/abs/2610.08986"
+      ],
+      [
+        "Mikael Pichot: quasi-periodic tree sets",
+        "https://arxiv.org/abs/2610.36451"
+      ]
+    ],
+    "sections": [
+      [
+        "Human contribution",
+        "Human-led: the authors designed the staged construction; GPT contributed one key coherence observation; the paper was written by the authors"
+      ],
+      [
+        "Verification",
+        "Unrefereed preprint by leading experts in the field"
+      ],
+      [
+        "Subsequent result",
+        "Pichot’s December 18 revision credits Chen, Tserunyan and Tucker-Drob for solving finite-index treeability and supplies another proof as Corollary 5.9."
+      ]
+    ],
+    "pc": "https://postcutoff.com/e/2026-10-06-finite-index-over-treeable-jkl-problem/",
+    "since": "2002"
+  },
+  {
+    "id": "2027-01-01-general-graph-removal-lemma-two-exponentials",
+    "date": "2027-01-01",
+    "name": "Two bounds for the graph removal lemma",
+    "desc": "Shengjie Xie and Tianming Zhu propose double-exponential bounds whenever the core of the forbidden graph is two-degenerate, and optimal tower-height order for graphs of chromatic number at least four.",
+    "labs": [
+      "OpenAI"
+    ],
+    "system": "GPT-6.3 Astra; Codex",
+    "kind": "Research",
+    "refs": [
+      [
+        "Preprint",
+        "https://hexagonmath.org/abs/2701.00326"
+      ]
+    ],
+    "sections": [
+      [
+        "Formalization",
+        "The authors report formal verification in Lean 4.34.1 of both main theorems and eleven lemmas, with traces and sources in the ancillary files."
+      ]
+    ],
+    "topic": "graph-theory",
+    "hasLean": true
+  },
+  {
+    "id": "2026-12-31-sidorenko-abelian-cayley-counterexamples",
+    "date": "2026-12-31",
+    "name": "Sidorenko’s inequality fails on abelian Cayley graphs",
+    "desc": "Toru Tanaka adapts OpenAI’s 35-vertex bipartite incidence graph to obtain a finite abelian Cayley host with homomorphism density strictly below the 66th power of edge density.",
+    "labs": [
+      "Other systems"
+    ],
+    "system": "AI-generated (see preprint)",
+    "kind": "Research",
+    "refs": [
+      [
+        "Preprint",
+        "https://hexagonmath.org/abs/2612.13334"
+      ],
+      [
+        "Original general-host result",
+        "https://github.com/openai/math/blob/main/CONTENTS.md#family-161"
+      ]
+    ],
+    "sections": [
+      [
+        "Scope",
+        "The method uses rigidity of edge differences and tensor-power amplification to produce a counterexample even in the more restricted abelian host class."
+      ]
+    ],
+    "topic": "graph-theory"
+  },
+  {
+    "id": "2026-12-31-counting-unlabeled-graphs-complexity",
+    "date": "2026-12-31",
+    "name": "Counting unlabeled graphs is #P₁-complete",
+    "desc": "Jacob Noel proposes that counting isomorphism classes of simple n-vertex graphs given unary n is #P₁-complete under deterministic polynomial-time nonadaptive reductions. The result connects Wilf’s conjecture to #P₁ versus FP.",
+    "labs": [
+      "OpenAI",
+      "Anthropic",
+      "Google DeepMind"
+    ],
+    "system": "ChatGPT; Claude; Gemini",
+    "kind": "Research",
+    "refs": [
+      [
+        "Preprint",
+        "https://hexagonmath.org/abs/2612.13489"
+      ],
+      [
+        "Lean verification",
+        "https://github.com/jacob-noel/counting-unlabeled-graphs"
+      ]
+    ],
+    "sections": [
+      [
+        "Formalization",
+        "The author links a Lean formalization of the principal results and reports independently checked statements and proof replay."
+      ]
+    ],
+    "hasLean": true
+  },
+  {
+    "id": "2027-01-01-goldfeld-number-fields-conditional",
+    "date": "2027-01-01",
+    "name": "Goldfeld’s conjecture over every number field from arithmetic inputs",
+    "desc": "Yifeng Li derives density-one minimal ranks for discriminant-ordered quadratic twists of elliptic curves over number fields, assuming several arithmetic inputs including the BSD rank formula and rank parity.",
+    "labs": [
+      "Other systems"
+    ],
+    "system": "AI-generated (see preprint)",
+    "kind": "Research",
+    "refs": [
+      [
+        "Preprint",
+        "https://hexagonmath.org/abs/2701.00191"
+      ],
+      [
+        "Formalization archive",
+        "https://doi.org/10.5281/zenodo.25857822"
+      ]
+    ],
+    "sections": [
+      [
+        "Scope",
+        "The author reports Lean formalization; the statement includes the arithmetic hypotheses in Theorem B and prescribed local classes."
+      ]
+    ],
+    "topic": "algebraic-number-theory",
+    "hasLean": true
+  },
+  {
+    "id": "2026-12-31-close-cstar-algebras-not-isomorphic",
+    "date": "2026-12-31",
+    "name": "Close separable C*-algebras need not be isomorphic",
+    "desc": "Sichen Wang proposes a simple exact separable C*-algebra with continuum many pairwise nonisomorphic algebras of the same kind in every Kadison–Kastler neighborhood. The construction also addresses Vignati’s corona-algebra rigidity question.",
+    "labs": [
+      "Other systems"
+    ],
+    "system": "Human and AI (see preprint)",
+    "kind": "Research",
+    "refs": [
+      [
+        "Preprint",
+        "https://hexagonmath.org/abs/2612.13315"
+      ],
+      [
+        "Lean formalization",
+        "https://github.com/sichen-wang/close-separable-cstar-algebras-lean"
+      ]
+    ],
+    "sections": [
+      [
+        "Human contribution",
+        "The author declares full human understanding of the paper and links a Lean development."
+      ]
+    ],
+    "hasLean": true
+  },
+  {
+    "id": "2026-12-31-erdos-437-square-prefix-products",
+    "date": "2026-12-31",
+    "name": "Erdős problem 437: a sublinear bound for square partial products",
+    "desc": "A Formal Conjectures contribution proves that the largest possible number of square partial products of a strictly increasing positive-integer sequence with terms up to x is o(x).",
+    "labs": [
+      "OpenAI",
+      "Google DeepMind"
+    ],
+    "system": "Codex; Gemini",
+    "kind": "Formalization",
+    "refs": [
+      [
+        "Merged proof",
+        "https://github.com/google-deepmind/formal-conjectures/commit/1cfec9ce87e90d5b8c0d1f69be7b0b42c76a2c6f"
+      ]
+    ],
+    "sections": [
+      [
+        "Verification",
+        "The merged proof reports a successful Lean 4.36.0 build and only the three standard axioms; Codex wrote the proof and Gemini reviewed it."
+      ]
+    ],
+    "topic": "number-theory",
+    "hasLean": true
+  },
+  {
+    "id": "2026-12-31-pittel-second-moment-refutations",
+    "date": "2026-12-31",
+    "name": "Refutations of Pittel’s second-moment conjectures",
+    "desc": "Formal Conjectures records Tohid Atashbar’s refutations of two second-moment bounds, including the one-extra-worker case and a constant sequence counterexample to the universal claim.",
+    "labs": [
+      "OpenAI"
+    ],
+    "system": "Codex",
+    "kind": "Formalization",
+    "refs": [
+      [
+        "Merged entry",
+        "https://github.com/google-deepmind/formal-conjectures/commit/b759943bf5f253e618ccb9d112c790386b18e586"
+      ],
+      [
+        "Paper, section 8",
+        "https://hexagonmath.org/pdf/2611.01507v1#page=20"
+      ],
+      [
+        "Pinned external Lean proof",
+        "https://github.com/lefttosolve2/open-math-agents/blob/4093c8c2eb4234db381283cd2a425ab95bcf1e39/proofs/Arxiv.1701.08900.second_moment_one_extra_worker.lean"
+      ]
+    ],
+    "sections": [
+      [
+        "Verification",
+        "The update reports a successful Lean build and exact type matching against the cited external proofs, with standard Lean axioms."
+      ]
+    ],
+    "topic": "probability",
+    "hasLean": true
+  },
+  {
+    "id": "erdos-81",
+    "date": "2026-06-19",
+    "labs": [
+      "Harmonic",
+      "OpenAI"
+    ],
+    "name": "Erdős problem 81 — graph theory",
+    "desc": "A clique partition bound of ⌊n(n+1)/6⌋ is sharp; the December 31 Formal Conjectures update records the affirmative answer and links a Lean proof.",
+    "kind": "Research",
+    "topic": "graph-theory",
+    "origin": "Erdős Problems",
+    "hasLean": true,
+    "system": "Aristotle, GPT-5.5 Pro",
+    "refs": [
+      [
+        "Erdős Problems · problem 81",
+        "https://www.erdosproblems.com/81"
+      ],
+      [
+        "AI contributions to Erdős problems · June archive",
+        "https://github.com/teorth/erdosproblems/wiki/AI-contributions-to-Erd%C5%91s-problems"
+      ],
+      [
+        "Formal Conjectures update",
+        "https://github.com/google-deepmind/formal-conjectures/commit/eb848bde94471f823076197e63a05ba2fb81bb0b"
+      ],
+      [
+        "Lean proof",
+        "https://github.com/N0zoM1z0/erdos-81/blob/main/lean/Erdos81.lean"
+      ]
+    ],
+    "sections": [
+      [
+        "Partial result (Lean)",
+        "Aristotle, GPT-5.5 Pro with Wouter van Doorn (19 June 2026)."
+      ],
+      [
+        "Subsequent result",
+        "The registry update records the stronger sharp bound and the external Lean formalization, superseding the June partial result."
+      ]
+    ]
   }
 ]
